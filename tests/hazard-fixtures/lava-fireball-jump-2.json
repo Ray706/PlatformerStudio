@@ -1,0 +1,34 @@
+{
+  "id": "hazard-lava-fireball-jump-2",
+  "note": "Lava fireball with jumpDistance 2: peaks two tiles above its origin, drops back and loops over four 2 s cycles. The player stands clear, so only motion is compared.",
+  "map": {
+    "tileSize": 32,
+    "tiles": [
+      "................",
+      "................",
+      "................",
+      "................",
+      "................",
+      "................",
+      "................",
+      "################"
+    ]
+  },
+  "entities": [
+    {
+      "type": "obstacle",
+      "subtype": "lava_fireball",
+      "x": 6,
+      "y": 6,
+      "props": {
+        "jumpDistance": 2
+      },
+      "tileId": "lava_fireball"
+    }
+  ],
+  "player": {
+    "x": 1,
+    "y": 6.1
+  },
+  "frames": 480
+}

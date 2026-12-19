@@ -1,0 +1,33 @@
+{
+  "id": "snail-wall-walk",
+  "note": "snail_wall on a right-side wall, starting downward, reverses at the floor (PR61.4).",
+  "map": {
+    "tileSize": 32,
+    "tiles": [
+      ".........#",
+      ".........#",
+      ".........#",
+      ".........#",
+      ".........#",
+      ".........#",
+      ".........#",
+      ".........#",
+      ".........#",
+      ".........#"
+    ]
+  },
+  "entities": [
+    {
+      "type": "enemy",
+      "subtype": "snail_wall",
+      "x": 8,
+      "y": 1,
+      "props": {
+        "speed": 1.5,
+        "direction": 1,
+        "wallSide": "right"
+      }
+    }
+  ],
+  "frames": 300
+}

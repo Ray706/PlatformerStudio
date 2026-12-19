@@ -1,0 +1,25 @@
+title: Rocky Roads Big Flame Amigaish
+author: Essssam & Raymond Dukes
+copyright: CC0
+license: CC0
+sprite_width: 23
+sprite_height: 28
+frames:
+  - name: Rocky-Roads-Big-Flame-Amigaish-Frame-1
+    x: 0
+    y: 0
+  - name: Rocky-Roads-Big-Flame-Amigaish-Frame-2
+    x: 23
+    y: 0
+  - name: Rocky-Roads-Big-Flame-Amigaish-Frame-3
+    x: 46
+    y: 0
+  - name: Rocky-Roads-Big-Flame-Amigaish-Frame-4
+    x: 69
+    y: 0
+  - name: Rocky-Roads-Big-Flame-Amigaish-Frame-5
+    x: 0
+    y: 28
+  - name: Rocky-Roads-Big-Flame-Amigaish-Frame-6
+    x: 23
+    y: 28

@@ -1,0 +1,1046 @@
+sprites:
+  - name: "brick-brown-block-l2"
+    width: 16
+    height: 16
+    x: 0
+    y: 0
+  - name: "brick-brown-block-r2"
+    width: 16
+    height: 16
+    x: 16
+    y: 0
+  - name: "brick-grey-white-block-l2"
+    width: 16
+    height: 16
+    x: 32
+    y: 0
+  - name: "brick-grey-white-block-r2"
+    width: 16
+    height: 16
+    x: 48
+    y: 0
+  - name: "brick-grey-light-block-l2"
+    width: 16
+    height: 16
+    x: 0
+    y: 16
+  - name: "brick-grey-light-block-r2"
+    width: 16
+    height: 16
+    x: 16
+    y: 16
+  - name: "brick-grey-med-block-l2"
+    width: 16
+    height: 16
+    x: 32
+    y: 16
+  - name: "brick-gey-med-block-r2"
+    width: 16
+    height: 16
+    x: 48
+    y: 16
+  - name: "brick-grey-dark-block-l2"
+    width: 16
+    height: 16
+    x: 0
+    y: 32
+  - name: "brick-grey-dark-block-r2"
+    width: 16
+    height: 16
+    x: 16
+    y: 32
+  - name: "brick-light-brown-block-l2"
+    width: 16
+    height: 16
+    x: 32
+    y: 32
+  - name: "brick-light-brown-block-r2"
+    width: 16
+    height: 16
+    x: 48
+    y: 32
+  - name: "brick-tan-block-l2"
+    width: 16
+    height: 16
+    x: 0
+    y: 48
+  - name: "brick-tan-block-r2"
+    width: 16
+    height: 16
+    x: 16
+    y: 48
+  - name: "bricks-wall-grey-l2"
+    width: 16
+    height: 16
+    x: 32
+    y: 48
+  - name: "bricks-wall-grey-r2"
+    width: 16
+    height: 16
+    x: 48
+    y: 48
+  - name: "bricks-wall-red-l2"
+    width: 16
+    height: 16
+    x: 0
+    y: 64
+  - name: "bricks-wall-red-r2"
+    width: 16
+    height: 16
+    x: 16
+    y: 64
+  - name: "bricks-wall-tan-l2"
+    width: 16
+    height: 16
+    x: 32
+    y: 64
+  - name: "bricks-wall-tan-r2"
+    width: 16
+    height: 16
+    x: 48
+    y: 64
+  - name: "bricks-wall-yellow-l2"
+    width: 16
+    height: 16
+    x: 0
+    y: 80
+  - name: "bricks-wall-yellow-r2"
+    width: 16
+    height: 16
+    x: 16
+    y: 80
+  - name: "bricks-yellow-block-l2"
+    width: 16
+    height: 16
+    x: 32
+    y: 80
+  - name: "bricks-yellow-block-r2"
+    width: 16
+    height: 16
+    x: 48
+    y: 80
+  - name: "brown-brick-wall-l2"
+    width: 16
+    height: 16
+    x: 0
+    y: 96
+  - name: "brown-brick-wall-r2"
+    width: 16
+    height: 16
+    x: 16
+    y: 96
+  - name: "brown-bricks-l4"
+    width: 16
+    height: 16
+    x: 32
+    y: 96
+  - name: "brown-bricks-r2"
+    width: 16
+    height: 16
+    x: 48
+    y: 96
+  - name: "brown-check-l2"
+    width: 16
+    height: 16
+    x: 0
+    y: 112
+  - name: "brown-checker-r2"
+    width: 16
+    height: 16
+    x: 16
+    y: 112
+  - name: "brown-cobblestone-l2"
+    width: 16
+    height: 16
+    x: 32
+    y: 112
+  - name: "brown-cobblestone-r2"
+    width: 16
+    height: 16
+    x: 48
+    y: 112
+  - name: "brown-pebbles-l2"
+    width: 16
+    height: 16
+    x: 0
+    y: 128
+  - name: "brown-pebbles-r2"
+    width: 16
+    height: 16
+    x: 16
+    y: 128
+  - name: "brown-rounded-checker-l2"
+    width: 16
+    height: 16
+    x: 32
+    y: 128
+  - name: "brown-rounded-checker-r2"
+    width: 16
+    height: 16
+    x: 48
+    y: 128
+  - name: "brown-stairs-l2"
+    width: 16
+    height: 16
+    x: 0
+    y: 144
+  - name: "brown-stairs-r2"
+    width: 16
+    height: 16
+    x: 16
+    y: 144
+  - name: "brown-wav-l2"
+    width: 16
+    height: 16
+    x: 32
+    y: 144
+  - name: "brown-wav-r2"
+    width: 16
+    height: 16
+    x: 48
+    y: 144
+  - name: "brown-zigzag-l2"
+    width: 16
+    height: 16
+    x: 0
+    y: 160
+  - name: "brown-zigzag-r2"
+    width: 16
+    height: 16
+    x: 16
+    y: 160
+  - name: "dark-brick-wall-l2"
+    width: 16
+    height: 16
+    x: 32
+    y: 160
+  - name: "dark-brick-wall-r2"
+    width: 16
+    height: 16
+    x: 48
+    y: 160
+  - name: "dark-bricks-l2"
+    width: 16
+    height: 16
+    x: 0
+    y: 176
+  - name: "dark-bricks-r2"
+    width: 16
+    height: 16
+    x: 16
+    y: 176
+  - name: "dark-checker-l2"
+    width: 16
+    height: 16
+    x: 32
+    y: 176
+  - name: "dark-checker-r2"
+    width: 16
+    height: 16
+    x: 48
+    y: 176
+  - name: "dark-cobblestone-l2"
+    width: 16
+    height: 16
+    x: 0
+    y: 192
+  - name: "dark-cobblestone-r2"
+    width: 16
+    height: 16
+    x: 16
+    y: 192
+  - name: "dark-pebbles-l2"
+    width: 16
+    height: 16
+    x: 32
+    y: 192
+  - name: "dark-pebbles-r2"
+    width: 16
+    height: 16
+    x: 48
+    y: 192
+  - name: "dark-rounded-checker-l2"
+    width: 16
+    height: 16
+    x: 0
+    y: 208
+  - name: "dark-rounded-checker-r2"
+    width: 16
+    height: 16
+    x: 16
+    y: 208
+  - name: "dark-stairs-l2"
+    width: 16
+    height: 16
+    x: 32
+    y: 208
+  - name: "dark-stairs-r2"
+    width: 16
+    height: 16
+    x: 48
+    y: 208
+  - name: "dark-wav-l2"
+    width: 16
+    height: 16
+    x: 0
+    y: 224
+  - name: "dark-wav-r2"
+    width: 16
+    height: 16
+    x: 16
+    y: 224
+  - name: "dark-zigzag-l2"
+    width: 16
+    height: 16
+    x: 32
+    y: 224
+  - name: "dark-zigzag-r2"
+    width: 16
+    height: 16
+    x: 48
+    y: 224
+  - name: "dark-black"
+    width: 16
+    height: 16
+    x: 0
+    y: 240
+  - name: "lava-1-red"
+    width: 16
+    height: 16
+    x: 16
+    y: 240
+  - name: "lava-1-bottom-l2"
+    width: 16
+    height: 16
+    x: 32
+    y: 240
+  - name: "lava-1-bottom-r2"
+    width: 16
+    height: 16
+    x: 48
+    y: 240
+  - name: "lava-1-top-l2"
+    width: 16
+    height: 16
+    x: 0
+    y: 256
+  - name: "lava-1-top-r2"
+    width: 16
+    height: 16
+    x: 16
+    y: 256
+  - name: "lava-1b-bottom"
+    width: 16
+    height: 16
+    x: 32
+    y: 256
+  - name: "lava-2-bottom-l2"
+    width: 16
+    height: 16
+    x: 48
+    y: 256
+  - name: "lava-2-bottom-r2"
+    width: 16
+    height: 16
+    x: 0
+    y: 272
+  - name: "lava-2-top-l2"
+    width: 16
+    height: 16
+    x: 16
+    y: 272
+  - name: "lava-2-top-r2"
+    width: 16
+    height: 16
+    x: 32
+    y: 272
+  - name: "lava-2b-bottom"
+    width: 16
+    height: 16
+    x: 48
+    y: 272
+  - name: "lava-3-top"
+    width: 16
+    height: 16
+    x: 0
+    y: 288
+  - name: "lava-4-top"
+    width: 16
+    height: 16
+    x: 16
+    y: 288
+  - name: "lava-2-red"
+    width: 16
+    height: 16
+    x: 32
+    y: 288
+  - name: "light-brown"
+    width: 16
+    height: 16
+    x: 48
+    y: 288
+  - name: "light-brown-brick-wall-l2"
+    width: 16
+    height: 16
+    x: 0
+    y: 304
+  - name: "light-brown-brick-wall-r2"
+    width: 16
+    height: 16
+    x: 16
+    y: 304
+  - name: "light-brown-bricks-l2"
+    width: 16
+    height: 16
+    x: 32
+    y: 304
+  - name: "light-brown-bricks-r2"
+    width: 16
+    height: 16
+    x: 48
+    y: 304
+  - name: "light-brown-checker-l2"
+    width: 16
+    height: 16
+    x: 0
+    y: 320
+  - name: "light-brown-checker-r2"
+    width: 16
+    height: 16
+    x: 16
+    y: 320
+  - name: "light-brown-cobblestone-l2"
+    width: 16
+    height: 16
+    x: 32
+    y: 320
+  - name: "light-brown-cobblestone-r2"
+    width: 16
+    height: 16
+    x: 48
+    y: 320
+  - name: "light-brown-pebbles-l2"
+    width: 16
+    height: 16
+    x: 0
+    y: 336
+  - name: "light-brown-pebbles-r2"
+    width: 16
+    height: 16
+    x: 16
+    y: 336
+  - name: "light-brown-rounded-checker-l2"
+    width: 16
+    height: 16
+    x: 32
+    y: 336
+  - name: "light-brown-rounded-checker-r2"
+    width: 16
+    height: 16
+    x: 48
+    y: 336
+  - name: "light-brown-stairs-l2"
+    width: 16
+    height: 16
+    x: 0
+    y: 352
+  - name: "light-brown-stairs-r2"
+    width: 16
+    height: 16
+    x: 16
+    y: 352
+  - name: "light-brown-water-1-bottom-l2"
+    width: 16
+    height: 16
+    x: 32
+    y: 352
+  - name: "light-brown-water-1-bottom-r2"
+    width: 16
+    height: 16
+    x: 48
+    y: 352
+  - name: "light-brown-water-2-bottom"
+    width: 16
+    height: 16
+    x: 0
+    y: 368
+  - name: "light-brown-wood-l2"
+    width: 16
+    height: 16
+    x: 16
+    y: 368
+  - name: "light-brown-wood-r2"
+    width: 16
+    height: 16
+    x: 32
+    y: 368
+  - name: "light-brown-zigzag-l2"
+    width: 16
+    height: 16
+    x: 48
+    y: 368
+  - name: "light-brown-zigzag-r2"
+    width: 16
+    height: 16
+    x: 0
+    y: 384
+  - name: "light-grey-wood-l2"
+    width: 16
+    height: 16
+    x: 16
+    y: 384
+  - name: "light-grey-wood-r2"
+    width: 16
+    height: 16
+    x: 32
+    y: 384
+  - name: "light-grey-brick-wall-l2"
+    width: 16
+    height: 16
+    x: 48
+    y: 384
+  - name: "light-grey-brick-wall-r2"
+    width: 16
+    height: 16
+    x: 0
+    y: 400
+  - name: "light-grey-bricks-l2"
+    width: 16
+    height: 16
+    x: 16
+    y: 400
+  - name: "light-grey-bricks-r2"
+    width: 16
+    height: 16
+    x: 32
+    y: 400
+  - name: "light-grey-checker-l2"
+    width: 16
+    height: 16
+    x: 48
+    y: 400
+  - name: "light-grey-checker-r2"
+    width: 16
+    height: 16
+    x: 0
+    y: 416
+  - name: "light-grey-cobblestone-l2"
+    width: 16
+    height: 16
+    x: 16
+    y: 416
+  - name: "light-grey-cobblestone-r2"
+    width: 16
+    height: 16
+    x: 32
+    y: 416
+  - name: "light-grey-pebbles-l2"
+    width: 16
+    height: 16
+    x: 48
+    y: 416
+  - name: "light-grey-pebbles-r2"
+    width: 16
+    height: 16
+    x: 0
+    y: 432
+  - name: "light-grey-rounded-checker-l2"
+    width: 16
+    height: 16
+    x: 16
+    y: 432
+  - name: "light-grey-rounded-checker-r2"
+    width: 16
+    height: 16
+    x: 32
+    y: 432
+  - name: "light-grey-stairs-l2"
+    width: 16
+    height: 16
+    x: 48
+    y: 432
+  - name: "light-grey-stairs-r2"
+    width: 16
+    height: 16
+    x: 0
+    y: 448
+  - name: "light-grey-water-1-bottom-l2"
+    width: 16
+    height: 16
+    x: 16
+    y: 448
+  - name: "light-grey-water-1-bottom-r2"
+    width: 16
+    height: 16
+    x: 32
+    y: 448
+  - name: "light-grey-water-2-bottom"
+    width: 16
+    height: 16
+    x: 48
+    y: 448
+  - name: "light-grey-wav-l2"
+    width: 16
+    height: 16
+    x: 0
+    y: 464
+  - name: "light-grey-wav-r2"
+    width: 16
+    height: 16
+    x: 16
+    y: 464
+  - name: "light-grey-zigzag-l2"
+    width: 16
+    height: 16
+    x: 32
+    y: 464
+  - name: "light-grey-zigzag-r2"
+    width: 16
+    height: 16
+    x: 48
+    y: 464
+  - name: "light-grey"
+    width: 16
+    height: 16
+    x: 0
+    y: 480
+  - name: "mud-brown"
+    width: 16
+    height: 16
+    x: 16
+    y: 480
+  - name: "mud-1-bottom-l2"
+    width: 16
+    height: 16
+    x: 32
+    y: 480
+  - name: "mud-1-top-l2"
+    width: 16
+    height: 16
+    x: 48
+    y: 480
+  - name: "mud-1-top-r2"
+    width: 16
+    height: 16
+    x: 0
+    y: 496
+  - name: "mud-1b-bottom"
+    width: 16
+    height: 16
+    x: 16
+    y: 496
+  - name: "mud-2-top"
+    width: 16
+    height: 16
+    x: 32
+    y: 496
+  - name: "mud-bottom-r2"
+    width: 16
+    height: 16
+    x: 48
+    y: 496
+  - name: "oil-1-bottom-l2"
+    width: 16
+    height: 16
+    x: 0
+    y: 512
+  - name: "oil-1-bottom-r2"
+    width: 16
+    height: 16
+    x: 16
+    y: 512
+  - name: "oil-1-top-l2"
+    width: 16
+    height: 16
+    x: 32
+    y: 512
+  - name: "oil-1-top-r2"
+    width: 16
+    height: 16
+    x: 48
+    y: 512
+  - name: "oil-1b-bottom"
+    width: 16
+    height: 16
+    x: 0
+    y: 528
+  - name: "oil-2-top"
+    width: 16
+    height: 16
+    x: 16
+    y: 528
+  - name: "oil-black"
+    width: 16
+    height: 16
+    x: 32
+    y: 528
+  - name: "slime-green-l2"
+    width: 16
+    height: 16
+    x: 48
+    y: 528
+  - name: "slime-green-r2"
+    width: 16
+    height: 16
+    x: 0
+    y: 544
+  - name: "slime-1-bottom-l2"
+    width: 16
+    height: 16
+    x: 16
+    y: 544
+  - name: "slime-1-bottom-r2"
+    width: 16
+    height: 16
+    x: 32
+    y: 544
+  - name: "slime-1-top-l2"
+    width: 16
+    height: 16
+    x: 48
+    y: 544
+  - name: "slime-1-top-r2"
+    width: 16
+    height: 16
+    x: 0
+    y: 560
+  - name: "slime-1b-bottom"
+    width: 16
+    height: 16
+    x: 16
+    y: 560
+  - name: "slime-2-top"
+    width: 16
+    height: 16
+    x: 32
+    y: 560
+  - name: "slime-green"
+    width: 16
+    height: 16
+    x: 48
+    y: 560
+  - name: "tan"
+    width: 16
+    height: 16
+    x: 0
+    y: 576
+  - name: "tan-brick-wall-l2"
+    width: 16
+    height: 16
+    x: 16
+    y: 576
+  - name: "tan-brick-wall-r2"
+    width: 16
+    height: 16
+    x: 32
+    y: 576
+  - name: "tan-bricks-l2"
+    width: 16
+    height: 16
+    x: 48
+    y: 576
+  - name: "tan-bricks-r2"
+    width: 16
+    height: 16
+    x: 0
+    y: 592
+  - name: "tan-checker-l2"
+    width: 16
+    height: 16
+    x: 16
+    y: 592
+  - name: "tan-checker-r2"
+    width: 16
+    height: 16
+    x: 32
+    y: 592
+  - name: "tan-cobblestone-l2"
+    width: 16
+    height: 16
+    x: 48
+    y: 592
+  - name: "tan-cobblestone-r2"
+    width: 16
+    height: 16
+    x: 0
+    y: 608
+  - name: "tan-pebbles-l2"
+    width: 16
+    height: 16
+    x: 16
+    y: 608
+  - name: "tan-pebbles-r2"
+    width: 16
+    height: 16
+    x: 32
+    y: 608
+  - name: "tan-rounded-checker-l2"
+    width: 16
+    height: 16
+    x: 48
+    y: 608
+  - name: "tan-rounded-checker-r2"
+    width: 16
+    height: 16
+    x: 0
+    y: 624
+  - name: "tan-stairs-l2"
+    width: 16
+    height: 16
+    x: 16
+    y: 624
+  - name: "tan-stairs-r2"
+    width: 16
+    height: 16
+    x: 32
+    y: 624
+  - name: "tan-water-2-bottom"
+    width: 16
+    height: 16
+    x: 48
+    y: 624
+  - name: "tan-water-bottom-l2"
+    width: 16
+    height: 16
+    x: 0
+    y: 640
+  - name: "tan-water-bottom-r2"
+    width: 16
+    height: 16
+    x: 16
+    y: 640
+  - name: "tan-wav-l2"
+    width: 16
+    height: 16
+    x: 32
+    y: 640
+  - name: "tan-wav-r2"
+    width: 16
+    height: 16
+    x: 48
+    y: 640
+  - name: "tan-wood-l2"
+    width: 16
+    height: 16
+    x: 0
+    y: 656
+  - name: "tan-wood-r2"
+    width: 16
+    height: 16
+    x: 16
+    y: 656
+  - name: "tan-zigzag-l2"
+    width: 16
+    height: 16
+    x: 32
+    y: 656
+  - name: "tan-zigzag-r2"
+    width: 16
+    height: 16
+    x: 48
+    y: 656
+  - name: "water-1-bottom-l2"
+    width: 16
+    height: 16
+    x: 0
+    y: 672
+  - name: "water-1-bottom-r2"
+    width: 16
+    height: 16
+    x: 16
+    y: 672
+  - name: "water-1-top-l2"
+    width: 16
+    height: 16
+    x: 32
+    y: 672
+  - name: "water-1-top-r2"
+    width: 16
+    height: 16
+    x: 48
+    y: 672
+  - name: "water-1b-blue"
+    width: 16
+    height: 16
+    x: 0
+    y: 688
+  - name: "water-1b-bottom"
+    width: 16
+    height: 16
+    x: 16
+    y: 688
+  - name: "water-2-bottom-l2"
+    width: 16
+    height: 16
+    x: 32
+    y: 688
+  - name: "water-2-bottom-r2"
+    width: 16
+    height: 16
+    x: 48
+    y: 688
+  - name: "water-2-top-l2"
+    width: 16
+    height: 16
+    x: 0
+    y: 704
+  - name: "water-2-top-r2"
+    width: 16
+    height: 16
+    x: 16
+    y: 704
+  - name: "water-2b-blue"
+    width: 16
+    height: 16
+    x: 32
+    y: 704
+  - name: "water-2b-bottom"
+    width: 16
+    height: 16
+    x: 48
+    y: 704
+  - name: "water-3-top"
+    width: 16
+    height: 16
+    x: 0
+    y: 720
+  - name: "water-4-top"
+    width: 16
+    height: 16
+    x: 16
+    y: 720
+  - name: "yellow"
+    width: 16
+    height: 16
+    x: 32
+    y: 720
+  - name: "yellow-brick-wall-l2"
+    width: 16
+    height: 16
+    x: 48
+    y: 720
+  - name: "yellow-brick-wall-r2"
+    width: 16
+    height: 16
+    x: 0
+    y: 736
+  - name: "yellow-bricks-l2"
+    width: 16
+    height: 16
+    x: 16
+    y: 736
+  - name: "yellow-bricks-r2"
+    width: 16
+    height: 16
+    x: 32
+    y: 736
+  - name: "yellow-checker-l2"
+    width: 16
+    height: 16
+    x: 48
+    y: 736
+  - name: "yellow-checker-r2"
+    width: 16
+    height: 16
+    x: 0
+    y: 752
+  - name: "yellow-cobblestone-r2"
+    width: 16
+    height: 16
+    x: 16
+    y: 752
+  - name: "yellow-conblestone-l2"
+    width: 16
+    height: 16
+    x: 32
+    y: 752
+  - name: "yellow-pebbles-l2"
+    width: 16
+    height: 16
+    x: 48
+    y: 752
+  - name: "yellow-pebbles-r2"
+    width: 16
+    height: 16
+    x: 0
+    y: 768
+  - name: "yellow-rounded-checker-l2"
+    width: 16
+    height: 16
+    x: 16
+    y: 768
+  - name: "yellow-rounded-checker-r2"
+    width: 16
+    height: 16
+    x: 32
+    y: 768
+  - name: "yellow-stairs-l2"
+    width: 16
+    height: 16
+    x: 48
+    y: 768
+  - name: "yellow-stairs-r2"
+    width: 16
+    height: 16
+    x: 0
+    y: 784
+  - name: "yellow-water-1-bottom-l2"
+    width: 16
+    height: 16
+    x: 16
+    y: 784
+  - name: "yellow-water-1-bottom-r2"
+    width: 16
+    height: 16
+    x: 32
+    y: 784
+  - name: "yellow-water-1-top-l2"
+    width: 16
+    height: 16
+    x: 48
+    y: 784
+  - name: "yellow-water-1-top-r2"
+    width: 16
+    height: 16
+    x: 0
+    y: 800
+  - name: "yellow-water-1b-bottom"
+    width: 16
+    height: 16
+    x: 16
+    y: 800
+  - name: "yellow-water-2-top"
+    width: 16
+    height: 16
+    x: 32
+    y: 800
+  - name: "yellow-wav-l2"
+    width: 16
+    height: 16
+    x: 48
+    y: 800
+  - name: "yellow-wav-r2"
+    width: 16
+    height: 16
+    x: 0
+    y: 816
+  - name: "yellow-wood-l2"
+    width: 16
+    height: 16
+    x: 16
+    y: 816
+  - name: "yellow-wood-r2"
+    width: 16
+    height: 16
+    x: 32
+    y: 816
+  - name: "yellow-zigzag-l2"
+    width: 16
+    height: 16
+    x: 48
+    y: 816
+  - name: "yellow-zigzag-r2"
+    width: 16
+    height: 16
+    x: 0
+    y: 832

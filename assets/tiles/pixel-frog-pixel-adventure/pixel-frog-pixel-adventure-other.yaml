@@ -1,0 +1,46 @@
+sprites:
+  - name: "pfpa:other-confetti-16x16:frame-01"
+    width: 16
+    height: 16
+    x: 2
+    y: 2
+  - name: "pfpa:other-confetti-16x16:frame-02"
+    width: 16
+    height: 16
+    x: 20
+    y: 2
+  - name: "pfpa:other-confetti-16x16:frame-03"
+    width: 16
+    height: 16
+    x: 38
+    y: 2
+  - name: "pfpa:other-confetti-16x16:frame-04"
+    width: 16
+    height: 16
+    x: 56
+    y: 2
+  - name: "pfpa:other-confetti-16x16:frame-05"
+    width: 16
+    height: 16
+    x: 74
+    y: 2
+  - name: "pfpa:other-confetti-16x16:frame-06"
+    width: 16
+    height: 16
+    x: 92
+    y: 2
+  - name: "pfpa:other-dust-particle:frame-01"
+    width: 16
+    height: 16
+    x: 110
+    y: 2
+  - name: "pfpa:other-shadow:frame-01"
+    width: 16
+    height: 16
+    x: 128
+    y: 2
+  - name: "pfpa:other-transition:frame-01"
+    width: 44
+    height: 44
+    x: 146
+    y: 2

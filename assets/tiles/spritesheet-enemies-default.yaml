@@ -1,0 +1,536 @@
+'@imagePath': spritesheet-enemies-default.png
+SubTexture:
+  - '@name': barnacle_attack_a
+    '@state': attack
+    '@frame': '1'
+    '@x': '0'
+    '@y': '0'
+    '@width': '64'
+    '@height': '64'
+  - '@name': barnacle_attack_b
+    '@state': attack
+    '@frame': '2'
+    '@x': '65'
+    '@y': '0'
+    '@width': '64'
+    '@height': '64'
+  - '@name': barnacle_attack_rest
+    '@state': idle
+    '@frame': '1'
+    '@x': '130'
+    '@y': '0'
+    '@width': '64'
+    '@height': '64'
+  - '@name': bee_a
+    '@state': fly
+    '@frame': '1'
+    '@parent': bee
+    '@x': '195'
+    '@y': '0'
+    '@width': '64'
+    '@height': '64'
+  - '@name': bee_b
+    '@state': fly
+    '@frame': '2'
+    '@parent': bee
+    '@x': '260'
+    '@y': '0'
+    '@width': '64'
+    '@height': '64'
+  - '@name': bee_rest
+    '@state': idle
+    '@frame': '1'
+    '@parent': bee
+    '@x': '325'
+    '@y': '0'
+    '@width': '64'
+    '@height': '64'
+  - '@name': bee_idle_b
+    '@state': idle
+    '@frame': '2'
+    '@parent': bee
+    '@x': '260'
+    '@y': '0'
+    '@width': '64'
+    '@height': '64'
+  - '@name': blynken_fall
+    '@state': attack
+    '@frame': '1'
+    '@parent': blynken
+    '@x': '390'
+    '@y': '0'
+    '@width': '64'
+    '@height': '64'
+  - '@name': blynken_idle
+    '@state': idle
+    '@frame': '1'
+    '@parent': blynken
+    '@x': '455'
+    '@y': '0'
+    '@width': '64'
+    '@height': '64'
+  - '@name': blynken_idle2
+    '@state': idle
+    '@frame': '2'
+    '@parent': blynken
+    '@x': '455'
+    '@y': '0'
+    '@width': '64'
+    '@height': '64'
+  - '@name': blynken_idle3
+    '@state': idle
+    '@frame': '3'
+    '@parent': blynken
+    '@x': '455'
+    '@y': '0'
+    '@width': '64'
+    '@height': '64'
+  - '@name': blynken_idle4
+    '@state': idle
+    '@frame': '4'
+    '@parent': blynken
+    '@x': '455'
+    '@y': '0'
+    '@width': '64'
+    '@height': '64'
+  - '@name': blynken_rest
+    '@state': idle
+    '@frame': '5'
+    '@parent': blynken
+    '@x': '0'
+    '@y': '65'
+    '@width': '64'
+    '@height': '64'
+  - '@name': blynken_rest
+    '@state': death
+    '@frame': '1'
+    '@x': '0'
+    '@y': '65'
+    '@width': '64'
+    '@height': '64'
+  - '@name': nod_idle
+    '@state': idle
+    '@frame': '1'
+    '@parent': nod
+    '@x': '0'
+    '@y': '65'
+    '@width': '64'
+    '@height': '64'
+  - '@name': fish_blue_rest
+    '@state': idle
+    '@frame': '1'
+    '@parent': fish_blue
+    '@x': '65'
+    '@y': '65'
+    '@width': '64'
+    '@height': '64'
+  - '@name': fish_blue_swim_a
+    '@state': swim
+    '@frame': '1'
+    '@parent': fish_blue
+    '@x': '130'
+    '@y': '65'
+    '@width': '64'
+    '@height': '64'
+  - '@name': fish_blue_swim_b
+    '@state': swim
+    '@frame': '2'
+    '@parent': fish_blue
+    '@x': '195'
+    '@y': '65'
+    '@width': '64'
+    '@height': '64'
+  - '@name': fish_purple_down
+    '@state': dive
+    '@frame': '1'
+    '@x': '260'
+    '@y': '65'
+    '@width': '64'
+    '@height': '64'
+  - '@name': fish_purple_rest
+    '@state': death
+    '@frame': '1'
+    '@x': '325'
+    '@y': '65'
+    '@width': '64'
+    '@height': '64'
+  - '@name': fish_purple_up
+    '@state': attack
+    '@frame': '1'
+    '@x': '390'
+    '@y': '65'
+    '@width': '64'
+    '@height': '64'
+  - '@name': fish_yellow_rest
+    '@state': idle
+    '@frame': '1'
+    '@x': '455'
+    '@y': '65'
+    '@width': '64'
+    '@height': '64'
+  - '@name': fish_yellow_swim_a
+    '@state': swim
+    '@frame': '1'
+    '@x': '0'
+    '@y': '130'
+    '@width': '64'
+    '@height': '64'
+  - '@name': fish_yellow_swim_b
+    '@state': swim
+    '@frame': '2'
+    '@x': '65'
+    '@y': '130'
+    '@width': '64'
+    '@height': '64'
+  - '@name': fly_a
+    '@state': fly
+    '@frame': '1'
+    '@parent': fly
+    '@x': '130'
+    '@y': '130'
+    '@width': '64'
+    '@height': '64'
+  - '@name': fly_b
+    '@state': fly
+    '@frame': '2'
+    '@parent': fly
+    '@x': '195'
+    '@y': '130'
+    '@width': '64'
+    '@height': '64'
+  - '@name': fly_rest
+    '@state': idle
+    '@frame': '1'
+    '@parent': fly
+    '@x': '260'
+    '@y': '130'
+    '@width': '64'
+    '@height': '64'
+  - '@name': fly_idle_b
+    '@state': idle
+    '@frame': '2'
+    '@parent': fly
+    '@x': '195'
+    '@y': '130'
+    '@width': '64'
+    '@height': '64'
+  - '@name': fly_death
+    '@state': death
+    '@frame': '1'
+    '@parent': fly
+    '@x': '260'
+    '@y': '130'
+    '@width': '64'
+    '@height': '64'
+  - '@name': frog_idle
+    '@state': idle
+    '@frame': '1'
+    '@x': '325'
+    '@y': '130'
+    '@width': '64'
+    '@height': '64'
+  - '@name': frog_jump
+    '@state': walk
+    '@frame': '1'
+    '@x': '390'
+    '@y': '130'
+    '@width': '64'
+    '@height': '64'
+  - '@name': frog_idle
+    '@state': walk
+    '@frame': '2'
+    '@x': '325'
+    '@y': '130'
+    '@width': '64'
+    '@height': '64'
+  - '@name': frog_rest
+    '@state': death
+    '@frame': '1'
+    '@x': '455'
+    '@y': '130'
+    '@width': '64'
+    '@height': '64'
+  - '@name': ladybug_fly
+    '@state': fly
+    '@frame': '1'
+    '@parent': ladybug
+    '@x': '0'
+    '@y': '195'
+    '@width': '64'
+    '@height': '64'
+  - '@name': ladybug_rest
+    '@state': death
+    '@frame': '1'
+    '@x': '65'
+    '@y': '195'
+    '@width': '64'
+    '@height': '64'
+  - '@name': ladybug_walk_a
+    '@state': walk
+    '@frame': '1'
+    '@parent': ladybug
+    '@x': '130'
+    '@y': '195'
+    '@width': '64'
+    '@height': '64'
+  - '@name': ladybug_walk_b
+    '@state': walk
+    '@frame': '2'
+    '@parent': ladybug
+    '@x': '195'
+    '@y': '195'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mouse_rest
+    '@state': idle
+    '@frame': '1'
+    '@parent': mouse
+    '@x': '260'
+    '@y': '195'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mouse_walk_a
+    '@state': walk
+    '@frame': '1'
+    '@parent': mouse
+    '@x': '325'
+    '@y': '195'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mouse_walk_b
+    '@state': walk
+    '@frame': '2'
+    '@parent': mouse
+    '@x': '390'
+    '@y': '195'
+    '@width': '64'
+    '@height': '64'
+  - '@name': clyde_a
+    '@state': walk
+    '@frame': '1'
+    '@parent': clyde
+    '@x': '455'
+    '@y': '195'
+    '@width': '64'
+    '@height': '64'
+  - '@name': clyde_b
+    '@state': walk
+    '@frame': '2'
+    '@parent': clyde
+    '@x': '0'
+    '@y': '260'
+    '@width': '64'
+    '@height': '64'
+  - '@name': clyde_idle
+    '@state': idle
+    '@frame': '1'
+    '@parent': clyde
+    '@x': '65'
+    '@y': '260'
+    '@width': '64'
+    '@height': '64'
+  - '@name': slime_block_jump
+    '@state': jump
+    '@frame': '1'
+    '@parent': slime_block
+    '@x': '130'
+    '@y': '260'
+    '@width': '64'
+    '@height': '64'
+  - '@name': slime_block_rest
+    '@state': idle
+    '@frame': '1'
+    '@parent': slime_block
+    '@x': '195'
+    '@y': '260'
+    '@width': '64'
+    '@height': '64'
+  - '@name': slime_block_walk_a
+    '@state': walk
+    '@frame': '1'
+    '@parent': slime_block
+    '@x': '260'
+    '@y': '260'
+    '@width': '64'
+    '@height': '64'
+  - '@name': slime_block_walk_b
+    '@state': walk
+    '@frame': '2'
+    '@parent': slime_block
+    '@x': '325'
+    '@y': '260'
+    '@width': '64'
+    '@height': '64'
+  - '@name': slime_fire_flat
+    '@state': death
+    '@frame': '1'
+    '@x': '390'
+    '@y': '260'
+    '@width': '64'
+    '@height': '64'
+  - '@name': slime_fire_rest
+    '@state': idle
+    '@frame': '1'
+    '@parent': slime_fire
+    '@x': '455'
+    '@y': '260'
+    '@width': '64'
+    '@height': '64'
+  - '@name': slime_fire_walk_a
+    '@state': walk
+    '@frame': '1'
+    '@parent': slime_fire
+    '@x': '0'
+    '@y': '325'
+    '@width': '64'
+    '@height': '64'
+  - '@name': slime_fire_walk_b
+    '@state': walk
+    '@frame': '2'
+    '@parent': slime_fire
+    '@x': '65'
+    '@y': '325'
+    '@width': '64'
+    '@height': '64'
+  - '@name': slime_normal_flat
+    '@state': death
+    '@frame': '1'
+    '@parent': slime_normal
+    '@x': '130'
+    '@y': '325'
+    '@width': '64'
+    '@height': '64'
+  - '@name': slime_normal_rest
+    '@state': idle
+    '@frame': '1'
+    '@parent': slime_normal
+    '@x': '195'
+    '@y': '325'
+    '@width': '64'
+    '@height': '64'
+  - '@name': slime_normal_walk_a
+    '@state': walk
+    '@frame': '1'
+    '@parent': slime_normal
+    '@x': '260'
+    '@y': '325'
+    '@width': '64'
+    '@height': '64'
+  - '@name': slime_normal_walk_b
+    '@state': walk
+    '@frame': '2'
+    '@parent': slime_normal
+    '@x': '325'
+    '@y': '325'
+    '@width': '64'
+    '@height': '64'
+  - '@name': slime_spike_flat
+    '@state': death
+    '@frame': '1'
+    '@x': '390'
+    '@y': '325'
+    '@width': '64'
+    '@height': '64'
+  - '@name': slime_spike_rest
+    '@state': idle
+    '@frame': '1'
+    '@parent': slime_spike
+    '@x': '455'
+    '@y': '325'
+    '@width': '64'
+    '@height': '64'
+  - '@name': slime_spike_walk_a
+    '@state': walk
+    '@frame': '1'
+    '@parent': slime_spike
+    '@x': '0'
+    '@y': '390'
+    '@width': '64'
+    '@height': '64'
+  - '@name': slime_spike_walk_b
+    '@state': walk
+    '@frame': '2'
+    '@parent': slime_spike
+    '@x': '65'
+    '@y': '390'
+    '@width': '64'
+    '@height': '64'
+  - '@name': snail_rest
+    '@state': idle
+    '@frame': '1'
+    '@parent': snail
+    '@x': '130'
+    '@y': '390'
+    '@width': '64'
+    '@height': '64'
+  - '@name': snail_shell
+    '@state': inactive
+    '@frame': '1'
+    '@x': '195'
+    '@y': '390'
+    '@width': '64'
+    '@height': '64'
+  - '@name': snail_walk_a
+    '@state': walk
+    '@frame': '1'
+    '@parent': snail
+    '@x': '260'
+    '@y': '390'
+    '@width': '64'
+    '@height': '64'
+  - '@name': snail_walk_b
+    '@state': walk
+    '@frame': '2'
+    '@parent': snail
+    '@x': '325'
+    '@y': '390'
+    '@width': '64'
+    '@height': '64'
+  - '@name': worm_normal_move_a
+    '@state': walk
+    '@frame': '1'
+    '@parent': worm_normal
+    '@x': '390'
+    '@y': '390'
+    '@width': '64'
+    '@height': '64'
+  - '@name': worm_normal_move_b
+    '@state': walk
+    '@frame': '2'
+    '@parent': worm_normal
+    '@x': '455'
+    '@y': '390'
+    '@width': '64'
+    '@height': '64'
+  - '@name': worm_normal_rest
+    '@state': idle
+    '@frame': '1'
+    '@parent': worm_normal
+    '@x': '0'
+    '@y': '455'
+    '@width': '64'
+    '@height': '64'
+  - '@name': worm_ring_move_a
+    '@state': walk
+    '@frame': '1'
+    '@parent': worm_ring
+    '@x': '65'
+    '@y': '455'
+    '@width': '64'
+    '@height': '64'
+  - '@name': worm_ring_move_b
+    '@state': walk
+    '@frame': '2'
+    '@parent': worm_ring
+    '@x': '130'
+    '@y': '455'
+    '@width': '64'
+    '@height': '64'
+  - '@name': worm_ring_rest
+    '@state': idle
+    '@frame': '1'
+    '@parent': worm_ring
+    '@x': '195'
+    '@y': '455'
+    '@width': '64'
+    '@height': '64'

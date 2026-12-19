@@ -1,0 +1,59 @@
+{
+  "version": 3,
+  "project": {
+    "name": "Wide Platform",
+    "activeLevelId": "template-wide-level",
+    "levels": [
+      {
+        "id": "template-wide-level",
+        "name": "Wide Platform",
+        "width": 24,
+        "height": 10,
+        "tileSize": 32,
+        "bgColor": "#30213f",
+        "layers": [
+          {
+            "id": "template-wide-background",
+            "name": "Background",
+            "visible": true,
+            "type": "tile",
+            "solid": false,
+            "scrollSpeedX": 0.25,
+            "scrollSpeedY": 1,
+            "data": []
+          },
+          {
+            "id": "template-wide-foreground",
+            "name": "Foreground",
+            "visible": true,
+            "type": "tile",
+            "solid": true,
+            "scrollSpeedX": 1,
+            "scrollSpeedY": 1,
+            "data": []
+          },
+          {
+            "id": "template-wide-entities",
+            "name": "Entities",
+            "visible": true,
+            "type": "entities",
+            "solid": false,
+            "data": []
+          }
+        ],
+        "entities": [],
+        "narrativeNodes": [],
+        "variables": {}
+      }
+    ]
+  },
+  "sprites": [],
+  "sounds": [],
+  "midiFiles": [],
+  "tileFlags": {},
+  "tileAnimations": {},
+  "tileAnimSpeed": {},
+  "entityAnimations": {},
+  "terrainSets": [],
+  "prefabs": []
+}

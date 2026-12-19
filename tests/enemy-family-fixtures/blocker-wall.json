@@ -1,0 +1,83 @@
+{
+  "id": "blocker-wall",
+  "frames": 180,
+  "slimeRoll": 0.5,
+  "map": {
+    "tileSize": 32,
+    "tiles": [
+      "........................",
+      "........................",
+      "........................",
+      "........................",
+      "........................",
+      "........................",
+      "........................",
+      "........................",
+      "........................",
+      "........................",
+      "########################",
+      "########################"
+    ]
+  },
+  "entities": [
+    {
+      "id": "subject",
+      "type": "enemy",
+      "subtype": "kenney16_blocker",
+      "x": 8,
+      "y": 6,
+      "props": {
+        "pattern": "track",
+        "speed": 1
+      }
+    },
+    {
+      "id": "spawn",
+      "type": "spawnpoint",
+      "subtype": "player_stomper",
+      "x": 1,
+      "y": 1
+    },
+    {"id":"solid","type":"obstacle","subtype":"grey_brick_block","x":10,"y":6,"props":{}},
+    {
+      "id": "goal",
+      "type": "goalpost",
+      "subtype": "goal_flag",
+      "x": 18,
+      "y": 9,
+      "props": {}
+    },
+    {
+      "id": "wall-7",
+      "type": "obstacle",
+      "subtype": "grey_brick_block",
+      "x": 10,
+      "y": 7,
+      "props": {}
+    },
+    {
+      "id": "wall-8",
+      "type": "obstacle",
+      "subtype": "grey_brick_block",
+      "x": 10,
+      "y": 8,
+      "props": {}
+    },
+    {
+      "id": "wall-9",
+      "type": "obstacle",
+      "subtype": "grey_brick_block",
+      "x": 10,
+      "y": 9,
+      "props": {}
+    }
+  ],
+  "note": "The obstacle column extends to the floor; a single suspended brick lets the falling blocker pass underneath. Its left edge is 320, so the 32px blocker stops at x=288.",
+  "initial": {},
+  "expect": [
+    {
+      "frame": 100,
+      "x": 288
+    }
+  ]
+}

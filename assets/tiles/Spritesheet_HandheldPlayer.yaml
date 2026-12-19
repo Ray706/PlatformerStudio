@@ -1,0 +1,41 @@
+sprites:
+  - name: "HandheldPlayer_Walk_1"
+    width: 96
+    height: 96
+    x: 0
+    y: 0
+  - name: "HandheldPlayer_Walk_2"
+    width: 96
+    height: 96
+    x: 0
+    y: 96
+  - name: "HandheldPlayer_Idle"
+    width: 96
+    height: 96
+    x: 0
+    y: 192
+  - name: "HandHeldPlayer_Jump"
+    width: 96
+    height: 96
+    x: 0
+    y: 288
+  - name: "HandheldPlayer_Crouch"
+    width: 96
+    height: 96
+    x: 0
+    y: 384
+  - name: "HandheldPlayer_Climb_1"
+    width: 96
+    height: 96
+    x: 0
+    y: 480
+  - name: "HandheldPlayer_Climb2"
+    width: 96
+    height: 96
+    x: 0
+    y: 576
+  - name: "Handheld_Player_Happy"
+    width: 96
+    height: 96
+    x: 0
+    y: 672

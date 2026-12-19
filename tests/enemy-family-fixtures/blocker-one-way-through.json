@@ -1,0 +1,67 @@
+{
+  "id": "blocker-one-way-through",
+  "note": "vy=-500 with g=800 lifts the 96px body from y=180 to approximately y=28 (semi-implicit apex), so its feet clear the one-way top at 160. It then lands with y=160-96=64. Frame 1: vy=-500+800/60, y=180+vy/60.",
+  "frames": 180,
+  "slimeRoll": 0.5,
+  "map": {
+    "tileSize": 32,
+    "tiles": [
+      "........................",
+      "........................",
+      "........................",
+      "........................",
+      "........................",
+      "........................",
+      "........................",
+      "........................",
+      "........................",
+      "........................",
+      "########################",
+      "########################"
+    ]
+  },
+  "entities": [
+    {
+      "id": "subject",
+      "type": "enemy",
+      "subtype": "kenney16_blocker",
+      "x": 8,
+      "y": 6,
+      "props": {
+        "pattern": "track",
+        "speed": 1
+      }
+    },
+    {
+      "id": "spawn",
+      "type": "spawnpoint",
+      "subtype": "player_stomper",
+      "x": 1,
+      "y": 1
+    },
+    {
+      "id": "solid",
+      "type": "obstacle",
+      "subtype": "floating_platform",
+      "x": 8,
+      "y": 5,
+      "props": {}
+    }
+  ],
+  "initial": {
+    "y": 180,
+    "vy": -500
+  },
+  "expect": [
+    {
+      "frame": 1,
+      "y": 171.8888888889,
+      "vy": -486.6666666667
+    },
+    {
+      "frame": 120,
+      "y": 64,
+      "grounded": true
+    }
+  ]
+}

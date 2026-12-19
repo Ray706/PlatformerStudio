@@ -1,0 +1,108 @@
+name: tests
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  node-suite:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Run every Node suite
+        run: sh tests/run-all.sh
+      - name: Service-worker coverage
+        run: node tests/sw-coverage.mjs
+      - name: Service-worker behaviour
+        run: node tests/sw-behavior.mjs
+      - name: Type-check ratchet
+        run: |
+          npm install --prefix "$RUNNER_TEMP/tsc" typescript@5
+          TYPESCRIPT_MODULE="$RUNNER_TEMP/tsc/node_modules/typescript/lib/typescript.js" node tests/typecheck.mjs
+
+  rust-parity:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Install pinned Rust toolchain
+        run: rustup toolchain install 1.85.0 --profile minimal
+      - name: Install Macroquad native dependencies
+        run: sudo apt-get update && sudo apt-get install -y libasound2-dev libx11-dev libxi-dev libgl1-mesa-dev
+      - name: Build generated game and compare native simulation with HTML
+        env:
+          RUN_RUST_FIXTURES: '1'
+        run: node tests/rust-state-fixtures.mjs "$RUNNER_TEMP/pr61-native"
+
+  lua-stomper:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install lupa (Lua 5.5 runtime for the Stomper harnesses)
+        run: python -m pip install lupa
+      - name: Lua Stomper solids and collision boundaries
+        run: python tests/lua-stomper-solids.py
+      - name: Lua Stomper mode machine and directional attacks
+        run: python tests/lua-stomper-modes.py
+      - name: HTML vs Lua Stomper movement parity (fall, stomp, walk/jump)
+        run: python tests/lua-html-stomper-parity.py
+      - name: HTML vs Lua animation frame selection (injected animTimer)
+        run: python tests/lua-anim-frame-parity.py
+      - name: Install native LÖVE fixture dependencies
+        run: sudo apt-get update && sudo apt-get install -y love xvfb
+      - name: Shared HTML vs native LÖVE fixtures (PR61.6)
+        env:
+          REQUIRE_LOVE: '1'
+        run: node tests/state-fixtures-love.mjs
+      - name: Shared HTML vs Lua state-transition fixtures (PR61.6)
+        run: python tests/state-fixtures.py
+      - name: Lua levels.lua multi-level data (PR61.6)
+        run: python tests/lua-levels.py
+      - name: Lua overworld progression rules match the HTML rules (PR61.6)
+        run: |
+          node tests/lua-overworld-rules.mjs /tmp/lua-overworld-rules
+          python tests/lua-overworld-rules.py /tmp/lua-overworld-rules
+      - name: Lua walker families (slime wall, snail wall and ceiling) match the HTML engine (PR61.4)
+        run: python tests/walker-parity.py
+      - name: Lua generic patrol (ledge turn, world edge) matches the HTML engine (PR61.4)
+        run: python tests/patrol-parity.py
+      - name: Lua spiny is a contact hazard (PR61.4)
+        run: python tests/lua-spiny-contact.py
+      - name: Lua bomb blast kills, hurts and breaks like the HTML engine (PR61.5)
+        run: python tests/bomb-blast-parity.py
+      - name: Lua mouse lays bombs on the JS schedule (PR61.5)
+        run: python tests/mouse-bomb-parity.py
+      - name: Lua player bomb input places and picks up bombs like the HTML engine (PR61.5)
+        run: python tests/bomb-input-parity.py
+      - name: Lua whole-level rotation turns, eases and sets gravity like the HTML engine (PR61.5a)
+        run: |
+          node tests/lua-level-rotation.mjs /tmp/lua-level-rotation
+          python tests/lua-level-rotation.py /tmp/lua-level-rotation
+      - name: Lua levers and switches run the rotate_level, conveyor and switch-block actions like the HTML engine (PR61.5)
+        run: |
+          node tests/lua-levers.mjs /tmp/lua-levers
+          python tests/lua-levers.py /tmp/lua-levers
+      - name: HTML vs Lua control dispatch and combined control/bomb outcomes (PR61.5)
+        run: |
+          python tests/control-parity.py
+          python tests/control-bomb-parity.py
+          LUA_TEST_RUNTIME=luajit21 LUA_TEST_MINIFY=1 python tests/control-parity.py
+          LUA_TEST_RUNTIME=luajit21 LUA_TEST_MINIFY=1 python tests/control-bomb-parity.py
+      - name: Lua level switch, invisible_warp and missing-level error (PR61.6)
+        run: |
+          node tests/lua-level-switch.mjs /tmp/lua-level-switch
+          python tests/lua-level-switch.py /tmp/lua-level-switch

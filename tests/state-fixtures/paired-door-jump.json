@@ -1,0 +1,77 @@
+{
+  "id": "paired-door-jump",
+  "description": "Jumping while standing on paired door A enters paired door B at x 25 instead of jumping. The jump stays locked while the jump key is held, and releasing it lets the next jump leave door B.",
+  "map": {
+    "tileSize": 16,
+    "tiles": [
+      "........................................",
+      "........................................",
+      "........................................",
+      "........................................",
+      "........................................",
+      "........................................",
+      "........................................",
+      "########################################"
+    ]
+  },
+  "entities": [
+    {
+      "id": "spawn",
+      "type": "spawnpoint",
+      "subtype": "player",
+      "x": 5,
+      "y": 6,
+      "props": {}
+    },
+    {
+      "id": "door_a",
+      "type": "goalpost",
+      "subtype": "paired_door",
+      "x": 5,
+      "y": 6,
+      "props": {
+        "pairId": "door_b"
+      }
+    },
+    {
+      "id": "door_b",
+      "type": "goalpost",
+      "subtype": "paired_door",
+      "x": 25,
+      "y": 6,
+      "props": {
+        "pairId": "door_a"
+      }
+    }
+  ],
+  "inputs": [
+    {
+      "frames": 5
+    },
+    {
+      "frames": 35,
+      "hold": [
+        "jump"
+      ]
+    },
+    {
+      "frames": 5
+    },
+    {
+      "frames": 20,
+      "hold": [
+        "jump"
+      ]
+    }
+  ],
+  "expect": [
+    {
+      "frame": 40,
+      "x": 400
+    },
+    {
+      "frame": 46,
+      "vy": "<0"
+    }
+  ]
+}

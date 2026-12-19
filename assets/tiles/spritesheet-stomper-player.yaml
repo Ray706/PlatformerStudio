@@ -1,0 +1,168 @@
+sprites:
+  - name: "Stomper_Player_run1"
+    parent: Stomper_Player
+    state: run
+    frame: 1
+    width: 32
+    height: 21
+    x: 0
+    y: 0
+  - name: "Stomper_Player_run10"
+    parent: Stomper_Player
+    state: run
+    frame: 10
+    width: 32
+    height: 21
+    x: 34
+    y: 0
+  - name: "Stomper_Player_run2"
+    parent: Stomper_Player
+    state: run
+    frame: 2
+    width: 32
+    height: 21
+    x: 68
+    y: 0
+  - name: "Stomper_Player_run3"
+    parent: Stomper_Player
+    state: run
+    frame: 3
+    width: 32
+    height: 21
+    x: 102
+    y: 0
+  - name: "Stomper_Player_run4"
+    parent: Stomper_Player
+    state: run
+    frame: 4
+    width: 32
+    height: 21
+    x: 136
+    y: 0
+  - name: "Stomper_Player_run5"
+    parent: Stomper_Player
+    state: run
+    frame: 5
+    width: 32
+    height: 21
+    x: 170
+    y: 0
+  - name: "Stomper_Player_run6"
+    parent: Stomper_Player
+    state: run
+    frame: 6
+    width: 32
+    height: 21
+    x: 204
+    y: 0
+  - name: "Stomper_Player_run7"
+    parent: Stomper_Player
+    state: run
+    frame: 7
+    width: 32
+    height: 21
+    x: 238
+    y: 0
+  - name: "Stomper_Player_run8"
+    parent: Stomper_Player
+    state: run
+    frame: 8
+    width: 32
+    height: 21
+    x: 272
+    y: 0
+  - name: "Stomper_Player_run9"
+    parent: Stomper_Player
+    state: run
+    frame: 9
+    width: 32
+    height: 21
+    x: 306
+    y: 0
+  - name: "Stomper_Player_run9_idle"
+    parent: Stomper_Player
+    state: idle
+    frame: 1
+    hidden: true
+    width: 32
+    height: 21
+    x: 306
+    y: 0
+  - name: "Stomper_Player_Jump"
+    parent: Stomper_Player
+    state: jump
+    frame: 1
+    width: 32
+    height: 21
+    x: 340
+    y: 0
+  - name: "Stomper_Player_fall"
+    parent: Stomper_Player
+    state: fall
+    frame: 1
+    width: 32
+    height: 21
+    x: 374
+    y: 0
+  - name: "Stomper_Player_duck"
+    parent: Stomper_Player
+    state: duck
+    frame: 1
+    width: 32
+    height: 21
+    x: 408
+    y: 0
+  - name: "Stomper_Player_duck2"
+    parent: Stomper_Player
+    state: duck_charged
+    frame: 1
+    width: 32
+    height: 21
+    x: 442
+    y: 0
+  - name: "Stomper_Player_duck_charged2"
+    parent: Stomper_Player
+    state: duck_charged
+    frame: 2
+    hidden: true
+    width: 32
+    height: 21
+    x: 408
+    y: 0
+  - name: "Stomper_Player_Roll1"
+    parent: Stomper_Player
+    state: roll
+    frame: 1
+    width: 32
+    height: 21
+    x: 476
+    y: 0
+  - name: "Stomper_Player_Roll2"
+    parent: Stomper_Player
+    state: roll
+    frame: 2
+    width: 32
+    height: 21
+    x: 0
+    y: 23
+  - name: "Stomper_Player_Roll3"
+    parent: Stomper_Player
+    state: roll
+    frame: 3
+    width: 32
+    height: 21
+    x: 34
+    y: 23
+  - name: "Stomper_Player_trace"
+    width: 32
+    height: 21
+    x: 68
+    y: 23
+  - name: "Stomper_Player_wall"
+    parent: Stomper_Player
+    state: wall
+    frame: 1
+    width: 32
+    height: 21
+    x: 102
+    y: 23

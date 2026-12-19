@@ -1,0 +1,61 @@
+{
+  "id": "paired-warp",
+  "description": "Standing on invisible paired warp A at x 3 moves the player to warp B at x 25 at once. Warp B has no pairId, so the player stays there rather than bouncing back.",
+  "map": {
+    "tileSize": 16,
+    "tiles": [
+      "........................................",
+      "........................................",
+      "........................................",
+      "........................................",
+      "........................................",
+      "........................................",
+      "........................................",
+      "########################################"
+    ]
+  },
+  "entities": [
+    {
+      "id": "spawn",
+      "type": "spawnpoint",
+      "subtype": "player",
+      "x": 3,
+      "y": 6,
+      "props": {}
+    },
+    {
+      "id": "warp_a",
+      "type": "logic",
+      "subtype": "invisible_paired_warp",
+      "x": 3,
+      "y": 6,
+      "props": {
+        "pairId": "warp_b"
+      }
+    },
+    {
+      "id": "warp_b",
+      "type": "logic",
+      "subtype": "invisible_paired_warp",
+      "x": 25,
+      "y": 6,
+      "props": {}
+    }
+  ],
+  "inputs": [
+    {
+      "frames": 30
+    }
+  ],
+  "expect": [
+    {
+      "frame": 1,
+      "x": 400,
+      "y": 96
+    },
+    {
+      "frame": 30,
+      "x": 400
+    }
+  ]
+}

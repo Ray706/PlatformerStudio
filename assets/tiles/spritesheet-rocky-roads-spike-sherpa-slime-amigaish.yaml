@@ -1,0 +1,28 @@
+title: Spike Sherpa Slime Amigaish
+author: Raymond Dukes and Essssam
+copyright: CC0
+license: CC0 
+sprite_width: 16
+sprite_height: 16
+frames:
+  - name: Rocky-Roads-Spike-Sherpa-Slime-Walk-Frame-1
+    x: 0
+    y: 0
+  - name: Rocky-Roads-Spike-Sherpa-Slime-Walk-Frame-2
+    x: 16
+    y: 0
+  - name: Rocky-Roads-Spike-Sherpa-Slime-Walk-Frame-3
+    x: 32
+    y: 0
+  - name: Rocky-Roads-Spike-Sherpa-Slime-Walk-Frame-4
+    x: 48
+    y: 0
+  - name: Rocky-Roads-Spike-Sherpa-Slime-Death-Frame-1
+    x: 64
+    y: 0
+  - name: Rocky-Roads-Spike-Sherpa-Slime-Death-Frame-2
+    x: 80
+    y: 0
+  - name: Rocky-Roads-Spike-Sherpa-Slime-Death-Frame-3
+    x: 96
+    y: 0

@@ -1,0 +1,471 @@
+sprites:
+  - name: "Platformer-Grass-Edge-Left"
+    width: 32
+    height: 32
+    x: 0
+    y: 0
+  - name: "Platformer-Grass-Left"
+    width: 32
+    height: 32
+    x: 32
+    y: 0
+  - name: "Platformer-Grass-Middle-1"
+    width: 32
+    height: 32
+    x: 64
+    y: 0
+  - name: "Platformer-Grass-Middle-2"
+    width: 32
+    height: 32
+    x: 96
+    y: 0
+  - name: "Platformer-Grass-Middle-3"
+    width: 32
+    height: 32
+    x: 128
+    y: 0
+  - name: "Platformer-Grass-Right"
+    width: 32
+    height: 32
+    x: 160
+    y: 0
+  - name: "Platformer-Grass-Right-Edge"
+    width: 32
+    height: 32
+    x: 192
+    y: 0
+  - name: "Platformer-Grass-Middle-4"
+    width: 32
+    height: 32
+    x: 224
+    y: 0
+  - name: "Platformer-Grass-Column-Top"
+    width: 32
+    height: 32
+    x: 256
+    y: 0
+  - name: "Platformer-Middle-Left"
+    width: 32
+    height: 32
+    x: 288
+    y: 0
+  - name: "Platformer-Middle-1"
+    width: 32
+    height: 32
+    x: 320
+    y: 0
+  - name: "Platformer-Middle-Right"
+    width: 32
+    height: 32
+    x: 352
+    y: 0
+  - name: "Platformer-Middle-2"
+    width: 32
+    height: 32
+    x: 0
+    y: 32
+  - name: "Platformer-Grass-Top-Left"
+    width: 32
+    height: 32
+    x: 32
+    y: 32
+  - name: "Platformer-Grass-Top-Right"
+    width: 32
+    height: 32
+    x: 64
+    y: 32
+  - name: "Platformer-Column-Middle"
+    width: 32
+    height: 32
+    x: 96
+    y: 32
+  - name: "Platformer-Bottom-Left"
+    width: 32
+    height: 32
+    x: 128
+    y: 32
+  - name: "Platformer-Bottom-Middle"
+    width: 32
+    height: 32
+    x: 160
+    y: 32
+  - name: "Platformer-Bottom-Middle-2"
+    width: 32
+    height: 32
+    x: 192
+    y: 32
+  - name: "Platformer-Right"
+    width: 32
+    height: 32
+    x: 224
+    y: 32
+  - name: "Sky-Color"
+    width: 32
+    height: 32
+    x: 256
+    y: 32
+  - name: "Platformer-Column-Bottom"
+    width: 32
+    height: 32
+    x: 288
+    y: 32
+  - name: "Platformer-Grass-Block"
+    width: 32
+    height: 32
+    x: 320
+    y: 32
+  - name: "Platformer-b-Grass-Left"
+    width: 32
+    height: 32
+    x: 352
+    y: 32
+  - name: "Platformer-b-Grass-Middle-1"
+    width: 32
+    height: 32
+    x: 0
+    y: 64
+  - name: "Platformer-b-Grass-Middle-2"
+    width: 32
+    height: 32
+    x: 32
+    y: 64
+  - name: "Platformer-b-Grass-Middle-3"
+    width: 32
+    height: 32
+    x: 64
+    y: 64
+  - name: "Platformer-b-Grass-Right"
+    width: 32
+    height: 32
+    x: 96
+    y: 64
+  - name: "Platformer-b-Grass-Column-Top"
+    width: 32
+    height: 32
+    x: 128
+    y: 64
+  - name: "Platformer-b-Middle-Left"
+    width: 32
+    height: 32
+    x: 160
+    y: 64
+  - name: "Platformer-b-Middle-1"
+    width: 32
+    height: 32
+    x: 192
+    y: 64
+  - name: "Platformer-b-Middle-Right"
+    width: 32
+    height: 32
+    x: 224
+    y: 64
+  - name: "Platformer-Grass-b-Top-Left"
+    width: 32
+    height: 32
+    x: 256
+    y: 64
+  - name: "Platformer-b-Grass-Top-Right"
+    width: 32
+    height: 32
+    x: 288
+    y: 64
+  - name: "Platformer-b-Column-Middle"
+    width: 32
+    height: 32
+    x: 320
+    y: 64
+  - name: "Platformer-b-Bottom-Left"
+    width: 32
+    height: 32
+    x: 352
+    y: 64
+  - name: "Platformer-b-Bottom-Middle"
+    width: 32
+    height: 32
+    x: 0
+    y: 96
+  - name: "Platformer-b-Bottom-Middle-2"
+    width: 32
+    height: 32
+    x: 32
+    y: 96
+  - name: "Platformer-b-Right"
+    width: 32
+    height: 32
+    x: 64
+    y: 96
+  - name: "Platformer-b-Grass-Middle-4"
+    width: 32
+    height: 32
+    x: 96
+    y: 96
+  - name: "Platformer-b-Column-Bottom"
+    width: 32
+    height: 32
+    x: 128
+    y: 96
+  - name: "Platformer-b-Grass-Block"
+    width: 32
+    height: 32
+    x: 160
+    y: 96
+  - name: "Platformer-b-Bottom-Left2"
+    width: 32
+    height: 32
+    x: 192
+    y: 96
+  - name: "Platformer-b-Bottom-Middle-3"
+    width: 32
+    height: 32
+    x: 224
+    y: 96
+  - name: "Bridge-1"
+    width: 32
+    height: 32
+    x: 256
+    y: 96
+  - name: "Bridge-2"
+    width: 32
+    height: 32
+    x: 288
+    y: 96
+  - name: "Bridge-3"
+    width: 32
+    height: 32
+    x: 320
+    y: 96
+  - name: "Bridge-4"
+    width: 32
+    height: 32
+    x: 352
+    y: 96
+  - name: "Bridge-5"
+    width: 32
+    height: 32
+    x: 0
+    y: 128
+  - name: "Bridge-6"
+    width: 32
+    height: 32
+    x: 32
+    y: 128
+  - name: "Bridge-7"
+    width: 32
+    height: 32
+    x: 64
+    y: 128
+  - name: "Bridge-8"
+    width: 32
+    height: 32
+    x: 96
+    y: 128
+  - name: "Bridge-9"
+    width: 32
+    height: 32
+    x: 128
+    y: 128
+  - name: "Bridge-10"
+    width: 32
+    height: 32
+    x: 160
+    y: 128
+  - name: "Bridge-11"
+    width: 32
+    height: 32
+    x: 192
+    y: 128
+  - name: "Bridge-12"
+    width: 32
+    height: 32
+    x: 224
+    y: 128
+  - name: "Bridge-13"
+    width: 32
+    height: 32
+    x: 256
+    y: 128
+  - name: "Bridge-14"
+    width: 32
+    height: 32
+    x: 288
+    y: 128
+  - name: "Bridge-15"
+    width: 32
+    height: 32
+    x: 320
+    y: 128
+  - name: "Bridge-16"
+    width: 32
+    height: 32
+    x: 352
+    y: 128
+  - name: "Bridge-17"
+    width: 32
+    height: 32
+    x: 0
+    y: 160
+  - name: "Bridge-18"
+    width: 32
+    height: 32
+    x: 32
+    y: 160
+  - name: "Water-A"
+    width: 32
+    height: 32
+    x: 64
+    y: 160
+  - name: "Water-B"
+    width: 32
+    height: 32
+    x: 96
+    y: 160
+  - name: "Ladder"
+    width: 32
+    height: 32
+    x: 128
+    y: 160
+  - name: "Bubbles"
+    width: 32
+    height: 32
+    x: 160
+    y: 160
+  - name: "Water-Color"
+    width: 32
+    height: 32
+    x: 192
+    y: 160
+  - name: "Tree-Top-Left"
+    width: 32
+    height: 32
+    x: 224
+    y: 160
+  - name: "Tree-Top-Middle"
+    width: 32
+    height: 32
+    x: 256
+    y: 160
+  - name: "Tree-Top-Right"
+    width: 32
+    height: 32
+    x: 288
+    y: 160
+  - name: "Shrub-B-Top-Left"
+    width: 32
+    height: 32
+    x: 320
+    y: 160
+  - name: "Shrub-B-Top-Right"
+    width: 32
+    height: 32
+    x: 352
+    y: 160
+  - name: "Tree-Middle-Left"
+    width: 32
+    height: 32
+    x: 0
+    y: 192
+  - name: "Tree-Middle-Center"
+    width: 32
+    height: 32
+    x: 32
+    y: 192
+  - name: "Tree-Middle-Right"
+    width: 32
+    height: 32
+    x: 64
+    y: 192
+  - name: "Grass"
+    width: 32
+    height: 32
+    x: 96
+    y: 192
+  - name: "Shrub"
+    width: 32
+    height: 32
+    x: 128
+    y: 192
+  - name: "Shrub-B-Bottom-Left"
+    width: 32
+    height: 32
+    x: 160
+    y: 192
+  - name: "Shrub-B-Bottom-Right"
+    width: 32
+    height: 32
+    x: 192
+    y: 192
+  - name: "Tree-Bottom-Left"
+    width: 32
+    height: 32
+    x: 224
+    y: 192
+  - name: "Tree-Bottom-Center"
+    width: 32
+    height: 32
+    x: 256
+    y: 192
+  - name: "Tree-Bottom-Right"
+    width: 32
+    height: 32
+    x: 288
+    y: 192
+  - name: "Flower"
+    width: 32
+    height: 32
+    x: 320
+    y: 192
+  - name: "Mushroom-Small"
+    width: 32
+    height: 32
+    x: 352
+    y: 192
+  - name: "Mushroom-Big"
+    width: 32
+    height: 32
+    x: 0
+    y: 224
+  - name: "Cloud-Top-Left"
+    width: 32
+    height: 32
+    x: 32
+    y: 224
+  - name: "Cloud-Top-Middle"
+    width: 32
+    height: 32
+    x: 64
+    y: 224
+  - name: "Cloud-Top-Middle-2"
+    width: 32
+    height: 32
+    x: 96
+    y: 224
+  - name: "Cloud-Top-Right"
+    width: 32
+    height: 32
+    x: 128
+    y: 224
+  - name: "Cloud-Bottom-Left"
+    width: 32
+    height: 32
+    x: 160
+    y: 224
+  - name: "Cloud-Bottom-Middle"
+    width: 32
+    height: 32
+    x: 192
+    y: 224
+  - name: "Cloud-Bottom-Middle-2"
+    width: 32
+    height: 32
+    x: 224
+    y: 224
+  - name: "Cloud-Bottom-Middle-3"
+    width: 32
+    height: 32
+    x: 256
+    y: 224
+  - name: "Cloud-Bottom-Right"
+    width: 32
+    height: 32
+    x: 288
+    y: 224

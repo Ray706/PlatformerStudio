@@ -1,0 +1,19 @@
+title: Rocky Roads Bird Amigaish Yellow Anim
+author: Essssam & Raymond Dukes
+copyright: CC0
+license: CC0
+sprite_width: 22
+sprite_height: 20
+frames:
+  - name: Rocky-Roads-Bird-Amigaish-Yellow-Frame-1
+    x: 0
+    y: 0
+  - name: Rocky-Roads-Bird-Amigaish-Yellow-Frame-2
+    x: 22
+    y: 0
+  - name: Rocky-Roads-Bird-Amigaish-Yellow-Frame-3
+    x: 44
+    y: 0
+  - name: Rocky-Roads-Bird-Amigaish-Yellow-Frame-4
+    x: 66
+    y: 0

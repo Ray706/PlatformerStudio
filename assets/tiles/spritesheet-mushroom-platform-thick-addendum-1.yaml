@@ -1,0 +1,81 @@
+sprites:
+  - name: "end-1"
+    width: 32
+    height: 32
+    x: 0
+    y: 0
+  - name: "end-3"
+    width: 32
+    height: 32
+    x: 0
+    y: 32
+  - name: "end-4"
+    width: 32
+    height: 32
+    x: 0
+    y: 64
+  - name: "end-5"
+    width: 32
+    height: 32
+    x: 0
+    y: 96
+  - name: "end-6"
+    width: 32
+    height: 32
+    x: 0
+    y: 128
+  - name: "end-bottom-1"
+    width: 32
+    height: 32
+    x: 0
+    y: 160
+  - name: "end-bottom-1-b"
+    width: 32
+    height: 32
+    x: 0
+    y: 192
+  - name: "end-to-1"
+    width: 32
+    height: 32
+    x: 0
+    y: 224
+  - name: "end-top-2"
+    width: 32
+    height: 32
+    x: 0
+    y: 256
+  - name: "end-top-3"
+    width: 32
+    height: 32
+    x: 0
+    y: 288
+  - name: "mid-1"
+    width: 32
+    height: 32
+    x: 0
+    y: 320
+  - name: "mid-2"
+    width: 32
+    height: 32
+    x: 0
+    y: 352
+  - name: "mid-bottom-1"
+    width: 32
+    height: 32
+    x: 0
+    y: 384
+  - name: "mid-bottom-2"
+    width: 32
+    height: 32
+    x: 0
+    y: 416
+  - name: "mid-mid"
+    width: 32
+    height: 32
+    x: 0
+    y: 448
+  - name: "mid-top-1"
+    width: 32
+    height: 32
+    x: 0
+    y: 480

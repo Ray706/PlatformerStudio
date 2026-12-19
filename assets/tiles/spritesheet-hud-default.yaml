@@ -1,0 +1,152 @@
+'@imagePath': spritesheet-tiles-default.png
+SubTexture:
+  - '@name': hud_character_0
+    '@x': '845'
+    '@y': '195'
+    '@width': '64'
+    '@height': '64'
+  - '@name': hud_character_1
+    '@x': '910'
+    '@y': '195'
+    '@width': '64'
+    '@height': '64'
+  - '@name': hud_character_2
+    '@x': '975'
+    '@y': '195'
+    '@width': '64'
+    '@height': '64'
+  - '@name': hud_character_3
+    '@x': '1040'
+    '@y': '195'
+    '@width': '64'
+    '@height': '64'
+  - '@name': hud_character_4
+    '@x': '1105'
+    '@y': '195'
+    '@width': '64'
+    '@height': '64'
+  - '@name': hud_character_5
+    '@x': '0'
+    '@y': '260'
+    '@width': '64'
+    '@height': '64'
+  - '@name': hud_character_6
+    '@x': '65'
+    '@y': '260'
+    '@width': '64'
+    '@height': '64'
+  - '@name': hud_character_7
+    '@x': '130'
+    '@y': '260'
+    '@width': '64'
+    '@height': '64'
+  - '@name': hud_character_8
+    '@x': '195'
+    '@y': '260'
+    '@width': '64'
+    '@height': '64'
+  - '@name': hud_character_9
+    '@x': '260'
+    '@y': '260'
+    '@width': '64'
+    '@height': '64'
+  - '@name': hud_character_multiply
+    '@x': '325'
+    '@y': '260'
+    '@width': '64'
+    '@height': '64'
+  - '@name': hud_character_percent
+    '@x': '390'
+    '@y': '260'
+    '@width': '64'
+    '@height': '64'
+  - '@name': hud_coin
+    '@x': '455'
+    '@y': '260'
+    '@width': '64'
+    '@height': '64'
+  - '@name': hud_heart
+    '@x': '520'
+    '@y': '260'
+    '@width': '64'
+    '@height': '64'
+  - '@name': hud_heart_empty
+    '@x': '585'
+    '@y': '260'
+    '@width': '64'
+    '@height': '64'
+  - '@name': hud_heart_half
+    '@x': '650'
+    '@y': '260'
+    '@width': '64'
+    '@height': '64'
+  - '@name': hud_key_blue
+    '@x': '715'
+    '@y': '260'
+    '@width': '64'
+    '@height': '64'
+  - '@name': hud_key_green
+    '@x': '780'
+    '@y': '260'
+    '@width': '64'
+    '@height': '64'
+  - '@name': hud_key_red
+    '@x': '845'
+    '@y': '260'
+    '@width': '64'
+    '@height': '64'
+  - '@name': hud_key_yellow
+    '@x': '910'
+    '@y': '260'
+    '@width': '64'
+    '@height': '64'
+  - '@name': hud_player_beige
+    '@x': '975'
+    '@y': '260'
+    '@width': '64'
+    '@height': '64'
+  - '@name': hud_player_green
+    '@x': '1040'
+    '@y': '260'
+    '@width': '64'
+    '@height': '64'
+  - '@name': hud_player_helmet_beige
+    '@x': '1105'
+    '@y': '260'
+    '@width': '64'
+    '@height': '64'
+  - '@name': hud_player_helmet_green
+    '@x': '0'
+    '@y': '325'
+    '@width': '64'
+    '@height': '64'
+  - '@name': hud_player_helmet_pink
+    '@x': '65'
+    '@y': '325'
+    '@width': '64'
+    '@height': '64'
+  - '@name': hud_player_helmet_purple
+    '@x': '130'
+    '@y': '325'
+    '@width': '64'
+    '@height': '64'
+  - '@name': hud_player_helmet_yellow
+    '@x': '195'
+    '@y': '325'
+    '@width': '64'
+    '@height': '64'
+  - '@name': hud_player_pink
+    '@x': '260'
+    '@y': '325'
+    '@width': '64'
+    '@height': '64'
+  - '@name': hud_player_purple
+    '@x': '325'
+    '@y': '325'
+    '@width': '64'
+    '@height': '64'
+  - '@name': hud_player_yellow
+    '@x': '390'
+    '@y': '325'
+    '@width': '64'
+    '@height': '64'

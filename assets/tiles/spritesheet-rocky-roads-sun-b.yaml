@@ -1,0 +1,97 @@
+title: Rocky Roads Sun B
+author: Essssam & Raymond Dukes
+copyright: CC0
+license: CC0
+sprite_width: 32
+sprite_height: 32
+frames:
+  - name: Rocky-Roads-Sun-Amigaish-B-Frame-1
+    x: 0
+    y: 0
+    width: 32
+    height: 32
+    fxAnimationId: rocky-roads.sun-b
+    fxFrame: 1
+    fxSpeed: 10
+    fxLoop: true
+    fxMode: overlay
+    fxAnchor: center
+    fxSourceTileSize: 32
+    parent: rocky-roads-sun-b
+    state: idle
+    frame: 1
+  - name: Rocky-Roads-Sun-Amigaish-B-Frame-2
+    x: 32
+    y: 0
+    width: 32
+    height: 32
+    fxAnimationId: rocky-roads.sun-b
+    fxFrame: 2
+    fxSpeed: 10
+    fxLoop: true
+    fxMode: overlay
+    fxAnchor: center
+    fxSourceTileSize: 32
+    parent: rocky-roads-sun-b
+    state: idle
+    frame: 2
+  - name: Rocky-Roads-Sun-Amigaish-B-Frame-3
+    x: 64
+    y: 0
+    width: 32
+    height: 32
+    fxAnimationId: rocky-roads.sun-b
+    fxFrame: 3
+    fxSpeed: 10
+    fxLoop: true
+    fxMode: overlay
+    fxAnchor: center
+    fxSourceTileSize: 32
+    parent: rocky-roads-sun-b
+    state: idle
+    frame: 3
+  - name: Rocky-Roads-Sun-Amigaish-B-Frame-4
+    x: 96
+    y: 0
+    width: 32
+    height: 32
+    fxAnimationId: rocky-roads.sun-b
+    fxFrame: 4
+    fxSpeed: 10
+    fxLoop: true
+    fxMode: overlay
+    fxAnchor: center
+    fxSourceTileSize: 32
+    parent: rocky-roads-sun-b
+    state: idle
+    frame: 4
+  - name: Rocky-Roads-Sun-Amigaish-B-Frame-5
+    x: 128
+    y: 0
+    width: 32
+    height: 32
+    fxAnimationId: rocky-roads.sun-b
+    fxFrame: 5
+    fxSpeed: 10
+    fxLoop: true
+    fxMode: overlay
+    fxAnchor: center
+    fxSourceTileSize: 32
+    parent: rocky-roads-sun-b
+    state: idle
+    frame: 5
+  - name: Rocky-Roads-Sun-Amigaish-B-Frame-6
+    x: 160
+    y: 0
+    width: 32
+    height: 32
+    fxAnimationId: rocky-roads.sun-b
+    fxFrame: 6
+    fxSpeed: 10
+    fxLoop: true
+    fxMode: overlay
+    fxAnchor: center
+    fxSourceTileSize: 32
+    parent: rocky-roads-sun-b
+    state: idle
+    frame: 6

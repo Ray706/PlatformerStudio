@@ -1,0 +1,33 @@
+{
+  "id": "bomb-blast-hurts-player",
+  "note": "The player inside the blast box dies; an invincible player inside the box survives.",
+  "map": {
+    "tileSize": 32,
+    "tiles": [
+      "..........",
+      "..........",
+      "..........",
+      "..........",
+      "..........",
+      "..........",
+      "..........",
+      "##########"
+    ]
+  },
+  "player": {
+    "x": 4,
+    "y": 6,
+    "vx": 0,
+    "vy": 0,
+    "invincible": 0
+  },
+  "bombs": [
+    {
+      "x": 5,
+      "y": 6,
+      "timer": 3
+    }
+  ],
+  "entities": [],
+  "frames": 200
+}

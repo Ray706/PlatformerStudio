@@ -1,0 +1,2563 @@
+{
+  "note": "PR61.4 real JS/Lua contact and attack paths, independently placed damage hitboxes. Edge overlaps the full player rectangle but not its inset damage hitbox. Front/back use an enemy moving right at 60 px/s. All nine sheet attack columns are exercised, with and without star.",
+  "cases": [
+    {
+      "id": "spiny-side-normal",
+      "subtype": "spiny",
+      "kind": "contact",
+      "pose": "side",
+      "star": false
+    },
+    {
+      "id": "spiny-side-star",
+      "subtype": "spiny",
+      "kind": "contact",
+      "pose": "side",
+      "star": true
+    },
+    {
+      "id": "spiny-above-normal",
+      "subtype": "spiny",
+      "kind": "contact",
+      "pose": "above",
+      "star": false
+    },
+    {
+      "id": "spiny-above-star",
+      "subtype": "spiny",
+      "kind": "contact",
+      "pose": "above",
+      "star": true
+    },
+    {
+      "id": "spiny-front-normal",
+      "subtype": "spiny",
+      "kind": "contact",
+      "pose": "front",
+      "star": false
+    },
+    {
+      "id": "spiny-front-star",
+      "subtype": "spiny",
+      "kind": "contact",
+      "pose": "front",
+      "star": true
+    },
+    {
+      "id": "spiny-back-normal",
+      "subtype": "spiny",
+      "kind": "contact",
+      "pose": "back",
+      "star": false
+    },
+    {
+      "id": "spiny-back-star",
+      "subtype": "spiny",
+      "kind": "contact",
+      "pose": "back",
+      "star": true
+    },
+    {
+      "id": "spiny-outside-normal",
+      "subtype": "spiny",
+      "kind": "contact",
+      "pose": "outside",
+      "star": false
+    },
+    {
+      "id": "spiny-outside-star",
+      "subtype": "spiny",
+      "kind": "contact",
+      "pose": "outside",
+      "star": true
+    },
+    {
+      "id": "spiny-edge-normal",
+      "subtype": "spiny",
+      "kind": "contact",
+      "pose": "edge",
+      "star": false
+    },
+    {
+      "id": "spiny-edge-star",
+      "subtype": "spiny",
+      "kind": "contact",
+      "pose": "edge",
+      "star": true
+    },
+    {
+      "id": "clyde-side-normal",
+      "subtype": "clyde",
+      "kind": "contact",
+      "pose": "side",
+      "star": false
+    },
+    {
+      "id": "clyde-side-star",
+      "subtype": "clyde",
+      "kind": "contact",
+      "pose": "side",
+      "star": true
+    },
+    {
+      "id": "clyde-above-normal",
+      "subtype": "clyde",
+      "kind": "contact",
+      "pose": "above",
+      "star": false
+    },
+    {
+      "id": "clyde-above-star",
+      "subtype": "clyde",
+      "kind": "contact",
+      "pose": "above",
+      "star": true
+    },
+    {
+      "id": "clyde-front-normal",
+      "subtype": "clyde",
+      "kind": "contact",
+      "pose": "front",
+      "star": false
+    },
+    {
+      "id": "clyde-front-star",
+      "subtype": "clyde",
+      "kind": "contact",
+      "pose": "front",
+      "star": true
+    },
+    {
+      "id": "clyde-back-normal",
+      "subtype": "clyde",
+      "kind": "contact",
+      "pose": "back",
+      "star": false
+    },
+    {
+      "id": "clyde-back-star",
+      "subtype": "clyde",
+      "kind": "contact",
+      "pose": "back",
+      "star": true
+    },
+    {
+      "id": "clyde-outside-normal",
+      "subtype": "clyde",
+      "kind": "contact",
+      "pose": "outside",
+      "star": false
+    },
+    {
+      "id": "clyde-outside-star",
+      "subtype": "clyde",
+      "kind": "contact",
+      "pose": "outside",
+      "star": true
+    },
+    {
+      "id": "clyde-edge-normal",
+      "subtype": "clyde",
+      "kind": "contact",
+      "pose": "edge",
+      "star": false
+    },
+    {
+      "id": "clyde-edge-star",
+      "subtype": "clyde",
+      "kind": "contact",
+      "pose": "edge",
+      "star": true
+    },
+    {
+      "id": "track_saw-side-normal",
+      "subtype": "track_saw",
+      "kind": "contact",
+      "pose": "side",
+      "star": false
+    },
+    {
+      "id": "track_saw-side-star",
+      "subtype": "track_saw",
+      "kind": "contact",
+      "pose": "side",
+      "star": true
+    },
+    {
+      "id": "track_saw-above-normal",
+      "subtype": "track_saw",
+      "kind": "contact",
+      "pose": "above",
+      "star": false
+    },
+    {
+      "id": "track_saw-above-star",
+      "subtype": "track_saw",
+      "kind": "contact",
+      "pose": "above",
+      "star": true
+    },
+    {
+      "id": "track_saw-front-normal",
+      "subtype": "track_saw",
+      "kind": "contact",
+      "pose": "front",
+      "star": false
+    },
+    {
+      "id": "track_saw-front-star",
+      "subtype": "track_saw",
+      "kind": "contact",
+      "pose": "front",
+      "star": true
+    },
+    {
+      "id": "track_saw-back-normal",
+      "subtype": "track_saw",
+      "kind": "contact",
+      "pose": "back",
+      "star": false
+    },
+    {
+      "id": "track_saw-back-star",
+      "subtype": "track_saw",
+      "kind": "contact",
+      "pose": "back",
+      "star": true
+    },
+    {
+      "id": "track_saw-outside-normal",
+      "subtype": "track_saw",
+      "kind": "contact",
+      "pose": "outside",
+      "star": false
+    },
+    {
+      "id": "track_saw-outside-star",
+      "subtype": "track_saw",
+      "kind": "contact",
+      "pose": "outside",
+      "star": true
+    },
+    {
+      "id": "track_saw-edge-normal",
+      "subtype": "track_saw",
+      "kind": "contact",
+      "pose": "edge",
+      "star": false
+    },
+    {
+      "id": "track_saw-edge-star",
+      "subtype": "track_saw",
+      "kind": "contact",
+      "pose": "edge",
+      "star": true
+    },
+    {
+      "id": "hill_bully-side-normal",
+      "subtype": "hill_bully",
+      "kind": "contact",
+      "pose": "side",
+      "star": false
+    },
+    {
+      "id": "hill_bully-side-star",
+      "subtype": "hill_bully",
+      "kind": "contact",
+      "pose": "side",
+      "star": true
+    },
+    {
+      "id": "hill_bully-above-normal",
+      "subtype": "hill_bully",
+      "kind": "contact",
+      "pose": "above",
+      "star": false
+    },
+    {
+      "id": "hill_bully-above-star",
+      "subtype": "hill_bully",
+      "kind": "contact",
+      "pose": "above",
+      "star": true
+    },
+    {
+      "id": "hill_bully-front-normal",
+      "subtype": "hill_bully",
+      "kind": "contact",
+      "pose": "front",
+      "star": false
+    },
+    {
+      "id": "hill_bully-front-star",
+      "subtype": "hill_bully",
+      "kind": "contact",
+      "pose": "front",
+      "star": true
+    },
+    {
+      "id": "hill_bully-back-normal",
+      "subtype": "hill_bully",
+      "kind": "contact",
+      "pose": "back",
+      "star": false
+    },
+    {
+      "id": "hill_bully-back-star",
+      "subtype": "hill_bully",
+      "kind": "contact",
+      "pose": "back",
+      "star": true
+    },
+    {
+      "id": "hill_bully-outside-normal",
+      "subtype": "hill_bully",
+      "kind": "contact",
+      "pose": "outside",
+      "star": false
+    },
+    {
+      "id": "hill_bully-outside-star",
+      "subtype": "hill_bully",
+      "kind": "contact",
+      "pose": "outside",
+      "star": true
+    },
+    {
+      "id": "hill_bully-edge-normal",
+      "subtype": "hill_bully",
+      "kind": "contact",
+      "pose": "edge",
+      "star": false
+    },
+    {
+      "id": "hill_bully-edge-star",
+      "subtype": "hill_bully",
+      "kind": "contact",
+      "pose": "edge",
+      "star": true
+    },
+    {
+      "id": "snail-side-normal",
+      "subtype": "snail",
+      "kind": "contact",
+      "pose": "side",
+      "star": false
+    },
+    {
+      "id": "snail-side-star",
+      "subtype": "snail",
+      "kind": "contact",
+      "pose": "side",
+      "star": true
+    },
+    {
+      "id": "snail-above-normal",
+      "subtype": "snail",
+      "kind": "contact",
+      "pose": "above",
+      "star": false
+    },
+    {
+      "id": "snail-above-star",
+      "subtype": "snail",
+      "kind": "contact",
+      "pose": "above",
+      "star": true
+    },
+    {
+      "id": "snail-front-normal",
+      "subtype": "snail",
+      "kind": "contact",
+      "pose": "front",
+      "star": false
+    },
+    {
+      "id": "snail-front-star",
+      "subtype": "snail",
+      "kind": "contact",
+      "pose": "front",
+      "star": true
+    },
+    {
+      "id": "snail-back-normal",
+      "subtype": "snail",
+      "kind": "contact",
+      "pose": "back",
+      "star": false
+    },
+    {
+      "id": "snail-back-star",
+      "subtype": "snail",
+      "kind": "contact",
+      "pose": "back",
+      "star": true
+    },
+    {
+      "id": "snail-outside-normal",
+      "subtype": "snail",
+      "kind": "contact",
+      "pose": "outside",
+      "star": false
+    },
+    {
+      "id": "snail-outside-star",
+      "subtype": "snail",
+      "kind": "contact",
+      "pose": "outside",
+      "star": true
+    },
+    {
+      "id": "snail-edge-normal",
+      "subtype": "snail",
+      "kind": "contact",
+      "pose": "edge",
+      "star": false
+    },
+    {
+      "id": "snail-edge-star",
+      "subtype": "snail",
+      "kind": "contact",
+      "pose": "edge",
+      "star": true
+    },
+    {
+      "id": "snail_wall-side-normal",
+      "subtype": "snail_wall",
+      "kind": "contact",
+      "pose": "side",
+      "star": false
+    },
+    {
+      "id": "snail_wall-side-star",
+      "subtype": "snail_wall",
+      "kind": "contact",
+      "pose": "side",
+      "star": true
+    },
+    {
+      "id": "snail_wall-above-normal",
+      "subtype": "snail_wall",
+      "kind": "contact",
+      "pose": "above",
+      "star": false
+    },
+    {
+      "id": "snail_wall-above-star",
+      "subtype": "snail_wall",
+      "kind": "contact",
+      "pose": "above",
+      "star": true
+    },
+    {
+      "id": "snail_wall-front-normal",
+      "subtype": "snail_wall",
+      "kind": "contact",
+      "pose": "front",
+      "star": false
+    },
+    {
+      "id": "snail_wall-front-star",
+      "subtype": "snail_wall",
+      "kind": "contact",
+      "pose": "front",
+      "star": true
+    },
+    {
+      "id": "snail_wall-back-normal",
+      "subtype": "snail_wall",
+      "kind": "contact",
+      "pose": "back",
+      "star": false
+    },
+    {
+      "id": "snail_wall-back-star",
+      "subtype": "snail_wall",
+      "kind": "contact",
+      "pose": "back",
+      "star": true
+    },
+    {
+      "id": "snail_wall-outside-normal",
+      "subtype": "snail_wall",
+      "kind": "contact",
+      "pose": "outside",
+      "star": false
+    },
+    {
+      "id": "snail_wall-outside-star",
+      "subtype": "snail_wall",
+      "kind": "contact",
+      "pose": "outside",
+      "star": true
+    },
+    {
+      "id": "snail_wall-edge-normal",
+      "subtype": "snail_wall",
+      "kind": "contact",
+      "pose": "edge",
+      "star": false
+    },
+    {
+      "id": "snail_wall-edge-star",
+      "subtype": "snail_wall",
+      "kind": "contact",
+      "pose": "edge",
+      "star": true
+    },
+    {
+      "id": "snail_ceiling-side-normal",
+      "subtype": "snail_ceiling",
+      "kind": "contact",
+      "pose": "side",
+      "star": false
+    },
+    {
+      "id": "snail_ceiling-side-star",
+      "subtype": "snail_ceiling",
+      "kind": "contact",
+      "pose": "side",
+      "star": true
+    },
+    {
+      "id": "snail_ceiling-above-normal",
+      "subtype": "snail_ceiling",
+      "kind": "contact",
+      "pose": "above",
+      "star": false
+    },
+    {
+      "id": "snail_ceiling-above-star",
+      "subtype": "snail_ceiling",
+      "kind": "contact",
+      "pose": "above",
+      "star": true
+    },
+    {
+      "id": "snail_ceiling-front-normal",
+      "subtype": "snail_ceiling",
+      "kind": "contact",
+      "pose": "front",
+      "star": false
+    },
+    {
+      "id": "snail_ceiling-front-star",
+      "subtype": "snail_ceiling",
+      "kind": "contact",
+      "pose": "front",
+      "star": true
+    },
+    {
+      "id": "snail_ceiling-back-normal",
+      "subtype": "snail_ceiling",
+      "kind": "contact",
+      "pose": "back",
+      "star": false
+    },
+    {
+      "id": "snail_ceiling-back-star",
+      "subtype": "snail_ceiling",
+      "kind": "contact",
+      "pose": "back",
+      "star": true
+    },
+    {
+      "id": "snail_ceiling-outside-normal",
+      "subtype": "snail_ceiling",
+      "kind": "contact",
+      "pose": "outside",
+      "star": false
+    },
+    {
+      "id": "snail_ceiling-outside-star",
+      "subtype": "snail_ceiling",
+      "kind": "contact",
+      "pose": "outside",
+      "star": true
+    },
+    {
+      "id": "snail_ceiling-edge-normal",
+      "subtype": "snail_ceiling",
+      "kind": "contact",
+      "pose": "edge",
+      "star": false
+    },
+    {
+      "id": "snail_ceiling-edge-star",
+      "subtype": "snail_ceiling",
+      "kind": "contact",
+      "pose": "edge",
+      "star": true
+    },
+    {
+      "id": "slime_normal-side-normal",
+      "subtype": "slime_normal",
+      "kind": "contact",
+      "pose": "side",
+      "star": false
+    },
+    {
+      "id": "slime_normal-side-star",
+      "subtype": "slime_normal",
+      "kind": "contact",
+      "pose": "side",
+      "star": true
+    },
+    {
+      "id": "slime_normal-above-normal",
+      "subtype": "slime_normal",
+      "kind": "contact",
+      "pose": "above",
+      "star": false
+    },
+    {
+      "id": "slime_normal-above-star",
+      "subtype": "slime_normal",
+      "kind": "contact",
+      "pose": "above",
+      "star": true
+    },
+    {
+      "id": "slime_normal-front-normal",
+      "subtype": "slime_normal",
+      "kind": "contact",
+      "pose": "front",
+      "star": false
+    },
+    {
+      "id": "slime_normal-front-star",
+      "subtype": "slime_normal",
+      "kind": "contact",
+      "pose": "front",
+      "star": true
+    },
+    {
+      "id": "slime_normal-back-normal",
+      "subtype": "slime_normal",
+      "kind": "contact",
+      "pose": "back",
+      "star": false
+    },
+    {
+      "id": "slime_normal-back-star",
+      "subtype": "slime_normal",
+      "kind": "contact",
+      "pose": "back",
+      "star": true
+    },
+    {
+      "id": "slime_normal-outside-normal",
+      "subtype": "slime_normal",
+      "kind": "contact",
+      "pose": "outside",
+      "star": false
+    },
+    {
+      "id": "slime_normal-outside-star",
+      "subtype": "slime_normal",
+      "kind": "contact",
+      "pose": "outside",
+      "star": true
+    },
+    {
+      "id": "slime_normal-edge-normal",
+      "subtype": "slime_normal",
+      "kind": "contact",
+      "pose": "edge",
+      "star": false
+    },
+    {
+      "id": "slime_normal-edge-star",
+      "subtype": "slime_normal",
+      "kind": "contact",
+      "pose": "edge",
+      "star": true
+    },
+    {
+      "id": "slime_wall-side-normal",
+      "subtype": "slime_wall",
+      "kind": "contact",
+      "pose": "side",
+      "star": false
+    },
+    {
+      "id": "slime_wall-side-star",
+      "subtype": "slime_wall",
+      "kind": "contact",
+      "pose": "side",
+      "star": true
+    },
+    {
+      "id": "slime_wall-above-normal",
+      "subtype": "slime_wall",
+      "kind": "contact",
+      "pose": "above",
+      "star": false
+    },
+    {
+      "id": "slime_wall-above-star",
+      "subtype": "slime_wall",
+      "kind": "contact",
+      "pose": "above",
+      "star": true
+    },
+    {
+      "id": "slime_wall-front-normal",
+      "subtype": "slime_wall",
+      "kind": "contact",
+      "pose": "front",
+      "star": false
+    },
+    {
+      "id": "slime_wall-front-star",
+      "subtype": "slime_wall",
+      "kind": "contact",
+      "pose": "front",
+      "star": true
+    },
+    {
+      "id": "slime_wall-back-normal",
+      "subtype": "slime_wall",
+      "kind": "contact",
+      "pose": "back",
+      "star": false
+    },
+    {
+      "id": "slime_wall-back-star",
+      "subtype": "slime_wall",
+      "kind": "contact",
+      "pose": "back",
+      "star": true
+    },
+    {
+      "id": "slime_wall-outside-normal",
+      "subtype": "slime_wall",
+      "kind": "contact",
+      "pose": "outside",
+      "star": false
+    },
+    {
+      "id": "slime_wall-outside-star",
+      "subtype": "slime_wall",
+      "kind": "contact",
+      "pose": "outside",
+      "star": true
+    },
+    {
+      "id": "slime_wall-edge-normal",
+      "subtype": "slime_wall",
+      "kind": "contact",
+      "pose": "edge",
+      "star": false
+    },
+    {
+      "id": "slime_wall-edge-star",
+      "subtype": "slime_wall",
+      "kind": "contact",
+      "pose": "edge",
+      "star": true
+    },
+    {
+      "id": "slime_ceiling-side-normal",
+      "subtype": "slime_ceiling",
+      "kind": "contact",
+      "pose": "side",
+      "star": false
+    },
+    {
+      "id": "slime_ceiling-side-star",
+      "subtype": "slime_ceiling",
+      "kind": "contact",
+      "pose": "side",
+      "star": true
+    },
+    {
+      "id": "slime_ceiling-above-normal",
+      "subtype": "slime_ceiling",
+      "kind": "contact",
+      "pose": "above",
+      "star": false
+    },
+    {
+      "id": "slime_ceiling-above-star",
+      "subtype": "slime_ceiling",
+      "kind": "contact",
+      "pose": "above",
+      "star": true
+    },
+    {
+      "id": "slime_ceiling-front-normal",
+      "subtype": "slime_ceiling",
+      "kind": "contact",
+      "pose": "front",
+      "star": false
+    },
+    {
+      "id": "slime_ceiling-front-star",
+      "subtype": "slime_ceiling",
+      "kind": "contact",
+      "pose": "front",
+      "star": true
+    },
+    {
+      "id": "slime_ceiling-back-normal",
+      "subtype": "slime_ceiling",
+      "kind": "contact",
+      "pose": "back",
+      "star": false
+    },
+    {
+      "id": "slime_ceiling-back-star",
+      "subtype": "slime_ceiling",
+      "kind": "contact",
+      "pose": "back",
+      "star": true
+    },
+    {
+      "id": "slime_ceiling-outside-normal",
+      "subtype": "slime_ceiling",
+      "kind": "contact",
+      "pose": "outside",
+      "star": false
+    },
+    {
+      "id": "slime_ceiling-outside-star",
+      "subtype": "slime_ceiling",
+      "kind": "contact",
+      "pose": "outside",
+      "star": true
+    },
+    {
+      "id": "slime_ceiling-edge-normal",
+      "subtype": "slime_ceiling",
+      "kind": "contact",
+      "pose": "edge",
+      "star": false
+    },
+    {
+      "id": "slime_ceiling-edge-star",
+      "subtype": "slime_ceiling",
+      "kind": "contact",
+      "pose": "edge",
+      "star": true
+    },
+    {
+      "id": "slime_block-side-normal",
+      "subtype": "slime_block",
+      "kind": "contact",
+      "pose": "side",
+      "star": false
+    },
+    {
+      "id": "slime_block-side-star",
+      "subtype": "slime_block",
+      "kind": "contact",
+      "pose": "side",
+      "star": true
+    },
+    {
+      "id": "slime_block-above-normal",
+      "subtype": "slime_block",
+      "kind": "contact",
+      "pose": "above",
+      "star": false
+    },
+    {
+      "id": "slime_block-above-star",
+      "subtype": "slime_block",
+      "kind": "contact",
+      "pose": "above",
+      "star": true
+    },
+    {
+      "id": "slime_block-front-normal",
+      "subtype": "slime_block",
+      "kind": "contact",
+      "pose": "front",
+      "star": false
+    },
+    {
+      "id": "slime_block-front-star",
+      "subtype": "slime_block",
+      "kind": "contact",
+      "pose": "front",
+      "star": true
+    },
+    {
+      "id": "slime_block-back-normal",
+      "subtype": "slime_block",
+      "kind": "contact",
+      "pose": "back",
+      "star": false
+    },
+    {
+      "id": "slime_block-back-star",
+      "subtype": "slime_block",
+      "kind": "contact",
+      "pose": "back",
+      "star": true
+    },
+    {
+      "id": "slime_block-outside-normal",
+      "subtype": "slime_block",
+      "kind": "contact",
+      "pose": "outside",
+      "star": false
+    },
+    {
+      "id": "slime_block-outside-star",
+      "subtype": "slime_block",
+      "kind": "contact",
+      "pose": "outside",
+      "star": true
+    },
+    {
+      "id": "slime_block-edge-normal",
+      "subtype": "slime_block",
+      "kind": "contact",
+      "pose": "edge",
+      "star": false
+    },
+    {
+      "id": "slime_block-edge-star",
+      "subtype": "slime_block",
+      "kind": "contact",
+      "pose": "edge",
+      "star": true
+    },
+    {
+      "id": "pop_up_spikes-side-normal",
+      "subtype": "pop_up_spikes",
+      "kind": "contact",
+      "pose": "side",
+      "star": false
+    },
+    {
+      "id": "pop_up_spikes-side-star",
+      "subtype": "pop_up_spikes",
+      "kind": "contact",
+      "pose": "side",
+      "star": true
+    },
+    {
+      "id": "pop_up_spikes-above-normal",
+      "subtype": "pop_up_spikes",
+      "kind": "contact",
+      "pose": "above",
+      "star": false
+    },
+    {
+      "id": "pop_up_spikes-above-star",
+      "subtype": "pop_up_spikes",
+      "kind": "contact",
+      "pose": "above",
+      "star": true
+    },
+    {
+      "id": "pop_up_spikes-front-normal",
+      "subtype": "pop_up_spikes",
+      "kind": "contact",
+      "pose": "front",
+      "star": false
+    },
+    {
+      "id": "pop_up_spikes-front-star",
+      "subtype": "pop_up_spikes",
+      "kind": "contact",
+      "pose": "front",
+      "star": true
+    },
+    {
+      "id": "pop_up_spikes-back-normal",
+      "subtype": "pop_up_spikes",
+      "kind": "contact",
+      "pose": "back",
+      "star": false
+    },
+    {
+      "id": "pop_up_spikes-back-star",
+      "subtype": "pop_up_spikes",
+      "kind": "contact",
+      "pose": "back",
+      "star": true
+    },
+    {
+      "id": "pop_up_spikes-outside-normal",
+      "subtype": "pop_up_spikes",
+      "kind": "contact",
+      "pose": "outside",
+      "star": false
+    },
+    {
+      "id": "pop_up_spikes-outside-star",
+      "subtype": "pop_up_spikes",
+      "kind": "contact",
+      "pose": "outside",
+      "star": true
+    },
+    {
+      "id": "pop_up_spikes-edge-normal",
+      "subtype": "pop_up_spikes",
+      "kind": "contact",
+      "pose": "edge",
+      "star": false
+    },
+    {
+      "id": "pop_up_spikes-edge-star",
+      "subtype": "pop_up_spikes",
+      "kind": "contact",
+      "pose": "edge",
+      "star": true
+    },
+    {
+      "id": "lava_fireball-side-normal",
+      "subtype": "lava_fireball",
+      "kind": "contact",
+      "pose": "side",
+      "star": false
+    },
+    {
+      "id": "lava_fireball-side-star",
+      "subtype": "lava_fireball",
+      "kind": "contact",
+      "pose": "side",
+      "star": true
+    },
+    {
+      "id": "lava_fireball-above-normal",
+      "subtype": "lava_fireball",
+      "kind": "contact",
+      "pose": "above",
+      "star": false
+    },
+    {
+      "id": "lava_fireball-above-star",
+      "subtype": "lava_fireball",
+      "kind": "contact",
+      "pose": "above",
+      "star": true
+    },
+    {
+      "id": "lava_fireball-front-normal",
+      "subtype": "lava_fireball",
+      "kind": "contact",
+      "pose": "front",
+      "star": false
+    },
+    {
+      "id": "lava_fireball-front-star",
+      "subtype": "lava_fireball",
+      "kind": "contact",
+      "pose": "front",
+      "star": true
+    },
+    {
+      "id": "lava_fireball-back-normal",
+      "subtype": "lava_fireball",
+      "kind": "contact",
+      "pose": "back",
+      "star": false
+    },
+    {
+      "id": "lava_fireball-back-star",
+      "subtype": "lava_fireball",
+      "kind": "contact",
+      "pose": "back",
+      "star": true
+    },
+    {
+      "id": "lava_fireball-outside-normal",
+      "subtype": "lava_fireball",
+      "kind": "contact",
+      "pose": "outside",
+      "star": false
+    },
+    {
+      "id": "lava_fireball-outside-star",
+      "subtype": "lava_fireball",
+      "kind": "contact",
+      "pose": "outside",
+      "star": true
+    },
+    {
+      "id": "lava_fireball-edge-normal",
+      "subtype": "lava_fireball",
+      "kind": "contact",
+      "pose": "edge",
+      "star": false
+    },
+    {
+      "id": "lava_fireball-edge-star",
+      "subtype": "lava_fireball",
+      "kind": "contact",
+      "pose": "edge",
+      "star": true
+    },
+    {
+      "id": "kenney16_blocker-side-normal",
+      "subtype": "kenney16_blocker",
+      "kind": "contact",
+      "pose": "side",
+      "star": false
+    },
+    {
+      "id": "kenney16_blocker-side-star",
+      "subtype": "kenney16_blocker",
+      "kind": "contact",
+      "pose": "side",
+      "star": true
+    },
+    {
+      "id": "kenney16_blocker-above-normal",
+      "subtype": "kenney16_blocker",
+      "kind": "contact",
+      "pose": "above",
+      "star": false
+    },
+    {
+      "id": "kenney16_blocker-above-star",
+      "subtype": "kenney16_blocker",
+      "kind": "contact",
+      "pose": "above",
+      "star": true
+    },
+    {
+      "id": "kenney16_blocker-front-normal",
+      "subtype": "kenney16_blocker",
+      "kind": "contact",
+      "pose": "front",
+      "star": false
+    },
+    {
+      "id": "kenney16_blocker-front-star",
+      "subtype": "kenney16_blocker",
+      "kind": "contact",
+      "pose": "front",
+      "star": true
+    },
+    {
+      "id": "kenney16_blocker-back-normal",
+      "subtype": "kenney16_blocker",
+      "kind": "contact",
+      "pose": "back",
+      "star": false
+    },
+    {
+      "id": "kenney16_blocker-back-star",
+      "subtype": "kenney16_blocker",
+      "kind": "contact",
+      "pose": "back",
+      "star": true
+    },
+    {
+      "id": "kenney16_blocker-outside-normal",
+      "subtype": "kenney16_blocker",
+      "kind": "contact",
+      "pose": "outside",
+      "star": false
+    },
+    {
+      "id": "kenney16_blocker-outside-star",
+      "subtype": "kenney16_blocker",
+      "kind": "contact",
+      "pose": "outside",
+      "star": true
+    },
+    {
+      "id": "kenney16_blocker-edge-normal",
+      "subtype": "kenney16_blocker",
+      "kind": "contact",
+      "pose": "edge",
+      "star": false
+    },
+    {
+      "id": "kenney16_blocker-edge-star",
+      "subtype": "kenney16_blocker",
+      "kind": "contact",
+      "pose": "edge",
+      "star": true
+    },
+    {
+      "id": "kenney16_hill_poker-side-normal",
+      "subtype": "kenney16_hill_poker",
+      "kind": "contact",
+      "pose": "side",
+      "star": false
+    },
+    {
+      "id": "kenney16_hill_poker-side-star",
+      "subtype": "kenney16_hill_poker",
+      "kind": "contact",
+      "pose": "side",
+      "star": true
+    },
+    {
+      "id": "kenney16_hill_poker-above-normal",
+      "subtype": "kenney16_hill_poker",
+      "kind": "contact",
+      "pose": "above",
+      "star": false
+    },
+    {
+      "id": "kenney16_hill_poker-above-star",
+      "subtype": "kenney16_hill_poker",
+      "kind": "contact",
+      "pose": "above",
+      "star": true
+    },
+    {
+      "id": "kenney16_hill_poker-front-normal",
+      "subtype": "kenney16_hill_poker",
+      "kind": "contact",
+      "pose": "front",
+      "star": false
+    },
+    {
+      "id": "kenney16_hill_poker-front-star",
+      "subtype": "kenney16_hill_poker",
+      "kind": "contact",
+      "pose": "front",
+      "star": true
+    },
+    {
+      "id": "kenney16_hill_poker-back-normal",
+      "subtype": "kenney16_hill_poker",
+      "kind": "contact",
+      "pose": "back",
+      "star": false
+    },
+    {
+      "id": "kenney16_hill_poker-back-star",
+      "subtype": "kenney16_hill_poker",
+      "kind": "contact",
+      "pose": "back",
+      "star": true
+    },
+    {
+      "id": "kenney16_hill_poker-outside-normal",
+      "subtype": "kenney16_hill_poker",
+      "kind": "contact",
+      "pose": "outside",
+      "star": false
+    },
+    {
+      "id": "kenney16_hill_poker-outside-star",
+      "subtype": "kenney16_hill_poker",
+      "kind": "contact",
+      "pose": "outside",
+      "star": true
+    },
+    {
+      "id": "kenney16_hill_poker-edge-normal",
+      "subtype": "kenney16_hill_poker",
+      "kind": "contact",
+      "pose": "edge",
+      "star": false
+    },
+    {
+      "id": "kenney16_hill_poker-edge-star",
+      "subtype": "kenney16_hill_poker",
+      "kind": "contact",
+      "pose": "edge",
+      "star": true
+    },
+    {
+      "id": "kenney16_red_hot_poker-side-normal",
+      "subtype": "kenney16_red_hot_poker",
+      "kind": "contact",
+      "pose": "side",
+      "star": false
+    },
+    {
+      "id": "kenney16_red_hot_poker-side-star",
+      "subtype": "kenney16_red_hot_poker",
+      "kind": "contact",
+      "pose": "side",
+      "star": true
+    },
+    {
+      "id": "kenney16_red_hot_poker-above-normal",
+      "subtype": "kenney16_red_hot_poker",
+      "kind": "contact",
+      "pose": "above",
+      "star": false
+    },
+    {
+      "id": "kenney16_red_hot_poker-above-star",
+      "subtype": "kenney16_red_hot_poker",
+      "kind": "contact",
+      "pose": "above",
+      "star": true
+    },
+    {
+      "id": "kenney16_red_hot_poker-front-normal",
+      "subtype": "kenney16_red_hot_poker",
+      "kind": "contact",
+      "pose": "front",
+      "star": false
+    },
+    {
+      "id": "kenney16_red_hot_poker-front-star",
+      "subtype": "kenney16_red_hot_poker",
+      "kind": "contact",
+      "pose": "front",
+      "star": true
+    },
+    {
+      "id": "kenney16_red_hot_poker-back-normal",
+      "subtype": "kenney16_red_hot_poker",
+      "kind": "contact",
+      "pose": "back",
+      "star": false
+    },
+    {
+      "id": "kenney16_red_hot_poker-back-star",
+      "subtype": "kenney16_red_hot_poker",
+      "kind": "contact",
+      "pose": "back",
+      "star": true
+    },
+    {
+      "id": "kenney16_red_hot_poker-outside-normal",
+      "subtype": "kenney16_red_hot_poker",
+      "kind": "contact",
+      "pose": "outside",
+      "star": false
+    },
+    {
+      "id": "kenney16_red_hot_poker-outside-star",
+      "subtype": "kenney16_red_hot_poker",
+      "kind": "contact",
+      "pose": "outside",
+      "star": true
+    },
+    {
+      "id": "kenney16_red_hot_poker-edge-normal",
+      "subtype": "kenney16_red_hot_poker",
+      "kind": "contact",
+      "pose": "edge",
+      "star": false
+    },
+    {
+      "id": "kenney16_red_hot_poker-edge-star",
+      "subtype": "kenney16_red_hot_poker",
+      "kind": "contact",
+      "pose": "edge",
+      "star": true
+    },
+    {
+      "id": "slime_block-power_stomp-normal",
+      "subtype": "slime_block",
+      "kind": "attack",
+      "key": "power_stomp",
+      "star": false
+    },
+    {
+      "id": "slime_block-power_stomp-star",
+      "subtype": "slime_block",
+      "kind": "attack",
+      "key": "power_stomp",
+      "star": true
+    },
+    {
+      "id": "slime_block-stomp_above-normal",
+      "subtype": "slime_block",
+      "kind": "attack",
+      "key": "stomp_above",
+      "star": false
+    },
+    {
+      "id": "slime_block-stomp_above-star",
+      "subtype": "slime_block",
+      "kind": "attack",
+      "key": "stomp_above",
+      "star": true
+    },
+    {
+      "id": "slime_block-spin-normal",
+      "subtype": "slime_block",
+      "kind": "attack",
+      "key": "spin",
+      "star": false
+    },
+    {
+      "id": "slime_block-spin-star",
+      "subtype": "slime_block",
+      "kind": "attack",
+      "key": "spin",
+      "star": true
+    },
+    {
+      "id": "slime_block-spin_jump-normal",
+      "subtype": "slime_block",
+      "kind": "attack",
+      "key": "spin_jump",
+      "star": false
+    },
+    {
+      "id": "slime_block-spin_jump-star",
+      "subtype": "slime_block",
+      "kind": "attack",
+      "key": "spin_jump",
+      "star": true
+    },
+    {
+      "id": "slime_block-charged_blast_below-normal",
+      "subtype": "slime_block",
+      "kind": "attack",
+      "key": "charged_blast_below",
+      "star": false
+    },
+    {
+      "id": "slime_block-charged_blast_below-star",
+      "subtype": "slime_block",
+      "kind": "attack",
+      "key": "charged_blast_below",
+      "star": true
+    },
+    {
+      "id": "slime_block-wall_spin-normal",
+      "subtype": "slime_block",
+      "kind": "attack",
+      "key": "wall_spin",
+      "star": false
+    },
+    {
+      "id": "slime_block-wall_spin-star",
+      "subtype": "slime_block",
+      "kind": "attack",
+      "key": "wall_spin",
+      "star": true
+    },
+    {
+      "id": "slime_block-star-normal",
+      "subtype": "slime_block",
+      "kind": "attack",
+      "key": "star",
+      "star": false
+    },
+    {
+      "id": "slime_block-star-star",
+      "subtype": "slime_block",
+      "kind": "attack",
+      "key": "star",
+      "star": true
+    },
+    {
+      "id": "slime_block-bump_block-normal",
+      "subtype": "slime_block",
+      "kind": "attack",
+      "key": "bump_block",
+      "star": false
+    },
+    {
+      "id": "slime_block-bump_block-star",
+      "subtype": "slime_block",
+      "kind": "attack",
+      "key": "bump_block",
+      "star": true
+    },
+    {
+      "id": "slime_block-stomp_collateral-normal",
+      "subtype": "slime_block",
+      "kind": "attack",
+      "key": "stomp_collateral",
+      "star": false
+    },
+    {
+      "id": "slime_block-stomp_collateral-star",
+      "subtype": "slime_block",
+      "kind": "attack",
+      "key": "stomp_collateral",
+      "star": true
+    },
+    {
+      "id": "snail-power_stomp-normal",
+      "subtype": "snail",
+      "kind": "attack",
+      "key": "power_stomp",
+      "star": false
+    },
+    {
+      "id": "snail-power_stomp-star",
+      "subtype": "snail",
+      "kind": "attack",
+      "key": "power_stomp",
+      "star": true
+    },
+    {
+      "id": "snail-stomp_above-normal",
+      "subtype": "snail",
+      "kind": "attack",
+      "key": "stomp_above",
+      "star": false
+    },
+    {
+      "id": "snail-stomp_above-star",
+      "subtype": "snail",
+      "kind": "attack",
+      "key": "stomp_above",
+      "star": true
+    },
+    {
+      "id": "snail-spin-normal",
+      "subtype": "snail",
+      "kind": "attack",
+      "key": "spin",
+      "star": false
+    },
+    {
+      "id": "snail-spin-star",
+      "subtype": "snail",
+      "kind": "attack",
+      "key": "spin",
+      "star": true
+    },
+    {
+      "id": "snail-spin_jump-normal",
+      "subtype": "snail",
+      "kind": "attack",
+      "key": "spin_jump",
+      "star": false
+    },
+    {
+      "id": "snail-spin_jump-star",
+      "subtype": "snail",
+      "kind": "attack",
+      "key": "spin_jump",
+      "star": true
+    },
+    {
+      "id": "snail-charged_blast_below-normal",
+      "subtype": "snail",
+      "kind": "attack",
+      "key": "charged_blast_below",
+      "star": false
+    },
+    {
+      "id": "snail-charged_blast_below-star",
+      "subtype": "snail",
+      "kind": "attack",
+      "key": "charged_blast_below",
+      "star": true
+    },
+    {
+      "id": "snail-wall_spin-normal",
+      "subtype": "snail",
+      "kind": "attack",
+      "key": "wall_spin",
+      "star": false
+    },
+    {
+      "id": "snail-wall_spin-star",
+      "subtype": "snail",
+      "kind": "attack",
+      "key": "wall_spin",
+      "star": true
+    },
+    {
+      "id": "snail-star-normal",
+      "subtype": "snail",
+      "kind": "attack",
+      "key": "star",
+      "star": false
+    },
+    {
+      "id": "snail-star-star",
+      "subtype": "snail",
+      "kind": "attack",
+      "key": "star",
+      "star": true
+    },
+    {
+      "id": "snail-bump_block-normal",
+      "subtype": "snail",
+      "kind": "attack",
+      "key": "bump_block",
+      "star": false
+    },
+    {
+      "id": "snail-bump_block-star",
+      "subtype": "snail",
+      "kind": "attack",
+      "key": "bump_block",
+      "star": true
+    },
+    {
+      "id": "snail-stomp_collateral-normal",
+      "subtype": "snail",
+      "kind": "attack",
+      "key": "stomp_collateral",
+      "star": false
+    },
+    {
+      "id": "snail-stomp_collateral-star",
+      "subtype": "snail",
+      "kind": "attack",
+      "key": "stomp_collateral",
+      "star": true
+    },
+    {
+      "id": "clyde-power_stomp-normal",
+      "subtype": "clyde",
+      "kind": "attack",
+      "key": "power_stomp",
+      "star": false
+    },
+    {
+      "id": "clyde-power_stomp-star",
+      "subtype": "clyde",
+      "kind": "attack",
+      "key": "power_stomp",
+      "star": true
+    },
+    {
+      "id": "clyde-stomp_above-normal",
+      "subtype": "clyde",
+      "kind": "attack",
+      "key": "stomp_above",
+      "star": false
+    },
+    {
+      "id": "clyde-stomp_above-star",
+      "subtype": "clyde",
+      "kind": "attack",
+      "key": "stomp_above",
+      "star": true
+    },
+    {
+      "id": "clyde-spin-normal",
+      "subtype": "clyde",
+      "kind": "attack",
+      "key": "spin",
+      "star": false
+    },
+    {
+      "id": "clyde-spin-star",
+      "subtype": "clyde",
+      "kind": "attack",
+      "key": "spin",
+      "star": true
+    },
+    {
+      "id": "clyde-spin_jump-normal",
+      "subtype": "clyde",
+      "kind": "attack",
+      "key": "spin_jump",
+      "star": false
+    },
+    {
+      "id": "clyde-spin_jump-star",
+      "subtype": "clyde",
+      "kind": "attack",
+      "key": "spin_jump",
+      "star": true
+    },
+    {
+      "id": "clyde-charged_blast_below-normal",
+      "subtype": "clyde",
+      "kind": "attack",
+      "key": "charged_blast_below",
+      "star": false
+    },
+    {
+      "id": "clyde-charged_blast_below-star",
+      "subtype": "clyde",
+      "kind": "attack",
+      "key": "charged_blast_below",
+      "star": true
+    },
+    {
+      "id": "clyde-wall_spin-normal",
+      "subtype": "clyde",
+      "kind": "attack",
+      "key": "wall_spin",
+      "star": false
+    },
+    {
+      "id": "clyde-wall_spin-star",
+      "subtype": "clyde",
+      "kind": "attack",
+      "key": "wall_spin",
+      "star": true
+    },
+    {
+      "id": "clyde-star-normal",
+      "subtype": "clyde",
+      "kind": "attack",
+      "key": "star",
+      "star": false
+    },
+    {
+      "id": "clyde-star-star",
+      "subtype": "clyde",
+      "kind": "attack",
+      "key": "star",
+      "star": true
+    },
+    {
+      "id": "clyde-bump_block-normal",
+      "subtype": "clyde",
+      "kind": "attack",
+      "key": "bump_block",
+      "star": false
+    },
+    {
+      "id": "clyde-bump_block-star",
+      "subtype": "clyde",
+      "kind": "attack",
+      "key": "bump_block",
+      "star": true
+    },
+    {
+      "id": "clyde-stomp_collateral-normal",
+      "subtype": "clyde",
+      "kind": "attack",
+      "key": "stomp_collateral",
+      "star": false
+    },
+    {
+      "id": "clyde-stomp_collateral-star",
+      "subtype": "clyde",
+      "kind": "attack",
+      "key": "stomp_collateral",
+      "star": true
+    },
+    {
+      "id": "hill_bully-power_stomp-normal",
+      "subtype": "hill_bully",
+      "kind": "attack",
+      "key": "power_stomp",
+      "star": false
+    },
+    {
+      "id": "hill_bully-power_stomp-star",
+      "subtype": "hill_bully",
+      "kind": "attack",
+      "key": "power_stomp",
+      "star": true
+    },
+    {
+      "id": "hill_bully-stomp_above-normal",
+      "subtype": "hill_bully",
+      "kind": "attack",
+      "key": "stomp_above",
+      "star": false
+    },
+    {
+      "id": "hill_bully-stomp_above-star",
+      "subtype": "hill_bully",
+      "kind": "attack",
+      "key": "stomp_above",
+      "star": true
+    },
+    {
+      "id": "hill_bully-spin-normal",
+      "subtype": "hill_bully",
+      "kind": "attack",
+      "key": "spin",
+      "star": false
+    },
+    {
+      "id": "hill_bully-spin-star",
+      "subtype": "hill_bully",
+      "kind": "attack",
+      "key": "spin",
+      "star": true
+    },
+    {
+      "id": "hill_bully-spin_jump-normal",
+      "subtype": "hill_bully",
+      "kind": "attack",
+      "key": "spin_jump",
+      "star": false
+    },
+    {
+      "id": "hill_bully-spin_jump-star",
+      "subtype": "hill_bully",
+      "kind": "attack",
+      "key": "spin_jump",
+      "star": true
+    },
+    {
+      "id": "hill_bully-charged_blast_below-normal",
+      "subtype": "hill_bully",
+      "kind": "attack",
+      "key": "charged_blast_below",
+      "star": false
+    },
+    {
+      "id": "hill_bully-charged_blast_below-star",
+      "subtype": "hill_bully",
+      "kind": "attack",
+      "key": "charged_blast_below",
+      "star": true
+    },
+    {
+      "id": "hill_bully-wall_spin-normal",
+      "subtype": "hill_bully",
+      "kind": "attack",
+      "key": "wall_spin",
+      "star": false
+    },
+    {
+      "id": "hill_bully-wall_spin-star",
+      "subtype": "hill_bully",
+      "kind": "attack",
+      "key": "wall_spin",
+      "star": true
+    },
+    {
+      "id": "hill_bully-star-normal",
+      "subtype": "hill_bully",
+      "kind": "attack",
+      "key": "star",
+      "star": false
+    },
+    {
+      "id": "hill_bully-star-star",
+      "subtype": "hill_bully",
+      "kind": "attack",
+      "key": "star",
+      "star": true
+    },
+    {
+      "id": "hill_bully-bump_block-normal",
+      "subtype": "hill_bully",
+      "kind": "attack",
+      "key": "bump_block",
+      "star": false
+    },
+    {
+      "id": "hill_bully-bump_block-star",
+      "subtype": "hill_bully",
+      "kind": "attack",
+      "key": "bump_block",
+      "star": true
+    },
+    {
+      "id": "hill_bully-stomp_collateral-normal",
+      "subtype": "hill_bully",
+      "kind": "attack",
+      "key": "stomp_collateral",
+      "star": false
+    },
+    {
+      "id": "hill_bully-stomp_collateral-star",
+      "subtype": "hill_bully",
+      "kind": "attack",
+      "key": "stomp_collateral",
+      "star": true
+    },
+    {
+      "id": "kenney16_blocker-power_stomp-normal",
+      "subtype": "kenney16_blocker",
+      "kind": "attack",
+      "key": "power_stomp",
+      "star": false
+    },
+    {
+      "id": "kenney16_blocker-power_stomp-star",
+      "subtype": "kenney16_blocker",
+      "kind": "attack",
+      "key": "power_stomp",
+      "star": true
+    },
+    {
+      "id": "kenney16_blocker-stomp_above-normal",
+      "subtype": "kenney16_blocker",
+      "kind": "attack",
+      "key": "stomp_above",
+      "star": false
+    },
+    {
+      "id": "kenney16_blocker-stomp_above-star",
+      "subtype": "kenney16_blocker",
+      "kind": "attack",
+      "key": "stomp_above",
+      "star": true
+    },
+    {
+      "id": "kenney16_blocker-spin-normal",
+      "subtype": "kenney16_blocker",
+      "kind": "attack",
+      "key": "spin",
+      "star": false
+    },
+    {
+      "id": "kenney16_blocker-spin-star",
+      "subtype": "kenney16_blocker",
+      "kind": "attack",
+      "key": "spin",
+      "star": true
+    },
+    {
+      "id": "kenney16_blocker-spin_jump-normal",
+      "subtype": "kenney16_blocker",
+      "kind": "attack",
+      "key": "spin_jump",
+      "star": false
+    },
+    {
+      "id": "kenney16_blocker-spin_jump-star",
+      "subtype": "kenney16_blocker",
+      "kind": "attack",
+      "key": "spin_jump",
+      "star": true
+    },
+    {
+      "id": "kenney16_blocker-charged_blast_below-normal",
+      "subtype": "kenney16_blocker",
+      "kind": "attack",
+      "key": "charged_blast_below",
+      "star": false
+    },
+    {
+      "id": "kenney16_blocker-charged_blast_below-star",
+      "subtype": "kenney16_blocker",
+      "kind": "attack",
+      "key": "charged_blast_below",
+      "star": true
+    },
+    {
+      "id": "kenney16_blocker-wall_spin-normal",
+      "subtype": "kenney16_blocker",
+      "kind": "attack",
+      "key": "wall_spin",
+      "star": false
+    },
+    {
+      "id": "kenney16_blocker-wall_spin-star",
+      "subtype": "kenney16_blocker",
+      "kind": "attack",
+      "key": "wall_spin",
+      "star": true
+    },
+    {
+      "id": "kenney16_blocker-star-normal",
+      "subtype": "kenney16_blocker",
+      "kind": "attack",
+      "key": "star",
+      "star": false
+    },
+    {
+      "id": "kenney16_blocker-star-star",
+      "subtype": "kenney16_blocker",
+      "kind": "attack",
+      "key": "star",
+      "star": true
+    },
+    {
+      "id": "kenney16_blocker-bump_block-normal",
+      "subtype": "kenney16_blocker",
+      "kind": "attack",
+      "key": "bump_block",
+      "star": false
+    },
+    {
+      "id": "kenney16_blocker-bump_block-star",
+      "subtype": "kenney16_blocker",
+      "kind": "attack",
+      "key": "bump_block",
+      "star": true
+    },
+    {
+      "id": "kenney16_blocker-stomp_collateral-normal",
+      "subtype": "kenney16_blocker",
+      "kind": "attack",
+      "key": "stomp_collateral",
+      "star": false
+    },
+    {
+      "id": "kenney16_blocker-stomp_collateral-star",
+      "subtype": "kenney16_blocker",
+      "kind": "attack",
+      "key": "stomp_collateral",
+      "star": true
+    },
+    {
+      "id": "kenney16_hill_poker-power_stomp-normal",
+      "subtype": "kenney16_hill_poker",
+      "kind": "attack",
+      "key": "power_stomp",
+      "star": false
+    },
+    {
+      "id": "kenney16_hill_poker-power_stomp-star",
+      "subtype": "kenney16_hill_poker",
+      "kind": "attack",
+      "key": "power_stomp",
+      "star": true
+    },
+    {
+      "id": "kenney16_hill_poker-stomp_above-normal",
+      "subtype": "kenney16_hill_poker",
+      "kind": "attack",
+      "key": "stomp_above",
+      "star": false
+    },
+    {
+      "id": "kenney16_hill_poker-stomp_above-star",
+      "subtype": "kenney16_hill_poker",
+      "kind": "attack",
+      "key": "stomp_above",
+      "star": true
+    },
+    {
+      "id": "kenney16_hill_poker-spin-normal",
+      "subtype": "kenney16_hill_poker",
+      "kind": "attack",
+      "key": "spin",
+      "star": false
+    },
+    {
+      "id": "kenney16_hill_poker-spin-star",
+      "subtype": "kenney16_hill_poker",
+      "kind": "attack",
+      "key": "spin",
+      "star": true
+    },
+    {
+      "id": "kenney16_hill_poker-spin_jump-normal",
+      "subtype": "kenney16_hill_poker",
+      "kind": "attack",
+      "key": "spin_jump",
+      "star": false
+    },
+    {
+      "id": "kenney16_hill_poker-spin_jump-star",
+      "subtype": "kenney16_hill_poker",
+      "kind": "attack",
+      "key": "spin_jump",
+      "star": true
+    },
+    {
+      "id": "kenney16_hill_poker-charged_blast_below-normal",
+      "subtype": "kenney16_hill_poker",
+      "kind": "attack",
+      "key": "charged_blast_below",
+      "star": false
+    },
+    {
+      "id": "kenney16_hill_poker-charged_blast_below-star",
+      "subtype": "kenney16_hill_poker",
+      "kind": "attack",
+      "key": "charged_blast_below",
+      "star": true
+    },
+    {
+      "id": "kenney16_hill_poker-wall_spin-normal",
+      "subtype": "kenney16_hill_poker",
+      "kind": "attack",
+      "key": "wall_spin",
+      "star": false
+    },
+    {
+      "id": "kenney16_hill_poker-wall_spin-star",
+      "subtype": "kenney16_hill_poker",
+      "kind": "attack",
+      "key": "wall_spin",
+      "star": true
+    },
+    {
+      "id": "kenney16_hill_poker-star-normal",
+      "subtype": "kenney16_hill_poker",
+      "kind": "attack",
+      "key": "star",
+      "star": false
+    },
+    {
+      "id": "kenney16_hill_poker-star-star",
+      "subtype": "kenney16_hill_poker",
+      "kind": "attack",
+      "key": "star",
+      "star": true
+    },
+    {
+      "id": "kenney16_hill_poker-bump_block-normal",
+      "subtype": "kenney16_hill_poker",
+      "kind": "attack",
+      "key": "bump_block",
+      "star": false
+    },
+    {
+      "id": "kenney16_hill_poker-bump_block-star",
+      "subtype": "kenney16_hill_poker",
+      "kind": "attack",
+      "key": "bump_block",
+      "star": true
+    },
+    {
+      "id": "kenney16_hill_poker-stomp_collateral-normal",
+      "subtype": "kenney16_hill_poker",
+      "kind": "attack",
+      "key": "stomp_collateral",
+      "star": false
+    },
+    {
+      "id": "kenney16_hill_poker-stomp_collateral-star",
+      "subtype": "kenney16_hill_poker",
+      "kind": "attack",
+      "key": "stomp_collateral",
+      "star": true
+    },
+    {
+      "id": "kenney16_red_hot_poker-power_stomp-normal",
+      "subtype": "kenney16_red_hot_poker",
+      "kind": "attack",
+      "key": "power_stomp",
+      "star": false
+    },
+    {
+      "id": "kenney16_red_hot_poker-power_stomp-star",
+      "subtype": "kenney16_red_hot_poker",
+      "kind": "attack",
+      "key": "power_stomp",
+      "star": true
+    },
+    {
+      "id": "kenney16_red_hot_poker-stomp_above-normal",
+      "subtype": "kenney16_red_hot_poker",
+      "kind": "attack",
+      "key": "stomp_above",
+      "star": false
+    },
+    {
+      "id": "kenney16_red_hot_poker-stomp_above-star",
+      "subtype": "kenney16_red_hot_poker",
+      "kind": "attack",
+      "key": "stomp_above",
+      "star": true
+    },
+    {
+      "id": "kenney16_red_hot_poker-spin-normal",
+      "subtype": "kenney16_red_hot_poker",
+      "kind": "attack",
+      "key": "spin",
+      "star": false
+    },
+    {
+      "id": "kenney16_red_hot_poker-spin-star",
+      "subtype": "kenney16_red_hot_poker",
+      "kind": "attack",
+      "key": "spin",
+      "star": true
+    },
+    {
+      "id": "kenney16_red_hot_poker-spin_jump-normal",
+      "subtype": "kenney16_red_hot_poker",
+      "kind": "attack",
+      "key": "spin_jump",
+      "star": false
+    },
+    {
+      "id": "kenney16_red_hot_poker-spin_jump-star",
+      "subtype": "kenney16_red_hot_poker",
+      "kind": "attack",
+      "key": "spin_jump",
+      "star": true
+    },
+    {
+      "id": "kenney16_red_hot_poker-charged_blast_below-normal",
+      "subtype": "kenney16_red_hot_poker",
+      "kind": "attack",
+      "key": "charged_blast_below",
+      "star": false
+    },
+    {
+      "id": "kenney16_red_hot_poker-charged_blast_below-star",
+      "subtype": "kenney16_red_hot_poker",
+      "kind": "attack",
+      "key": "charged_blast_below",
+      "star": true
+    },
+    {
+      "id": "kenney16_red_hot_poker-wall_spin-normal",
+      "subtype": "kenney16_red_hot_poker",
+      "kind": "attack",
+      "key": "wall_spin",
+      "star": false
+    },
+    {
+      "id": "kenney16_red_hot_poker-wall_spin-star",
+      "subtype": "kenney16_red_hot_poker",
+      "kind": "attack",
+      "key": "wall_spin",
+      "star": true
+    },
+    {
+      "id": "kenney16_red_hot_poker-star-normal",
+      "subtype": "kenney16_red_hot_poker",
+      "kind": "attack",
+      "key": "star",
+      "star": false
+    },
+    {
+      "id": "kenney16_red_hot_poker-star-star",
+      "subtype": "kenney16_red_hot_poker",
+      "kind": "attack",
+      "key": "star",
+      "star": true
+    },
+    {
+      "id": "kenney16_red_hot_poker-bump_block-normal",
+      "subtype": "kenney16_red_hot_poker",
+      "kind": "attack",
+      "key": "bump_block",
+      "star": false
+    },
+    {
+      "id": "kenney16_red_hot_poker-bump_block-star",
+      "subtype": "kenney16_red_hot_poker",
+      "kind": "attack",
+      "key": "bump_block",
+      "star": true
+    },
+    {
+      "id": "kenney16_red_hot_poker-stomp_collateral-normal",
+      "subtype": "kenney16_red_hot_poker",
+      "kind": "attack",
+      "key": "stomp_collateral",
+      "star": false
+    },
+    {
+      "id": "kenney16_red_hot_poker-stomp_collateral-star",
+      "subtype": "kenney16_red_hot_poker",
+      "kind": "attack",
+      "key": "stomp_collateral",
+      "star": true
+    },
+    {
+      "id": "kenney16_blocker-three-hit",
+      "subtype": "kenney16_blocker",
+      "kind": "attack",
+      "key": "spin",
+      "star": false,
+      "repeats": 3,
+      "rules": {
+        "enemies": {
+          "kenney16_blocker": {
+            "spin": "defeat"
+          }
+        }
+      }
+    },
+    {
+      "id": "kenney16_blocker-dazed-safe",
+      "subtype": "kenney16_blocker",
+      "kind": "contact",
+      "pose": "side",
+      "stunned": true
+    },
+    {
+      "id": "kenney16_hill_poker-three-hit",
+      "subtype": "kenney16_hill_poker",
+      "kind": "attack",
+      "key": "spin",
+      "star": false,
+      "repeats": 3,
+      "rules": {
+        "enemies": {
+          "kenney16_hill_poker": {
+            "spin": "defeat"
+          }
+        }
+      }
+    },
+    {
+      "id": "kenney16_hill_poker-dazed-safe",
+      "subtype": "kenney16_hill_poker",
+      "kind": "contact",
+      "pose": "side",
+      "stunned": true
+    },
+    {
+      "id": "kenney16_red_hot_poker-three-hit",
+      "subtype": "kenney16_red_hot_poker",
+      "kind": "attack",
+      "key": "spin",
+      "star": false,
+      "repeats": 3,
+      "rules": {
+        "enemies": {
+          "kenney16_red_hot_poker": {
+            "spin": "defeat"
+          }
+        }
+      }
+    },
+    {
+      "id": "kenney16_red_hot_poker-dazed-safe",
+      "subtype": "kenney16_red_hot_poker",
+      "kind": "contact",
+      "pose": "side",
+      "stunned": true
+    },
+    {
+      "id": "spiny-spin-normal",
+      "subtype": "spiny",
+      "kind": "attack",
+      "key": "spin",
+      "star": false
+    },
+    {
+      "id": "spiny-spin-star",
+      "subtype": "spiny",
+      "kind": "attack",
+      "key": "spin",
+      "star": true
+    },
+    {
+      "id": "spiny-spin_jump-normal",
+      "subtype": "spiny",
+      "kind": "attack",
+      "key": "spin_jump",
+      "star": false
+    },
+    {
+      "id": "spiny-spin_jump-star",
+      "subtype": "spiny",
+      "kind": "attack",
+      "key": "spin_jump",
+      "star": true
+    },
+    {
+      "id": "spiny-power_stomp-normal",
+      "subtype": "spiny",
+      "kind": "attack",
+      "key": "power_stomp",
+      "star": false
+    },
+    {
+      "id": "spiny-power_stomp-star",
+      "subtype": "spiny",
+      "kind": "attack",
+      "key": "power_stomp",
+      "star": true
+    },
+    {
+      "id": "spiny-stomp_above-normal",
+      "subtype": "spiny",
+      "kind": "attack",
+      "key": "stomp_above",
+      "star": false
+    },
+    {
+      "id": "spiny-stomp_above-star",
+      "subtype": "spiny",
+      "kind": "attack",
+      "key": "stomp_above",
+      "star": true
+    },
+    {
+      "id": "slime_spike-spin-normal",
+      "subtype": "slime_spike",
+      "kind": "attack",
+      "key": "spin",
+      "star": false
+    },
+    {
+      "id": "slime_spike-spin-star",
+      "subtype": "slime_spike",
+      "kind": "attack",
+      "key": "spin",
+      "star": true
+    },
+    {
+      "id": "slime_spike-spin_jump-normal",
+      "subtype": "slime_spike",
+      "kind": "attack",
+      "key": "spin_jump",
+      "star": false
+    },
+    {
+      "id": "slime_spike-spin_jump-star",
+      "subtype": "slime_spike",
+      "kind": "attack",
+      "key": "spin_jump",
+      "star": true
+    },
+    {
+      "id": "slime_spike-power_stomp-normal",
+      "subtype": "slime_spike",
+      "kind": "attack",
+      "key": "power_stomp",
+      "star": false
+    },
+    {
+      "id": "slime_spike-power_stomp-star",
+      "subtype": "slime_spike",
+      "kind": "attack",
+      "key": "power_stomp",
+      "star": true
+    },
+    {
+      "id": "slime_spike-stomp_above-normal",
+      "subtype": "slime_spike",
+      "kind": "attack",
+      "key": "stomp_above",
+      "star": false
+    },
+    {
+      "id": "slime_spike-stomp_above-star",
+      "subtype": "slime_spike",
+      "kind": "attack",
+      "key": "stomp_above",
+      "star": true
+    },
+    {
+      "id": "slime_fire-spin-normal",
+      "subtype": "slime_fire",
+      "kind": "attack",
+      "key": "spin",
+      "star": false
+    },
+    {
+      "id": "slime_fire-spin-star",
+      "subtype": "slime_fire",
+      "kind": "attack",
+      "key": "spin",
+      "star": true
+    },
+    {
+      "id": "slime_fire-spin_jump-normal",
+      "subtype": "slime_fire",
+      "kind": "attack",
+      "key": "spin_jump",
+      "star": false
+    },
+    {
+      "id": "slime_fire-spin_jump-star",
+      "subtype": "slime_fire",
+      "kind": "attack",
+      "key": "spin_jump",
+      "star": true
+    },
+    {
+      "id": "slime_fire-power_stomp-normal",
+      "subtype": "slime_fire",
+      "kind": "attack",
+      "key": "power_stomp",
+      "star": false
+    },
+    {
+      "id": "slime_fire-power_stomp-star",
+      "subtype": "slime_fire",
+      "kind": "attack",
+      "key": "power_stomp",
+      "star": true
+    },
+    {
+      "id": "slime_fire-stomp_above-normal",
+      "subtype": "slime_fire",
+      "kind": "attack",
+      "key": "stomp_above",
+      "star": false
+    },
+    {
+      "id": "slime_fire-stomp_above-star",
+      "subtype": "slime_fire",
+      "kind": "attack",
+      "key": "stomp_above",
+      "star": true
+    },
+    {
+      "id": "track_saw-spin-normal",
+      "subtype": "track_saw",
+      "kind": "attack",
+      "key": "spin",
+      "star": false
+    },
+    {
+      "id": "track_saw-spin-star",
+      "subtype": "track_saw",
+      "kind": "attack",
+      "key": "spin",
+      "star": true
+    },
+    {
+      "id": "track_saw-spin_jump-normal",
+      "subtype": "track_saw",
+      "kind": "attack",
+      "key": "spin_jump",
+      "star": false
+    },
+    {
+      "id": "track_saw-spin_jump-star",
+      "subtype": "track_saw",
+      "kind": "attack",
+      "key": "spin_jump",
+      "star": true
+    },
+    {
+      "id": "track_saw-power_stomp-normal",
+      "subtype": "track_saw",
+      "kind": "attack",
+      "key": "power_stomp",
+      "star": false
+    },
+    {
+      "id": "track_saw-power_stomp-star",
+      "subtype": "track_saw",
+      "kind": "attack",
+      "key": "power_stomp",
+      "star": true
+    },
+    {
+      "id": "track_saw-stomp_above-normal",
+      "subtype": "track_saw",
+      "kind": "attack",
+      "key": "stomp_above",
+      "star": false
+    },
+    {
+      "id": "track_saw-stomp_above-star",
+      "subtype": "track_saw",
+      "kind": "attack",
+      "key": "stomp_above",
+      "star": true
+    },
+    {
+      "id": "slime-block-custom-stomp-hurt",
+      "subtype": "slime_block",
+      "kind": "contact",
+      "pose": "above",
+      "rules": {
+        "damage": {
+          "walker": {
+            "stomp": "hurt"
+          }
+        }
+      }
+    },
+    {
+      "id": "blocker-custom-dazed-hurt",
+      "subtype": "kenney16_blocker",
+      "kind": "contact",
+      "pose": "side",
+      "stunned": true,
+      "rules": {
+        "damage": {
+          "dazed": {
+            "normal": "hurt"
+          }
+        }
+      }
+    },
+    {
+      "id": "poker-custom-star-safe",
+      "subtype": "kenney16_hill_poker",
+      "kind": "contact",
+      "pose": "side",
+      "star": true,
+      "rules": {
+        "enemies": {
+          "kenney16_hill_poker": {
+            "star": "none"
+          }
+        }
+      }
+    },
+    {"id":"slime-normal-no-drop","subtype":"slime_normal","kind":"contact","pose":"side","star":true,"rules":{"drops":{"slime_normal":"__none__"}}}
+  ]
+}

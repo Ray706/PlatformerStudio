@@ -1,0 +1,45 @@
+sprites:
+  - name: "Stomper_World_title"
+    width: 272
+    height: 160
+    x: 0
+    y: 0
+  - name: "Stomper_World_back-animated1"
+    parent: Stomper_World_back-animated
+    state: loop
+    frame: 1
+    backgroundMode: horizontal
+    tileAnimation: true
+    animationSpeed: 83
+    width: 320
+    height: 240
+    x: 0
+    y: 162
+  - name: "Stomper_World_back-animated2"
+    parent: Stomper_World_back-animated
+    state: loop
+    frame: 2
+    backgroundMode: horizontal
+    width: 320
+    height: 240
+    x: 0
+    y: 404
+  - name: "Stomper_World_back-animated3"
+    parent: Stomper_World_back-animated
+    state: loop
+    frame: 3
+    backgroundMode: horizontal
+    width: 320
+    height: 240
+    x: 0
+    y: 646
+  - name: "Stomper_World_back"
+    width: 160
+    height: 240
+    x: 322
+    y: 646
+  - name: "Stomper_World_plant"
+    width: 31
+    height: 33
+    x: 0
+    y: 888

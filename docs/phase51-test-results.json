@@ -1,0 +1,812 @@
+[
+  {
+    "test": "asset-diagnostics.mjs",
+    "passed": true,
+    "status": 0,
+    "signal": null,
+    "timedOut": false,
+    "ms": 414,
+    "stdout": "asset-diagnostics: loader records, stale removal, bounds, and actual level-focus dispatcher passed\n",
+    "stderr": ""
+  },
+  {
+    "test": "asset-paths.mjs",
+    "passed": true,
+    "status": 0,
+    "signal": null,
+    "timedOut": false,
+    "ms": 3208,
+    "stdout": "Asset paths passed: 168 palettes, 12 license documents, bundled audio, fixtures and legacy SFX migration.\n",
+    "stderr": ""
+  },
+  {
+    "test": "autosave-race.mjs",
+    "passed": true,
+    "status": 0,
+    "signal": null,
+    "timedOut": false,
+    "ms": 1109,
+    "stdout": "autosave-race: automatic and manual save revisions, overlap, and edits during save passed\n",
+    "stderr": ""
+  },
+  {
+    "test": "busy-guard.mjs",
+    "passed": true,
+    "status": 0,
+    "signal": null,
+    "timedOut": false,
+    "ms": 496,
+    "stdout": "Busy guard test passed.\n",
+    "stderr": ""
+  },
+  {
+    "test": "csv.mjs",
+    "passed": true,
+    "status": 0,
+    "signal": null,
+    "timedOut": false,
+    "ms": 607,
+    "stdout": "CSV tests passed.\n",
+    "stderr": ""
+  },
+  {
+    "test": "dev-flags.mjs",
+    "passed": true,
+    "status": 0,
+    "signal": null,
+    "timedOut": false,
+    "ms": 693,
+    "stdout": "dev-flags: production hooks, opt-in hooks, and source inventory passed\n",
+    "stderr": ""
+  },
+  {
+    "test": "device-limits.mjs",
+    "passed": true,
+    "status": 0,
+    "signal": null,
+    "timedOut": false,
+    "ms": 586,
+    "stdout": "device-limits: all checks passed\n",
+    "stderr": ""
+  },
+  {
+    "test": "diagnostic-focus.mjs",
+    "passed": true,
+    "status": 0,
+    "signal": null,
+    "timedOut": false,
+    "ms": 508,
+    "stdout": "Diagnostic focus tests passed.\n",
+    "stderr": ""
+  },
+  {
+    "test": "dirty-state.mjs",
+    "passed": true,
+    "status": 0,
+    "signal": null,
+    "timedOut": false,
+    "ms": 1509,
+    "stdout": "dirty-state: OK\n",
+    "stderr": ""
+  },
+  {
+    "test": "doc-guard.mjs",
+    "passed": true,
+    "status": 0,
+    "signal": null,
+    "timedOut": false,
+    "ms": 683,
+    "stdout": "doc-guard: OK (13 cases)\n",
+    "stderr": ""
+  },
+  {
+    "test": "document-schema.mjs",
+    "passed": true,
+    "status": 0,
+    "signal": null,
+    "timedOut": false,
+    "ms": 600,
+    "stdout": "document-schema: OK (schema cases)\n",
+    "stderr": ""
+  },
+  {
+    "test": "export-builders.mjs",
+    "passed": true,
+    "status": 0,
+    "signal": null,
+    "timedOut": false,
+    "ms": 1699,
+    "stdout": "export-builders: modular HTML, self-contained runtime, Lua files, and escaping passed\n",
+    "stderr": ""
+  },
+  {
+    "test": "generic-patch-history.mjs",
+    "passed": true,
+    "status": 0,
+    "signal": null,
+    "timedOut": false,
+    "ms": 2715,
+    "stdout": "generic-patch-history: undo and redo through the real fast-json-patch restore the pre-edit document for PROJECT_RENAME, TERRAIN_SET_ADD, TERRAIN_SET_UPDATE, TERRAIN_SET_DELETE, NARRATIVE_ADD, NARRATIVE_UPDATE branch, LEVEL_ADD, LEVEL_DELETE, NARRATIVE_UPDATE coalescing, remote apply (clearHistory), interleaved patch and snapshot entries, typed tile deltas interleaved with patch entries, 'full' snapshot redo and undo, redo branch discarded by a typed edit.\n",
+    "stderr": ""
+  },
+  {
+    "test": "history-budget.mjs",
+    "passed": true,
+    "status": 0,
+    "signal": null,
+    "timedOut": false,
+    "ms": 63400,
+    "stdout": "history-budget: history character budget, oldest entries dropped, redo after trim, redo entries counted toward the budget (kept 33 of 40 edits under the character budget).\n",
+    "stderr": ""
+  },
+  {
+    "test": "history-coalescing.mjs",
+    "passed": true,
+    "status": 0,
+    "signal": null,
+    "timedOut": false,
+    "ms": 1708,
+    "stdout": "History coalescing tests passed.\n",
+    "stderr": ""
+  },
+  {
+    "test": "history-remote.mjs",
+    "passed": true,
+    "status": 0,
+    "signal": null,
+    "timedOut": false,
+    "ms": 1682,
+    "stdout": "history-remote: all checks passed\n",
+    "stderr": ""
+  },
+  {
+    "test": "id-fallback.mjs",
+    "passed": true,
+    "status": 0,
+    "signal": null,
+    "timedOut": false,
+    "ms": 1480,
+    "stdout": "id-fallback: OK\n",
+    "stderr": ""
+  },
+  {
+    "test": "image-header.mjs",
+    "passed": true,
+    "status": 0,
+    "signal": null,
+    "timedOut": false,
+    "ms": 1904,
+    "stdout": "image-header: PNG, GIF, JPEG and WebP headers, refusals, data URLs and bounded URL reads.\n",
+    "stderr": ""
+  },
+  {
+    "test": "integrity-recovery.mjs",
+    "passed": true,
+    "status": 0,
+    "signal": null,
+    "timedOut": false,
+    "ms": 720,
+    "stdout": "integrity-recovery: verified reads, damaged-record set-aside, last-good retention, aborted swaps, listing and deletion passed\n",
+    "stderr": "[Integrity] Checksum mismatch for project p. Keeping the damaged record aside.\n[Integrity] Checksum mismatch for project q. Keeping the damaged record aside.\n"
+  },
+  {
+    "test": "kenney-liquids.mjs",
+    "passed": true,
+    "status": 0,
+    "signal": null,
+    "timedOut": false,
+    "ms": 890,
+    "stdout": "kenney-liquids: all checks passed\n",
+    "stderr": ""
+  },
+  {
+    "test": "layer-move-history.mjs",
+    "passed": true,
+    "status": 0,
+    "signal": null,
+    "timedOut": false,
+    "ms": 1208,
+    "stdout": "Layer move history tests passed.\n",
+    "stderr": ""
+  },
+  {
+    "test": "layer-pruning.mjs",
+    "passed": true,
+    "status": 0,
+    "signal": null,
+    "timedOut": false,
+    "ms": 416,
+    "stdout": "layer-pruning: all checks passed\n",
+    "stderr": ""
+  },
+  {
+    "test": "level-undo.mjs",
+    "passed": true,
+    "status": 0,
+    "signal": null,
+    "timedOut": false,
+    "ms": 1300,
+    "stdout": "Level undo tests passed for LAYER_UPDATE, ENTITY_ANIMATION_SET, SPRITE_DELETE.\n",
+    "stderr": ""
+  },
+  {
+    "test": "local-storage.mjs",
+    "passed": true,
+    "status": 0,
+    "signal": null,
+    "timedOut": false,
+    "ms": 504,
+    "stdout": "local-storage: preferences, failures, binary integrity, and queued snapshots passed\n",
+    "stderr": ""
+  },
+  {
+    "test": "map-resize.mjs",
+    "passed": true,
+    "status": 0,
+    "signal": null,
+    "timedOut": false,
+    "ms": 1695,
+    "stdout": "map-resize: all checks passed (including allocation preflight and overworld stride)\n",
+    "stderr": ""
+  },
+  {
+    "test": "map-zoom-persistence.mjs",
+    "passed": true,
+    "status": 0,
+    "signal": null,
+    "timedOut": false,
+    "ms": 1598,
+    "stdout": "map-zoom-persistence: Map Zoom is restored on load and saved on user zoom changes\n",
+    "stderr": ""
+  },
+  {
+    "test": "minimap-paint.mjs",
+    "passed": true,
+    "status": 0,
+    "signal": null,
+    "timedOut": false,
+    "ms": 5393,
+    "stdout": "Minimap paint test passed.\n",
+    "stderr": ""
+  },
+  {
+    "test": "missing-sounds.mjs",
+    "passed": true,
+    "status": 0,
+    "signal": null,
+    "timedOut": false,
+    "ms": 1588,
+    "stdout": "Missing sounds test passed.\n",
+    "stderr": ""
+  },
+  {
+    "test": "module-loader.mjs",
+    "passed": true,
+    "status": 0,
+    "signal": null,
+    "timedOut": false,
+    "ms": 1396,
+    "stdout": "module-loader tests passed.\n",
+    "stderr": ""
+  },
+  {
+    "test": "movement-npcs.mjs",
+    "passed": true,
+    "status": 0,
+    "signal": null,
+    "timedOut": false,
+    "ms": 905,
+    "stdout": "movement-npcs: all checks passed\n",
+    "stderr": ""
+  },
+  {
+    "test": "narrative-expression.mjs",
+    "passed": true,
+    "status": 0,
+    "signal": null,
+    "timedOut": false,
+    "ms": 593,
+    "stdout": "Narrative expression tests passed.\n",
+    "stderr": ""
+  },
+  {
+    "test": "native-dialogs.mjs",
+    "passed": true,
+    "status": 0,
+    "signal": null,
+    "timedOut": false,
+    "ms": 722,
+    "stdout": "native-dialogs tests passed.\n",
+    "stderr": ""
+  },
+  {
+    "test": "overworld-contract.mjs",
+    "passed": true,
+    "status": 0,
+    "signal": null,
+    "timedOut": false,
+    "ms": 1696,
+    "stdout": "Overworld contract tests passed for 23 commands.\n",
+    "stderr": ""
+  },
+  {
+    "test": "overworld-fill.mjs",
+    "passed": true,
+    "status": 0,
+    "signal": null,
+    "timedOut": false,
+    "ms": 904,
+    "stdout": "overworld-fill: all checks passed\n",
+    "stderr": ""
+  },
+  {
+    "test": "overworld-graph.mjs",
+    "passed": true,
+    "status": 0,
+    "signal": null,
+    "timedOut": false,
+    "ms": 503,
+    "stdout": "overworld-graph: OK\n",
+    "stderr": ""
+  },
+  {
+    "test": "overworld-history.mjs",
+    "passed": true,
+    "status": 0,
+    "signal": null,
+    "timedOut": false,
+    "ms": 1385,
+    "stdout": "Overworld history tests passed.\n",
+    "stderr": ""
+  },
+  {
+    "test": "overworld-lua-parity.mjs",
+    "passed": true,
+    "status": 0,
+    "signal": null,
+    "timedOut": false,
+    "ms": 500,
+    "stdout": "overworld-lua-parity: all checks passed\n",
+    "stderr": ""
+  },
+  {
+    "test": "overworld-progress.mjs",
+    "passed": true,
+    "status": 0,
+    "signal": null,
+    "timedOut": false,
+    "ms": 603,
+    "stdout": "overworld-progress: all checks passed\n",
+    "stderr": ""
+  },
+  {
+    "test": "overworld-regression.mjs",
+    "passed": true,
+    "status": 0,
+    "signal": null,
+    "timedOut": false,
+    "ms": 1296,
+    "stdout": "overworld-regression: 10 cases passed\n",
+    "stderr": ""
+  },
+  {
+    "test": "overworld-roundtrip.mjs",
+    "passed": true,
+    "status": 0,
+    "signal": null,
+    "timedOut": false,
+    "ms": 1314,
+    "stdout": "Overworld round-trip tests passed.\n",
+    "stderr": ""
+  },
+  {
+    "test": "overworld-selection.mjs",
+    "passed": true,
+    "status": 0,
+    "signal": null,
+    "timedOut": false,
+    "ms": 487,
+    "stdout": "overworld-selection: all checks passed\n",
+    "stderr": ""
+  },
+  {
+    "test": "overworld-transitions.mjs",
+    "passed": true,
+    "status": 0,
+    "signal": null,
+    "timedOut": false,
+    "ms": 689,
+    "stdout": "overworld-transitions: all checks passed\nOW51 long-route and same-frame entry regressions passed\n",
+    "stderr": ""
+  },
+  {
+    "test": "perf-budget.mjs",
+    "passed": true,
+    "status": 0,
+    "signal": null,
+    "timedOut": false,
+    "ms": 512,
+    "stdout": "Perf budget tests passed.\n",
+    "stderr": ""
+  },
+  {
+    "test": "phase51-artifact.mjs",
+    "passed": true,
+    "status": 0,
+    "signal": null,
+    "timedOut": false,
+    "ms": 1903,
+    "stdout": "phase51-artifact: actual export stripping, self-contained complete script, modular engine bundle and bootstrap compile; async font loading preserved\n",
+    "stderr": ""
+  },
+  {
+    "test": "phase51-font-import.mjs",
+    "passed": true,
+    "status": 0,
+    "signal": null,
+    "timedOut": false,
+    "ms": 893,
+    "stdout": "phase51-font-import: actual TTF/CFF-OTF/PNG bytes staged by production helper, durable roundtrip, exact byte/grid limits and decode-before-publish contract passed; Node codec is explicitly injected\n",
+    "stderr": ""
+  },
+  {
+    "test": "phase51-history.mjs",
+    "passed": true,
+    "status": 0,
+    "signal": null,
+    "timedOut": false,
+    "ms": 2010,
+    "stdout": "phase51-history: real JSON-patch undo/redo, durable serialization, normalization, import ID remapping, refusal atomicity and deleted actor diagnostics passed\nphase51-history: atomic multi-level/UI imports, typed collisions, cross-level links, one-step undo/redo and failed second-level rollback passed\n",
+    "stderr": ""
+  },
+  {
+    "test": "phase51-resources.mjs",
+    "passed": true,
+    "status": 0,
+    "signal": null,
+    "timedOut": false,
+    "ms": 1014,
+    "stdout": "phase51-resources: settled-batch rollback/cancellation, twelve real export orchestration paths and all five FX emitter pressure paths passed\nphase51-resources: revision checks before allocation/after fonts/after compression and single-flight UI ownership passed\n",
+    "stderr": ""
+  },
+  {
+    "test": "phase51.mjs",
+    "passed": true,
+    "status": 0,
+    "signal": null,
+    "timedOut": false,
+    "ms": 1497,
+    "stdout": "phase51: 12 interface mappings/layouts, 7 bundled fonts/licenses, font validation/wrapping, scene schema/conflicts/timing, 30/60/120 Hz motion, runtime ownership and export gates passed\nphase51: timed FX coordinates, scene-owned audio cancellation/music restoration and bitmap baseline passed\nphase51: typed import reference namespaces and scheduled audio cancellation passed\nphase51: all eight runtime movement vectors at 30/60/120 Hz, zero-volume audio, unique font families and cache disposal passed\nphase51: speech concurrency preflight and actor-relative dialogue drawing/following passed\nphase51: inactive-draft export policy, located tiny-view/overlap diagnostics, exact font byte budgets and signature checks passed\n",
+    "stderr": ""
+  },
+  {
+    "test": "pixel-art-sampling.mjs",
+    "passed": true,
+    "status": 0,
+    "signal": null,
+    "timedOut": false,
+    "ms": 487,
+    "stdout": "pixel-art-sampling: all checks passed\n",
+    "stderr": ""
+  },
+  {
+    "test": "pixel-frog-boxes.mjs",
+    "passed": true,
+    "status": 0,
+    "signal": null,
+    "timedOut": false,
+    "ms": 613,
+    "stdout": "pixel-frog-boxes: ok\n",
+    "stderr": ""
+  },
+  {
+    "test": "pixel-frog-draw-rect.mjs",
+    "passed": true,
+    "status": 0,
+    "signal": null,
+    "timedOut": false,
+    "ms": 594,
+    "stdout": "pixel-frog-draw-rect: ok\n",
+    "stderr": ""
+  },
+  {
+    "test": "pixel-frog-fire.mjs",
+    "passed": true,
+    "status": 0,
+    "signal": null,
+    "timedOut": false,
+    "ms": 594,
+    "stdout": "pixel-frog-fire ok\n",
+    "stderr": ""
+  },
+  {
+    "test": "pixel-frog-fruit.mjs",
+    "passed": true,
+    "status": 0,
+    "signal": null,
+    "timedOut": false,
+    "ms": 587,
+    "stdout": "pixel-frog-fruit: ok\n",
+    "stderr": ""
+  },
+  {
+    "test": "pixel-frog-platforms.mjs",
+    "passed": true,
+    "status": 0,
+    "signal": null,
+    "timedOut": false,
+    "ms": 586,
+    "stdout": "pixel-frog-platforms: all checks passed\n",
+    "stderr": ""
+  },
+  {
+    "test": "pixel-frog-rock-head.mjs",
+    "passed": true,
+    "status": 0,
+    "signal": null,
+    "timedOut": false,
+    "ms": 507,
+    "stdout": "pixel-frog-rock-head ok\n",
+    "stderr": ""
+  },
+  {
+    "test": "pixel-frog-saws.mjs",
+    "passed": true,
+    "status": 0,
+    "signal": null,
+    "timedOut": false,
+    "ms": 510,
+    "stdout": "pixel-frog-saws ok\n",
+    "stderr": ""
+  },
+  {
+    "test": "pixel-frog-spike-head.mjs",
+    "passed": true,
+    "status": 0,
+    "signal": null,
+    "timedOut": false,
+    "ms": 592,
+    "stdout": "pixel-frog-spike-head ok\n",
+    "stderr": ""
+  },
+  {
+    "test": "pixel-frog-spiked-ball.mjs",
+    "passed": true,
+    "status": 0,
+    "signal": null,
+    "timedOut": false,
+    "ms": 509,
+    "stdout": "pixel-frog-spiked-ball ok\n",
+    "stderr": ""
+  },
+  {
+    "test": "pixel-frog-spikes.mjs",
+    "passed": true,
+    "status": 0,
+    "signal": null,
+    "timedOut": false,
+    "ms": 604,
+    "stdout": "pixel-frog-spikes: all checks passed\n",
+    "stderr": ""
+  },
+  {
+    "test": "pixel-frog-surfaces.mjs",
+    "passed": true,
+    "status": 0,
+    "signal": null,
+    "timedOut": false,
+    "ms": 684,
+    "stdout": "pixel-frog-surfaces: all checks passed\nexporter bundle destructuring matches loadTemplate calls\n",
+    "stderr": ""
+  },
+  {
+    "test": "pixel-frog-traps.mjs",
+    "passed": true,
+    "status": 0,
+    "signal": null,
+    "timedOut": false,
+    "ms": 610,
+    "stdout": "pixel-frog-traps: all checks passed\n",
+    "stderr": ""
+  },
+  {
+    "test": "player-jitter.mjs",
+    "passed": true,
+    "status": 0,
+    "signal": null,
+    "timedOut": false,
+    "ms": 1298,
+    "stdout": "player-jitter: a moving player holds a steady screen position at 100%, 200% and 400% in both facings\n",
+    "stderr": ""
+  },
+  {
+    "test": "preview-scaling.mjs",
+    "passed": true,
+    "status": 0,
+    "signal": null,
+    "timedOut": false,
+    "ms": 3888,
+    "stdout": "preview-scaling: generated preview page draws 16px tiles at 64px for a 240x135 crop on a 960x540 surface\n",
+    "stderr": ""
+  },
+  {
+    "test": "preview-trust.mjs",
+    "passed": true,
+    "status": 0,
+    "signal": null,
+    "timedOut": false,
+    "ms": 615,
+    "stdout": "preview-trust: message boundary and actual runtime script execution passed\n",
+    "stderr": ""
+  },
+  {
+    "test": "project-budget.mjs",
+    "passed": true,
+    "status": 0,
+    "signal": null,
+    "timedOut": false,
+    "ms": 1990,
+    "stdout": "project-budget: all checks passed (aggregate, document-count, tile-size, command refusal, sprite sheets, export atlas wiring)\n",
+    "stderr": ""
+  },
+  {
+    "test": "project-import-rollback.mjs",
+    "passed": true,
+    "status": 0,
+    "signal": null,
+    "timedOut": false,
+    "ms": 4897,
+    "stdout": "project-import-rollback: injected failures at each stage restored the previous state; later imports succeed\n",
+    "stderr": "Critical error in deserializeMap: Error: injected failure at sprites-changed\n    at Array.<anonymous> (file:///workspace/tests/project-import-rollback.mjs:61:11)\n    at Object.emit (file:///workspace/utils/events.js:27:48)\n    at deserializeMapUnchecked (file:///workspace/editor/state.js:2405:12)\n    at async waitForActual (node:assert:644:5)\n    at async Function.rejects (node:assert:767:25)\n    at async file:///workspace/tests/project-import-rollback.mjs:73:3\nCritical error in deserializeMap: Error: injected failure at map-changed\n    at Array.<anonymous> (file:///workspace/tests/project-import-rollback.mjs:61:11)\n    at Object.emit (file:///workspace/utils/events.js:27:48)\n    at deserializeMapUnchecked (file:///workspace/editor/state.js:2406:12)\n    at async waitForActual (node:assert:644:5)\n    at async Function.rejects (node:assert:767:25)\n    at async file:///workspace/tests/project-import-rollback.mjs:73:3\nCritical error in deserializeMap: Error: injected failure at zoom-changed\n    at Array.<anonymous> (file:///workspace/tests/project-import-rollback.mjs:61:11)\n    at Object.emit (file:///workspace/utils/events.js:27:48)\n    at deserializeMapUnchecked (file:///workspace/editor/state.js:2407:12)\n    at async waitForActual (node:assert:644:5)\n    at async Function.rejects (node:assert:767:25)\n    at async file:///workspace/tests/project-import-rollback.mjs:73:3\nCritical error in deserializeMap: Error: injected failure at force-full-resync\n    at Array.<anonymous> (file:///workspace/tests/project-import-rollback.mjs:61:11)\n    at Object.emit (file:///workspace/utils/events.js:27:48)\n    at deserializeMapUnchecked (file:///workspace/editor/state.js:2427:12)\n    at async waitForActual (node:assert:644:5)\n    at async Function.rejects (node:assert:767:25)\n    at async file:///workspace/tests/project-import-rollback.mjs:73:3\nCritical error in deserializeMap: Error: injected failure at sprites-changed\n    at Array.<anonymous> (file:///workspace/tests/project-import-rollback.mjs:61:11)\n    at Object.emit (file:///workspace/utils/events.js:27:48)\n    at deserializeMapUnchecked (file:///workspace/editor/state.js:2405:12)\n    at async waitForActual (node:assert:644:5)\n    at async Function.rejects (node:assert:767:25)\n    at async file:///workspace/tests/project-import-rollback.mjs:121:3\nCritical error in deserializeMap: TypeError: restoredSprites.map is not a function\n    at deserializeMapUnchecked (file:///workspace/editor/state.js:2199:59)\n    at file:///workspace/editor/state.js:2700:75\n    at trustedAsync (file:///workspace/utils/doc-guard.js:47:31)\n    at deserializeMap (file:///workspace/editor/state.js:2700:56)\n    at file:///workspace/tests/project-import-rollback.mjs:139:24\nCritical error in deserializeMap: TypeError: Project sounds must be a list.\n    at deserializeMapUnchecked (file:///workspace/editor/state.js:2196:67)\n    at file:///workspace/editor/state.js:2700:75\n    at trustedAsync (file:///workspace/utils/doc-guard.js:47:31)\n    at deserializeMap (file:///workspace/editor/state.js:2700:56)\n    at file:///workspace/tests/project-import-rollback.mjs:146:24\n"
+  },
+  {
+    "test": "project-merge.mjs",
+    "passed": true,
+    "status": 0,
+    "signal": null,
+    "timedOut": false,
+    "ms": 413,
+    "stdout": "project-merge: all checks passed\n",
+    "stderr": ""
+  },
+  {
+    "test": "reference-integrity.mjs",
+    "passed": true,
+    "status": 0,
+    "signal": null,
+    "timedOut": false,
+    "ms": 1393,
+    "stdout": "Reference integrity tests passed (LEVEL_DELETE clears entity, recording, start screen, and overworld links).\n",
+    "stderr": ""
+  },
+  {
+    "test": "rocky-roads-hazards.mjs",
+    "passed": true,
+    "status": 0,
+    "signal": null,
+    "timedOut": false,
+    "ms": 902,
+    "stdout": "rocky-roads-hazards: all checks passed\n",
+    "stderr": ""
+  },
+  {
+    "test": "runtime-fixture-sources.mjs",
+    "passed": true,
+    "status": 0,
+    "signal": null,
+    "timedOut": false,
+    "ms": 804,
+    "stdout": "runtime fixtures: all HTML source contracts pass\n",
+    "stderr": ""
+  },
+  {
+    "test": "rust-export.mjs",
+    "passed": true,
+    "status": 0,
+    "signal": null,
+    "timedOut": false,
+    "ms": 592,
+    "stdout": "rust-export: deterministic runtime schema and Rust/WASM package contents passed\n",
+    "stderr": ""
+  },
+  {
+    "test": "sheet-metadata.mjs",
+    "passed": true,
+    "status": 0,
+    "signal": null,
+    "timedOut": false,
+    "ms": 511,
+    "stdout": "Sheet metadata tests passed.\nsheet-metadata: all 188 real MapPack entries accepted; genuinely unknown roles still diagnosed\n",
+    "stderr": ""
+  },
+  {
+    "test": "sprite-import-budget.mjs",
+    "passed": true,
+    "status": 0,
+    "signal": null,
+    "timedOut": false,
+    "ms": 1799,
+    "stdout": "sprite-import-budget: over-budget sheets refused from headers before decode, state kept, fallback decode still checked.\n",
+    "stderr": "Critical error in deserializeMap: RangeError: Sprite sheet \"wide.png\" exceeds the 8192px side limit.\n    at assertSpriteBudget (file:///workspace/utils/document-schema.js:96:13)\n    at deserializeMapUnchecked (file:///workspace/editor/state.js:2203:5)\n    at async waitForActual (node:assert:644:5)\n    at async Function.rejects (node:assert:767:25)\n    at async file:///workspace/tests/sprite-import-budget.mjs:107:1\nCritical error in deserializeMap: RangeError: Sprite sheets exceed the limit of 33554432 total pixels.\n    at assertSpriteBudget (file:///workspace/utils/document-schema.js:101:11)\n    at deserializeMapUnchecked (file:///workspace/editor/state.js:2203:5)\n    at async waitForActual (node:assert:644:5)\n    at async Function.rejects (node:assert:767:25)\n    at async file:///workspace/tests/sprite-import-budget.mjs:117:1\nCritical error in deserializeMap: RangeError: Sprite sheet \"opaque.bin\" exceeds the 8192px side limit.\n    at assertSpriteBudget (file:///workspace/utils/document-schema.js:96:13)\n    at deserializeMapUnchecked (file:///workspace/editor/state.js:2223:5)\n    at async waitForActual (node:assert:644:5)\n    at async Function.rejects (node:assert:767:25)\n    at async file:///workspace/tests/sprite-import-budget.mjs:136:1\n"
+  },
+  {
+    "test": "sprite-placement.mjs",
+    "passed": true,
+    "status": 0,
+    "signal": null,
+    "timedOut": false,
+    "ms": 605,
+    "stdout": "sprite-placement: Rust sprites keep their aspect ratio and composite entities draw from their parts\n",
+    "stderr": ""
+  },
+  {
+    "test": "state-direct-writes.mjs",
+    "passed": true,
+    "status": 0,
+    "signal": null,
+    "timedOut": false,
+    "ms": 1389,
+    "stdout": "state-direct-writes: OK (78 files scanned, 14 with document aliases)\n",
+    "stderr": ""
+  },
+  {
+    "test": "stomper-runtime.mjs",
+    "passed": true,
+    "status": 0,
+    "signal": null,
+    "timedOut": false,
+    "ms": 8920,
+    "stdout": "Stomper runtime, asset metadata, HTML, and Lua fixture tests passed.\n",
+    "stderr": ""
+  },
+  {
+    "test": "storage-transactions.mjs",
+    "passed": true,
+    "status": 0,
+    "signal": null,
+    "timedOut": false,
+    "ms": 707,
+    "stdout": "storage-transactions: request/transaction ordering, aborts, read-back integrity, and legacy fallback passed\n",
+    "stderr": ""
+  },
+  {
+    "test": "sw-behavior.mjs",
+    "passed": true,
+    "status": 0,
+    "signal": null,
+    "timedOut": false,
+    "ms": 904,
+    "stdout": "[SW] Deleting old cache: platformer-studio-v1\n[SW] Deleting old cache: platformer-studio-v74\nsw-behavior: no stale HTML/JS/CSS, cached assets, background failures, API bypass, and cache ownership passed\n",
+    "stderr": ""
+  },
+  {
+    "test": "sw-coverage.mjs",
+    "passed": true,
+    "status": 0,
+    "signal": null,
+    "timedOut": false,
+    "ms": 2200,
+    "stdout": "Service-worker coverage passed: 490 referenced local assets, 625 precached entries.\n",
+    "stderr": ""
+  },
+  {
+    "test": "tile-index.mjs",
+    "passed": true,
+    "status": 0,
+    "signal": null,
+    "timedOut": false,
+    "ms": 592,
+    "stdout": "Tile index tests passed.\n",
+    "stderr": ""
+  },
+  {
+    "test": "worker-smoke.mjs",
+    "passed": true,
+    "status": 0,
+    "signal": null,
+    "timedOut": false,
+    "ms": 1004,
+    "stdout": "Worker smoke test passed. draw calls: {\"fillRect\":8,\"save\":30,\"scale\":8,\"translate\":16,\"drawImage\":94,\"restore\":30,\"beginPath\":80,\"moveTo\":80,\"lineTo\":80,\"stroke\":80} warnings: 0\n",
+    "stderr": ""
+  }
+]

@@ -1,0 +1,69 @@
+{
+  "id": "invisible-warp-level",
+  "description": "Walking into an invisible_warp with targetLevelId requests that level at once, and no earlier warp or goal does. The first request wins, and it is reported at the frame the player touches the warp.",
+  "map": {
+    "tileSize": 16,
+    "tiles": [
+      "........................................",
+      "........................................",
+      "........................................",
+      "........................................",
+      "........................................",
+      "........................................",
+      "........................................",
+      "########################################"
+    ]
+  },
+  "entities": [
+    {
+      "id": "spawn",
+      "type": "spawnpoint",
+      "subtype": "player",
+      "x": 1,
+      "y": 6,
+      "props": {}
+    },
+    {
+      "id": "warp_level",
+      "type": "logic",
+      "subtype": "invisible_warp",
+      "x": 10,
+      "y": 6,
+      "props": {
+        "targetLevelId": "level-2"
+      }
+    },
+    {
+      "id": "warp_later",
+      "type": "logic",
+      "subtype": "invisible_warp",
+      "x": 20,
+      "y": 6,
+      "props": {
+        "targetLevelId": "level-3"
+      }
+    }
+  ],
+  "inputs": [
+    {
+      "frames": 200,
+      "hold": [
+        "right"
+      ]
+    }
+  ],
+  "expect": [
+    {
+      "frame": 78,
+      "level": ""
+    },
+    {
+      "frame": 79,
+      "level": "level-2"
+    },
+    {
+      "frame": 200,
+      "level": "level-2"
+    }
+  ]
+}

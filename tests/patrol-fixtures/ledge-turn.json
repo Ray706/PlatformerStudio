@@ -1,0 +1,40 @@
+{
+  "id": "patrol-ledge-turn",
+  "note": "Two generic walkers on a floor with a two-tile gap. Each must turn at the ledge and stay on the floor (PR61.4 ground grip).",
+  "map": {
+    "tileSize": 32,
+    "tiles": [
+      "................",
+      "................",
+      "................",
+      "................",
+      "................",
+      "................",
+      "................",
+      "######..########"
+    ]
+  },
+  "entities": [
+    {
+      "type": "enemy",
+      "subtype": "slime",
+      "x": 3,
+      "y": 6,
+      "props": {
+        "direction": 1,
+        "speed": 1.5
+      }
+    },
+    {
+      "type": "enemy",
+      "subtype": "mouse",
+      "x": 10,
+      "y": 6,
+      "props": {
+        "direction": -1,
+        "speed": 1.5
+      }
+    }
+  ],
+  "frames": 300
+}

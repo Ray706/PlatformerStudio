@@ -1,0 +1,686 @@
+sprites:
+  - name: "pfpa:traps-arrow-hit-18x18:frame-01"
+    width: 18
+    height: 18
+    x: 2
+    y: 2
+  - name: "pfpa:traps-arrow-hit-18x18:frame-02"
+    width: 18
+    height: 18
+    x: 22
+    y: 2
+  - name: "pfpa:traps-arrow-hit-18x18:frame-03"
+    width: 18
+    height: 18
+    x: 42
+    y: 2
+  - name: "pfpa:traps-arrow-hit-18x18:frame-04"
+    width: 18
+    height: 18
+    x: 62
+    y: 2
+  - name: "pfpa:traps-arrow-idle-18x18:frame-01"
+    width: 18
+    height: 18
+    x: 82
+    y: 2
+  - name: "pfpa:traps-arrow-idle-18x18:frame-02"
+    width: 18
+    height: 18
+    x: 102
+    y: 2
+  - name: "pfpa:traps-arrow-idle-18x18:frame-03"
+    width: 18
+    height: 18
+    x: 122
+    y: 2
+  - name: "pfpa:traps-arrow-idle-18x18:frame-04"
+    width: 18
+    height: 18
+    x: 142
+    y: 2
+  - name: "pfpa:traps-arrow-idle-18x18:frame-05"
+    width: 18
+    height: 18
+    x: 162
+    y: 2
+  - name: "pfpa:traps-arrow-idle-18x18:frame-06"
+    width: 18
+    height: 18
+    x: 182
+    y: 2
+  - name: "pfpa:traps-arrow-idle-18x18:frame-07"
+    width: 18
+    height: 18
+    x: 202
+    y: 2
+  - name: "pfpa:traps-arrow-idle-18x18:frame-08"
+    width: 18
+    height: 18
+    x: 222
+    y: 2
+  - name: "pfpa:traps-arrow-idle-18x18:frame-09"
+    width: 18
+    height: 18
+    x: 242
+    y: 2
+  - name: "pfpa:traps-arrow-idle-18x18:frame-10"
+    width: 18
+    height: 18
+    x: 262
+    y: 2
+  - name: "pfpa:traps-blocks-hitside-22x22:frame-01"
+    width: 22
+    height: 22
+    x: 282
+    y: 2
+  - name: "pfpa:traps-blocks-hitside-22x22:frame-02"
+    width: 22
+    height: 22
+    x: 306
+    y: 2
+  - name: "pfpa:traps-blocks-hitside-22x22:frame-03"
+    width: 22
+    height: 22
+    x: 330
+    y: 2
+  - name: "pfpa:traps-blocks-hittop-22x22:frame-01"
+    width: 22
+    height: 22
+    x: 354
+    y: 2
+  - name: "pfpa:traps-blocks-hittop-22x22:frame-02"
+    width: 22
+    height: 22
+    x: 378
+    y: 2
+  - name: "pfpa:traps-blocks-hittop-22x22:frame-03"
+    width: 22
+    height: 22
+    x: 402
+    y: 2
+  - name: "pfpa:traps-blocks-idle:frame-01"
+    width: 22
+    height: 22
+    x: 426
+    y: 2
+  - name: "pfpa:traps-blocks-part-1-22x22:frame-01"
+    width: 22
+    height: 22
+    x: 450
+    y: 2
+  - name: "pfpa:traps-blocks-part-1-22x22:frame-02"
+    width: 22
+    height: 22
+    x: 474
+    y: 2
+  - name: "pfpa:traps-blocks-part-1-22x22:frame-03"
+    width: 22
+    height: 22
+    x: 498
+    y: 2
+  - name: "pfpa:traps-blocks-part-2-22x22:frame-01"
+    width: 22
+    height: 22
+    x: 522
+    y: 2
+  - name: "pfpa:traps-blocks-part-2-22x22:frame-02"
+    width: 22
+    height: 22
+    x: 546
+    y: 2
+  - name: "pfpa:traps-blocks-part-2-22x22:frame-03"
+    width: 22
+    height: 22
+    x: 570
+    y: 2
+  - name: "pfpa:traps-falling-platforms-off:frame-01"
+    width: 32
+    height: 10
+    x: 594
+    y: 2
+  - name: "pfpa:traps-falling-platforms-on-32x10:frame-01"
+    width: 32
+    height: 10
+    x: 628
+    y: 2
+  - name: "pfpa:traps-falling-platforms-on-32x10:frame-02"
+    width: 32
+    height: 10
+    x: 662
+    y: 2
+  - name: "pfpa:traps-falling-platforms-on-32x10:frame-03"
+    width: 32
+    height: 10
+    x: 696
+    y: 2
+  - name: "pfpa:traps-falling-platforms-on-32x10:frame-04"
+    width: 32
+    height: 10
+    x: 730
+    y: 2
+  - name: "pfpa:traps-fan-off:frame-01"
+    width: 24
+    height: 8
+    x: 764
+    y: 2
+  - name: "pfpa:traps-fan-on-24x8:frame-01"
+    width: 24
+    height: 8
+    x: 790
+    y: 2
+  - name: "pfpa:traps-fan-on-24x8:frame-02"
+    width: 24
+    height: 8
+    x: 816
+    y: 2
+  - name: "pfpa:traps-fan-on-24x8:frame-03"
+    width: 24
+    height: 8
+    x: 842
+    y: 2
+  - name: "pfpa:traps-fan-on-24x8:frame-04"
+    width: 24
+    height: 8
+    x: 868
+    y: 2
+  - name: "pfpa:traps-fire-hit-16x32:frame-01"
+    width: 16
+    height: 32
+    x: 894
+    y: 2
+  - name: "pfpa:traps-fire-hit-16x32:frame-02"
+    width: 16
+    height: 32
+    x: 912
+    y: 2
+  - name: "pfpa:traps-fire-hit-16x32:frame-03"
+    width: 16
+    height: 32
+    x: 930
+    y: 2
+  - name: "pfpa:traps-fire-hit-16x32:frame-04"
+    width: 16
+    height: 32
+    x: 948
+    y: 2
+  - name: "pfpa:traps-fire-off:frame-01"
+    width: 16
+    height: 32
+    x: 966
+    y: 2
+  - name: "pfpa:traps-fire-on-16x32:frame-01"
+    width: 16
+    height: 32
+    x: 984
+    y: 2
+  - name: "pfpa:traps-fire-on-16x32:frame-02"
+    width: 16
+    height: 32
+    x: 1002
+    y: 2
+  - name: "pfpa:traps-fire-on-16x32:frame-03"
+    width: 16
+    height: 32
+    x: 1020
+    y: 2
+  - name: "pfpa:traps-platforms-brown-off:frame-01"
+    width: 32
+    height: 8
+    x: 1038
+    y: 2
+  - name: "pfpa:traps-platforms-brown-on-32x8:frame-01"
+    width: 32
+    height: 8
+    x: 1072
+    y: 2
+  - name: "pfpa:traps-platforms-brown-on-32x8:frame-02"
+    width: 32
+    height: 8
+    x: 1106
+    y: 2
+  - name: "pfpa:traps-platforms-brown-on-32x8:frame-03"
+    width: 32
+    height: 8
+    x: 1140
+    y: 2
+  - name: "pfpa:traps-platforms-brown-on-32x8:frame-04"
+    width: 32
+    height: 8
+    x: 1174
+    y: 2
+  - name: "pfpa:traps-platforms-brown-on-32x8:frame-05"
+    width: 32
+    height: 8
+    x: 1208
+    y: 2
+  - name: "pfpa:traps-platforms-brown-on-32x8:frame-06"
+    width: 32
+    height: 8
+    x: 1242
+    y: 2
+  - name: "pfpa:traps-platforms-brown-on-32x8:frame-07"
+    width: 32
+    height: 8
+    x: 1276
+    y: 2
+  - name: "pfpa:traps-platforms-brown-on-32x8:frame-08"
+    width: 32
+    height: 8
+    x: 1310
+    y: 2
+  - name: "pfpa:traps-platforms-chain:frame-01"
+    width: 8
+    height: 8
+    x: 1344
+    y: 2
+  - name: "pfpa:traps-platforms-grey-off:frame-01"
+    width: 32
+    height: 8
+    x: 1354
+    y: 2
+  - name: "pfpa:traps-platforms-grey-on-32x8:frame-01"
+    width: 32
+    height: 8
+    x: 1388
+    y: 2
+  - name: "pfpa:traps-platforms-grey-on-32x8:frame-02"
+    width: 32
+    height: 8
+    x: 1422
+    y: 2
+  - name: "pfpa:traps-platforms-grey-on-32x8:frame-03"
+    width: 32
+    height: 8
+    x: 1456
+    y: 2
+  - name: "pfpa:traps-platforms-grey-on-32x8:frame-04"
+    width: 32
+    height: 8
+    x: 1490
+    y: 2
+  - name: "pfpa:traps-platforms-grey-on-32x8:frame-05"
+    width: 32
+    height: 8
+    x: 1524
+    y: 2
+  - name: "pfpa:traps-platforms-grey-on-32x8:frame-06"
+    width: 32
+    height: 8
+    x: 1558
+    y: 2
+  - name: "pfpa:traps-platforms-grey-on-32x8:frame-07"
+    width: 32
+    height: 8
+    x: 1592
+    y: 2
+  - name: "pfpa:traps-platforms-grey-on-32x8:frame-08"
+    width: 32
+    height: 8
+    x: 1626
+    y: 2
+  - name: "pfpa:traps-rock-head-blink-42x42:frame-01"
+    width: 42
+    height: 42
+    x: 1660
+    y: 2
+  - name: "pfpa:traps-rock-head-blink-42x42:frame-02"
+    width: 42
+    height: 42
+    x: 1704
+    y: 2
+  - name: "pfpa:traps-rock-head-blink-42x42:frame-03"
+    width: 42
+    height: 42
+    x: 1748
+    y: 2
+  - name: "pfpa:traps-rock-head-blink-42x42:frame-04"
+    width: 42
+    height: 42
+    x: 1792
+    y: 2
+  - name: "pfpa:traps-rock-head-bottom-hit-42x42:frame-01"
+    width: 42
+    height: 42
+    x: 1836
+    y: 2
+  - name: "pfpa:traps-rock-head-bottom-hit-42x42:frame-02"
+    width: 42
+    height: 42
+    x: 1880
+    y: 2
+  - name: "pfpa:traps-rock-head-bottom-hit-42x42:frame-03"
+    width: 42
+    height: 42
+    x: 1924
+    y: 2
+  - name: "pfpa:traps-rock-head-bottom-hit-42x42:frame-04"
+    width: 42
+    height: 42
+    x: 1968
+    y: 2
+  - name: "pfpa:traps-rock-head-idle:frame-01"
+    width: 42
+    height: 42
+    x: 2
+    y: 46
+  - name: "pfpa:traps-rock-head-left-hit-42x42:frame-01"
+    width: 42
+    height: 42
+    x: 46
+    y: 46
+  - name: "pfpa:traps-rock-head-left-hit-42x42:frame-02"
+    width: 42
+    height: 42
+    x: 90
+    y: 46
+  - name: "pfpa:traps-rock-head-left-hit-42x42:frame-03"
+    width: 42
+    height: 42
+    x: 134
+    y: 46
+  - name: "pfpa:traps-rock-head-left-hit-42x42:frame-04"
+    width: 42
+    height: 42
+    x: 178
+    y: 46
+  - name: "pfpa:traps-rock-head-right-hit-42x42:frame-01"
+    width: 42
+    height: 42
+    x: 222
+    y: 46
+  - name: "pfpa:traps-rock-head-right-hit-42x42:frame-02"
+    width: 42
+    height: 42
+    x: 266
+    y: 46
+  - name: "pfpa:traps-rock-head-right-hit-42x42:frame-03"
+    width: 42
+    height: 42
+    x: 310
+    y: 46
+  - name: "pfpa:traps-rock-head-right-hit-42x42:frame-04"
+    width: 42
+    height: 42
+    x: 354
+    y: 46
+  - name: "pfpa:traps-rock-head-top-hit-42x42:frame-01"
+    width: 42
+    height: 42
+    x: 398
+    y: 46
+  - name: "pfpa:traps-rock-head-top-hit-42x42:frame-02"
+    width: 42
+    height: 42
+    x: 442
+    y: 46
+  - name: "pfpa:traps-rock-head-top-hit-42x42:frame-03"
+    width: 42
+    height: 42
+    x: 486
+    y: 46
+  - name: "pfpa:traps-rock-head-top-hit-42x42:frame-04"
+    width: 42
+    height: 42
+    x: 530
+    y: 46
+  - name: "pfpa:traps-sand-mud-ice-ice-particle:frame-01"
+    width: 16
+    height: 16
+    x: 574
+    y: 46
+  - name: "pfpa:traps-sand-mud-ice-mud-particle:frame-01"
+    width: 16
+    height: 16
+    x: 592
+    y: 46
+  - name: "pfpa:traps-sand-mud-ice-sand-mud-ice-16x6:sand"
+    width: 48
+    height: 80
+    x: 610
+    y: 46
+  - name: "pfpa:traps-sand-mud-ice-sand-mud-ice-16x6:mud"
+    width: 48
+    height: 80
+    x: 660
+    y: 46
+  - name: "pfpa:traps-sand-mud-ice-sand-mud-ice-16x6:ice"
+    width: 48
+    height: 80
+    x: 710
+    y: 46
+  - name: "pfpa:traps-sand-mud-ice-sand-particle:frame-01"
+    width: 16
+    height: 16
+    x: 760
+    y: 46
+  - name: "pfpa:traps-saw-chain:frame-01"
+    width: 8
+    height: 8
+    x: 778
+    y: 46
+  - name: "pfpa:traps-saw-off:frame-01"
+    width: 38
+    height: 38
+    x: 788
+    y: 46
+  - name: "pfpa:traps-saw-on-38x38:frame-01"
+    width: 38
+    height: 38
+    x: 828
+    y: 46
+  - name: "pfpa:traps-saw-on-38x38:frame-02"
+    width: 38
+    height: 38
+    x: 868
+    y: 46
+  - name: "pfpa:traps-saw-on-38x38:frame-03"
+    width: 38
+    height: 38
+    x: 908
+    y: 46
+  - name: "pfpa:traps-saw-on-38x38:frame-04"
+    width: 38
+    height: 38
+    x: 948
+    y: 46
+  - name: "pfpa:traps-saw-on-38x38:frame-05"
+    width: 38
+    height: 38
+    x: 988
+    y: 46
+  - name: "pfpa:traps-saw-on-38x38:frame-06"
+    width: 38
+    height: 38
+    x: 1028
+    y: 46
+  - name: "pfpa:traps-saw-on-38x38:frame-07"
+    width: 38
+    height: 38
+    x: 1068
+    y: 46
+  - name: "pfpa:traps-saw-on-38x38:frame-08"
+    width: 38
+    height: 38
+    x: 1108
+    y: 46
+  - name: "pfpa:traps-spike-head-blink-54x52:frame-01"
+    width: 54
+    height: 52
+    x: 1148
+    y: 46
+  - name: "pfpa:traps-spike-head-blink-54x52:frame-02"
+    width: 54
+    height: 52
+    x: 1204
+    y: 46
+  - name: "pfpa:traps-spike-head-blink-54x52:frame-03"
+    width: 54
+    height: 52
+    x: 1260
+    y: 46
+  - name: "pfpa:traps-spike-head-blink-54x52:frame-04"
+    width: 54
+    height: 52
+    x: 1316
+    y: 46
+  - name: "pfpa:traps-spike-head-bottom-hit-54x52:frame-01"
+    width: 54
+    height: 52
+    x: 1372
+    y: 46
+  - name: "pfpa:traps-spike-head-bottom-hit-54x52:frame-02"
+    width: 54
+    height: 52
+    x: 1428
+    y: 46
+  - name: "pfpa:traps-spike-head-bottom-hit-54x52:frame-03"
+    width: 54
+    height: 52
+    x: 1484
+    y: 46
+  - name: "pfpa:traps-spike-head-bottom-hit-54x52:frame-04"
+    width: 54
+    height: 52
+    x: 1540
+    y: 46
+  - name: "pfpa:traps-spike-head-idle:frame-01"
+    width: 54
+    height: 52
+    x: 1596
+    y: 46
+  - name: "pfpa:traps-spike-head-left-hit-54x52:frame-01"
+    width: 54
+    height: 52
+    x: 1652
+    y: 46
+  - name: "pfpa:traps-spike-head-left-hit-54x52:frame-02"
+    width: 54
+    height: 52
+    x: 1708
+    y: 46
+  - name: "pfpa:traps-spike-head-left-hit-54x52:frame-03"
+    width: 54
+    height: 52
+    x: 1764
+    y: 46
+  - name: "pfpa:traps-spike-head-left-hit-54x52:frame-04"
+    width: 54
+    height: 52
+    x: 1820
+    y: 46
+  - name: "pfpa:traps-spike-head-right-hit-54x52:frame-01"
+    width: 54
+    height: 52
+    x: 1876
+    y: 46
+  - name: "pfpa:traps-spike-head-right-hit-54x52:frame-02"
+    width: 54
+    height: 52
+    x: 1932
+    y: 46
+  - name: "pfpa:traps-spike-head-right-hit-54x52:frame-03"
+    width: 54
+    height: 52
+    x: 1988
+    y: 46
+  - name: "pfpa:traps-spike-head-right-hit-54x52:frame-04"
+    width: 54
+    height: 52
+    x: 2
+    y: 128
+  - name: "pfpa:traps-spike-head-top-hit-54x52:frame-01"
+    width: 54
+    height: 52
+    x: 58
+    y: 128
+  - name: "pfpa:traps-spike-head-top-hit-54x52:frame-02"
+    width: 54
+    height: 52
+    x: 114
+    y: 128
+  - name: "pfpa:traps-spike-head-top-hit-54x52:frame-03"
+    width: 54
+    height: 52
+    x: 170
+    y: 128
+  - name: "pfpa:traps-spike-head-top-hit-54x52:frame-04"
+    width: 54
+    height: 52
+    x: 226
+    y: 128
+  - name: "pfpa:traps-spiked-ball-chain:frame-01"
+    width: 8
+    height: 8
+    x: 282
+    y: 128
+  - name: "pfpa:traps-spiked-ball-spiked-ball:frame-01"
+    width: 28
+    height: 28
+    x: 292
+    y: 128
+  - name: "pfpa:traps-spikes-idle:frame-01"
+    width: 16
+    height: 16
+    x: 322
+    y: 128
+  - name: "pfpa:traps-spikes-down:frame-01"
+    width: 16
+    height: 16
+    x: 2
+    y: 164
+  - name: "pfpa:traps-spikes-left:frame-01"
+    width: 16
+    height: 16
+    x: 22
+    y: 164
+  - name: "pfpa:traps-spikes-right:frame-01"
+    width: 16
+    height: 16
+    x: 42
+    y: 164
+  - name: "pfpa:traps-trampoline-idle:frame-01"
+    width: 28
+    height: 28
+    x: 340
+    y: 128
+  - name: "pfpa:traps-trampoline-jump-28x28:frame-01"
+    width: 28
+    height: 28
+    x: 370
+    y: 128
+  - name: "pfpa:traps-trampoline-jump-28x28:frame-02"
+    width: 28
+    height: 28
+    x: 400
+    y: 128
+  - name: "pfpa:traps-trampoline-jump-28x28:frame-03"
+    width: 28
+    height: 28
+    x: 430
+    y: 128
+  - name: "pfpa:traps-trampoline-jump-28x28:frame-04"
+    width: 28
+    height: 28
+    x: 460
+    y: 128
+  - name: "pfpa:traps-trampoline-jump-28x28:frame-05"
+    width: 28
+    height: 28
+    x: 490
+    y: 128
+  - name: "pfpa:traps-trampoline-jump-28x28:frame-06"
+    width: 28
+    height: 28
+    x: 520
+    y: 128
+  - name: "pfpa:traps-trampoline-jump-28x28:frame-07"
+    width: 28
+    height: 28
+    x: 550
+    y: 128
+  - name: "pfpa:traps-trampoline-jump-28x28:frame-08"
+    width: 28
+    height: 28
+    x: 580
+    y: 128

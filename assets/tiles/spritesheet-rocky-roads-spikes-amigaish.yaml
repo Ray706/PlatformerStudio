@@ -1,0 +1,9 @@
+title: Rocky Roads Spikes Amigaish
+sprite_width: 32
+sprite_height: 20
+frames:
+  - name: Rocky-Roads-Spikes-Amigaish
+    x: 0
+    y: 0
+    width: 32
+    height: 20

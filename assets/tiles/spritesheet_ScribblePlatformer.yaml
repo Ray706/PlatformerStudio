@@ -1,0 +1,256 @@
+sprites:
+  - name: "Scribble_UI_Select"
+    width: 64
+    height: 64
+    x: 0
+    y: 0
+  - name: "Scribble_TreeBranches"
+    width: 64
+    height: 64
+    x: 0
+    y: 64
+  - name: "Scribble_Diagonal"
+    width: 64
+    height: 64
+    x: 0
+    y: 128
+  - name: "Scribble_ArrowLeft"
+    width: 64
+    height: 64
+    x: 0
+    y: 192
+  - name: "Scribble_ConveyorBelt"
+    width: 64
+    height: 64
+    x: 0
+    y: 256
+  - name: "Scribble_Stone"
+    width: 64
+    height: 64
+    x: 0
+    y: 320
+  - name: "Scribble_Bush"
+    width: 64
+    height: 64
+    x: 0
+    y: 384
+  - name: "Scribble_Heart"
+    width: 64
+    height: 64
+    x: 0
+    y: 448
+  - name: "Scribble_Slope"
+    width: 64
+    height: 64
+    x: 0
+    y: 512
+  - name: "Scribble_Cog"
+    width: 64
+    height: 64
+    x: 0
+    y: 576
+  - name: "Scribble_Gem"
+    width: 64
+    height: 64
+    x: 0
+    y: 640
+  - name: "Scribble_BrickBlock"
+    width: 64
+    height: 64
+    x: 0
+    y: 704
+  - name: "Scribble_Crate"
+    width: 64
+    height: 64
+    x: 0
+    y: 768
+  - name: "Scribble_Ladder"
+    width: 64
+    height: 64
+    x: 0
+    y: 832
+  - name: "Scribble_ClosedDoorBlock"
+    width: 64
+    height: 64
+    x: 0
+    y: 896
+  - name: "Scribble_FenceHigh"
+    width: 64
+    height: 64
+    x: 0
+    y: 960
+  - name: "Scribble_Water"
+    width: 64
+    height: 64
+    x: 0
+    y: 1024
+  - name: "Scribble_UI_Button"
+    width: 64
+    height: 64
+    x: 0
+    y: 1088
+  - name: "Scribble_UI_TextBubble"
+    width: 64
+    height: 64
+    x: 0
+    y: 1152
+  - name: "Scribble_GrassBlock"
+    width: 64
+    height: 64
+    x: 0
+    y: 1216
+  - name: "Scribble_ItemBlock"
+    width: 64
+    height: 64
+    x: 0
+    y: 1280
+  - name: "Scribble_UI_Circle"
+    width: 64
+    height: 64
+    x: 0
+    y: 1344
+  - name: "Scribble_Platform"
+    width: 64
+    height: 64
+    x: 0
+    y: 1408
+  - name: "Scribble_Window"
+    width: 64
+    height: 64
+    x: 0
+    y: 1472
+  - name: "Scribble_CastleWall"
+    width: 64
+    height: 64
+    x: 0
+    y: 1536
+  - name: "Scribble_Coin"
+    width: 64
+    height: 64
+    x: 0
+    y: 1600
+  - name: "ScribbleCrateDiagonal"
+    width: 64
+    height: 64
+    x: 0
+    y: 1664
+  - name: "Scribble_Roof"
+    width: 64
+    height: 64
+    x: 0
+    y: 1728
+  - name: "Scribble_Tile"
+    width: 64
+    height: 64
+    x: 0
+    y: 1792
+  - name: "Scribble_ArrowRight"
+    width: 64
+    height: 64
+    x: 0
+    y: 1856
+  - name: "sprite_30"
+    width: 64
+    height: 64
+    x: 0
+    y: 1920
+  - name: "Scribble_Top"
+    width: 64
+    height: 64
+    x: 0
+    y: 1984
+  - name: "Scribble_UI_Box"
+    width: 64
+    height: 64
+    x: 0
+    y: 2048
+  - name: "Scribble_TreeLeaves"
+    width: 64
+    height: 64
+    x: 0
+    y: 2112
+  - name: "Scribble_Door"
+    width: 64
+    height: 64
+    x: 0
+    y: 2176
+  - name: "Scribble_TreeTrunk"
+    width: 64
+    height: 64
+    x: 0
+    y: 2240
+  - name: "Scribble_UI_Box"
+    width: 64
+    height: 64
+    x: 0
+    y: 2304
+  - name: "Scribble_flag"
+    width: 64
+    height: 64
+    x: 0
+    y: 2368
+  - name: "Scribble_TreasureChest"
+    width: 64
+    height: 64
+    x: 0
+    y: 2432
+  - name: "Scribble_ui_pointer"
+    width: 64
+    height: 64
+    x: 0
+    y: 2496
+  - name: "Scribble_UI_Button"
+    width: 64
+    height: 64
+    x: 0
+    y: 2560
+  - name: "Scribble_ArrowDown"
+    width: 64
+    height: 64
+    x: 0
+    y: 2624
+  - name: "Scribble_Hang"
+    width: 64
+    height: 64
+    x: 0
+    y: 2688
+  - name: "Scribble_Key"
+    width: 64
+    height: 64
+    x: 0
+    y: 2752
+  - name: "Scribble_SandBlock"
+    width: 64
+    height: 64
+    x: 0
+    y: 2816
+  - name: "Scribble_CrateSmall"
+    width: 64
+    height: 64
+    x: 0
+    y: 2880
+  - name: "Scribble_ArrowUp"
+    width: 64
+    height: 64
+    x: 0
+    y: 2944
+  - name: "Scribble_Spikes"
+    width: 64
+    height: 64
+    x: 0
+    y: 3008
+  - name: "Scribble_Column"
+    width: 64
+    height: 64
+    x: 0
+    y: 3072
+  - name: "Scribble_FenceLow"
+    width: 64
+    height: 64
+    x: 0
+    y: 3136
+  - name: "Scribble_Tree"
+    width: 64
+    height: 64
+    x: 0
+    y: 3200

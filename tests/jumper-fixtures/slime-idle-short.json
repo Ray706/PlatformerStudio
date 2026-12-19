@@ -1,0 +1,43 @@
+{
+  "id": "slime-idle-short",
+  "note": "slimeRoll 0.25 gives a 0.5 s idle. Seed on frame 2; the timer needs 31 decrements of 1/60 to fall to 0 or below (30 leaves +0.0167 because 0.5 is not exact at 60 Hz), so the leap is frame 33. The 1.0 s case is exact (60 decrements) and leaps on frame 62.",
+  "frames": 90,
+  "slimeRoll": 0.25,
+  "map": {
+    "tileSize": 32,
+    "tiles": [
+      "........................",
+      "........................",
+      "........................",
+      "........................",
+      "........................",
+      "########################",
+      "########################"
+    ]
+  },
+  "entities": [
+    {
+      "type": "enemy",
+      "subtype": "slime_block",
+      "x": 6,
+      "y": 4,
+      "props": {
+        "pattern": "jump",
+        "speed": 1,
+        "direction": 1
+      }
+    }
+  ],
+  "player": {
+    "x": 8,
+    "y": 128,
+    "w": 28,
+    "h": 28
+  },
+  "expect": {
+    "landFrame": 1,
+    "leapFrame": 33,
+    "idleSeconds": 0.5,
+    "leapVy": -208
+  }
+}

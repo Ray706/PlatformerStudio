@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "enabled": true,
+  "nextLevelId": "",
+  "directions": [
+    {
+      "id": "freeze",
+      "type": "freeze",
+      "time": 0
+    },
+    {
+      "id": "pose1",
+      "type": "state",
+      "time": 0,
+      "duration": 5,
+      "actorId": "hero",
+      "state": "walk"
+    },
+    {
+      "id": "pose2",
+      "type": "state",
+      "time": 0,
+      "duration": 5,
+      "actorId": "friend",
+      "state": "idle"
+    },
+    {
+      "id": "move",
+      "type": "movement",
+      "time": 0,
+      "actorId": "hero",
+      "direction": "right",
+      "distance": 1.25,
+      "speed": 0.5
+    },
+    {
+      "id": "speak",
+      "type": "speak",
+      "time": 0,
+      "duration": 5,
+      "actorId": "hero",
+      "styleId": "orange-3",
+      "fontId": "vt323",
+      "fontSize": 16,
+      "text": "A directed scene.\nOne and a quarter tiles.",
+      "position": "bottom",
+      "width": 240,
+      "height": 80,
+      "offsetX": 0,
+      "offsetY": 0
+    },
+    {
+      "id": "pause",
+      "type": "pause",
+      "time": 3,
+      "duration": 2
+    },
+    {
+      "id": "unfreeze",
+      "type": "unfreeze",
+      "time": 3
+    }
+  ]
+}

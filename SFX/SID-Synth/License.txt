@@ -1,0 +1,15 @@
+SID-Synth SFX
+=============
+
+These SID-emulated Synth preset sounds are dedicated to the public domain
+under the Creative Commons Zero (CC0) 1.0 Universal license.
+
+Creator: Raymond Dukes (@RaymondDukes706)
+
+No permission is required to copy, modify, distribute, perform, or use these
+sounds, including for commercial purposes. Attribution is appreciated:
+
+SID-emulated Synth preset sounds by Raymond Dukes (@RaymondDukes706), CC0.
+
+CC0 legal code:
+https://creativecommons.org/publicdomain/zero/1.0/

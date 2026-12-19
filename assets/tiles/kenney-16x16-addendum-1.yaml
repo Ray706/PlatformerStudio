@@ -1,0 +1,286 @@
+sprites:
+  - name: "green-door-short-top"
+    width: 16
+    height: 16
+    x: 0
+    y: 0
+  - name: "green-door-tall-top"
+    width: 16
+    height: 16
+    x: 16
+    y: 0
+  - name: "green-door-bottom"
+    width: 16
+    height: 16
+    x: 32
+    y: 0
+  - name: "green-door-arched-short-top"
+    width: 16
+    height: 16
+    x: 48
+    y: 0
+  - name: "green-door-arched-tall-top"
+    width: 16
+    height: 16
+    x: 64
+    y: 0
+  - name: "green-door-arched-bottom"
+    width: 16
+    height: 16
+    x: 80
+    y: 0
+  - name: "yellow-block"
+    width: 16
+    height: 16
+    x: 96
+    y: 0
+  - name: "green-block"
+    width: 16
+    height: 16
+    x: 112
+    y: 0
+  - name: "red-block"
+    width: 16
+    height: 16
+    x: 128
+    y: 0
+  - name: "blue-block"
+    width: 16
+    height: 16
+    x: 144
+    y: 0
+  - name: "grey-block"
+    width: 16
+    height: 16
+    x: 160
+    y: 0
+  - name: "grey-framed-block"
+    width: 16
+    height: 16
+    x: 176
+    y: 0
+  - name: "yellow-block-b"
+    width: 16
+    height: 16
+    x: 192
+    y: 0
+  - name: "yellow-framed-block"
+    width: 16
+    height: 16
+    x: 208
+    y: 0
+  - name: "tan-block"
+    width: 16
+    height: 16
+    x: 224
+    y: 0
+  - name: "tan-framed-block"
+    width: 16
+    height: 16
+    x: 240
+    y: 0
+  - name: "lightbrown-block"
+    width: 16
+    height: 16
+    x: 256
+    y: 0
+  - name: "lightbrown-framed-block"
+    width: 16
+    height: 16
+    x: 272
+    y: 0
+  - name: "brown-block"
+    width: 16
+    height: 16
+    x: 288
+    y: 0
+  - name: "brown-framed-block"
+    width: 16
+    height: 16
+    x: 304
+    y: 0
+  - name: "yellow-player-top"
+    width: 16
+    height: 16
+    x: 320
+    y: 0
+  - name: "yellow-player-idle-right-1"
+    width: 16
+    height: 16
+    x: 336
+    y: 0
+  - name: "yellow-player-idle-right-2"
+    width: 16
+    height: 16
+    x: 352
+    y: 0
+  - name: "yellow-player-jump-right"
+    width: 16
+    height: 16
+    x: 368
+    y: 0
+  - name: "yellow-player-crouch-right"
+    width: 16
+    height: 16
+    x: 384
+    y: 0
+  - name: "yellow-player-hurt-right"
+    width: 16
+    height: 16
+    x: 400
+    y: 0
+  - name: "yellow-player-climb-1"
+    width: 16
+    height: 16
+    x: 416
+    y: 0
+  - name: "yellow-player-climb-2"
+    width: 16
+    height: 16
+    x: 432
+    y: 0
+  - name: "yellow-player-fall-right-1"
+    width: 16
+    height: 16
+    x: 448
+    y: 0
+  - name: "yellow-player-fall-right-2"
+    width: 16
+    height: 16
+    x: 464
+    y: 0
+  - name: "yellow-player-walk-right-1"
+    width: 16
+    height: 16
+    x: 480
+    y: 0
+  - name: "yellow-player-walk-right-2"
+    width: 16
+    height: 16
+    x: 496
+    y: 0
+  - name: "beige-player-top"
+    width: 16
+    height: 16
+    x: 512
+    y: 0
+  - name: "beige-player-idle-right-1"
+    width: 16
+    height: 16
+    x: 528
+    y: 0
+  - name: "beige-player-idle-right-2"
+    width: 16
+    height: 16
+    x: 544
+    y: 0
+  - name: "beige-player-jump-tight"
+    width: 16
+    height: 16
+    x: 560
+    y: 0
+  - name: "beige-player-crouch-right"
+    width: 16
+    height: 16
+    x: 576
+    y: 0
+  - name: "beige-player-hurt-right"
+    width: 16
+    height: 16
+    x: 592
+    y: 0
+  - name: "beige-player-climb-1"
+    width: 16
+    height: 16
+    x: 608
+    y: 0
+  - name: "beige-player-climb-2"
+    width: 16
+    height: 16
+    x: 624
+    y: 0
+  - name: "beige-player-fall-right-1"
+    width: 16
+    height: 16
+    x: 640
+    y: 0
+  - name: "beige-player-fall-right-2"
+    width: 16
+    height: 16
+    x: 656
+    y: 0
+  - name: "beige-player-walk-right-1"
+    width: 16
+    height: 16
+    x: 672
+    y: 0
+  - name: "beige-player-walk-right-2"
+    width: 16
+    height: 16
+    x: 688
+    y: 0
+  - name: "yellow-door-short-top"
+    width: 16
+    height: 16
+    x: 704
+    y: 0
+  - name: "yellow-door-tall-top"
+    width: 16
+    height: 16
+    x: 720
+    y: 0
+  - name: "yellow-door-bottom"
+    width: 16
+    height: 16
+    x: 736
+    y: 0
+  - name: "yellow-door-arched-short-top"
+    width: 16
+    height: 16
+    x: 752
+    y: 0
+  - name: "yellow-door-arched-tall-top"
+    width: 16
+    height: 16
+    x: 768
+    y: 0
+  - name: "yellow-door-arched-bottom"
+    width: 16
+    height: 16
+    x: 784
+    y: 0
+  - name: "blue-door-short-top"
+    width: 16
+    height: 16
+    x: 800
+    y: 0
+  - name: "blue-door-tall-top"
+    width: 16
+    height: 16
+    x: 816
+    y: 0
+  - name: "blue-door-bottom"
+    width: 16
+    height: 16
+    x: 0
+    y: 16
+  - name: "blue-door-arched-short-top"
+    width: 16
+    height: 16
+    x: 16
+    y: 16
+  - name: "blue-door-arched-tall-top"
+    width: 16
+    height: 16
+    x: 32
+    y: 16
+  - name: "blue-door-arched-bottom"
+    width: 16
+    height: 16
+    x: 48
+    y: 16
+  - name: "clear"
+    width: 16
+    height: 16
+    x: 64
+    y: 16

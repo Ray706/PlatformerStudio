@@ -1,0 +1,1192 @@
+title: Kenney Pixel Platformer 16 Amigaish
+author: Raymond Curtis Dukes, Kenney.nl
+copyright: CC0
+license: CC0
+sprite_width: 16
+sprite_height: 16
+frames:
+  - name: Amigaish-Green-Grass-Dirt-Block
+    x: 0
+    y: 0
+  - name: Amigaish-Green-Grass-Dirt-Left
+    x: 16
+    y: 0
+  - name: Amigaish-Green-Grass-Dirt-Middle
+    x: 32
+    y: 0
+  - name: Amigaish-Green-Grass-Dirt-Right
+    x: 48
+    y: 0
+  - name: Amigaish-Green-Grass-Dirt-Center
+    x: 64
+    y: 0
+  - name: Amigaish-Green-Grass-DirtCenter-2
+    x: 80
+    y: 0
+  - name: Amigaish-Brick-Block
+    x: 96
+    y: 0
+  - name: Amigaish-Particle-Brown-Brick
+    x: 112
+    y: 0
+  - name: Amigaish-Particle-Brown-Brick-2
+    x: 128
+    y: 0
+  - name: Amigaish-Yellow-Block
+    x: 144
+    y: 0
+  - name: Amigaish-Yellow-Exclam-Block
+    x: 160
+    y: 0
+  - name: Amigaish-Yellow-Coin-Block
+    x: 176
+    y: 0
+  - name: Amigaish-Mushroom-Platform-Middle
+    x: 192
+    y: 0
+  - name: Amigaish-Mushroom-Platform-Off-Center
+    x: 208
+    y: 0
+  - name: Amigaish-Mushroom-Platform-Left
+    x: 224
+    y: 0
+  - name: Amigaish-Mushroom-Platform-Right
+    x: 240
+    y: 0
+  - name: Amigaish-Tree-Leaves-Green-Block
+    x: 256
+    y: 0
+  - name: Amigaish-Tree-Leaves-Green-Top-Left
+    x: 272
+    y: 0
+  - name: Amigaish-Tree-Green-Leaves-Top-Middle
+    x: 288
+    y: 0
+  - name: Amigaish-Tree-Green-Leaves-Top-Right
+    x: 304
+    y: 0
+  - name: Amigaish-Green-Grass-Dirt-Vert-Top
+    x: 0
+    y: 16
+  - name: Amigaish-Green-Grass-Dirt-Top-Left
+    x: 16
+    y: 16
+  - name: Amigaish-Green-Grass-Dirt-Top-Middle
+    x: 32
+    y: 16
+  - name: Amigaish-Green-Grass-Dirt-Top-Right
+    x: 48
+    y: 16
+  - name: Amigaish-Green-Grass-Dirt-Middle-Center
+    x: 64
+    y: 16
+  - name: Amigaish-Green-Grass-Dirt-Middle-Center-2
+    x: 80
+    y: 16
+  - name: Amigaish-Crate
+    x: 96
+    y: 16
+  - name: Amigaish-Key
+    x: 112
+    y: 16
+  - name: Amigaish-Lock-Block
+    x: 128
+    y: 16
+  - name: Amigaish-Spent-Block
+    x: 144
+    y: 16
+  - name: Amigaish-Spent-Exclam-Block
+    x: 160
+    y: 16
+  - name: Amigaish-Spent-Coin-Block
+    x: 176
+    y: 16
+  - name: Amigaish-Mushroom-Stalk
+    x: 192
+    y: 16
+  - name: Amigaish-Water-Frame-1
+    x: 208
+    y: 16
+  - name: Amigaish-Water-Vert-Top-Frame-1
+    x: 224
+    y: 16
+  - name: Amigaish-Water-Vert-Top-Frame-2
+    x: 240
+    y: 16
+  - name: Amigaish-Tree-Green-Leaves-Vert-Top
+    x: 256
+    y: 16
+  - name: Amigaish-Tree-Green-Leaves-Middle-Left
+    x: 272
+    y: 16
+  - name: Amigaish-Tree-Green-Leaves-Middle-Center
+    x: 288
+    y: 16
+  - name: Amigaish-Tree-Green-Leaves-Middle-Right
+    x: 304
+    y: 16
+  - name: Amigaish-Yellow-Grass-Dirt-Block
+    x: 0
+    y: 32
+  - name: Amigaish-Yellow-Grass-Dirt-Left
+    x: 16
+    y: 32
+  - name: Amigaish-Yellow-Grass-Dirt-Middle
+    x: 32
+    y: 32
+  - name: Amigaish-Yellow-Grass-Dirt-Right
+    x: 48
+    y: 32
+  - name: Amigaish-Heart
+    x: 64
+    y: 32
+  - name: Amigaish-UI-Half-Heart
+    x: 80
+    y: 32
+  - name: Amigaish-UI-Empty-Heart
+    x: 96
+    y: 32
+  - name: Amigaish-Chissled-Dirt-Block
+    x: 112
+    y: 32
+  - name: Amigaish-Chissled-Dirt-Left
+    x: 128
+    y: 32
+  - name: Amigaish-Chissled-Dirt-Middle
+    x: 144
+    y: 32
+  - name: Amigaish-Chissled-Dirt-Right
+    x: 160
+    y: 32
+  - name: Amigaish-Ladder-Top
+    x: 176
+    y: 32
+  - name: Amigaish-Mushroom-Stalk-2
+    x: 192
+    y: 32
+  - name: Amigaish-Water-Frame-2
+    x: 208
+    y: 32
+  - name: Amigaish-Water-Vert-Middle
+    x: 224
+    y: 32
+  - name: Amigaish-Water-Vert-Middle
+    x: 240
+    y: 32
+  - name: Amigaish-Tree-Green-Leaves-Vert-Middle
+    x: 256
+    y: 32
+  - name: Amigaish-Tree-Green-Leaves-Bottom-Left
+    x: 272
+    y: 32
+  - name: Amigaish-Tree-Green-Leaves-Bottom-Middle
+    x: 288
+    y: 32
+  - name: Amigaish-Tree-Green-Leaves-Bottom-Right
+    x: 304
+    y: 32
+  - name: Amigaish-Yellow-Grass-Dirt-Vert-Top
+    x: 0
+    y: 48
+  - name: Amigaish-Yellow-Grass-Dirt-Top-Left
+    x: 16
+    y: 48
+  - name: Amigaish-Yellow-Grass-Dirt-Top-Middle
+    x: 32
+    y: 48
+  - name: Amigaish-Yellow-Grass-Dirt-Top-Right
+    x: 48
+    y: 48
+  - name: Amigaish-Level-Left
+    x: 64
+    y: 48
+  - name: Amigaish-Lever-Middle
+    x: 80
+    y: 48
+  - name: Amigaish-lever-Right
+    x: 96
+    y: 48
+  - name: Amigaish-Gem
+    x: 112
+    y: 48
+  - name: Amigaish-Spikes
+    x: 128
+    y: 48
+  - name: Amigaish-Ladder-Middle
+    x: 144
+    y: 48
+  - name: Amigaish-Mushroom-Stalk-Bottom
+    x: 160
+    y: 48
+  - name: Amigaish-Water-Center
+    x: 176
+    y: 48
+  - name: Amigaish-Water-Vert-Bottom-Frame-1
+    x: 192
+    y: 48
+  - name: Amigaish-Water-Vert-Bottom-Frame-2
+    x: 208
+    y: 48
+  - name: Amigaish-Tree-Green-Leaves-Vert-Bottom
+    x: 224
+    y: 48
+  - name: Amigaish-Tree-Green-Leaves-Left
+    x: 240
+    y: 48
+  - name: Amigaish-Tree-Green-Leaves-Middle
+    x: 256
+    y: 48
+  - name: Amigaish-Tree-Green-Leaves-Right
+    x: 272
+    y: 48
+  - name: Amigaish-Snow-Dirt-Block
+    x: 288
+    y: 48
+  - name: Amigaish-Snow-Dirt-Left
+    x: 304
+    y: 48
+  - name: Amigaish-Snow-Dirt-Middle
+    x: 0
+    y: 64
+  - name: Amigaish-Snow-Dirt-Right
+    x: 16
+    y: 64
+  - name: Amigaish-Sign-Left
+    x: 32
+    y: 64
+  - name: Amigaish-Sign-Right
+    x: 48
+    y: 64
+  - name: Amigaish-Sign
+    x: 64
+    y: 64
+  - name: Amigaish-Sign-Arrow-Left
+    x: 80
+    y: 64
+  - name: Amigaish-Sign-Arrow-Right
+    x: 96
+    y: 64
+  - name: Amigaish-Loop-Top
+    x: 112
+    y: 64
+  - name: Amigaish-Rope-Top
+    x: 128
+    y: 64
+  - name: Amigaish-Rope-Vert-Middle
+    x: 144
+    y: 64
+  - name: Amigaish-Rope-Left
+    x: 160
+    y: 64
+  - name: Amigaish-Rope-Horiz-Middle
+    x: 176
+    y: 64
+  - name: Amigaish-Rope-Right
+    x: 192
+    y: 64
+  - name: Amigaish-Blue-Pipe-Elbow-Top-Left
+    x: 208
+    y: 64
+  - name: Amigaish-Blue-Pipe-Elbow|Top-Right
+    x: 224
+    y: 64
+  - name: Amigaish-Blue-Pipe-Up
+    x: 240
+    y: 64
+  - name: Amigaish-Tree-Trunk-Green
+    x: 256
+    y: 64
+  - name: Amigaish-Tree-Branching-Green
+    x: 272
+    y: 64
+  - name: Amigaish-Tree-Twig-Green-Left
+    x: 288
+    y: 64
+  - name: Amigaish-Tree-Branch-Green
+    x: 304
+    y: 64
+  - name: Amigaish-Snow-Dirt-Vert-Top
+    x: 0
+    y: 80
+  - name: Amigaish-Snow-Dirt-Top-Left
+    x: 16
+    y: 80
+  - name: Amigaish-Snow-Dirt-Middle
+    x: 32
+    y: 80
+  - name: Amigaish-Snow-Dirt-Right
+    x: 48
+    y: 80
+  - name: Amigaish-Snow-Dirt-Center
+    x: 64
+    y: 80
+  - name: Amigaish-Fence-Tall
+    x: 80
+    y: 80
+  - name: Amigaish-Fence-Short
+    x: 96
+    y: 80
+  - name: Amigaish-Spring-Ready
+    x: 112
+    y: 80
+  - name: Amigaish-Spring-Sprung
+    x: 128
+    y: 80
+  - name: Amigaish-Rope-Bottom
+    x: 144
+    y: 80
+  - name: Amigaish-Brown-Top
+    x: 160
+    y: 80
+  - name: Amigaish-Flag-Frame-1
+    x: 176
+    y: 80
+  - name: Amigaish-Flag-Frame-2
+    x: 192
+    y: 80
+  - name: Amigaish-Pipe-Blue-Elbow-Bottom-Left
+    x: 208
+    y: 80
+  - name: Amigaish-Pipe-Blue-Elbow-Bottom-Right
+    x: 224
+    y: 80
+  - name: Amigaish-Blue-Pipe-Connector-Vertical
+    x: 240
+    y: 80
+  - name: Amigaish-Tree-Trunk-Knobs
+    x: 256
+    y: 80
+  - name: Amigaish-Tree-Trunk-T
+    x: 272
+    y: 80
+  - name: Amigaish-Tree-Twig-Left
+    x: 288
+    y: 80
+  - name: Amigaish-Tree-Branch
+    x: 304
+    y: 80
+  - name: Amigaish-Dirt-Vertical-Middle
+    x: 0
+    y: 96
+  - name: Amigaish-Dirt-Middle-Left
+    x: 16
+    y: 96
+  - name: Amigaish-Dirt-Middle-Center
+    x: 32
+    y: 96
+  - name: Amigaish-Dirt-Right
+    x: 48
+    y: 96
+  - name: Amigaish-Grass
+    x: 64
+    y: 96
+  - name: Amigaish-Grass-2
+    x: 80
+    y: 96
+  - name: Amigaish-Small-Fir-Tree
+    x: 96
+    y: 96
+  - name: Amigaish-Cactus
+    x: 112
+    y: 96
+  - name: Amigaish-Small-Mushroom
+    x: 128
+    y: 96
+  - name: Amigaish-Taller-Mushroom
+    x: 144
+    y: 96
+  - name: Amigaish-Door-1
+    x: 160
+    y: 96
+  - name: Amigaish-Metal-Left
+    x: 176
+    y: 96
+  - name: Amigaish-Blue-Pipe-Left
+    x: 192
+    y: 96
+  - name: Amigaish-Blue-Pipe-Connector-Horizontal
+    x: 208
+    y: 96
+  - name: Amigaish-Blue-Pipe-Right
+    x: 224
+    y: 96
+  - name: Amigaish-Blue-Pipe-Down
+    x: 240
+    y: 96
+  - name: Amigaish-Tree-Trunk-Left-Branching
+    x: 256
+    y: 96
+  - name: Amigaish-Tree-Trunk-with-Roots
+    x: 272
+    y: 96
+  - name: Amigaish-Tree-Trunk-Right-Branching
+    x: 288
+    y: 96
+  - name: Amigaish-Tree-Twig-Right
+    x: 304
+    y: 96
+  - name: Amigaish-Dirt-Vertical-Bottom
+    x: 0
+    y: 112
+  - name: Amigaish-Dirt-Bottom-Left
+    x: 16
+    y: 112
+  - name: Amigaish-Dirt-Bottom-Middle
+    x: 32
+    y: 112
+  - name: Amigaish-Dirt-Bottom-Right
+    x: 48
+    y: 112
+  - name: Amigaish-Grass-Frosty
+    x: 64
+    y: 112
+  - name: Amigaish-Snow-man
+    x: 80
+    y: 112
+  - name: Amigaish-Platform-Bridge
+    x: 96
+    y: 112
+  - name: Amigaish-Platform
+    x: 112
+    y: 112
+  - name: Amigaish-Switch-Up
+    x: 128
+    y: 112
+  - name: Amigaish-Switch-Down
+    x: 144
+    y: 112
+  - name: Amigaish-Door-2
+    x: 160
+    y: 112
+  - name: Amigaish-Coin-Frame-1
+    x: 176
+    y: 112
+  - name: Amigaish-Coin-Frame-2
+    x: 192
+    y: 112
+  - name: Amigaish-Snow-1
+    x: 208
+    y: 112
+  - name: Amigaish-Snow-2
+    x: 224
+    y: 112
+  - name: Amigaish-Snow-3
+    x: 240
+    y: 112
+  - name: Amigaish-Snow-4
+    x: 256
+    y: 112
+  - name: Amigaish-Char-Dot
+    x: 272
+    y: 112
+  - name: Amigaish-Char-X
+    x: 288
+    y: 112
+  - name: Amigaish-Char-Percent
+    x: 304
+    y: 112
+  - name: Amigaish-Char-Zero
+    x: 0
+    y: 128
+  - name: Amigaish-Char-1
+    x: 16
+    y: 128
+  - name: Amigaish-Char-2
+    x: 32
+    y: 128
+  - name: Amigaish-Char-3
+    x: 48
+    y: 128
+  - name: Amigaish-Char-4
+    x: 64
+    y: 128
+  - name: Amigaish-Char-5
+    x: 80
+    y: 128
+  - name: Amigaish-Char-6
+    x: 96
+    y: 128
+  - name: Amigaish-Char-7
+    x: 112
+    y: 128
+  - name: Amigaish-Char-8
+    x: 128
+    y: 128
+  - name: Amigaish-Char-9
+    x: 144
+    y: 128
+  - name: Amigaish-Char-Big-Zero
+    x: 160
+    y: 128
+  - name: Amigaish-Char-Big-1
+    x: 176
+    y: 128
+  - name: Amigaish-Char-Big-2
+    x: 192
+    y: 128
+  - name: Amigaish-Char-Big-3
+    x: 208
+    y: 128
+  - name: Amigaish-Char-Big-4
+    x: 224
+    y: 128
+  - name: Amigaish-Char-Big-5
+    x: 240
+    y: 128
+  - name: Amigaish-Char-Big-6
+    x: 256
+    y: 128
+  - name: Amigaish-Char-Big-7
+    x: 272
+    y: 128
+  - name: Amigaish-Char-Big-8
+    x: 288
+    y: 128
+  - name: Amigaish-Char-Big-9
+    x: 304
+    y: 128
+  - name: Amigaish-Cobble-Dirt-Block
+    x: 0
+    y: 144
+  - name: Amigaish-Cobble-Dirt-Left
+    x: 16
+    y: 144
+  - name: Amigaish-Cobble-Dirt-Middle
+    x: 32
+    y: 144
+  - name: Amigaish-Cobble-Dirt-Right
+    x: 48
+    y: 144
+  - name: Amigaish-Gurter-Left
+    x: 64
+    y: 144
+  - name: Amigaish-Gurter-Middle
+    x: 80
+    y: 144
+  - name: Amigaish-Gurter-Right
+    x: 96
+    y: 144
+  - name: Amigaish-Rope-Vert
+    x: 112
+    y: 144
+  - name: Amigaish-Chain-Vert
+    x: 128
+    y: 144
+  - name: Amigaish-Industrial-Decoration-1
+    x: 144
+    y: 144
+  - name: Amigaish-Industrial-Decoration-2
+    x: 160
+    y: 144
+  - name: Amigaish-Ladder-Metal-Top
+    x: 176
+    y: 144
+  - name: Amigaish-Sign-Top
+    x: 192
+    y: 144
+  - name: Amigaish-Green-Sludge-Frame-1
+    x: 208
+    y: 144
+  - name: Amigaish-Green-Sludge-Vertical-Top-Frame-1
+    x: 224
+    y: 144
+  - name: Amigaish-Green-Sludge-Vertcal-Top-Frame-2
+    x: 240
+    y: 144
+  - name: Amigaish-Cobble-Dirt-Vertical-Top
+    x: 256
+    y: 144
+  - name: Amigaish-Cobble-Dirt-Top-Left
+    x: 272
+    y: 144
+  - name: Amigaish-Cobble-Dirt-Top-Middle
+    x: 288
+    y: 144
+  - name: Amigaish-Cobble-Dirt-Top-Right
+    x: 304
+    y: 144
+  - name: Amigaish-Gurter-Rusty-Left
+    x: 0
+    y: 160
+  - name: Amigaish-Gurter-Rusty-Middle
+    x: 16
+    y: 160
+  - name: Amigaish-Gurter-Rusty-Right
+    x: 32
+    y: 160
+  - name: Amigaish-Rope-Vert-Middle
+    x: 48
+    y: 160
+  - name: Amigaish-Chain-Vert-Middle
+    x: 64
+    y: 160
+  - name: Amigaish-Metal-Warning
+    x: 80
+    y: 160
+  - name: Amigaish-Sign-Top-Knob
+    x: 96
+    y: 160
+  - name: Amigaish-Industrial-1
+    x: 112
+    y: 160
+  - name: Amigaish-Door-Industrial
+    x: 128
+    y: 160
+  - name: Amigaish-Green-Sludge-Frame-2
+    x: 144
+    y: 160
+  - name: Amigaish-Green-Sludge-Vertical-Frame-1
+    x: 160
+    y: 160
+  - name: Amigaish-Green-Sludge-Vertical-Frame-2
+    x: 176
+    y: 160
+  - name: Amigaish-Dirt-Vertical-Middle
+    x: 192
+    y: 160
+  - name: Amigaish-Dirt-Middle-Left
+    x: 208
+    y: 160
+  - name: Amigaish-Dirt-Middle-Center
+    x: 224
+    y: 160
+  - name: Amigaish-Dirt-Middle-Right
+    x: 240
+    y: 160
+  - name: Amigaish-Industrial-2
+    x: 256
+    y: 160
+  - name: Amigaish-Industrial-3
+    x: 272
+    y: 160
+  - name: Amigaish-Gurter-Attachment
+    x: 288
+    y: 160
+  - name: Amigaish-Rope-Hook-1
+    x: 304
+    y: 160
+  - name: Amigaish-Chain-Hook-1
+    x: 0
+    y: 176
+  - name: Amigaish-Barrier-Sign
+    x: 16
+    y: 176
+  - name: Amigaish-Warning-Sign
+    x: 32
+    y: 176
+  - name: Amigaish-Ladder-Metal-Middle
+    x: 48
+    y: 176
+  - name: Amigaish-Door-Industrial-Open
+    x: 64
+    y: 176
+  - name: Amigaish-Green-Sludge-Center
+    x: 80
+    y: 176
+  - name: Amigaish-Green-Sludge-Vert-Bottom-Frame-1
+    x: 96
+    y: 176
+  - name: Amigaish-Green-Sludge-Vert-Bottom-Frame-2
+    x: 112
+    y: 176
+  - name: Amigaish-Dirt-Vert-Bottom
+    x: 128
+    y: 176
+  - name: Amigaish-Dirt-Bottom-Left
+    x: 144
+    y: 176
+  - name: Amigaish-Dirt-Bottom-Middle
+    x: 160
+    y: 176
+  - name: Amigaish-Dirt-Bottom-Right
+    x: 176
+    y: 176
+  - name: Amigaish-Industrial-Attachment-1
+    x: 192
+    y: 176
+  - name: Amigaish-Industrial-Attachment-2
+    x: 208
+    y: 176
+  - name: Amigaish-Industrial-Attachment-3
+    x: 224
+    y: 176
+  - name: Amigaish-Rope-Vert-Bottom
+    x: 240
+    y: 176
+  - name: Amigaish-Chain-Vert-Bottom
+    x: 256
+    y: 176
+  - name: Amigaish-Warning
+    x: 272
+    y: 176
+  - name: Amigaish-Pole
+    x: 288
+    y: 176
+  - name: Amigaish-Grey-Pipe-Up
+    x: 304
+    y: 176
+  - name: Amigaish-Toolbox
+    x: 0
+    y: 192
+  - name: Amigaish-Toolbox-2
+    x: 16
+    y: 192
+  - name: Amigaish-Warning-Block
+    x: 32
+    y: 192
+  - name: Amigaish-Warning-Block-2
+    x: 48
+    y: 192
+  - name: Amigaish-Light-Red
+    x: 64
+    y: 192
+  - name: Amigaish-Light-Blue
+    x: 80
+    y: 192
+  - name: Amigaish-Cobble-Dirt-Diag-1
+    x: 96
+    y: 192
+  - name: Amigaish-Cobble-Dirt-Diag-2
+    x: 112
+    y: 192
+  - name: Amigaish-Attachment-Bottom
+    x: 128
+    y: 192
+  - name: Amigaish-Attachment-Bottom-2
+    x: 144
+    y: 192
+  - name: Amigaish-Attachment-Bottom-3
+    x: 160
+    y: 192
+  - name: Amigaish-Chain-Hook-2
+    x: 176
+    y: 192
+  - name: Amigaish-Chain-Bottom
+    x: 192
+    y: 192
+  - name: Amigaish-Sludge-Sign
+    x: 208
+    y: 192
+  - name: Amigaish-Sign-Bottom
+    x: 224
+    y: 192
+  - name: Amigaish-Grey-Pipe-Vert-Middle
+    x: 240
+    y: 192
+  - name: Amigaish-Grey-Pipe-Elbow-Top-Left
+    x: 256
+    y: 192
+  - name: Amigaish-Grey-Pipe-Elbow-Top-Right
+    x: 272
+    y: 192
+  - name: Amigaish-Grey-Pipe-Bottom-Green-Sludge-Frame-1
+    x: 288
+    y: 192
+  - name: Amigaish-Grey-Pipe-Bottom-Green-Sludge-Frame-2
+    x: 304
+    y: 192
+  - name: Amigaish-industrial-prop
+    x: 0
+    y: 208
+  - name: Amigaish-Industrial-Prop-2
+    x: 16
+    y: 208
+  - name: Amigaish-Industrial-Prop-3
+    x: 32
+    y: 208
+  - name: Amigaish-Wheel-1
+    x: 48
+    y: 208
+  - name: Amigaish-Conveyor-1-Left
+    x: 64
+    y: 208
+  - name: Amigaish-Conveyor-1-Middle
+    x: 80
+    y: 208
+  - name: Amigaish-Conveyor-1-Right
+    x: 96
+    y: 208
+  - name: Amigaish-Conveyor-2-Left
+    x: 112
+    y: 208
+  - name: Amigaish-Conveyor-2-Middle-1
+    x: 128
+    y: 208
+  - name: Amigaish-Conveyor-2-Middle-2
+    x: 144
+    y: 208
+  - name: Amigaish-Conveyor-2-Right
+    x: 160
+    y: 208
+  - name: Amigaish-Grey-Pipe-Vert-Connector
+    x: 176
+    y: 208
+  - name: Amigaish-Grey-Pipe-Elbow-Bottom-Left
+    x: 192
+    y: 208
+  - name: Amigaish-Grey-Pipe-Elbow-Bottom-Right
+    x: 208
+    y: 208
+  - name: Amigaish-Green-Sludge-Foam-Frame-1
+    x: 224
+    y: 208
+  - name: Amigaish-Green-Sludge-Foam-Frame-2
+    x: 240
+    y: 208
+  - name: Amigaish-Industrial-Prop-4
+    x: 256
+    y: 208
+  - name: Amigaish-Industrial-Prop-5
+    x: 272
+    y: 208
+  - name: Amigaish-Industrial-Prop-6
+    x: 288
+    y: 208
+  - name: Amigaish-Wheel-2
+    x: 304
+    y: 208
+  - name: Amigaish-Conveyor-3-Left
+    x: 0
+    y: 224
+  - name: Amigaish-Conveyor-3-Middle
+    x: 16
+    y: 224
+  - name: Amigaish-Conveyor-3-Right
+    x: 32
+    y: 224
+  - name: Amigaish-Conveyor-4-Left
+    x: 48
+    y: 224
+  - name: Amigaish-Conveyor-5-Middle-1
+    x: 64
+    y: 224
+  - name: Amigaish-Conveyor-5-Middle-2
+    x: 80
+    y: 224
+  - name: Amigaish-Conveyor-5-Right
+    x: 96
+    y: 224
+  - name: Amigaish-Grey-Pipe-Down
+    x: 112
+    y: 224
+  - name: Amigaish-Grey-Pipe-Left
+    x: 128
+    y: 224
+  - name: Amigaish-Grey-Pipe-Horizontal-Middle
+    x: 144
+    y: 224
+  - name: Amigaish-Grey-Pipe-Horizontal-Connector
+    x: 160
+    y: 224
+  - name: Amigaish-Grey-Pipe-Right
+    x: 176
+    y: 224
+  - name: Amigaish-Orange-Grass-Dirt-Block
+    x: 192
+    y: 224
+  - name: Amigaish-Orange-Grass-Dirt-Left
+    x: 208
+    y: 224
+  - name: Amigaish-Orange-Grass-Dirt-Middle
+    x: 224
+    y: 224
+  - name: Amigaish-Orange-Grass-Dirt-Right
+    x: 240
+    y: 224
+  - name: Amigaish-Pumpkin-1
+    x: 256
+    y: 224
+  - name: Amigaish-Bale-1
+    x: 272
+    y: 224
+  - name: Amigaish-Bale-Left
+    x: 288
+    y: 224
+  - name: Amigaish-Bale-Right
+    x: 304
+    y: 224
+  - name: Amigaish-Hay-Roll
+    x: 0
+    y: 240
+  - name: Amigaish-Hay-Bale
+    x: 16
+    y: 240
+  - name: Amigaish-Hay
+    x: 32
+    y: 240
+  - name: Amigaish-Tree-Leaves-Block-Orange
+    x: 48
+    y: 240
+  - name: Amigaish-Tree-Leaves-Top-Left-Orange
+    x: 64
+    y: 240
+  - name: Amigaish-Tree-Leaves-Top-Middle-Orange
+    x: 80
+    y: 240
+  - name: Amigaish-Tree-Leaves-Top-Right-Orange
+    x: 96
+    y: 240
+  - name: Amigaish-Orange-Grass-Dirt-Vert-Top
+    x: 112
+    y: 240
+  - name: Amigaish-Orange-Grass-Dirt-Top-Left
+    x: 128
+    y: 240
+  - name: Amigaish-Orange-Grass-Dirt-Top-Middle
+    x: 144
+    y: 240
+  - name: Amigaish-Orange-Grass-Dirt-Top-Right
+    x: 160
+    y: 240
+  - name: Amigaish-Sunflower-Top
+    x: 176
+    y: 240
+  - name: Amigaish-Tool-Handle
+    x: 192
+    y: 240
+  - name: Amigaish-Greenhouse-1
+    x: 208
+    y: 240
+  - name: Amigaish-Greenhouse-2
+    x: 224
+    y: 240
+  - name: Amigaish-Fall-1
+    x: 240
+    y: 240
+  - name: Amigaish-Fall-2
+    x: 256
+    y: 240
+  - name: Amigaish-Watering-Can
+    x: 272
+    y: 240
+  - name: Amigaish-Bucket-Pale
+    x: 288
+    y: 240
+  - name: Amigaish-Tree-Leaves-Orange-Vert-Top
+    x: 304
+    y: 240
+  - name: Amigaish-Tree-Leaves-Orange-Middle-Left
+    x: 0
+    y: 256
+  - name: Amigaish-Tree-Leaves-Orange-Middle-Center
+    x: 16
+    y: 256
+  - name: Amigaish-Tree-Leaves-Orange-Middle-Right
+    x: 32
+    y: 256
+  - name: Amigaish-Sunflower-Stalk
+    x: 48
+    y: 256
+  - name: Amigaish-Base
+    x: 64
+    y: 256
+  - name: Amigaish-Fence-1
+    x: 80
+    y: 256
+  - name: Amigaish-Fence-Left
+    x: 96
+    y: 256
+  - name: Amigaish-Fence-Middle
+    x: 112
+    y: 256
+  - name: Amigaish-Fence-Right
+    x: 128
+    y: 256
+  - name: Amigaish-Turnip-Big
+    x: 144
+    y: 256
+  - name: Amigaish-Turnip-Small
+    x: 160
+    y: 256
+  - name: Amigaish-Tree-Leaves-Orange-Vert-Middle
+    x: 176
+    y: 256
+  - name: Amigaish-Tree-Leaves-Orange-Bottom-Left
+    x: 192
+    y: 256
+  - name: Amigaish-Tree-Leaves-Orange-Bottom-Middle
+    x: 208
+    y: 256
+  - name: Amigaish-Tree-Leaves-Orange-Bottom-Right
+    x: 224
+    y: 256
+  - name: Amigaish-Greenhouse-3
+    x: 240
+    y: 256
+  - name: Amigaish-Greenhouse-4
+    x: 256
+    y: 256
+  - name: Amigaish-Pumpkins-Unripe
+    x: 272
+    y: 256
+  - name: Amigaish-Pumpkin-Ripe
+    x: 288
+    y: 256
+  - name: Amigaish-Carrot-Big
+    x: 304
+    y: 256
+  - name: Amigaish-Tomato-Ripe
+    x: 0
+    y: 272
+  - name: Amigaish-Grain-Ripe
+    x: 16
+    y: 272
+  - name: Amigaish-Corn-Ripe
+    x: 32
+    y: 272
+  - name: Amigaish-Tree-Leaves-Orange-Vert-Bottom
+    x: 48
+    y: 272
+  - name: Amigaish-Tree-Leaves-Orange-Left
+    x: 64
+    y: 272
+  - name: Amigaish-Tree-Leaves-Orange-Middle
+    x: 80
+    y: 272
+  - name: Amigaish-Tree-Leaves-Orange-Right
+    x: 96
+    y: 272
+  - name: Amigaish-Greenhouse-5
+    x: 112
+    y: 272
+  - name: Amigaish-Greenhouse-6
+    x: 128
+    y: 272
+  - name: Amigaish-Greenhouse-7
+    x: 144
+    y: 272
+  - name: Amigaish-Greenhouse-8
+    x: 160
+    y: 272
+  - name: Amigaish-Greenhouse-9
+    x: 176
+    y: 272
+  - name: Amigaish-Greenhouse-10
+    x: 192
+    y: 272
+  - name: Amigaish-Greenhouse-11
+    x: 208
+    y: 272
+  - name: Amigaish-Greenhouse-12
+    x: 224
+    y: 272
+  - name: Amigaish-Carrot-Small
+    x: 240
+    y: 272
+  - name: Amigaish-Tomato-Unripe
+    x: 256
+    y: 272
+  - name: Amigaish-Grain-Almost-Ripe
+    x: 272
+    y: 272
+  - name: Amigaish-Corn-Unripe
+    x: 288
+    y: 272
+  - name: Amigaish-Tree-Trunk-Orange
+    x: 304
+    y: 272
+  - name: Amigaish-Tree-Branching-Orange
+    x: 0
+    y: 288
+  - name: Amigaish-Tree-Twig-Orange-Left
+    x: 16
+    y: 288
+  - name: Amigaish-Tree-Branch-Orange
+    x: 32
+    y: 288
+  - name: Amigaish-Greenhouse-13
+    x: 48
+    y: 288
+  - name: Amigaish-Greenhouse-14
+    x: 64
+    y: 288
+  - name: Amigaish-Greenhouse-15
+    x: 80
+    y: 288
+  - name: Amigaish-Greenhouse-16
+    x: 96
+    y: 288
+  - name: Amigaish-Greenhouse-17
+    x: 112
+    y: 288
+  - name: Amigaish-Greenhouse-18
+    x: 128
+    y: 288
+  - name: Amigaish-Greenhouse-19
+    x: 144
+    y: 288
+  - name: Amigaish-Greenhouse-20
+    x: 160
+    y: 288
+  - name: Amigaish-Veggie-Top
+    x: 176
+    y: 288
+  - name: Amigaish-Tomato-Sprout
+    x: 192
+    y: 288
+  - name: Amigaish-Grain-Sprout
+    x: 208
+    y: 288
+  - name: Amigaish-Corn-Sapling
+    x: 224
+    y: 288
+  - name: Amigaish-Tree-Trunk-Knobby-Fall
+    x: 240
+    y: 288
+  - name: Amigaish-Tree-Trunk-T-Fall
+    x: 256
+    y: 288
+  - name: Amigaish-Tree-Twig-Left-Fall
+    x: 272
+    y: 288
+  - name: Amigaish-Tree-Branch-Fall
+    x: 288
+    y: 288
+  - name: Amigaish-Greenhouse-21
+    x: 304
+    y: 288
+  - name: Amigaish-Greenhouse-22
+    x: 0
+    y: 304
+  - name: Amigaish-Greenhouse-23
+    x: 16
+    y: 304
+  - name: Amigaish-Greenhouse-24
+    x: 32
+    y: 304
+  - name: Amigaish-Greenhouse-25
+    x: 48
+    y: 304
+  - name: Amigaish-Greenhouse-26
+    x: 64
+    y: 304
+  - name: Amigaish-Greenhouse-27
+    x: 80
+    y: 304
+  - name: Amigaish-Greenhouse-28
+    x: 96
+    y: 304
+  - name: Amigaish-Veggie-Dead
+    x: 112
+    y: 304
+  - name: Amigaish-Tomato-Dead
+    x: 128
+    y: 304
+  - name: Amigaish-Grain-Dead
+    x: 144
+    y: 304
+  - name: Amigaish-Corn-Dead
+    x: 160
+    y: 304
+  - name: Amigaish-Tree-Trunk-Left-Branching-Fall
+    x: 176
+    y: 304
+  - name: Amigaish-Tree-Trunk-with-Roots-Fall
+    x: 192
+    y: 304
+  - name: Amigaish-Tree-Trunk-Branching-Right-Fall
+    x: 208
+    y: 304
+  - name: Amigaish-Tree-Twig-Right-Fall
+    x: 224
+    y: 304

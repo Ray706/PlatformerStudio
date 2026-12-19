@@ -1,0 +1,43 @@
+{
+  "description": "Line ceilings for editor modules over the threshold (PR60.3, R23-06). A ceiling can only go down: it may not exceed its baseline (the cycle-13 length), and a file may not grow past its ceiling. When a file shrinks, lower its ceiling to within the slack. A split task (for example PR58.6) lowers its ceiling when it lands.",
+  "threshold": 1200,
+  "slack": 50,
+  "files": {
+    "editor/state.js": {
+      "ceiling": 1180,
+      "baseline": 2721,
+      "owner": "Editor maintainer",
+      "split": "PR58.6"
+    },
+    "editor/rendering-worker.js": {
+      "ceiling": 2086,
+      "baseline": 2086,
+      "owner": "Editor maintainer",
+      "split": null
+    },
+    "editor/properties-panel.js": {
+      "ceiling": 1997,
+      "baseline": 1997,
+      "owner": "Editor maintainer",
+      "split": null
+    },
+    "editor/canvas-editor.js": {
+      "ceiling": 1537,
+      "baseline": 1537,
+      "owner": "Editor maintainer",
+      "split": null
+    },
+    "editor/entities-panel.js": {
+      "ceiling": 1371,
+      "baseline": 1371,
+      "owner": "Editor maintainer",
+      "split": null
+    },
+    "editor/overworld.js": {
+      "ceiling": 1322,
+      "baseline": 1322,
+      "owner": "Editor maintainer",
+      "split": null
+    }
+  }
+}

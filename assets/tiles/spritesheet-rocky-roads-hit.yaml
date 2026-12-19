@@ -1,0 +1,67 @@
+title: Rocky Roads Hit
+author: Essssam & Raymond Dukes
+copyright: CC0
+license: CC0
+sprite_width: 48
+sprite_height: 48
+frames:
+  - name: Rocky-Roads-Hit-Amigaish-Frame-1
+    x: 0
+    y: 0
+    width: 48
+    height: 48
+    fxAnimationId: rocky-roads.hit
+    fxFrame: 1
+    fxSpeed: 10
+    fxLoop: false
+    fxMode: overlay
+    fxAnchor: center
+    fxSourceTileSize: 48
+  - name: Rocky-Roads-Hit-Amigaish-Frame-2
+    x: 48
+    y: 0
+    width: 48
+    height: 48
+    fxAnimationId: rocky-roads.hit
+    fxFrame: 2
+    fxSpeed: 10
+    fxLoop: false
+    fxMode: overlay
+    fxAnchor: center
+    fxSourceTileSize: 48
+  - name: Rocky-Roads-Hit-Amigaish-Frame-3
+    x: 96
+    y: 0
+    width: 48
+    height: 48
+    fxAnimationId: rocky-roads.hit
+    fxFrame: 3
+    fxSpeed: 10
+    fxLoop: false
+    fxMode: overlay
+    fxAnchor: center
+    fxSourceTileSize: 48
+  - name: Rocky-Roads-Hit-Amigaish-Frame-4
+    x: 144
+    y: 0
+    width: 48
+    height: 48
+    fxAnimationId: rocky-roads.hit
+    fxFrame: 4
+    fxSpeed: 10
+    fxLoop: false
+    fxMode: overlay
+    fxAnchor: center
+    fxSourceTileSize: 48
+  - name: Rocky-Roads-Hit-Amigaish-Frame-5
+    x: 192
+    y: 0
+    width: 48
+    height: 48
+    fxAnimationId: rocky-roads.hit
+    fxFrame: 5
+    fxSpeed: 10
+    fxLoop: false
+    fxMode: overlay
+    fxAnchor: center
+    fxSourceTileSize: 48

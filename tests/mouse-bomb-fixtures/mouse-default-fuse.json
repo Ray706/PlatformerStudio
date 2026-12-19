@@ -1,0 +1,37 @@
+{
+  "id": "mouse-bomb-default-fuse",
+  "note": "The same mouse with the default 1 s fuse: each bomb it lays blasts and is removed, so the bomb count returns to zero between lays.",
+  "map": {
+    "tileSize": 32,
+    "tiles": [
+      "....................",
+      "....................",
+      "....................",
+      "....................",
+      "....................",
+      "....................",
+      "....................",
+      "####################"
+    ]
+  },
+  "characterConfigs": {},
+  "entities": [
+    {
+      "type": "spawnpoint",
+      "subtype": "player",
+      "x": 18,
+      "y": 5,
+      "props": {}
+    },
+    {
+      "type": "enemy",
+      "subtype": "mouse",
+      "x": 6,
+      "y": 6,
+      "props": {
+        "laysBomb": true
+      }
+    }
+  ],
+  "frames": 400
+}

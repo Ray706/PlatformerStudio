@@ -1,0 +1,40 @@
+title: Kenney 16x16 Amigaish B2 Slime
+author: Raymond Dukes
+copyright: CC0
+license: CC0
+sprite_width: 16
+sprite_height: 16
+frames:
+  - name: Slimed-Block-Amigaish-B2-Frame-1
+    x: 0
+    y: 0
+  - name: Slimed-Block-Amigaish-B2-Frame-2
+    x: 16
+    y: 0
+  - name: Slimed-Block-Amigaish-B2-Frame-3
+    x: 32
+    y: 0
+  - name: Slimed-Block-Amigaish-B2-Frame-4
+    x: 48
+    y: 0
+  - name: Slimed-Block-Amigaish-B2-Frame-5
+    x: 0
+    y: 16
+  - name: Slimed-Block-Amigaish-B2-Frame-6
+    x: 16
+    y: 16
+  - name: Slimed-Block-Amigaish-B2-Frame-7
+    x: 32
+    y: 16
+  - name: Slimed-Block-Amigaish-B2-Frame-8
+    x: 48
+    y: 16
+  - name: Slimed-Block-Amigaish-B2-Frame-9
+    x: 0
+    y: 32
+  - name: Slimed-Block-Amigaish-B2-Frame-10
+    x: 16
+    y: 32
+  - name: Slimed-Block-Amigaish-B2-Frame-11
+    x: 32
+    y: 32

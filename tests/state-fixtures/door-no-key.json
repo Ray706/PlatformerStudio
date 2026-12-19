@@ -1,0 +1,84 @@
+{
+  "id": "door-no-key",
+  "description": "No key: both locked doors stay shut when the player walks through them, and the small door still opens on touch.",
+  "map": {
+    "tileSize": 16,
+    "tiles": [
+      "........................................",
+      "........................................",
+      "........................................",
+      "........................................",
+      "........................................",
+      "........................................",
+      "........................................",
+      "########################################"
+    ]
+  },
+  "entities": [
+    {
+      "id": "spawn",
+      "type": "spawnpoint",
+      "subtype": "player",
+      "x": 1,
+      "y": 6,
+      "props": {}
+    },
+    {
+      "id": "door_locked_a",
+      "type": "goalpost",
+      "subtype": "locked_door",
+      "x": 7,
+      "y": 6,
+      "props": {
+        "keyColor": "blue"
+      }
+    },
+    {
+      "id": "door_locked_b",
+      "type": "goalpost",
+      "subtype": "locked_door",
+      "x": 10,
+      "y": 6,
+      "props": {
+        "keyColor": "blue"
+      }
+    },
+    {
+      "id": "door_small",
+      "type": "goalpost",
+      "subtype": "small_door",
+      "x": 13,
+      "y": 6,
+      "props": {}
+    }
+  ],
+  "inputs": [
+    {
+      "frames": 20
+    },
+    {
+      "frames": 300,
+      "hold": [
+        "right"
+      ]
+    }
+  ],
+  "expect": [
+    {
+      "frame": 20,
+      "doors": {
+        "door_locked_a": false,
+        "door_locked_b": false,
+        "door_small": false
+      }
+    },
+    {
+      "frame": 320,
+      "doors": {
+        "door_locked_a": false,
+        "door_locked_b": false,
+        "door_small": true
+      }
+    }
+  ]
+}

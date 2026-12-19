@@ -1,0 +1,98 @@
+{
+  "id": "track-saw-rope",
+  "note": "Track saws on ropes: a vertical rope at column 3 (rows 1-5) and a horizontal rope on row 1 (columns 13-19). A saw reverses at each rope end and stands still off a rope. A goomba on the vertical path is a victim and dies on overlap. A bat overlapping a saw on the rope is not a victim and survives. A water bat (requiresWater) under the off-rope saw is a victim and dies on overlap. The leftward saw has no speed prop, so it uses the JS speed fallback (3).",
+  "map": {
+    "tileSize": 32,
+    "tiles": [
+      "........................",
+      "........................",
+      "........................",
+      "........................",
+      "........................",
+      "........................",
+      "########################"
+    ],
+    "overlay": [
+      "........................",
+      "...r.........hhhhhhh....",
+      "...r....................",
+      "...r....................",
+      "...r....................",
+      "...r....................",
+      "........................"
+    ]
+  },
+  "entities": [
+    {
+      "type": "obstacle",
+      "subtype": "track_saw",
+      "x": 3,
+      "y": 1,
+      "props": {
+        "direction": 1,
+        "speed": 3
+      }
+    },
+    {
+      "type": "obstacle",
+      "subtype": "track_saw",
+      "x": 13,
+      "y": 1,
+      "props": {
+        "direction": 1,
+        "speed": 3
+      }
+    },
+    {
+      "type": "obstacle",
+      "subtype": "track_saw",
+      "x": 19,
+      "y": 1,
+      "props": {
+        "direction": -1
+      }
+    },
+    {
+      "type": "obstacle",
+      "subtype": "track_saw",
+      "x": 10,
+      "y": 5,
+      "props": {
+        "direction": 1,
+        "speed": 3
+      }
+    },
+    {
+      "type": "enemy",
+      "subtype": "goomba",
+      "x": 3,
+      "y": 4,
+      "props": {
+        "direction": 1,
+        "pattern": "static"
+      }
+    },
+    {
+      "type": "enemy",
+      "subtype": "bat",
+      "x": 13,
+      "y": 1,
+      "props": {
+        "direction": 1,
+        "pattern": "static"
+      }
+    },
+    {
+      "type": "enemy",
+      "subtype": "bat",
+      "x": 10,
+      "y": 5,
+      "props": {
+        "direction": 1,
+        "pattern": "static",
+        "requiresWater": true
+      }
+    }
+  ],
+  "frames": 900
+}

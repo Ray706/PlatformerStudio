@@ -1,0 +1,51 @@
+{
+  "id": "bomb-input-place-and-pick-up",
+  "note": "Hold action+down on flat ground for 0.5 s to set a bomb (once per hold), release, then hold action+jump over it to pick it up.",
+  "map": {
+    "tileSize": 32,
+    "tiles": [
+      "....................",
+      "....................",
+      "....................",
+      "....................",
+      "....................",
+      "....................",
+      "....................",
+      "####################"
+    ]
+  },
+  "characterConfigs": {},
+  "entities": [
+    {
+      "type": "spawnpoint",
+      "subtype": "player",
+      "x": 8,
+      "y": 6,
+      "props": {}
+    }
+  ],
+  "inputs": [
+    {
+      "frames": 60,
+      "hold": [
+        "action",
+        "down"
+      ]
+    },
+    {
+      "frames": 20,
+      "hold": []
+    },
+    {
+      "frames": 60,
+      "hold": [
+        "action",
+        "jump"
+      ]
+    },
+    {
+      "frames": 30,
+      "hold": []
+    }
+  ]
+}

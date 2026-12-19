@@ -1,0 +1,90 @@
+{
+  "id": "clyde-rope",
+  "note": "Clyde on ropes: a vertical rope at column 3 (rows 1-5) and a horizontal rope on row 1 (columns 13-19). Clyde reverses at each rope end and stands still off a rope. A goomba on the vertical path is a victim and dies on overlap. A bat overlapping Clyde on the rope is not a victim and survives. A water bat (requiresWater) under the off-rope Clyde is a victim and dies on overlap.",
+  "map": {
+    "tileSize": 32,
+    "tiles": [
+      "........................",
+      "........................",
+      "........................",
+      "........................",
+      "........................",
+      "........................",
+      "########################"
+    ],
+    "overlay": [
+      "........................",
+      "...r.........hhhhhhh....",
+      "...r....................",
+      "...r....................",
+      "...r....................",
+      "...r....................",
+      "........................"
+    ]
+  },
+  "entities": [
+    {
+      "type": "enemy",
+      "subtype": "clyde",
+      "x": 3,
+      "y": 1,
+      "props": {
+        "direction": 1,
+        "speed": 3
+      }
+    },
+    {
+      "type": "enemy",
+      "subtype": "clyde",
+      "x": 13,
+      "y": 1,
+      "props": {
+        "direction": 1,
+        "speed": 3
+      }
+    },
+    {
+      "type": "enemy",
+      "subtype": "clyde",
+      "x": 10,
+      "y": 5,
+      "props": {
+        "direction": 1,
+        "speed": 3
+      }
+    },
+    {
+      "type": "enemy",
+      "subtype": "goomba",
+      "x": 3,
+      "y": 4,
+      "props": {}
+    },
+    {
+      "type": "enemy",
+      "subtype": "bat",
+      "x": 13,
+      "y": 1,
+      "props": {
+        "pattern": "static"
+      }
+    },
+    {
+      "type": "enemy",
+      "subtype": "bat",
+      "x": 10,
+      "y": 5,
+      "props": {
+        "pattern": "static",
+        "requiresWater": true
+      }
+    }
+  ],
+  "player": {
+    "x": 80,
+    "y": 500,
+    "w": 28,
+    "h": 32
+  },
+  "frames": 900
+}

@@ -1,0 +1,66 @@
+{
+  "id": "paired-door-jump-crouch",
+  "description": "A stomper holding jump and down on paired door A does not enter door B and does not jump: crouching blocks the whole jump block (JS engine-player !crouchHeld, stomper only).",
+  "map": {
+    "tileSize": 16,
+    "tiles": [
+      "........................................",
+      "........................................",
+      "........................................",
+      "........................................",
+      "........................................",
+      "........................................",
+      "........................................",
+      "########################################"
+    ]
+  },
+  "entities": [
+    {
+      "id": "spawn",
+      "type": "spawnpoint",
+      "subtype": "player_stomper",
+      "x": 5,
+      "y": 6,
+      "props": {}
+    },
+    {
+      "id": "door_a",
+      "type": "goalpost",
+      "subtype": "paired_door",
+      "x": 5,
+      "y": 6,
+      "props": {
+        "pairId": "door_b"
+      }
+    },
+    {
+      "id": "door_b",
+      "type": "goalpost",
+      "subtype": "paired_door",
+      "x": 25,
+      "y": 6,
+      "props": {
+        "pairId": "door_a"
+      }
+    }
+  ],
+  "inputs": [
+    {
+      "frames": 5
+    },
+    {
+      "frames": 30,
+      "hold": [
+        "jump",
+        "down"
+      ]
+    }
+  ],
+  "expect": [
+    {
+      "frame": 30,
+      "x": 80,
+      "grounded": true
+    }
+  ]
+}

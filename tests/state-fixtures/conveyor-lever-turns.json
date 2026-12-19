@@ -1,0 +1,95 @@
+{
+  "id": "conveyor-lever-turns",
+  "description": "A conveyor lever (behavior conveyor, targetConveyorId c1) turns conveyor c1 clockwise on each press. Two presses turn right -> down -> left, with the tile name following (belt, belt_rot90, belt_rot180). The level does not turn (levelRotation stays 0).",
+  "map": {
+    "tileSize": 16,
+    "tiles": [
+      ".......................................#",
+      ".......................................#",
+      ".......................................#",
+      ".......................................#",
+      ".......................................#",
+      ".......................................#",
+      ".......................................#",
+      "########################################"
+    ]
+  },
+  "entities": [
+    {
+      "id": "spawn",
+      "type": "spawnpoint",
+      "subtype": "player",
+      "x": 3,
+      "y": 6,
+      "props": {}
+    },
+    {
+      "id": "lvc",
+      "type": "obstacle",
+      "subtype": "lever",
+      "x": 3,
+      "y": 6,
+      "tileId": "lever-middle",
+      "props": {
+        "position": "middle",
+        "validPositions": [
+          "middle",
+          "left",
+          "right"
+        ],
+        "behavior": "conveyor",
+        "targetConveyorId": "c1",
+        "conveyorTurnDirection": "clockwise"
+      }
+    },
+    {
+      "id": "c1",
+      "type": "obstacle",
+      "subtype": "conveyor",
+      "x": 10,
+      "y": 6,
+      "tileId": "belt",
+      "props": {}
+    }
+  ],
+  "inputs": [
+    {
+      "frames": 1,
+      "hold": [
+        "action"
+      ]
+    },
+    {
+      "frames": 1
+    },
+    {
+      "frames": 1,
+      "hold": [
+        "action"
+      ]
+    },
+    {
+      "frames": 27
+    }
+  ],
+  "expect": [
+    {
+      "frame": 1,
+      "conveyorDirection": "down",
+      "conveyorTileId": "belt_rot90",
+      "levelRotation": 0
+    },
+    {
+      "frame": 3,
+      "conveyorDirection": "left",
+      "conveyorTileId": "belt_rot180",
+      "levelRotation": 0
+    },
+    {
+      "frame": 30,
+      "conveyorDirection": "left",
+      "conveyorTileId": "belt_rot180",
+      "levelRotation": 0
+    }
+  ]
+}

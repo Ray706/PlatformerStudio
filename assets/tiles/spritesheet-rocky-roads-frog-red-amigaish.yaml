@@ -1,0 +1,19 @@
+title: Rocky Roads Frog Red Amigaish
+author: Essssam & Raymond Dukes
+copyright: CC0
+license: CC0
+sprite_width: 29
+sprite_height: 20
+frames:
+  - name: Rocky-Roads-Frog-Red-Amigaish-Jump-1
+    x: 0
+    y: 0
+  - name: Rocky-Roads-Frog-Red-Amigaish-Jump-2
+    x: 29
+    y: 0
+  - name: Rocky-Roads-Frog-Red-Amigaish-Jump-3
+    x: 58
+    y: 0
+  - name: Rocky-Roads-Frog-Red-Amigaish-Jump-4
+    x: 87
+    y: 0

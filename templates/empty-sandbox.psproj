@@ -1,0 +1,59 @@
+{
+  "version": 3,
+  "project": {
+    "name": "Empty Sandbox",
+    "activeLevelId": "template-empty-level",
+    "levels": [
+      {
+        "id": "template-empty-level",
+        "name": "Sandbox",
+        "width": 16,
+        "height": 9,
+        "tileSize": 32,
+        "bgColor": "#183b35",
+        "layers": [
+          {
+            "id": "template-empty-background",
+            "name": "Background",
+            "visible": true,
+            "type": "tile",
+            "solid": false,
+            "scrollSpeedX": 0.5,
+            "scrollSpeedY": 1,
+            "data": []
+          },
+          {
+            "id": "template-empty-foreground",
+            "name": "Foreground",
+            "visible": true,
+            "type": "tile",
+            "solid": true,
+            "scrollSpeedX": 1,
+            "scrollSpeedY": 1,
+            "data": []
+          },
+          {
+            "id": "template-empty-entities",
+            "name": "Entities",
+            "visible": true,
+            "type": "entities",
+            "solid": false,
+            "data": []
+          }
+        ],
+        "entities": [],
+        "narrativeNodes": [],
+        "variables": {}
+      }
+    ]
+  },
+  "sprites": [],
+  "sounds": [],
+  "midiFiles": [],
+  "tileFlags": {},
+  "tileAnimations": {},
+  "tileAnimSpeed": {},
+  "entityAnimations": {},
+  "terrainSets": [],
+  "prefabs": []
+}

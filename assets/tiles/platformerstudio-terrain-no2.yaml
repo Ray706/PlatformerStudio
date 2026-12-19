@@ -1,0 +1,334 @@
+title: PlatformerStudio Terrain Sprites no2
+author: Raymond Curtis Dukes
+copyright: Copyright (C) 2026, Raymond Curtis Dukes
+license: MIT License
+sprite_width: 16
+sprite_height: 16
+frames:
+  - name: Red-Orange-Spiral-Block
+    x: 0
+    y: 0
+  - name: Blue-Spiral-Block
+    x: 16
+    y: 0
+  - name: Blue-Chisled-Block-Blue-Border
+    x: 32
+    y: 0
+  - name: Blue-Chisled-Block-No-Border
+    x: 48
+    y: 0
+  - name: Blue-Chisled-Block-B-No-Border
+    x: 64
+    y: 0
+  - name: Ice-Chisled-Blue-Border
+    x: 80
+    y: 0
+  - name: Ice-Chisled-No-Border
+    x: 96
+    y: 0
+  - name: Ice-Chisled-No-Border-Heart-Block
+    x: 112
+    y: 0
+  - name: Ice-Chisled-Blue-Border-Heart-Block
+    x: 128
+    y: 0
+  - name: Heart-Powerup
+    x: 144
+    y: 0
+  - name: Heart-Powerup-B
+    x: 0
+    y: 16
+  - name: Orange-Chisled-Maroon-Border
+    x: 16
+    y: 16
+  - name: Orange-Chisled-No-Border
+    x: 32
+    y: 16
+  - name: Orange-Chisled-B-Maroon-Border
+    x: 48
+    y: 16
+  - name: Orange-Chisled-B-No-Border
+    x: 64
+    y: 16
+  - name: Green-Maroon-Chisled-Maroon-Border
+    x: 80
+    y: 16
+  - name: Green-Maroon-Chisled-No-Border
+    x: 96
+    y: 16
+  - name: Green-Dithered-Chisled-No-Border
+    x: 112
+    y: 16
+  - name: Green-Blue-Chisled-Blue-Border
+    x: 128
+    y: 16
+  - name: Green-Blue-Chisled-No-Border
+    x: 144
+    y: 16
+  - name: Green-Maroon-Nested-Block
+    x: 0
+    y: 32
+  - name: Green-Blue-Nested-Block-Shiny
+    x: 16
+    y: 32
+  - name: Green-Blue-Nested-Block
+    x: 32
+    y: 32
+  - name: Green-Blue-Nested-Block-Shiny
+    x: 48
+    y: 32
+  - name: Blue-Nested-Block
+    x: 64
+    y: 32
+  - name: Blue-Nested-Block-Shiny
+    x: 80
+    y: 32
+  - name: Orange-Nested-Block
+    x: 96
+    y: 32
+  - name: Orange-Nested-Block-Shiny
+    x: 112
+    y: 32
+  - name: Truchet-Tile-1
+    x: 128
+    y: 32
+  - name: Truchet-Tile-2
+    x: 144
+    y: 32
+  - name: Truchet-Tile-3
+    x: 0
+    y: 48
+  - name: Truchet-Tile-4
+    x: 16
+    y: 48
+  - name: Truchet-Tile-5
+    x: 32
+    y: 48
+  - name: Truchet-Tile-6
+    x: 48
+    y: 48
+  - name: Truchet-Tile-7
+    x: 64
+    y: 48
+  - name: Truchet-Tile-8
+    x: 80
+    y: 48
+  - name: Truchet-Tile-9
+    x: 96
+    y: 48
+  - name: Truchet-Tile-10
+    x: 112
+    y: 48
+  - name: Truchet-Tile-11
+    x: 128
+    y: 48
+  - name: Truchet-Tile-12
+    x: 144
+    y: 48
+  - name: Truchet-Tile-13
+    x: 0
+    y: 64
+  - name: Truchet-Tile-14
+    x: 16
+    y: 64
+  - name: Truchet-Tile-15
+    x: 32
+    y: 64
+  - name: Truchet-Tile-16
+    x: 48
+    y: 64
+  - name: Bridge-Railing
+    x: 64
+    y: 64
+  - name: Bridge-Boards
+    x: 80
+    y: 64
+  - name: Bridge-Posts
+    x: 96
+    y: 64
+  - name: Wood-Ladder-Top
+    x: 112
+    y: 64
+  - name: Wood-Ladder-Middle
+    x: 128
+    y: 64
+  - name: Wood-Ladder-Bottom
+    x: 144
+    y: 64
+  - name: Bridge-Thick-Top
+    x: 0
+    y: 80
+  - name: Bridge-Thick-Middle-Left
+    x: 16
+    y: 80
+  - name: Bridge-Thick-Middle-Right
+    x: 32
+    y: 80
+  - name: Bridge-Thick-Right
+    x: 48
+    y: 80
+  - name: Bridge-Thick-Frame-Left
+    x: 64
+    y: 80
+  - name: Bridge-Thick-Frame-Right
+    x: 80
+    y: 80
+  - name: Blocks-Cobble-Right-1
+    x: 96
+    y: 80
+  - name: Blocks-Cobble-Right-2
+    x: 112
+    y: 80
+  - name: Blocks-Cobble-Right-3
+    x: 128
+    y: 80
+  - name: Blocks-Cobble-Top-Right-Corner-1
+    x: 144
+    y: 80
+  - name: Blocks-Cobble-Top-Right-Corner-2
+    x: 0
+    y: 96
+  - name: Blocks-Cobble-Top-1
+    x: 16
+    y: 96
+  - name: Blocks-Cobble-Top-2
+    x: 32
+    y: 96
+  - name: Blocks-Cobble-Top-Tile
+    x: 48
+    y: 96
+  - name: Blocks-Tile
+    x: 64
+    y: 96
+  - name: Blocks-Tile-2
+    x: 80
+    y: 96
+  - name: Blocks-Tile-3
+    x: 96
+    y: 96
+  - name: Blocks-Tile-4
+    x: 112
+    y: 96
+  - name: Blocks-Bordered
+    x: 128
+    y: 96
+  - name: Green-Platform-Blocks-Left
+    x: 144
+    y: 96
+  - name: Green-Platform-Blocks-Right
+    x: 0
+    y: 112
+  - name: Green-Cobble-Left
+    x: 16
+    y: 112
+  - name: Green-Cobble-Top-Left-Corner
+    x: 32
+    y: 112
+  - name: Green-Cobble-Top
+    x: 48
+    y: 112
+  - name: Green-Cobble-Bottom
+    x: 64
+    y: 112
+  - name: Green-Cobble-Bottom-Right-Corner
+    x: 80
+    y: 112
+  - name: Green-Cobble-Top-Right-Corner
+    x: 96
+    y: 112
+  - name: Green-Cobble-Right
+    x: 112
+    y: 112
+  - name: Green-Blocks
+    x: 128
+    y: 112
+  - name: Light-Blocks
+    x: 144
+    y: 112
+  - name: Orange-Blocks-Blue-Border
+    x: 0
+    y: 128
+  - name: Orange-Blocks-Maroon-Border
+    x: 16
+    y: 128
+  - name: Orange-Cobble-Maroon-Border-Top-Left-Cobble
+    x: 32
+    y: 128
+  - name: Orange-Cobble-Maroon-Border-Left-Cobble
+    x: 48
+    y: 128
+  - name: Orange-Cobble-Maroon-Border-Bottom-Left-Cobble
+    x: 64
+    y: 128
+  - name: Orange-Cobble-Maroon-Border-Bottom-Cobble
+    x: 80
+    y: 128
+  - name: Orange-Cobble-Maroon-Border-Top-Right-Cobble
+    x: 96
+    y: 128
+  - name: Orange-Cobble-Maroon-Border-Right-Cobble
+    x: 112
+    y: 128
+  - name: Orange-Cobble-Maroon-Border-Top-Cobble
+    x: 128
+    y: 128
+  - name: Orange-Cobble-Maroon-Border-Blocks-Top-Tile
+    x: 144
+    y: 128
+  - name: Red-Blocks-Blue-Border
+    x: 0
+    y: 144
+  - name: Red-Blocks-Top-Right-Cobble
+    x: 16
+    y: 144
+  - name: Red-Blocks-Right-Cobble
+    x: 32
+    y: 144
+  - name: Red-Blocks-Bottom-Right-Cobble
+    x: 48
+    y: 144
+  - name: Red-Blocks-Bottom-Cobble
+    x: 64
+    y: 144
+  - name: Red-Blocks-Bottom-Left-Cobble
+    x: 80
+    y: 144
+  - name: Red-Blocks-Left-Cobble
+    x: 96
+    y: 144
+  - name: Red-Blocks-Top-Left-Cobble
+    x: 112
+    y: 144
+  - name: Red-Blocks-Top-Cobble
+    x: 128
+    y: 144
+  - name: Red-Blocks-Blue-Border-Tiles-2
+    x: 144
+    y: 144
+  - name: Red-Blocks-Blue-Border-Left
+    x: 0
+    y: 160
+  - name: Red-Blocks-Blue-Border-Top-Left
+    x: 16
+    y: 160
+  - name: Red-Blocks-Blue-Border-Platform-Left
+    x: 32
+    y: 160
+  - name: Red-Blocks-Blue-Border-Platform-Top
+    x: 48
+    y: 160
+  - name: Red-Blocks-Blue-Border-Platform-Top-Left-B
+    x: 64
+    y: 160
+  - name: Red-Blocks-Blue-Border-Platform-Middle
+    x: 80
+    y: 160
+  - name: Red-Blocks-Blue-Border-Platform-Right
+    x: 96
+    y: 160
+  - name: Red-Blocks-Blue-Border-Platform-Top-Right
+    x: 112
+    y: 160
+  - name: Red-Blocks-Blue-Border-Platform-Right
+    x: 128
+    y: 160

@@ -1,0 +1,97 @@
+sprites:
+  - name: "Stomper_Flying_flying1"
+    parent: Stomper_Flying
+    state: fly
+    frame: 1
+    width: 24
+    height: 24
+    x: 0
+    y: 0
+  - name: "Stomper_Flying_flying2"
+    parent: Stomper_Flying
+    state: fly
+    frame: 2
+    width: 24
+    height: 24
+    x: 26
+    y: 0
+  - name: "Stomper_Flying_flying3"
+    parent: Stomper_Flying
+    state: fly
+    frame: 3
+    width: 24
+    height: 24
+    x: 52
+    y: 0
+  - name: "Stomper_Flying_flying4"
+    parent: Stomper_Flying
+    state: fly
+    frame: 4
+    width: 24
+    height: 24
+    x: 78
+    y: 0
+  - name: "Stomper_Flying_stunt1"
+    parent: Stomper_Flying
+    state: stunt
+    frame: 1
+    width: 24
+    height: 24
+    x: 104
+    y: 0
+  - name: "Stomper_Flying_stunt2"
+    parent: Stomper_Flying
+    state: stunt
+    frame: 2
+    width: 24
+    height: 24
+    x: 130
+    y: 0
+  - name: "Stomper_Walking_stunt1"
+    parent: Stomper_Walking
+    state: stunt
+    frame: 1
+    width: 24
+    height: 24
+    x: 156
+    y: 0
+  - name: "Stomper_Walking_stunt2"
+    parent: Stomper_Walking
+    state: stunt
+    frame: 2
+    width: 24
+    height: 24
+    x: 182
+    y: 0
+  - name: "Stomper_Walking_walk1"
+    parent: Stomper_Walking
+    state: walk
+    frame: 1
+    width: 24
+    height: 24
+    x: 208
+    y: 0
+  - name: "Stomper_Walking_walk2"
+    parent: Stomper_Walking
+    state: walk
+    frame: 2
+    width: 24
+    height: 24
+    x: 234
+    y: 0
+  - name: "Stomper_Walking_walk3"
+    parent: Stomper_Walking
+    state: walk
+    frame: 3
+    width: 24
+    height: 24
+    x: 260
+    y: 0
+  - name: "Stomper_Walking_walk4"
+    parent: Stomper_Walking
+    state: walk
+    frame: 4
+    width: 24
+    height: 24
+    x: 286
+    y: 0

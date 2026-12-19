@@ -1,0 +1,69 @@
+{
+  "id": "player-jump-config",
+  "description": "Jump speed comes from characterConfigs.default (-300) scaled by 0.5 = -150, then one frame of gravity 400 px/s2 at 1/60 s is added: -150 + 400 / 60 = -143.3333. Lands again within 60 frames.",
+  "characterConfigs": {
+    "default": {
+      "walkSpeed": 150,
+      "jumpForce": -300,
+      "gravityScale": 1
+    }
+  },
+  "map": {
+    "tileSize": 16,
+    "tiles": [
+      "............",
+      "............",
+      "............",
+      "............",
+      "............",
+      "............",
+      "............",
+      "............",
+      "............",
+      "............",
+      "............",
+      "............",
+      "############",
+      "############"
+    ]
+  },
+  "entities": [
+    {
+      "id": "sp",
+      "type": "spawnpoint",
+      "subtype": "player",
+      "x": 4,
+      "y": 8,
+      "props": {}
+    }
+  ],
+  "inputs": [
+    {
+      "frames": 80
+    },
+    {
+      "hold": [
+        "jump"
+      ],
+      "frames": 1
+    },
+    {
+      "frames": 60
+    }
+  ],
+  "expect": [
+    {
+      "frame": 80,
+      "grounded": true
+    },
+    {
+      "frame": 81,
+      "vy": -143.33333,
+      "grounded": false
+    },
+    {
+      "frame": 140,
+      "grounded": true
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+title: Sandpit Over Block Amigaish B
+author: Raymond Curtis Dukes
+copyright: Copyright (C) 2026, Raymond Curtis Dukes
+license: MIT License 1.0 Universal
+sprite_width: 16
+sprite_height: 16
+frames:
+  - name: Sand-Amigaish-B-Frame-1
+    x: 0
+    y: 0
+  - name: Sand-Amigaish-B-Frame-2
+    x: 16
+    y: 0
+  - name: Sand-Amigaish-B-Frame-3
+    x: 32
+    y: 0
+  - name: Sand-Amigaish-B-Frame-4
+    x: 48
+    y: 0
+  - name: Sand-Amigaish-B-Frame-5
+    x: 0
+    y: 16
+  - name: Sand-Amigaish-B-Frame-6
+    x: 16
+    y: 16
+  - name: Sand-Amigaish-B-Frame-7
+    x: 32
+    y: 16
+  - name: Sand-Amigaish-B-Frame-8
+    x: 48
+    y: 16
+  - name: Sand-Amigaish-B-Frame-9
+    x: 0
+    y: 32
+  - name: Sand-Amigaish-B-Frame-10
+    x: 16
+    y: 32
+  - name: Sand-Amigaish-B-Frame-11
+    x: 32
+    y: 32
+  - name: Sand-Amigaish-B-Frame-12
+    x: 48
+    y: 32
+  - name: Sand-Amigaish-B-Frame-13
+    x: 0
+    y: 48
+  - name: Sand-Amigaish-B-Frame-14
+    x: 16
+    y: 48
+  - name: Sand-Amigaish-B-Frame-15
+    x: 32
+    y: 48
+  - name: Sand-Amigaish-B-Frame-16
+    x: 48
+    y: 48
+  - name: Sand-Amigaish-B-Frame-17
+    x: 0
+    y: 64
+  - name: Sand-Amigaish-B-Frame-18
+    x: 16
+    y: 64
+  - name: Sand-Amigaish-B-Frame-19
+    x: 32
+    y: 64

@@ -1,0 +1,152 @@
+'@imagePath': spritesheet-tiles-default.png
+SubTexture:
+  - '@name': heart
+    '@x': '585'
+    '@y': '195'
+    '@width': '64'
+    '@height': '64'
+  - '@name': star
+    '@x': '195'
+    '@y': '455'
+    '@width': '64'
+    '@height': '64'
+  - '@name': coin_bronze
+    '@state': idle
+    '@frame': '1'
+    '@parent': coin_bronze
+    '@fxAnimationId': collect.coin-bronze
+    '@fxFrame': '1'
+    '@fxSpeed': '10'
+    '@fxLoop': 'false'
+    '@fxMode': overlay
+    '@fxAnchor': center
+    '@fxSourceTileSize': '64'
+    '@x': '1040'
+    '@y': '65'
+    '@width': '64'
+    '@height': '64'
+  - '@name': coin_bronze_side
+    '@state': idle
+    '@frame': '2'
+    '@parent': coin_bronze
+    '@fxAnimationId': collect.coin-bronze
+    '@fxFrame': '2'
+    '@fxSpeed': '10'
+    '@fxLoop': 'false'
+    '@fxMode': overlay
+    '@fxAnchor': center
+    '@fxSourceTileSize': '64'
+    '@x': '1105'
+    '@y': '65'
+    '@width': '64'
+    '@height': '64'
+  - '@name': coin_gold
+    '@state': idle
+    '@frame': '1'
+    '@parent': coin_gold
+    '@fxAnimationId': collect.coin-gold
+    '@fxFrame': '1'
+    '@fxSpeed': '10'
+    '@fxLoop': 'false'
+    '@fxMode': overlay
+    '@fxAnchor': center
+    '@fxSourceTileSize': '64'
+    '@x': '0'
+    '@y': '130'
+    '@width': '64'
+    '@height': '64'
+  - '@name': coin_gold_side
+    '@state': idle
+    '@frame': '2'
+    '@parent': coin_gold
+    '@fxAnimationId': collect.coin-gold
+    '@fxFrame': '2'
+    '@fxSpeed': '10'
+    '@fxLoop': 'false'
+    '@fxMode': overlay
+    '@fxAnchor': center
+    '@fxSourceTileSize': '64'
+    '@x': '65'
+    '@y': '130'
+    '@width': '64'
+    '@height': '64'
+  - '@name': coin_silver
+    '@state': idle
+    '@frame': '1'
+    '@parent': coin_silver
+    '@fxAnimationId': collect.coin-silver
+    '@fxFrame': '1'
+    '@fxSpeed': '10'
+    '@fxLoop': 'false'
+    '@fxMode': overlay
+    '@fxAnchor': center
+    '@fxSourceTileSize': '64'
+    '@x': '130'
+    '@y': '130'
+    '@width': '64'
+    '@height': '64'
+  - '@name': coin_silver_side
+    '@state': idle
+    '@frame': '2'
+    '@parent': coin_silver
+    '@fxAnimationId': collect.coin-silver
+    '@fxFrame': '2'
+    '@fxSpeed': '10'
+    '@fxLoop': 'false'
+    '@fxMode': overlay
+    '@fxAnchor': center
+    '@fxSourceTileSize': '64'
+    '@x': '195'
+    '@y': '130'
+    '@width': '64'
+    '@height': '64'
+  - '@name': key_blue
+    '@x': '455'
+    '@y': '325'
+    '@width': '64'
+    '@height': '64'
+  - '@name': key_green
+    '@x': '520'
+    '@y': '325'
+    '@width': '64'
+    '@height': '64'
+  - '@name': key_red
+    '@x': '585'
+    '@y': '325'
+    '@width': '64'
+    '@height': '64'
+  - '@name': key_yellow
+    '@x': '650'
+    '@y': '325'
+    '@width': '64'
+    '@height': '64'
+  - '@name': gem_blue
+    '@x': '195'
+    '@y': '195'
+    '@width': '64'
+    '@height': '64'
+  - '@name': gem_green
+    '@x': '260'
+    '@y': '195'
+    '@width': '64'
+    '@height': '64'
+  - '@name': gem_red
+    '@x': '325'
+    '@y': '195'
+    '@width': '64'
+    '@height': '64'
+  - '@name': gem_yellow
+    '@x': '390'
+    '@y': '195'
+    '@width': '64'
+    '@height': '64'
+  - '@name': bomb
+    '@x': '195'
+    '@y': '65'
+    '@width': '64'
+    '@height': '64'
+  - '@name': bomb_active
+    '@x': '260'
+    '@y': '65'
+    '@width': '64'
+    '@height': '64'

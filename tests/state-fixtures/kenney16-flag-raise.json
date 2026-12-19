@@ -1,0 +1,60 @@
+{
+  "id": "kenney16-flag-raise",
+  "description": "A Kenney16 flag fires its exit only after the raise timer reaches 1.28 s past the first touch; touching it does not exit at once.",
+  "map": {
+    "tileSize": 16,
+    "tiles": [
+      "........................................",
+      "........................................",
+      "........................................",
+      "........................................",
+      "........................................",
+      "........................................",
+      "........................................",
+      "########################################"
+    ]
+  },
+  "entities": [
+    {
+      "id": "spawn",
+      "type": "spawnpoint",
+      "subtype": "player",
+      "x": 3,
+      "y": 6,
+      "props": {}
+    },
+    {
+      "id": "flag",
+      "type": "goalpost",
+      "subtype": "goal_flag",
+      "x": 10,
+      "y": 6,
+      "props": {
+        "kenney16FlagColor": "blue",
+        "nextMapId": ""
+      }
+    }
+  ],
+  "inputs": [
+    {
+      "frames": 150,
+      "hold": [
+        "right"
+      ]
+    }
+  ],
+  "expect": [
+    {
+      "frame": 59,
+      "exit": false
+    },
+    {
+      "frame": 136,
+      "exit": false
+    },
+    {
+      "frame": 138,
+      "exit": true
+    }
+  ]
+}

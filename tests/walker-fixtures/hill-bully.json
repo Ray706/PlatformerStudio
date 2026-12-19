@@ -1,0 +1,45 @@
+{
+  "id": "hill-bully-chase",
+  "note": "hill_bully on a ground row: chases a player on a raised ledge past a hole (edge-blocked at the hole, grows taller under the player), and idles when the player is out of range (PR61.4).",
+  "map": {
+    "tileSize": 32,
+    "tiles": [
+      "........................",
+      "........................",
+      "........................",
+      ".............##.........",
+      "........................",
+      "#########..#############",
+      "########################"
+    ]
+  },
+  "entities": [
+    {
+      "type": "enemy",
+      "subtype": "hill_bully",
+      "x": 5,
+      "y": 4,
+      "props": {
+        "speed": 1.5,
+        "direction": 1
+      }
+    },
+    {
+      "type": "enemy",
+      "subtype": "hill_bully",
+      "x": 23,
+      "y": 4,
+      "props": {
+        "speed": 1.5,
+        "direction": -1
+      }
+    }
+  ],
+  "player": {
+    "x": 416,
+    "y": 64,
+    "w": 28,
+    "h": 32
+  },
+  "frames": 900
+}

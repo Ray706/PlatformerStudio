@@ -1,0 +1,337 @@
+'@imagePath': spritesheet-characters-default.png
+SubTexture:
+  - '@name': character_beige_climb_a
+    '@state': climb
+    '@frame': '1'
+    '@parent': character_beige
+    '@x': '0'
+    '@y': '0'
+    '@width': '128'
+    '@height': '128'
+  - '@name': character_beige_climb_b
+    '@state': climb
+    '@frame': '2'
+    '@parent': character_beige
+    '@x': '129'
+    '@y': '0'
+    '@width': '128'
+    '@height': '128'
+  - '@name': character_beige_duck
+    '@state': crouch
+    '@frame': '1'
+    '@x': '258'
+    '@y': '0'
+    '@width': '128'
+    '@height': '128'
+  - '@name': character_beige_front
+    '@x': '387'
+    '@y': '0'
+    '@width': '128'
+    '@height': '128'
+  - '@name': character_beige_hit
+    '@state': hit
+    '@frame': '1'
+    '@x': '516'
+    '@y': '0'
+    '@width': '128'
+    '@height': '128'
+  - '@name': character_beige_idle
+    '@state': idle
+    '@frame': '1'
+    '@parent': character_beige
+    '@x': '645'
+    '@y': '0'
+    '@width': '128'
+    '@height': '128'
+  - '@name': character_beige_jump
+    '@state': jump
+    '@frame': '1'
+    '@parent': character_beige
+    '@x': '774'
+    '@y': '0'
+    '@width': '128'
+    '@height': '128'
+  - '@name': character_beige_walk_a
+    '@state': walk
+    '@frame': '1'
+    '@parent': character_beige
+    '@x': '0'
+    '@y': '129'
+    '@width': '128'
+    '@height': '128'
+  - '@name': character_beige_walk_b
+    '@state': walk
+    '@frame': '2'
+    '@parent': character_beige
+    '@x': '129'
+    '@y': '129'
+    '@width': '128'
+    '@height': '128'
+  - '@name': character_green_climb_a
+    '@state': climb
+    '@frame': '1'
+    '@parent': character_green
+    '@x': '258'
+    '@y': '129'
+    '@width': '128'
+    '@height': '128'
+  - '@name': character_green_climb_b
+    '@state': climb
+    '@frame': '2'
+    '@parent': character_green
+    '@x': '387'
+    '@y': '129'
+    '@width': '128'
+    '@height': '128'
+  - '@name': character_green_duck
+    '@state': crouch
+    '@frame': '1'
+    '@x': '516'
+    '@y': '129'
+    '@width': '128'
+    '@height': '128'
+  - '@name': character_green_front
+    '@x': '645'
+    '@y': '129'
+    '@width': '128'
+    '@height': '128'
+  - '@name': character_green_hit
+    '@state': hit
+    '@frame': '1'
+    '@x': '774'
+    '@y': '129'
+    '@width': '128'
+    '@height': '128'
+  - '@name': character_green_idle
+    '@state': idle
+    '@frame': '1'
+    '@parent': character_green
+    '@x': '0'
+    '@y': '258'
+    '@width': '128'
+    '@height': '128'
+  - '@name': character_green_jump
+    '@state': jump
+    '@frame': '1'
+    '@parent': character_green
+    '@x': '129'
+    '@y': '258'
+    '@width': '128'
+    '@height': '128'
+  - '@name': character_green_walk_a
+    '@state': walk
+    '@frame': '1'
+    '@parent': character_green
+    '@x': '258'
+    '@y': '258'
+    '@width': '128'
+    '@height': '128'
+  - '@name': character_green_walk_b
+    '@state': walk
+    '@frame': '2'
+    '@parent': character_green
+    '@x': '387'
+    '@y': '258'
+    '@width': '128'
+    '@height': '128'
+  - '@name': character_pink_climb_a
+    '@state': climb
+    '@frame': '1'
+    '@parent': character_pink
+    '@x': '516'
+    '@y': '258'
+    '@width': '128'
+    '@height': '128'
+  - '@name': character_pink_climb_b
+    '@state': climb
+    '@frame': '2'
+    '@parent': character_pink
+    '@x': '645'
+    '@y': '258'
+    '@width': '128'
+    '@height': '128'
+  - '@name': character_pink_duck
+    '@state': crouch
+    '@frame': '1'
+    '@x': '774'
+    '@y': '258'
+    '@width': '128'
+    '@height': '128'
+  - '@name': character_pink_front
+    '@x': '0'
+    '@y': '387'
+    '@width': '128'
+    '@height': '128'
+  - '@name': character_pink_hit
+    '@state': hit
+    '@frame': '1'
+    '@x': '129'
+    '@y': '387'
+    '@width': '128'
+    '@height': '128'
+  - '@name': character_pink_idle
+    '@state': idle
+    '@frame': '1'
+    '@parent': character_pink
+    '@x': '258'
+    '@y': '387'
+    '@width': '128'
+    '@height': '128'
+  - '@name': character_pink_jump
+    '@state': jump
+    '@frame': '1'
+    '@parent': character_pink
+    '@x': '387'
+    '@y': '387'
+    '@width': '128'
+    '@height': '128'
+  - '@name': character_pink_walk_a
+    '@state': walk
+    '@frame': '1'
+    '@parent': character_pink
+    '@x': '516'
+    '@y': '387'
+    '@width': '128'
+    '@height': '128'
+  - '@name': character_pink_walk_b
+    '@state': walk
+    '@frame': '2'
+    '@parent': character_pink
+    '@x': '645'
+    '@y': '387'
+    '@width': '128'
+    '@height': '128'
+  - '@name': character_purple_climb_a
+    '@state': climb
+    '@frame': '1'
+    '@parent': character_purple
+    '@x': '774'
+    '@y': '387'
+    '@width': '128'
+    '@height': '128'
+  - '@name': character_purple_climb_b
+    '@state': climb
+    '@frame': '2'
+    '@parent': character_purple
+    '@x': '0'
+    '@y': '516'
+    '@width': '128'
+    '@height': '128'
+  - '@name': character_purple_duck
+    '@state': crouch
+    '@frame': '1'
+    '@x': '129'
+    '@y': '516'
+    '@width': '128'
+    '@height': '128'
+  - '@name': character_purple_front
+    '@x': '258'
+    '@y': '516'
+    '@width': '128'
+    '@height': '128'
+  - '@name': character_purple_hit
+    '@state': hit
+    '@frame': '1'
+    '@x': '387'
+    '@y': '516'
+    '@width': '128'
+    '@height': '128'
+  - '@name': character_purple_idle
+    '@state': idle
+    '@frame': '1'
+    '@parent': character_purple
+    '@x': '516'
+    '@y': '516'
+    '@width': '128'
+    '@height': '128'
+  - '@name': character_purple_jump
+    '@state': jump
+    '@frame': '1'
+    '@parent': character_purple
+    '@x': '645'
+    '@y': '516'
+    '@width': '128'
+    '@height': '128'
+  - '@name': character_purple_walk_a
+    '@state': walk
+    '@frame': '1'
+    '@parent': character_purple
+    '@x': '774'
+    '@y': '516'
+    '@width': '128'
+    '@height': '128'
+  - '@name': character_purple_walk_b
+    '@state': walk
+    '@frame': '2'
+    '@parent': character_purple
+    '@x': '0'
+    '@y': '645'
+    '@width': '128'
+    '@height': '128'
+  - '@name': character_yellow_climb_a
+    '@state': climb
+    '@frame': '1'
+    '@parent': character_yellow
+    '@x': '129'
+    '@y': '645'
+    '@width': '128'
+    '@height': '128'
+  - '@name': character_yellow_climb_b
+    '@state': climb
+    '@frame': '2'
+    '@parent': character_yellow
+    '@x': '258'
+    '@y': '645'
+    '@width': '128'
+    '@height': '128'
+  - '@name': character_yellow_duck
+    '@state': crouch
+    '@frame': '1'
+    '@x': '387'
+    '@y': '645'
+    '@width': '128'
+    '@height': '128'
+  - '@name': character_yellow_front
+    '@x': '516'
+    '@y': '645'
+    '@width': '128'
+    '@height': '128'
+  - '@name': character_yellow_hit
+    '@state': hit
+    '@frame': '1'
+    '@x': '645'
+    '@y': '645'
+    '@width': '128'
+    '@height': '128'
+  - '@name': character_yellow_idle
+    '@state': idle
+    '@frame': '1'
+    '@parent': character_yellow
+    '@x': '774'
+    '@y': '645'
+    '@width': '128'
+    '@height': '128'
+  - '@name': character_yellow_jump
+    '@state': jump
+    '@frame': '1'
+    '@parent': character_yellow
+    '@x': '0'
+    '@y': '774'
+    '@width': '128'
+    '@height': '128'
+  - '@name': character_yellow_walk_a
+    '@state': walk
+    '@frame': '1'
+    '@parent': character_yellow
+    '@x': '129'
+    '@y': '774'
+    '@width': '128'
+    '@height': '128'
+  - '@name': character_yellow_walk_b
+    '@state': walk
+    '@frame': '2'
+    '@parent': character_yellow
+    '@x': '258'
+    '@y': '774'
+    '@width': '128'
+    '@height': '128'

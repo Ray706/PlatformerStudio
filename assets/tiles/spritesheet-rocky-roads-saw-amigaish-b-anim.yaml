@@ -1,0 +1,16 @@
+title: Rocky Roads Saw Amigaish B Anim
+author: Essssam & Raymond Dukes
+copyright: CC0
+license: CC0
+sprite_width: 34
+sprite_height: 34
+frames:
+  - name: Rocky-Roads-Saw-Amigaish-B-Frame-1
+    x: 0
+    y: 0
+  - name: Rocky-Roads-Saw-Amigaish-B-Frame-2
+    x: 34
+    y: 0
+  - name: Rocky-Roads-Saw-Amigaish-B-Frame-3
+    x: 68
+    y: 0

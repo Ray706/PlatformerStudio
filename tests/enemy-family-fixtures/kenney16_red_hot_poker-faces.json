@@ -1,0 +1,73 @@
+{
+  "id": "kenney16_red_hot_poker-faces",
+  "frames": 600,
+  "slimeRoll": 0.5,
+  "map": {
+    "tileSize": 32,
+    "tiles": [
+      "########################",
+      "#.......................",
+      "#.......................",
+      "#.......................",
+      "#.......................",
+      "#.......................",
+      "########################",
+      "########################"
+    ]
+  },
+  "entities": [
+    {
+      "id": "subject",
+      "type": "enemy",
+      "subtype": "kenney16_red_hot_poker",
+      "x": 8,
+      "y": 5,
+      "props": {
+        "speed": 1,
+        "direction": 1
+      }
+    },
+    {
+      "id": "target",
+      "type": "goalpost",
+      "subtype": "goal_flag",
+      "x": 18,
+      "y": 5
+    },
+    {
+      "id": "spawn",
+      "type": "spawnpoint",
+      "subtype": "player_stomper",
+      "x": 2,
+      "y": 2
+    }
+  ],
+  "probes": [
+    {
+      "frame": 150,
+      "pose": "above"
+    }
+  ],
+  "observers": [
+    {
+      "frame": 1,
+      "x": 64,
+      "y": -1000
+    },
+    {
+      "frame": 200,
+      "x": -10000,
+      "y": -1000
+    },
+    {
+      "frame": 300,
+      "x": 300,
+      "y": -1000
+    },
+    {
+      "frame": 400,
+      "x": -10000,
+      "y": -1000
+    }
+  ]
+}

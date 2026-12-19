@@ -1,0 +1,55 @@
+{
+  "id": "player-default-config",
+  "description": "With no characterConfigs the walk speed falls back to 200: 64 + 200 * 0.5 * 40 / 60 = 130.6667.",
+  "characterConfigs": {},
+  "map": {
+    "tileSize": 16,
+    "tiles": [
+      "............",
+      "............",
+      "............",
+      "............",
+      "............",
+      "............",
+      "............",
+      "............",
+      "............",
+      "............",
+      "............",
+      "............",
+      "############",
+      "############"
+    ]
+  },
+  "entities": [
+    {
+      "id": "sp",
+      "type": "spawnpoint",
+      "subtype": "player",
+      "x": 4,
+      "y": 8,
+      "props": {}
+    }
+  ],
+  "inputs": [
+    {
+      "frames": 80
+    },
+    {
+      "hold": [
+        "right"
+      ],
+      "frames": 40
+    }
+  ],
+  "expect": [
+    {
+      "frame": 80,
+      "grounded": true
+    },
+    {
+      "frame": 120,
+      "x": 130.66667
+    }
+  ]
+}

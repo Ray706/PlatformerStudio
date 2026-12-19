@@ -1,0 +1,22 @@
+title: Rocky Roads Bat Brown Amigaish B
+author: Essssam & Raymond Dukes
+copyright: CC0
+license: CC0
+sprite_width: 24
+sprite_height: 18
+frames:
+  - name: Rocky-Roads-Bat-Brown-Amigaish-B-idle
+    x: 0
+    y: 0
+  - name: Rocky-Roads-Bat-Brown-Amigaish-B-flying-frame-1
+    x: 24
+    y: 0
+  - name: Rocky-Roads-Bat-Brown-Amigaish-B-flying-frame-2
+    x: 48
+    y: 0
+  - name: Rocky-Roads-Bat-Brown-Amigaish-B-flying-frame-3
+    x: 72
+    y: 0
+  - name: Rocky-Roads-Bat-Brown-Amigaish-B-flying-frame-4
+    x: 0
+    y: 18

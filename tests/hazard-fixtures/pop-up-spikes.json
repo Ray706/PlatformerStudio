@@ -1,0 +1,47 @@
+{
+  "id": "hazard-pop-up-spikes",
+  "note": "Pop-up spikes (dropDirection up) on a floor: the player stands on the spike cell, then walks away at frame 150 so the spikes retract.",
+  "map": {
+    "tileSize": 32,
+    "tiles": [
+      "................",
+      "................",
+      "................",
+      "................",
+      "................",
+      "................",
+      "................",
+      "################"
+    ]
+  },
+  "entities": [
+    {
+      "type": "obstacle",
+      "subtype": "pop_up_spikes",
+      "x": 6,
+      "y": 6,
+      "props": {
+        "dropDirection": "up",
+        "triggerRange": 3
+      },
+      "tileId": "pop_up_spikes"
+    }
+  ],
+  "player": {
+    "x": 6,
+    "y": 6.1
+  },
+  "playerPath": [
+    {
+      "frame": 0,
+      "x": 6,
+      "y": 6.1
+    },
+    {
+      "frame": 150,
+      "x": 1,
+      "y": 6.1
+    }
+  ],
+  "frames": 300
+}

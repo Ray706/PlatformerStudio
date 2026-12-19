@@ -1,0 +1,79 @@
+title: Rocky Roads Lightning Amigaish Anim
+author: Essssam & Raymond Dukes
+copyright: CC0
+license: CC0
+sprite_width: 32
+sprite_height: 32
+frames:
+  - name: Rocky-Roads-Lightning-Amigaish-Frame-1
+    x: 0
+    y: 0
+  - name: Rocky-Roads-Lightning-Amigaish-Frame-2
+    x: 32
+    y: 0
+  - name: Rocky-Roads-Lightning-Amigaish-Frame-3
+    x: 64
+    y: 0
+  - name: Rocky-Roads-Lightning-Amigaish-Frame-4
+    x: 96
+    y: 0
+  - name: Rocky-Roads-Lightning-Amigaish-Frame-5
+    x: 0
+    y: 32
+  - name: Rocky-Roads-Lightning-Amigaish-Frame-6
+    x: 32
+    y: 32
+  - name: Rocky-Roads-Lightning-Amigaish-Frame-7
+    x: 64
+    y: 32
+  - name: Rocky-Roads-Lightning-Amigaish-Frame-8
+    x: 96
+    y: 32
+  - name: Rocky-Roads-Lightning-Amigaish-Frame-9
+    x: 0
+    y: 64
+  - name: Rocky-Roads-Lightning-Amigaish-Frame-10
+    x: 32
+    y: 64
+  - name: Rocky-Roads-Lightning-Amigaish-Frame-11
+    x: 64
+    y: 64
+  - name: Rocky-Roads-Lightning-Amigaish-Frame-12
+    x: 96
+    y: 64
+  - name: Rocky-Roads-Lightning-Amigaish-Frame-13
+    x: 0
+    y: 96
+  - name: Rocky-Roads-Lightning-Amigaish-Frame-14
+    x: 32
+    y: 96
+  - name: Rocky-Roads-Lightning-Amigaish-Frame-15
+    x: 64
+    y: 96
+  - name: Rocky-Roads-Lightning-Amigaish-Frame-16
+    x: 96
+    y: 96
+  - name: Rocky-Roads-Lightning-Amigaish-Frame-17
+    x: 0
+    y: 128
+  - name: Rocky-Roads-Lightning-Amigaish-Frame-18
+    x: 32
+    y: 128
+  - name: Rocky-Roads-Lightning-Amigaish-Frame-19
+    x: 64
+    y: 128
+  - name: Rocky-Roads-Lightning-Amigaish-Frame-20
+    x: 96
+    y: 128
+  - name: Rocky-Roads-Lightning-Amigaish-Frame-21
+    x: 0
+    y: 160
+  - name: Rocky-Roads-Lightning-Amigaish-Frame-22
+    x: 32
+    y: 160
+  - name: Rocky-Roads-Lightning-Amigaish-Frame-23
+    x: 64
+    y: 160
+  - name: Rocky-Roads-Lightning-Amigaish-Frame-24
+    x: 96
+    y: 160

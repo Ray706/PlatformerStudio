@@ -1,0 +1,24 @@
+# Legacy font manifest. Canonical runtime registry: utils/scene-assets.js BUILTIN_FONTS.
+# Local TTF assets, weight 400; upstream licenses are adjacent OFL.txt files.
+fonts:
+  - name: "Pixelify Sans"
+    url: "assets/fonts/pixelifysans-PixelifySans[wght].ttf"
+    fallback: monospace
+  - name: "Press Start 2P"
+    url: "assets/fonts/pressstart2p-PressStart2P-Regular.ttf"
+    fallback: monospace
+  - name: "VT323"
+    url: "assets/fonts/vt323-VT323-Regular.ttf"
+    fallback: monospace
+  - name: "Silkscreen"
+    url: "assets/fonts/silkscreen-Silkscreen-Regular.ttf"
+    fallback: monospace
+  - name: "Tiny5"
+    url: "assets/fonts/tiny5-Tiny5[BLED,JITT,ROND,wdth,wght].ttf"
+    fallback: monospace
+  - name: "Micro5"
+    url: "assets/fonts/micro5-Micro5-Regular.ttf"
+    fallback: monospace
+  - name: "Bytesized"
+    url: "assets/fonts/bytesized-Bytesized-Regular.ttf"
+    fallback: monospace

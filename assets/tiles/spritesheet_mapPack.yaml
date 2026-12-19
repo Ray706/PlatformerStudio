@@ -1,0 +1,1558 @@
+'@imagePath': spritesheet_mapPack.png
+SubTexture:
+  - '@name': mapTile_001.png
+    '@x': '0'
+    '@y': '192'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_002.png
+    '@x': '0'
+    '@y': '128'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_003.png
+    '@x': '0'
+    '@y': '64'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_004.png
+    '@x': '0'
+    '@y': '0'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_005.png
+    '@x': '384'
+    '@y': '576'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_006.png
+    '@x': '832'
+    '@y': '256'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_007.png
+    '@x': '832'
+    '@y': '192'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_008.png
+    '@x': '832'
+    '@y': '128'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_009.png
+    '@x': '832'
+    '@y': '64'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_010.png
+    '@x': '832'
+    '@y': '0'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_011.png
+    '@x': '768'
+    '@y': '832'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_012.png
+    '@x': '768'
+    '@y': '768'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_013.png
+    '@x': '768'
+    '@y': '704'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_014.png
+    '@x': '768'
+    '@y': '640'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_015.png
+    '@x': '768'
+    '@y': '576'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_016.png
+    '@x': '768'
+    '@y': '512'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_017.png
+    '@x': '768'
+    '@y': '448'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_018.png
+    '@x': '768'
+    '@y': '384'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_019.png
+    '@x': '768'
+    '@y': '320'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_020.png
+    '@x': '768'
+    '@y': '256'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_021.png
+    '@x': '768'
+    '@y': '192'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_022.png
+    '@x': '768'
+    '@y': '128'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_023.png
+    '@x': '768'
+    '@y': '64'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_024.png
+    '@x': '768'
+    '@y': '0'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_025.png
+    '@x': '704'
+    '@y': '832'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_026.png
+    '@x': '704'
+    '@y': '768'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_027.png
+    '@x': '704'
+    '@y': '704'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_028.png
+    '@x': '704'
+    '@y': '640'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_029.png
+    '@x': '704'
+    '@y': '576'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_030.png
+    '@x': '704'
+    '@y': '512'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_031.png
+    '@x': '704'
+    '@y': '448'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_032.png
+    '@x': '704'
+    '@y': '384'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_033.png
+    '@x': '704'
+    '@y': '320'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_034.png
+    '@x': '704'
+    '@y': '256'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_035.png
+    '@x': '704'
+    '@y': '192'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_036.png
+    '@x': '704'
+    '@y': '128'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_037.png
+    '@x': '704'
+    '@y': '64'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_038.png
+    '@x': '704'
+    '@y': '0'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_039.png
+    '@x': '640'
+    '@y': '832'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_040.png
+    '@x': '640'
+    '@y': '768'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_041.png
+    '@x': '640'
+    '@y': '704'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_042.png
+    '@x': '640'
+    '@y': '640'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_043.png
+    '@x': '640'
+    '@y': '576'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_044.png
+    '@x': '640'
+    '@y': '512'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_045.png
+    '@x': '640'
+    '@y': '448'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_046.png
+    '@x': '640'
+    '@y': '384'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_047.png
+    '@x': '640'
+    '@y': '320'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_048.png
+    '@x': '640'
+    '@y': '256'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_049.png
+    '@x': '640'
+    '@y': '192'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_050.png
+    '@x': '640'
+    '@y': '128'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_051.png
+    '@x': '640'
+    '@y': '64'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_052.png
+    '@x': '640'
+    '@y': '0'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_053.png
+    '@x': '576'
+    '@y': '832'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_054.png
+    '@x': '576'
+    '@y': '768'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_055.png
+    '@x': '576'
+    '@y': '704'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_056.png
+    '@x': '576'
+    '@y': '640'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_057.png
+    '@x': '576'
+    '@y': '576'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_058.png
+    '@x': '576'
+    '@y': '512'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_059.png
+    '@x': '576'
+    '@y': '448'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_060.png
+    '@x': '576'
+    '@y': '384'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_061.png
+    '@x': '576'
+    '@y': '320'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_062.png
+    '@x': '576'
+    '@y': '256'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_063.png
+    '@x': '576'
+    '@y': '192'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_064.png
+    '@x': '576'
+    '@y': '128'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_065.png
+    '@x': '576'
+    '@y': '64'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_066.png
+    '@x': '576'
+    '@y': '0'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_067.png
+    '@x': '512'
+    '@y': '832'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_068.png
+    '@x': '512'
+    '@y': '768'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_069.png
+    '@x': '512'
+    '@y': '704'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_070.png
+    '@x': '512'
+    '@y': '640'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_071.png
+    '@x': '512'
+    '@y': '576'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_072.png
+    '@x': '512'
+    '@y': '512'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_073.png
+    '@x': '512'
+    '@y': '448'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_074.png
+    '@x': '512'
+    '@y': '384'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_075.png
+    '@x': '512'
+    '@y': '320'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_076.png
+    '@x': '512'
+    '@y': '256'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_077.png
+    '@x': '512'
+    '@y': '192'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_078.png
+    '@x': '512'
+    '@y': '128'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_079.png
+    '@x': '512'
+    '@y': '64'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_080.png
+    '@x': '512'
+    '@y': '0'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_081.png
+    '@x': '448'
+    '@y': '832'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_082.png
+    '@x': '448'
+    '@y': '768'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_083.png
+    '@x': '448'
+    '@y': '704'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_084.png
+    '@x': '448'
+    '@y': '640'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_085.png
+    '@x': '448'
+    '@y': '576'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_086.png
+    '@x': '448'
+    '@y': '512'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_087.png
+    '@x': '448'
+    '@y': '448'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_088.png
+    '@x': '448'
+    '@y': '384'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_089.png
+    '@x': '448'
+    '@y': '320'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_090.png
+    '@x': '448'
+    '@y': '256'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_091.png
+    '@x': '448'
+    '@y': '192'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_092.png
+    '@x': '448'
+    '@y': '128'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_093.png
+    '@x': '448'
+    '@y': '64'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_094.png
+    '@x': '448'
+    '@y': '0'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_095.png
+    '@x': '384'
+    '@y': '832'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_096.png
+    '@x': '384'
+    '@y': '768'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_097.png
+    '@x': '384'
+    '@y': '704'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_098.png
+    '@x': '384'
+    '@y': '640'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_099.png
+    '@x': '832'
+    '@y': '320'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_100.png
+    '@x': '384'
+    '@y': '512'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_101.png
+    '@x': '384'
+    '@y': '448'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_102.png
+    '@x': '384'
+    '@y': '384'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_103.png
+    '@x': '384'
+    '@y': '320'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_104.png
+    '@x': '384'
+    '@y': '256'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_105.png
+    '@x': '384'
+    '@y': '192'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_106.png
+    '@x': '384'
+    '@y': '128'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_107.png
+    '@x': '384'
+    '@y': '64'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_108.png
+    '@x': '384'
+    '@y': '0'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_109.png
+    '@x': '320'
+    '@y': '832'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_110.png
+    '@x': '320'
+    '@y': '768'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_111.png
+    '@x': '320'
+    '@y': '704'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_112.png
+    '@x': '320'
+    '@y': '640'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_113.png
+    '@x': '320'
+    '@y': '576'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_114.png
+    '@x': '320'
+    '@y': '512'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_115.png
+    '@x': '320'
+    '@y': '448'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_116.png
+    '@x': '320'
+    '@y': '384'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_117.png
+    '@x': '320'
+    '@y': '320'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_118.png
+    '@x': '320'
+    '@y': '256'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_119.png
+    '@x': '320'
+    '@y': '192'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_120.png
+    '@x': '320'
+    '@y': '128'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_121.png
+    '@x': '320'
+    '@y': '64'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_122.png
+    '@x': '320'
+    '@y': '0'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_123.png
+    '@x': '256'
+    '@y': '832'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_124.png
+    '@x': '256'
+    '@y': '768'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_125.png
+    '@x': '256'
+    '@y': '704'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_126.png
+    '@x': '256'
+    '@y': '640'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_127.png
+    '@x': '256'
+    '@y': '576'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_128.png
+    '@x': '256'
+    '@y': '512'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_129.png
+    '@x': '256'
+    '@y': '448'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_130.png
+    '@x': '256'
+    '@y': '384'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_131.png
+    '@x': '256'
+    '@y': '320'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_132.png
+    '@x': '256'
+    '@y': '256'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_133.png
+    '@x': '256'
+    '@y': '192'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_134.png
+    '@x': '256'
+    '@y': '128'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_135.png
+    '@x': '256'
+    '@y': '64'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_136.png
+    '@x': '256'
+    '@y': '0'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_137.png
+    '@x': '192'
+    '@y': '832'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_138.png
+    '@x': '192'
+    '@y': '768'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_139.png
+    '@x': '192'
+    '@y': '704'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_140.png
+    '@x': '192'
+    '@y': '640'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_141.png
+    '@x': '192'
+    '@y': '576'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_142.png
+    '@x': '192'
+    '@y': '512'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_143.png
+    '@x': '192'
+    '@y': '448'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_144.png
+    '@x': '192'
+    '@y': '384'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_145.png
+    '@x': '192'
+    '@y': '320'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_146.png
+    '@x': '192'
+    '@y': '256'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_147.png
+    '@x': '192'
+    '@y': '192'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_148.png
+    '@x': '192'
+    '@y': '128'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_149.png
+    '@x': '192'
+    '@y': '64'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_150.png
+    '@x': '192'
+    '@y': '0'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_151.png
+    '@x': '128'
+    '@y': '832'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_152.png
+    '@x': '128'
+    '@y': '768'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_153.png
+    '@x': '128'
+    '@y': '704'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_154.png
+    '@x': '128'
+    '@y': '640'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_155.png
+    '@x': '128'
+    '@y': '576'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_156.png
+    '@x': '128'
+    '@y': '512'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_157.png
+    '@x': '128'
+    '@y': '448'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_158.png
+    '@x': '128'
+    '@y': '384'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_159.png
+    '@x': '128'
+    '@y': '320'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_160.png
+    '@x': '128'
+    '@y': '256'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_161.png
+    '@x': '128'
+    '@y': '192'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_162.png
+    '@x': '128'
+    '@y': '128'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_163.png
+    '@x': '128'
+    '@y': '64'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_164.png
+    '@x': '128'
+    '@y': '0'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_165.png
+    '@x': '64'
+    '@y': '832'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_166.png
+    '@x': '64'
+    '@y': '768'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_167.png
+    '@x': '64'
+    '@y': '704'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_168.png
+    '@x': '64'
+    '@y': '640'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_169.png
+    '@x': '64'
+    '@y': '576'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_170.png
+    '@x': '64'
+    '@y': '512'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_171.png
+    '@x': '64'
+    '@y': '448'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_172.png
+    '@x': '64'
+    '@y': '384'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_173.png
+    '@x': '64'
+    '@y': '320'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_174.png
+    '@x': '64'
+    '@y': '256'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_175.png
+    '@x': '64'
+    '@y': '192'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_176.png
+    '@x': '64'
+    '@y': '128'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_177.png
+    '@x': '64'
+    '@y': '64'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_178.png
+    '@x': '64'
+    '@y': '0'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_179.png
+    '@x': '0'
+    '@y': '832'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_180.png
+    '@x': '0'
+    '@y': '768'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_181.png
+    '@x': '0'
+    '@y': '704'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_182.png
+    '@x': '0'
+    '@y': '640'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_183.png
+    '@x': '0'
+    '@y': '576'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_184.png
+    '@x': '0'
+    '@y': '512'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_185.png
+    '@x': '0'
+    '@y': '448'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_186.png
+    '@x': '0'
+    '@y': '384'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_187.png
+    '@x': '0'
+    '@y': '320'
+    '@width': '64'
+    '@height': '64'
+  - '@name': mapTile_188.png
+    '@x': '0'
+    '@y': '256'
+    '@width': '64'
+    '@height': '64'
+  - '@name': block_switch_red_dashed
+    '@x': '832'
+    '@y': '384'
+    '@width': '64'
+    '@height': '64'
+    '@hidden': 'true'
+  - '@name': block_switch_red_solid
+    '@x': '832'
+    '@y': '448'
+    '@width': '64'
+    '@height': '64'
+    '@hidden': 'true'
+  - '@name': block_switch_yellow_dashed
+    '@x': '832'
+    '@y': '512'
+    '@width': '64'
+    '@height': '64'
+    '@hidden': 'true'
+  - '@name': block_switch_yellow_solid
+    '@x': '832'
+    '@y': '576'
+    '@width': '64'
+    '@height': '64'
+    '@hidden': 'true'
+  - '@name': block_switch_blue_dashed
+    '@x': '832'
+    '@y': '640'
+    '@width': '64'
+    '@height': '64'
+    '@hidden': 'true'
+  - '@name': block_switch_blue_solid
+    '@x': '832'
+    '@y': '704'
+    '@width': '64'
+    '@height': '64'
+    '@hidden': 'true'
+  - '@name': block_switch_green_dashed
+    '@x': '832'
+    '@y': '768'
+    '@width': '64'
+    '@height': '64'
+    '@hidden': 'true'
+  - '@name': block_switch_green_solid
+    '@x': '832'
+    '@y': '832'
+    '@width': '64'
+    '@height': '64'
+    '@hidden': 'true'
+
+# Semantic palette metadata. The filename remains the stable tile ID used by
+# saved maps; these labels and categories are safe to change independently.
+MapPackMeta:
+  - id: mapTile_001.png
+    name: "Sandy Top Left Corner (┌)"
+    category: terrain
+  - id: mapTile_002.png
+    name: "Sandy Horizontal Top (─)"
+    category: terrain
+  - id: mapTile_003.png
+    name: "Sandy Top Right Corner (rounded ┐)"
+    category: terrain
+  - id: mapTile_004.png
+    name: "Sandy Bottom-Right Edge (chip missing)"
+    category: terrain
+  - id: mapTile_005.png
+    name: "Sandy Bottom-Left Edge (chip missing)"
+    category: terrain
+  - id: mapTile_006.png
+    name: "Grassy Top Left Corner (┌)"
+    category: terrain
+  - id: mapTile_007.png
+    name: "Grassy Horizontal Top (─)"
+    category: terrain
+  - id: mapTile_008.png
+    name: "Grassy Top Right Corner (rounded ┐)"
+    category: terrain
+  - id: mapTile_009.png
+    name: "Grassy Bottom-Right Edge (chip missing)"
+    category: terrain
+  - id: mapTile_010.png
+    name: "Grassy Bottom-Left Edge (chip missing)"
+    category: terrain
+  - id: mapTile_011.png
+    name: "Greyish Rocky Top Left Corner (┌)"
+    category: terrain
+  - id: mapTile_012.png
+    name: "Greyish Rocky Horizontal Top (─)"
+    category: terrain
+  - id: mapTile_013.png
+    name: "Greyish Rocky Top Right Corner (rounded ┐)"
+    category: terrain
+  - id: mapTile_014.png
+    name: "Greyish Rocky Bottom-Right Edge (chip missing)"
+    category: terrain
+  - id: mapTile_015.png
+    name: "Greyish Rocky Bottom-Left Edge (chip missing)"
+    category: terrain
+  - id: mapTile_016.png
+    name: "Sandy Vertical Middle-Right"
+    category: terrain
+  - id: mapTile_017.png
+    name: "Sandy Vertical Middle-Left"
+    category: terrain
+  - id: mapTile_018.png
+    name: "Sandy Middle"
+    category: terrain
+  - id: mapTile_019.png
+    name: "Sandy Top-Right Edge (chip missing)"
+    category: terrain
+  - id: mapTile_020.png
+    name: "Sandy Top-Left Edge (chip missing)"
+    category: terrain
+  - id: mapTile_021.png
+    name: "Grassy Vertical Middle-Right"
+    category: terrain
+  - id: mapTile_022.png
+    name: "Grassy Vertical Middle-Left"
+    category: terrain
+  - id: mapTile_023.png
+    name: "Grassy Middle"
+    category: terrain
+  - id: mapTile_024.png
+    name: "Grassy Top-Right Edge (chip missing)"
+    category: terrain
+  - id: mapTile_025.png
+    name: "Grassy Top-Left Edge (chip missing)"
+    category: terrain
+  - id: mapTile_026.png
+    name: "Greyish Rocky Vertical Middle-Right"
+    category: terrain
+  - id: mapTile_027.png
+    name: "Greyish Rocky Vertical Middle-Left"
+    category: terrain
+  - id: mapTile_028.png
+    name: "Greyish Rocky Middle"
+    category: terrain
+  - id: mapTile_029.png
+    name: "Greyish Rocky Top-Right Edge (chip missing)"
+    category: terrain
+  - id: mapTile_030.png
+    name: "Greyish Rocky Top-Left Edge (chip missing)"
+    category: terrain
+  - id: mapTile_031.png
+    name: "Sandy Bottom Left Corner (└)"
+    category: terrain
+  - id: mapTile_032.png
+    name: "Sandy Horizontal Bottom (─)"
+    category: terrain
+  - id: mapTile_033.png
+    name: "Sandy Bottom Right Corner (rounded ┘)"
+    category: terrain
+  - id: mapTile_034.png
+    name: "Brown Stubble of Grass"
+    category: decoration
+  - id: mapTile_035.png
+    name: "Green Cactus"
+    category: decoration
+  - id: mapTile_036.png
+    name: "Grassy Bottom Left Corner (└)"
+    category: terrain
+  - id: mapTile_037.png
+    name: "Grassy Horizontal Bottom (─)"
+    category: terrain
+  - id: mapTile_038.png
+    name: "Grassy Bottom Right Corner (rounded ┘)"
+    category: terrain
+  - id: mapTile_039.png
+    name: "Grey Rock"
+    category: decoration
+  - id: mapTile_040.png
+    name: "Green Pine Tree"
+    category: decoration
+  - id: mapTile_041.png
+    name: "Greyish Rocky Bottom Left Corner (└)"
+    category: terrain
+  - id: mapTile_042.png
+    name: "Greyish Rocky Horizontal Bottom (─)"
+    category: terrain
+  - id: mapTile_043.png
+    name: "Greyish Rocky Bottom Right Corner (rounded ┘)"
+    category: terrain
+  - id: mapTile_044.png
+    name: "Pink Crystal"
+    category: decoration
+  - id: mapTile_045.png
+    name: "Purple Tree"
+    category: decoration
+  - id: mapTile_046.png
+    name: "Alternate Sandy Bottom Left Corner (└)"
+    category: terrain
+  - id: mapTile_047.png
+    name: "Alternate Sandy Horizontal Bottom (─)"
+    category: terrain
+  - id: mapTile_048.png
+    name: "Alternate Sandy Bottom Right Corner (rounded ┘)"
+    category: terrain
+  - id: mapTile_049.png
+    name: "Reddish Brown Rock"
+    category: decoration
+  - id: mapTile_050.png
+    name: "Pyramid"
+    category: decoration
+  - id: mapTile_051.png
+    name: "Alternate Grassy Bottom Left Corner (└)"
+    category: terrain
+  - id: mapTile_052.png
+    name: "Alternate Grassy Horizontal Bottom (─)"
+    category: terrain
+  - id: mapTile_053.png
+    name: "Alternate Grassy Bottom Right Corner (rounded ┘)"
+    category: terrain
+  - id: mapTile_054.png
+    name: "Clump of Grass"
+    category: decoration
+  - id: mapTile_055.png
+    name: "Green Tree"
+    category: decoration
+  - id: mapTile_056.png
+    name: "Alternate Greyish Rocky Bottom Left Corner (└)"
+    category: terrain
+  - id: mapTile_057.png
+    name: "Alternate Greyish Rocky Horizontal Bottom (─)"
+    category: terrain
+  - id: mapTile_058.png
+    name: "Alternate Greyish Rocky Bottom Right Corner (rounded ┘)"
+    category: terrain
+  - id: mapTile_059.png
+    name: "Empty Landed Flying Saucer"
+    category: decoration
+  - id: mapTile_060.png
+    name: "Pair of Green Mushrooms or Tree"
+    category: decoration
+  - id: mapTile_061.png
+    name: "Snowy Top Left Corner (┌)"
+    category: terrain
+  - id: mapTile_062.png
+    name: "Snowy Horizontal Top (─)"
+    category: terrain
+  - id: mapTile_063.png
+    name: "Snowy Top Right Corner (rounded ┐)"
+    category: terrain
+  - id: mapTile_064.png
+    name: "Snowy Bottom-Right Edge (chip missing)"
+    category: terrain
+  - id: mapTile_065.png
+    name: "Snowy Bottom-Left Edge (chip missing)"
+    category: terrain
+  - id: mapTile_066.png
+    name: "Dirt Top Left Corner (┌)"
+    category: terrain
+  - id: mapTile_067.png
+    name: "Dirt Horizontal Top (─)"
+    category: terrain
+  - id: mapTile_068.png
+    name: "Dirt Top Right Corner (rounded ┐)"
+    category: terrain
+  - id: mapTile_069.png
+    name: "Dirt Bottom-Right Edge (chip missing)"
+    category: terrain
+  - id: mapTile_070.png
+    name: "Dirt Bottom-Left Edge (chip missing)"
+    category: terrain
+  - id: mapTile_071.png
+    name: "Reddish Top Left Corner (┌)"
+    category: terrain
+  - id: mapTile_072.png
+    name: "Reddish Horizontal Top (─)"
+    category: terrain
+  - id: mapTile_073.png
+    name: "Reddish Top Right Corner (rounded ┐)"
+    category: terrain
+  - id: mapTile_074.png
+    name: "Reddish Bottom-Right Edge (chip missing)"
+    category: terrain
+  - id: mapTile_075.png
+    name: "Reddish Bottom-Left Edge (chip missing)"
+    category: terrain
+  - id: mapTile_076.png
+    name: "Snowy Vertical Middle-Right"
+    category: terrain
+  - id: mapTile_077.png
+    name: "Snowy Vertical Middle-Left"
+    category: terrain
+  - id: mapTile_078.png
+    name: "Snowy Middle"
+    category: terrain
+  - id: mapTile_079.png
+    name: "Snowy Top-Right Edge (chip missing)"
+    category: terrain
+  - id: mapTile_080.png
+    name: "Snowy Top-Left Edge (chip missing)"
+    category: terrain
+  - id: mapTile_081.png
+    name: "Dirt Vertical Middle-Right"
+    category: terrain
+  - id: mapTile_082.png
+    name: "Dirt Vertical Middle-Left"
+    category: terrain
+  - id: mapTile_083.png
+    name: "Dirt Middle"
+    category: terrain
+  - id: mapTile_084.png
+    name: "Dirt Top-Right Edge (chip missing)"
+    category: terrain
+  - id: mapTile_085.png
+    name: "Dirt Top-Left Edge (chip missing)"
+    category: terrain
+  - id: mapTile_086.png
+    name: "Reddish Vertical Middle-Right"
+    category: terrain
+  - id: mapTile_087.png
+    name: "Reddish Vertical Middle-Left"
+    category: terrain
+  - id: mapTile_088.png
+    name: "Reddish Middle"
+    category: terrain
+  - id: mapTile_089.png
+    name: "Reddish Top-Right Edge (chip missing)"
+    category: terrain
+  - id: mapTile_090.png
+    name: "Reddish Top-Left Edge (chip missing)"
+    category: terrain
+  - id: mapTile_091.png
+    name: "Snowy Bottom Left Corner (└)"
+    category: terrain
+  - id: mapTile_092.png
+    name: "Snowy Horizontal Bottom (─)"
+    category: terrain
+  - id: mapTile_093.png
+    name: "Snowy Bottom Right Corner (rounded ┘)"
+    category: terrain
+  - id: mapTile_094.png
+    name: "Snowman"
+    category: decoration
+  - id: mapTile_095.png
+    name: "Igloo"
+    category: decoration
+  - id: mapTile_096.png
+    name: "Dirt Bottom Left Corner (└)"
+    category: terrain
+  - id: mapTile_097.png
+    name: "Dirt Horizontal Bottom (─)"
+    category: terrain
+  - id: mapTile_098.png
+    name: "Dirt Bottom Right Corner (rounded ┘)"
+    category: terrain
+  - id: mapTile_099.png
+    name: "Tower"
+    category: decoration
+  - id: mapTile_100.png
+    name: "Castle"
+    category: decoration
+  - id: mapTile_101.png
+    name: "Reddish Bottom Left Corner (└)"
+    category: terrain
+  - id: mapTile_102.png
+    name: "Reddish Horizontal Bottom (─)"
+    category: terrain
+  - id: mapTile_103.png
+    name: "Reddish Bottom Right Corner (rounded ┘)"
+    category: terrain
+  - id: mapTile_104.png
+    name: "Red Mushroom"
+    category: decoration
+  - id: mapTile_105.png
+    name: "Beige Mushroom"
+    category: decoration
+  - id: mapTile_106.png
+    name: "Alternate Snowy Bottom Left Corner (└)"
+    category: terrain
+  - id: mapTile_107.png
+    name: "Alternate Snowy Horizontal Bottom (─)"
+    category: terrain
+  - id: mapTile_108.png
+    name: "Alternate Snowy Bottom Right Corner (rounded ┘)"
+    category: terrain
+  - id: mapTile_109.png
+    name: "Snow-Capped Tree"
+    category: decoration
+  - id: mapTile_110.png
+    name: "Snow-Capped Pine Tree"
+    category: decoration
+  - id: mapTile_111.png
+    name: "Alternate Dirt Bottom Left Corner (└)"
+    category: terrain
+  - id: mapTile_112.png
+    name: "Alternate Dirt Horizontal Bottom (─)"
+    category: terrain
+  - id: mapTile_113.png
+    name: "Alternate Dirt Bottom Right Corner (rounded ┘)"
+    category: terrain
+  - id: mapTile_114.png
+    name: "Yellow Exclamation Block"
+    category: decoration
+  - id: mapTile_115.png
+    name: "Oak Tree"
+    category: decoration
+  - id: mapTile_116.png
+    name: "Alternate Reddish Bottom Left Corner (└)"
+    category: terrain
+  - id: mapTile_117.png
+    name: "Alternate Reddish Horizontal Bottom (─)"
+    category: terrain
+  - id: mapTile_118.png
+    name: "Alternate Reddish Bottom Right Corner (rounded ┘)"
+    category: terrain
+  - id: mapTile_119.png
+    name: "Grouping of Brown Mushrooms"
+    category: decoration
+  - id: mapTile_120.png
+    name: "Bare Tree"
+    category: decoration
+  - id: mapTile_121.png
+    name: "Top Left Corner (rounded ┌)"
+    category: path
+  - id: mapTile_122.png
+    name: "Top Right Corner (rounded ┐)"
+    category: path
+  - id: mapTile_123.png
+    name: "Top Left Corner (regular ┌)"
+    category: path
+  - id: mapTile_124.png
+    name: "Top Right Corner (regular ┐)"
+    category: path
+  - id: mapTile_125.png
+    name: "Top T-Junction (regular ┬)"
+    category: path
+  - id: mapTile_126.png
+    name: "Vertical Line (regular │)"
+    category: path
+  - id: mapTile_127.png
+    name: "Horizontal Line (regular ─)"
+    category: path
+  - id: mapTile_128.png
+    name: "Cross Junction (┼)"
+    category: path
+  - id: mapTile_129.png
+    name: "Vertical North/Top Path End"
+    category: path
+  - id: mapTile_130.png
+    name: "Horizontal East/Right Path End"
+    category: path
+  - id: mapTile_131.png
+    name: "Boss/Castle/Level 1 Node"
+    category: node
+  - id: mapTile_132.png
+    name: "Boss/Castle/Level 2 Node"
+    category: node
+  - id: mapTile_133.png
+    name: "Boss/Castle/Level 3 Node"
+    category: node
+  - id: mapTile_134.png
+    name: "Boss/Castle/Level 4 Node"
+    category: node
+  - id: mapTile_135.png
+    name: "Boss/Castle/Level 5 Node"
+    category: node
+  - id: mapTile_136.png
+    name: "Green Player"
+    category: player
+  - id: mapTile_137.png
+    name: "Blue Player"
+    category: player
+  - id: mapTile_138.png
+    name: "Bottom Left Corner (rounded └)"
+    category: path
+  - id: mapTile_139.png
+    name: "Bottom Right Corner (rounded ┘)"
+    category: path
+  - id: mapTile_140.png
+    name: "Bottom Left Corner (regular └)"
+    category: path
+  - id: mapTile_141.png
+    name: "Bottom Right Corner (regular ┘)"
+    category: path
+  - id: mapTile_142.png
+    name: "Bottom T-Junction (┴)"
+    category: path
+  - id: mapTile_143.png
+    name: "Left T-Junction (├)"
+    category: path
+  - id: mapTile_144.png
+    name: "Right T-Junction (┤)"
+    category: path
+  - id: mapTile_145.png
+    name: "Boss/Castle/Level Node (unnumbered)"
+    category: node
+  - id: mapTile_146.png
+    name: "Vertical South/Bottom Path End"
+    category: path
+  - id: mapTile_147.png
+    name: "Horizontal West/Left Path End"
+    category: path
+  - id: mapTile_148.png
+    name: "Boss/Castle/Level 6 Node"
+    category: node
+  - id: mapTile_149.png
+    name: "Boss/Castle/Level 7 Node"
+    category: node
+  - id: mapTile_150.png
+    name: "Boss/Castle/Level 8 Node"
+    category: node
+  - id: mapTile_151.png
+    name: "Boss/Castle/Level 9 Node"
+    category: node
+  - id: mapTile_152.png
+    name: "Boss/Castle/Level 10 Node"
+    category: node
+  - id: mapTile_153.png
+    name: "Pink Player"
+    category: player
+  - id: mapTile_154.png
+    name: "Yellow Player"
+    category: player
+  - id: mapTile_155.png
+    name: "Top Left Corner (rounded ┌) with diamond node"
+    category: path
+  - id: mapTile_156.png
+    name: "Top Right Corner (rounded ┐) with diamond node"
+    category: path
+  - id: mapTile_157.png
+    name: "Top Left Corner (regular ┌) with diamond node"
+    category: path
+  - id: mapTile_158.png
+    name: "Top Right Corner (regular ┐) with diamond node"
+    category: path
+  - id: mapTile_159.png
+    name: "Top T-Junction (regular ┬) with diamond node"
+    category: path
+  - id: mapTile_160.png
+    name: "Vertical Line (regular │) with diamond node"
+    category: path
+  - id: mapTile_161.png
+    name: "Horizontal Line (regular ─) with diamond node"
+    category: path
+  - id: mapTile_162.png
+    name: "Cross Junction (┼) with diamond node"
+    category: path
+  - id: mapTile_163.png
+    name: "Vertical North/Top Path End with diamond node"
+    category: path
+  - id: mapTile_164.png
+    name: "Horizontal East/Right Path End with diamond node"
+    category: path
+  - id: mapTile_165.png
+    name: "Boss/Castle/Level 11 Node"
+    category: node
+  - id: mapTile_166.png
+    name: "Boss/Castle/Level 12 Node"
+    category: node
+  - id: mapTile_167.png
+    name: "Boss/Castle/Level 13 Node"
+    category: node
+  - id: mapTile_168.png
+    name: "Boss/Castle/Level 14 Node"
+    category: node
+  - id: mapTile_169.png
+    name: "Boss/Castle/Level 15 Node"
+    category: node
+  - id: mapTile_170.png
+    name: "Beige Player"
+    category: player
+  - id: mapTile_171.png
+    name: "Still Water/Ice"
+    category: water
+  - id: mapTile_172.png
+    name: "Bottom Left Corner (rounded └) with diamond node"
+    category: path
+  - id: mapTile_173.png
+    name: "Bottom Right Corner (rounded ┘) with diamond node"
+    category: path
+  - id: mapTile_174.png
+    name: "Bottom Left Corner (regular └) with diamond node"
+    category: path
+  - id: mapTile_175.png
+    name: "Bottom Right Corner (regular ┘) with diamond node"
+    category: path
+  - id: mapTile_176.png
+    name: "Bottom T-Junction (┴) with diamond node"
+    category: path
+  - id: mapTile_177.png
+    name: "Left T-Junction (├) with diamond node"
+    category: path
+  - id: mapTile_178.png
+    name: "Right T-Junction (┤) with diamond node"
+    category: path
+  - id: mapTile_179.png
+    name: "Diamond Node on Transparent Background"
+    category: node
+  - id: mapTile_180.png
+    name: "Vertical South/Bottom Path End with diamond node"
+    category: path
+  - id: mapTile_181.png
+    name: "Horizontal West/Left Path End with diamond node"
+    category: path
+  - id: mapTile_182.png
+    name: "Boss/Castle/Level 16 Node"
+    category: node
+  - id: mapTile_183.png
+    name: "Boss/Castle/Level 17 Node"
+    category: node
+  - id: mapTile_184.png
+    name: "Boss/Castle/Level 18 Node"
+    category: node
+  - id: mapTile_185.png
+    name: "Boss/Castle/Level 19 Node"
+    category: node
+  - id: mapTile_186.png
+    name: "Boss/Castle/Level 20 Node"
+    category: node
+  - id: mapTile_187.png
+    name: "Flowing Water/Ice"
+    category: water
+  - id: mapTile_188.png
+    name: "Water with Simplified Caustics"
+    category: water

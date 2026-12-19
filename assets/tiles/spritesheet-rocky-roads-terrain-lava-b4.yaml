@@ -1,0 +1,214 @@
+title: Rocky Roads Terrain Lava B4
+sprite_width: 16
+sprite_height: 16
+frames:
+  - name: Lava-B4-R1-C3
+    x: 32
+    y: 0
+    width: 16
+    height: 16
+  - name: Lava-B4-R1-C5
+    x: 64
+    y: 0
+    width: 16
+    height: 16
+  - name: Lava-B4-R2-C3
+    x: 32
+    y: 16
+    width: 16
+    height: 16
+  - name: Lava-B4-R2-C4
+    x: 48
+    y: 16
+    width: 16
+    height: 16
+  - name: Lava-B4-R2-C5
+    x: 64
+    y: 16
+    width: 16
+    height: 16
+  - name: Lava-B4-R2-C6
+    x: 80
+    y: 16
+    width: 16
+    height: 16
+  - name: Lava-B4-R2-C7
+    x: 96
+    y: 16
+    width: 16
+    height: 16
+  - name: Lava-B4-R2-C8
+    x: 112
+    y: 16
+    width: 16
+    height: 16
+  - name: Lava-B4-R2-C10
+    x: 144
+    y: 16
+    width: 16
+    height: 16
+  - name: Lava-B4-R2-C12
+    x: 176
+    y: 16
+    width: 16
+    height: 16
+  - name: Lava-B4-R2-C13
+    x: 192
+    y: 16
+    width: 16
+    height: 16
+  - name: Lava-B4-R2-C14
+    x: 208
+    y: 16
+    width: 16
+    height: 16
+  - name: Lava-B4-R3-C2
+    x: 16
+    y: 32
+    width: 16
+    height: 16
+  - name: Lava-B4-R3-C3
+    x: 32
+    y: 32
+    width: 16
+    height: 16
+  - name: Lava-B4-R3-C4
+    x: 48
+    y: 32
+    width: 16
+    height: 16
+  - name: Lava-B4-R3-C5
+    x: 64
+    y: 32
+    width: 16
+    height: 16
+  - name: Lava-B4-R3-C6
+    x: 80
+    y: 32
+    width: 16
+    height: 16
+  - name: Lava-B4-R4-C2
+    x: 16
+    y: 48
+    width: 16
+    height: 16
+  - name: Lava-B4-R4-C3
+    x: 32
+    y: 48
+    width: 16
+    height: 16
+  - name: Lava-B4-R4-C4
+    x: 48
+    y: 48
+    width: 16
+    height: 16
+  - name: Lava-B4-R4-C5
+    x: 64
+    y: 48
+    width: 16
+    height: 16
+  - name: Lava-B4-R4-C6
+    x: 80
+    y: 48
+    width: 16
+    height: 16
+  - name: Lava-B4-R4-C8
+    x: 112
+    y: 48
+    width: 16
+    height: 16
+  - name: Lava-B4-R4-C9
+    x: 128
+    y: 48
+    width: 16
+    height: 16
+  - name: Lava-B4-R4-C10
+    x: 144
+    y: 48
+    width: 16
+    height: 16
+  - name: Lava-B4-R4-C11
+    x: 160
+    y: 48
+    width: 16
+    height: 16
+  - name: Lava-B4-R4-C12
+    x: 176
+    y: 48
+    width: 16
+    height: 16
+  - name: Lava-B4-R4-C13
+    x: 192
+    y: 48
+    width: 16
+    height: 16
+  - name: Lava-B4-R4-C14
+    x: 208
+    y: 48
+    width: 16
+    height: 16
+  - name: Lava-B4-R5-C2
+    x: 16
+    y: 64
+    width: 16
+    height: 16
+  - name: Lava-B4-R5-C3
+    x: 32
+    y: 64
+    width: 16
+    height: 16
+  - name: Lava-B4-R5-C4
+    x: 48
+    y: 64
+    width: 16
+    height: 16
+  - name: Lava-B4-R5-C5
+    x: 64
+    y: 64
+    width: 16
+    height: 16
+  - name: Lava-B4-R5-C6
+    x: 80
+    y: 64
+    width: 16
+    height: 16
+  - name: Lava-B4-R5-C9
+    x: 128
+    y: 64
+    width: 16
+    height: 16
+  - name: Lava-B4-R5-C10
+    x: 144
+    y: 64
+    width: 16
+    height: 16
+  - name: Lava-B4-R5-C11
+    x: 160
+    y: 64
+    width: 16
+    height: 16
+  - name: Lava-B4-R5-C12
+    x: 176
+    y: 64
+    width: 16
+    height: 16
+  - name: Lava-B4-R5-C13
+    x: 192
+    y: 64
+    width: 16
+    height: 16
+  - name: Lava-B4-R6-C10
+    x: 144
+    y: 80
+    width: 16
+    height: 16
+  - name: Lava-B4-R6-C11
+    x: 160
+    y: 80
+    width: 16
+    height: 16
+  - name: Lava-B4-R6-C12
+    x: 176
+    y: 80
+    width: 16
+    height: 16

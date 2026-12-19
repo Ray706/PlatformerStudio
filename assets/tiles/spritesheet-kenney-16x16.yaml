@@ -1,0 +1,7781 @@
+sprites:
+  - name: "blocker-aghast"
+    width: 16
+    height: 16
+    x: 0
+    y: 0
+  - name: "blocker-angry"
+    width: 16
+    height: 16
+    x: 16
+    y: 0
+  - name: "blocker-body"
+    width: 16
+    height: 16
+    x: 32
+    y: 0
+  - name: "blocker-happy"
+    width: 16
+    height: 16
+    x: 48
+    y: 0
+  - name: "blocker-hurt"
+    width: 16
+    height: 16
+    x: 64
+    y: 0
+  - name: "blocker-laugh"
+    width: 16
+    height: 16
+    x: 80
+    y: 0
+  - name: "blocker-sad"
+    width: 16
+    height: 16
+    x: 96
+    y: 0
+  - name: "blocker-stunned"
+    width: 16
+    height: 16
+    x: 112
+    y: 0
+  - name: "blue-fireball-1"
+    width: 16
+    height: 16
+    x: 128
+    y: 0
+  - name: "blue-fireball-2"
+    width: 16
+    height: 16
+    x: 144
+    y: 0
+  - name: "blue-fireball-3"
+    width: 16
+    height: 16
+    x: 160
+    y: 0
+  - name: "blue-fireball-4"
+    width: 16
+    height: 16
+    x: 176
+    y: 0
+  - name: "blue-flag-1"
+    width: 16
+    height: 16
+    x: 192
+    y: 0
+  - name: "blue-flag-2"
+    width: 16
+    height: 16
+    x: 208
+    y: 0
+  - name: "blue-flag-droop"
+    width: 16
+    height: 16
+    x: 224
+    y: 0
+  - name: "blue-gem"
+    width: 16
+    height: 16
+    x: 240
+    y: 0
+  - name: "blue-key"
+    width: 16
+    height: 16
+    x: 256
+    y: 0
+  - name: "blue-lock-block"
+    width: 16
+    height: 16
+    x: 272
+    y: 0
+  - name: "blue-mushroom-large"
+    width: 16
+    height: 16
+    x: 288
+    y: 0
+  - name: "blue-mushroom-medium"
+    width: 16
+    height: 16
+    x: 304
+    y: 0
+  - name: "blue-mushroom-platform-ends-1"
+    width: 16
+    height: 16
+    x: 320
+    y: 0
+  - name: "blue-mushroom-platform-ends-2"
+    width: 16
+    height: 16
+    x: 336
+    y: 0
+  - name: "blue-mushroom-platform-middles-1"
+    width: 16
+    height: 16
+    x: 352
+    y: 0
+  - name: "blue-mushroom-platform-middles-2"
+    width: 16
+    height: 16
+    x: 368
+    y: 0
+  - name: "blue-mushroom-platform-middles-3"
+    width: 16
+    height: 16
+    x: 384
+    y: 0
+  - name: "blue-mushroom-small"
+    width: 16
+    height: 16
+    x: 400
+    y: 0
+  - name: "blue-pole-base"
+    width: 16
+    height: 16
+    x: 416
+    y: 0
+  - name: "blue-pole-mid"
+    width: 16
+    height: 16
+    x: 432
+    y: 0
+  - name: "blue-pole-top"
+    width: 16
+    height: 16
+    x: 448
+    y: 0
+  - name: "blue-switch"
+    width: 16
+    height: 16
+    x: 464
+    y: 0
+  - name: "blue-switch-b"
+    width: 16
+    height: 16
+    x: 480
+    y: 0
+  - name: "blue-switch-b-down"
+    width: 16
+    height: 16
+    x: 496
+    y: 0
+  - name: "blue-switch-down"
+    width: 16
+    height: 16
+    x: 512
+    y: 0
+  - name: "bomb"
+    width: 16
+    height: 16
+    x: 528
+    y: 0
+  - name: "bomb-red"
+    width: 16
+    height: 16
+    x: 544
+    y: 0
+  - name: "bomb-yellow"
+    width: 16
+    height: 16
+    x: 560
+    y: 0
+  - name: "bricks-dark-castle"
+    width: 16
+    height: 16
+    x: 576
+    y: 0
+  - name: "bricks-darker-castle"
+    width: 16
+    height: 16
+    x: 592
+    y: 0
+  - name: "bricks-grey-castle"
+    width: 16
+    height: 16
+    x: 608
+    y: 0
+  - name: "bricks-white-castle"
+    width: 16
+    height: 16
+    x: 624
+    y: 0
+  - name: "brown-coin-b-block"
+    width: 16
+    height: 16
+    x: 640
+    y: 0
+  - name: "brown-coin-block"
+    width: 16
+    height: 16
+    x: 656
+    y: 0
+  - name: "brown-exclam-2-block"
+    width: 16
+    height: 16
+    x: 672
+    y: 0
+  - name: "brown-exclam-block"
+    width: 16
+    height: 16
+    x: 688
+    y: 0
+  - name: "brown-explos-b-block"
+    width: 16
+    height: 16
+    x: 704
+    y: 0
+  - name: "brown-explos-block"
+    width: 16
+    height: 16
+    x: 720
+    y: 0
+  - name: "brown-wall-wood"
+    width: 16
+    height: 16
+    x: 736
+    y: 0
+  - name: "cacti"
+    width: 16
+    height: 16
+    x: 752
+    y: 0
+  - name: "clear"
+    width: 16
+    height: 16
+    x: 768
+    y: 0
+  - name: "coco-bottom"
+    width: 16
+    height: 16
+    x: 784
+    y: 0
+  - name: "coco-top"
+    width: 16
+    height: 16
+    x: 800
+    y: 0
+  - name: "coin-copper"
+    width: 16
+    height: 16
+    x: 816
+    y: 0
+  - name: "coin-gold"
+    width: 16
+    height: 16
+    x: 832
+    y: 0
+  - name: "coin-silver"
+    width: 16
+    height: 16
+    x: 848
+    y: 0
+  - name: "crate-b"
+    width: 16
+    height: 16
+    x: 864
+    y: 0
+  - name: "crate-plank"
+    width: 16
+    height: 16
+    x: 880
+    y: 0
+  - name: "crate-planks"
+    width: 16
+    height: 16
+    x: 896
+    y: 0
+  - name: "crate-slats"
+    width: 16
+    height: 16
+    x: 912
+    y: 0
+  - name: "cyan-cacti"
+    width: 16
+    height: 16
+    x: 928
+    y: 0
+  - name: "cyan-grass-1"
+    width: 16
+    height: 16
+    x: 944
+    y: 0
+  - name: "cyan-grass-2"
+    width: 16
+    height: 16
+    x: 960
+    y: 0
+  - name: "cyan-shrub-1"
+    width: 16
+    height: 16
+    x: 976
+    y: 0
+  - name: "cyan-shrub-2"
+    width: 16
+    height: 16
+    x: 992
+    y: 0
+  - name: "cyan-shrub-3a"
+    width: 16
+    height: 16
+    x: 1008
+    y: 0
+  - name: "cyan-shrub-3b"
+    width: 16
+    height: 16
+    x: 0
+    y: 16
+  - name: "dark-pole-base"
+    width: 16
+    height: 16
+    x: 16
+    y: 16
+  - name: "dark-pole-mid"
+    width: 16
+    height: 16
+    x: 32
+    y: 16
+  - name: "dark-pole-top"
+    width: 16
+    height: 16
+    x: 48
+    y: 16
+  - name: "darkbrown-castle"
+    width: 16
+    height: 16
+    x: 64
+    y: 16
+  - name: "darkbrown-coin-b-block"
+    width: 16
+    height: 16
+    x: 80
+    y: 16
+  - name: "darkbrown-coin-block"
+    width: 16
+    height: 16
+    x: 96
+    y: 16
+  - name: "darkbrown-exclam-b-block"
+    width: 16
+    height: 16
+    x: 112
+    y: 16
+  - name: "darkbrown-exclam-block"
+    width: 16
+    height: 16
+    x: 128
+    y: 16
+  - name: "darkbrown-explos-b-block"
+    width: 16
+    height: 16
+    x: 144
+    y: 16
+  - name: "darkbrown-explos-block"
+    width: 16
+    height: 16
+    x: 160
+    y: 16
+  - name: "darkbrown-mushroom-large"
+    width: 16
+    height: 16
+    x: 176
+    y: 16
+  - name: "darkbrown-mushroom-medium"
+    width: 16
+    height: 16
+    x: 192
+    y: 16
+  - name: "darkbrown-mushroom-platform-ends-1"
+    width: 16
+    height: 16
+    x: 208
+    y: 16
+  - name: "darkbrown-mushroom-platform-ends-2"
+    width: 16
+    height: 16
+    x: 224
+    y: 16
+  - name: "darkbrown-mushroom-platform-middles-1"
+    width: 16
+    height: 16
+    x: 240
+    y: 16
+  - name: "darkbrown-mushroom-platform-middles-2"
+    width: 16
+    height: 16
+    x: 256
+    y: 16
+  - name: "darkbrown-mushroom-platform-middles-3"
+    width: 16
+    height: 16
+    x: 272
+    y: 16
+  - name: "darkbrown-mushroom-small"
+    width: 16
+    height: 16
+    x: 288
+    y: 16
+  - name: "door-locked-bottom"
+    width: 16
+    height: 16
+    x: 304
+    y: 16
+  - name: "door-locked-bottom-castle"
+    width: 16
+    height: 16
+    x: 320
+    y: 16
+  - name: "door-locked-short-top"
+    width: 16
+    height: 16
+    x: 336
+    y: 16
+  - name: "door-locked-short-top-castle"
+    width: 16
+    height: 16
+    x: 352
+    y: 16
+  - name: "door-locked-tall-top"
+    width: 16
+    height: 16
+    x: 368
+    y: 16
+  - name: "door-locked-tall-top-castle"
+    width: 16
+    height: 16
+    x: 384
+    y: 16
+  - name: "door-unlocked-bottom"
+    width: 16
+    height: 16
+    x: 400
+    y: 16
+  - name: "door-unlocked-bottom-castle"
+    width: 16
+    height: 16
+    x: 416
+    y: 16
+  - name: "door-unlocked-short-top"
+    width: 16
+    height: 16
+    x: 432
+    y: 16
+  - name: "door-unlocked-short-top-castle"
+    width: 16
+    height: 16
+    x: 448
+    y: 16
+  - name: "door-unlocked-tall-top"
+    width: 16
+    height: 16
+    x: 464
+    y: 16
+  - name: "door-unlocked-tall-top-castle"
+    width: 16
+    height: 16
+    x: 480
+    y: 16
+  - name: "face-aghast"
+    width: 16
+    height: 16
+    x: 496
+    y: 16
+  - name: "face-angry"
+    width: 16
+    height: 16
+    x: 512
+    y: 16
+  - name: "face-happy"
+    width: 16
+    height: 16
+    x: 528
+    y: 16
+  - name: "face-hurt"
+    width: 16
+    height: 16
+    x: 544
+    y: 16
+  - name: "face-laugh"
+    width: 16
+    height: 16
+    x: 560
+    y: 16
+  - name: "face-sad"
+    width: 16
+    height: 16
+    x: 576
+    y: 16
+  - name: "face-stunned"
+    width: 16
+    height: 16
+    x: 592
+    y: 16
+  - name: "fence-1"
+    width: 16
+    height: 16
+    x: 608
+    y: 16
+  - name: "fence-2"
+    width: 16
+    height: 16
+    x: 624
+    y: 16
+  - name: "fence-3"
+    width: 16
+    height: 16
+    x: 640
+    y: 16
+  - name: "fence-4"
+    width: 16
+    height: 16
+    x: 656
+    y: 16
+  - name: "fish-green-1"
+    width: 16
+    height: 16
+    x: 672
+    y: 16
+  - name: "fish-green-2"
+    width: 16
+    height: 16
+    x: 688
+    y: 16
+  - name: "fish-green-dead"
+    width: 16
+    height: 16
+    x: 704
+    y: 16
+  - name: "fish-silver-1"
+    width: 16
+    height: 16
+    x: 720
+    y: 16
+  - name: "fish-silver-2"
+    width: 16
+    height: 16
+    x: 736
+    y: 16
+  - name: "fish-silver-dead"
+    width: 16
+    height: 16
+    x: 752
+    y: 16
+  - name: "fly-blue-1"
+    width: 16
+    height: 16
+    x: 768
+    y: 16
+  - name: "fly-blue-2"
+    width: 16
+    height: 16
+    x: 784
+    y: 16
+  - name: "fly-blue-dead"
+    width: 16
+    height: 16
+    x: 800
+    y: 16
+  - name: "fly-dark-1"
+    width: 16
+    height: 16
+    x: 816
+    y: 16
+  - name: "fly-dark-2"
+    width: 16
+    height: 16
+    x: 832
+    y: 16
+  - name: "fly-dark-dead"
+    width: 16
+    height: 16
+    x: 848
+    y: 16
+  - name: "fly-red-1"
+    width: 16
+    height: 16
+    x: 864
+    y: 16
+  - name: "fly-red-2"
+    width: 16
+    height: 16
+    x: 880
+    y: 16
+  - name: "fly-red-dead"
+    width: 16
+    height: 16
+    x: 896
+    y: 16
+  - name: "fly-yellow-1"
+    width: 16
+    height: 16
+    x: 912
+    y: 16
+  - name: "fly-yellow-2"
+    width: 16
+    height: 16
+    x: 928
+    y: 16
+  - name: "fly-yellow-dead"
+    width: 16
+    height: 16
+    x: 944
+    y: 16
+  - name: "grass-1"
+    width: 16
+    height: 16
+    x: 960
+    y: 16
+  - name: "grass-2"
+    width: 16
+    height: 16
+    x: 976
+    y: 16
+  - name: "green"
+    width: 16
+    height: 16
+    x: 992
+    y: 16
+  - name: "green-fireball-1"
+    width: 16
+    height: 16
+    x: 1008
+    y: 16
+  - name: "green-fireball-2"
+    width: 16
+    height: 16
+    x: 0
+    y: 32
+  - name: "green-fireball-3"
+    width: 16
+    height: 16
+    x: 16
+    y: 32
+  - name: "green-fireball-4"
+    width: 16
+    height: 16
+    x: 32
+    y: 32
+  - name: "green-flag-1"
+    width: 16
+    height: 16
+    x: 48
+    y: 32
+  - name: "green-flag-2"
+    width: 16
+    height: 16
+    x: 64
+    y: 32
+  - name: "green-flag-droop"
+    width: 16
+    height: 16
+    x: 80
+    y: 32
+  - name: "green-gem"
+    width: 16
+    height: 16
+    x: 96
+    y: 32
+  - name: "green-key"
+    width: 16
+    height: 16
+    x: 112
+    y: 32
+  - name: "green-lock-block"
+    width: 16
+    height: 16
+    x: 128
+    y: 32
+  - name: "green-mushroom-large"
+    width: 16
+    height: 16
+    x: 144
+    y: 32
+  - name: "green-mushroom-medium"
+    width: 16
+    height: 16
+    x: 160
+    y: 32
+  - name: "green-mushroom-platform-ends-1"
+    width: 16
+    height: 16
+    x: 176
+    y: 32
+  - name: "green-mushroom-platform-ends-2"
+    width: 16
+    height: 16
+    x: 192
+    y: 32
+  - name: "green-mushroom-platform-middles-1"
+    width: 16
+    height: 16
+    x: 208
+    y: 32
+  - name: "green-mushroom-platform-middles-2"
+    width: 16
+    height: 16
+    x: 224
+    y: 32
+  - name: "green-mushroom-platform-middles-3"
+    width: 16
+    height: 16
+    x: 240
+    y: 32
+  - name: "green-mushroom-small"
+    width: 16
+    height: 16
+    x: 256
+    y: 32
+  - name: "green-pole-base"
+    width: 16
+    height: 16
+    x: 272
+    y: 32
+  - name: "green-pole-mid"
+    width: 16
+    height: 16
+    x: 288
+    y: 32
+  - name: "green-pole-top"
+    width: 16
+    height: 16
+    x: 304
+    y: 32
+  - name: "green-switch"
+    width: 16
+    height: 16
+    x: 320
+    y: 32
+  - name: "green-switch-b"
+    width: 16
+    height: 16
+    x: 336
+    y: 32
+  - name: "green-switch-b-down"
+    width: 16
+    height: 16
+    x: 352
+    y: 32
+  - name: "green-switch-down"
+    width: 16
+    height: 16
+    x: 368
+    y: 32
+  - name: "grey-brick-block"
+    width: 16
+    height: 16
+    x: 384
+    y: 32
+  - name: "grey-cacti"
+    width: 16
+    height: 16
+    x: 400
+    y: 32
+  - name: "grey-coin-b-block"
+    width: 16
+    height: 16
+    x: 416
+    y: 32
+  - name: "grey-coin-block"
+    width: 16
+    height: 16
+    x: 432
+    y: 32
+  - name: "grey-exclam-b-block"
+    width: 16
+    height: 16
+    x: 448
+    y: 32
+  - name: "grey-exclam-block"
+    width: 16
+    height: 16
+    x: 464
+    y: 32
+  - name: "grey-explos-b-block"
+    width: 16
+    height: 16
+    x: 480
+    y: 32
+  - name: "grey-explos-block"
+    width: 16
+    height: 16
+    x: 496
+    y: 32
+  - name: "grey-grass-1"
+    width: 16
+    height: 16
+    x: 512
+    y: 32
+  - name: "grey-grass-2"
+    width: 16
+    height: 16
+    x: 528
+    y: 32
+  - name: "grey-pole-base"
+    width: 16
+    height: 16
+    x: 544
+    y: 32
+  - name: "grey-pole-mid"
+    width: 16
+    height: 16
+    x: 560
+    y: 32
+  - name: "grey-pole-top"
+    width: 16
+    height: 16
+    x: 576
+    y: 32
+  - name: "grey-shrub-1"
+    width: 16
+    height: 16
+    x: 592
+    y: 32
+  - name: "grey-shrub-2"
+    width: 16
+    height: 16
+    x: 608
+    y: 32
+  - name: "grey-shrub-3a"
+    width: 16
+    height: 16
+    x: 624
+    y: 32
+  - name: "grey-shrub-3b"
+    width: 16
+    height: 16
+    x: 640
+    y: 32
+  - name: "grey-wall-wood"
+    width: 16
+    height: 16
+    x: 656
+    y: 32
+  - name: "hill-body"
+    width: 16
+    height: 16
+    x: 672
+    y: 32
+  - name: "hill-top-aghast"
+    width: 16
+    height: 16
+    x: 688
+    y: 32
+  - name: "hill-top-angry"
+    width: 16
+    height: 16
+    x: 704
+    y: 32
+  - name: "hill-top-happy"
+    width: 16
+    height: 16
+    x: 720
+    y: 32
+  - name: "hill-top-hurt"
+    width: 16
+    height: 16
+    x: 736
+    y: 32
+  - name: "hill-top-joy"
+    width: 16
+    height: 16
+    x: 752
+    y: 32
+  - name: "hill-top-noface"
+    width: 16
+    height: 16
+    x: 768
+    y: 32
+  - name: "hill-top-sad"
+    width: 16
+    height: 16
+    x: 784
+    y: 32
+  - name: "hill-top-stunned"
+    width: 16
+    height: 16
+    x: 800
+    y: 32
+  - name: "ladder-middle"
+    width: 16
+    height: 16
+    x: 816
+    y: 32
+  - name: "ladder-top"
+    width: 16
+    height: 16
+    x: 832
+    y: 32
+  - name: "lava-bottom"
+    width: 16
+    height: 16
+    x: 848
+    y: 32
+  - name: "lava-bottom-b"
+    width: 16
+    height: 16
+    x: 864
+    y: 32
+  - name: "lava-top"
+    width: 16
+    height: 16
+    x: 880
+    y: 32
+  - name: "lava-top-b"
+    width: 16
+    height: 16
+    x: 896
+    y: 32
+  - name: "lever-left"
+    width: 16
+    height: 16
+    x: 912
+    y: 32
+  - name: "lever-middle"
+    width: 16
+    height: 16
+    x: 928
+    y: 32
+  - name: "lever-right"
+    width: 16
+    height: 16
+    x: 944
+    y: 32
+  - name: "lightbrown-castle"
+    width: 16
+    height: 16
+    x: 960
+    y: 32
+  - name: "lightbrown-mushroom-large"
+    width: 16
+    height: 16
+    x: 976
+    y: 32
+  - name: "lightbrown-mushroom-medium"
+    width: 16
+    height: 16
+    x: 992
+    y: 32
+  - name: "lightbrown-mushroom-platform-ends-1"
+    width: 16
+    height: 16
+    x: 1008
+    y: 32
+  - name: "lightbrown-mushroom-platform-ends-2"
+    width: 16
+    height: 16
+    x: 0
+    y: 48
+  - name: "lightbrown-mushroom-platform-middles-1"
+    width: 16
+    height: 16
+    x: 16
+    y: 48
+  - name: "lightbrown-mushroom-platform-middles-2"
+    width: 16
+    height: 16
+    x: 32
+    y: 48
+  - name: "lightbrown-mushroom-platform-middles-3"
+    width: 16
+    height: 16
+    x: 48
+    y: 48
+  - name: "lightbrown-mushroom-small"
+    width: 16
+    height: 16
+    x: 64
+    y: 48
+  - name: "mushroom-large"
+    width: 16
+    height: 16
+    x: 80
+    y: 48
+  - name: "mushroom-medium"
+    width: 16
+    height: 16
+    x: 96
+    y: 48
+  - name: "mushroom-platform-ends-1"
+    width: 16
+    height: 16
+    x: 112
+    y: 48
+  - name: "mushroom-platform-ends-2"
+    width: 16
+    height: 16
+    x: 128
+    y: 48
+  - name: "mushroom-platform-middles-1"
+    width: 16
+    height: 16
+    x: 144
+    y: 48
+  - name: "mushroom-platform-middles-2"
+    width: 16
+    height: 16
+    x: 160
+    y: 48
+  - name: "mushroom-platform-middles-3"
+    width: 16
+    height: 16
+    x: 176
+    y: 48
+  - name: "mushroom-small"
+    width: 16
+    height: 16
+    x: 192
+    y: 48
+  - name: "mushroom-stalk-1"
+    width: 16
+    height: 16
+    x: 208
+    y: 48
+  - name: "mushroom-stalk-2"
+    width: 16
+    height: 16
+    x: 224
+    y: 48
+  - name: "mushroom-stalk-3"
+    width: 16
+    height: 16
+    x: 240
+    y: 48
+  - name: "mushroom-stalk-4"
+    width: 16
+    height: 16
+    x: 256
+    y: 48
+  - name: "mushroom-stalk-5"
+    width: 16
+    height: 16
+    x: 272
+    y: 48
+  - name: "oil-bottom"
+    width: 16
+    height: 16
+    x: 288
+    y: 48
+  - name: "oil-top"
+    width: 16
+    height: 16
+    x: 304
+    y: 48
+  - name: "pink-fireball-1"
+    width: 16
+    height: 16
+    x: 320
+    y: 48
+  - name: "pink-fireball-2"
+    width: 16
+    height: 16
+    x: 336
+    y: 48
+  - name: "pink-fireball-3"
+    width: 16
+    height: 16
+    x: 352
+    y: 48
+  - name: "pink-fireball-4"
+    width: 16
+    height: 16
+    x: 368
+    y: 48
+  - name: "player-blue-climb-1"
+    width: 16
+    height: 16
+    x: 384
+    y: 48
+  - name: "player-blue-climb-2"
+    width: 16
+    height: 16
+    x: 400
+    y: 48
+  - name: "player-blue-crouch"
+    width: 16
+    height: 16
+    x: 416
+    y: 48
+  - name: "player-blue-fall-1"
+    width: 16
+    height: 16
+    x: 432
+    y: 48
+  - name: "player-blue-fall-2"
+    width: 16
+    height: 16
+    x: 448
+    y: 48
+  - name: "player-blue-hurt"
+    width: 16
+    height: 16
+    x: 464
+    y: 48
+  - name: "player-blue-idle-1"
+    width: 16
+    height: 16
+    x: 480
+    y: 48
+  - name: "player-blue-idle-2"
+    width: 16
+    height: 16
+    x: 496
+    y: 48
+  - name: "player-blue-jump"
+    width: 16
+    height: 16
+    x: 512
+    y: 48
+  - name: "player-blue-top"
+    width: 16
+    height: 16
+    x: 528
+    y: 48
+  - name: "player-blue-walk-1"
+    width: 16
+    height: 16
+    x: 544
+    y: 48
+  - name: "player-blue-walk-2"
+    width: 16
+    height: 16
+    x: 560
+    y: 48
+  - name: "player-green-climb-1"
+    width: 16
+    height: 16
+    x: 576
+    y: 48
+  - name: "player-green-climb-2"
+    width: 16
+    height: 16
+    x: 592
+    y: 48
+  - name: "player-green-crouch"
+    width: 16
+    height: 16
+    x: 608
+    y: 48
+  - name: "player-green-fall-1"
+    width: 16
+    height: 16
+    x: 624
+    y: 48
+  - name: "player-green-fall-2"
+    width: 16
+    height: 16
+    x: 640
+    y: 48
+  - name: "player-green-hurt"
+    width: 16
+    height: 16
+    x: 656
+    y: 48
+  - name: "player-green-idle-1"
+    width: 16
+    height: 16
+    x: 672
+    y: 48
+  - name: "player-green-idle-2"
+    width: 16
+    height: 16
+    x: 688
+    y: 48
+  - name: "player-green-jump"
+    width: 16
+    height: 16
+    x: 704
+    y: 48
+  - name: "player-green-top"
+    width: 16
+    height: 16
+    x: 720
+    y: 48
+  - name: "player-green-walk-1"
+    width: 16
+    height: 16
+    x: 736
+    y: 48
+  - name: "player-green-walk-2"
+    width: 16
+    height: 16
+    x: 752
+    y: 48
+  - name: "player-pink-climb-1"
+    width: 16
+    height: 16
+    x: 768
+    y: 48
+  - name: "player-pink-climb-2"
+    width: 16
+    height: 16
+    x: 784
+    y: 48
+  - name: "player-pink-crouch"
+    width: 16
+    height: 16
+    x: 800
+    y: 48
+  - name: "player-pink-fall-1"
+    width: 16
+    height: 16
+    x: 816
+    y: 48
+  - name: "player-pink-fall-2"
+    width: 16
+    height: 16
+    x: 832
+    y: 48
+  - name: "player-pink-hurt"
+    width: 16
+    height: 16
+    x: 848
+    y: 48
+  - name: "player-pink-idle-1"
+    width: 16
+    height: 16
+    x: 864
+    y: 48
+  - name: "player-pink-idle-2"
+    width: 16
+    height: 16
+    x: 880
+    y: 48
+  - name: "player-pink-jump"
+    width: 16
+    height: 16
+    x: 896
+    y: 48
+  - name: "player-pink-top"
+    width: 16
+    height: 16
+    x: 912
+    y: 48
+  - name: "player-pink-walk-1"
+    width: 16
+    height: 16
+    x: 928
+    y: 48
+  - name: "player-pink-walk-2"
+    width: 16
+    height: 16
+    x: 944
+    y: 48
+  - name: "poker-body"
+    width: 16
+    height: 16
+    x: 960
+    y: 48
+  - name: "poker-top-aghast"
+    width: 16
+    height: 16
+    x: 976
+    y: 48
+  - name: "poker-top-angry"
+    width: 16
+    height: 16
+    x: 992
+    y: 48
+  - name: "poker-top-happy"
+    width: 16
+    height: 16
+    x: 1008
+    y: 48
+  - name: "poker-top-hurt"
+    width: 16
+    height: 16
+    x: 0
+    y: 64
+  - name: "poker-top-joy"
+    width: 16
+    height: 16
+    x: 16
+    y: 64
+  - name: "poker-top-noface"
+    width: 16
+    height: 16
+    x: 32
+    y: 64
+  - name: "poker-top-sad"
+    width: 16
+    height: 16
+    x: 48
+    y: 64
+  - name: "poker-top-stunned"
+    width: 16
+    height: 16
+    x: 64
+    y: 64
+  - name: "purple-cacti"
+    width: 16
+    height: 16
+    x: 80
+    y: 64
+  - name: "purple-grass-1"
+    width: 16
+    height: 16
+    x: 96
+    y: 64
+  - name: "purple-grass-2"
+    width: 16
+    height: 16
+    x: 112
+    y: 64
+  - name: "purple-mushroom-large"
+    width: 16
+    height: 16
+    x: 128
+    y: 64
+  - name: "purple-mushroom-medium"
+    width: 16
+    height: 16
+    x: 144
+    y: 64
+  - name: "purple-mushroom-platform-ends-1"
+    width: 16
+    height: 16
+    x: 160
+    y: 64
+  - name: "purple-mushroom-platform-ends-2"
+    width: 16
+    height: 16
+    x: 176
+    y: 64
+  - name: "purple-mushroom-platform-middles-1"
+    width: 16
+    height: 16
+    x: 192
+    y: 64
+  - name: "purple-mushroom-platform-middles-2"
+    width: 16
+    height: 16
+    x: 208
+    y: 64
+  - name: "purple-mushroom-platform-middles-3"
+    width: 16
+    height: 16
+    x: 224
+    y: 64
+  - name: "purple-mushroom-small"
+    width: 16
+    height: 16
+    x: 240
+    y: 64
+  - name: "purple-poker-body"
+    width: 16
+    height: 16
+    x: 256
+    y: 64
+  - name: "purple-poker-top-aghast"
+    width: 16
+    height: 16
+    x: 272
+    y: 64
+  - name: "purple-poker-top-angry"
+    width: 16
+    height: 16
+    x: 288
+    y: 64
+  - name: "purple-poker-top-happy"
+    width: 16
+    height: 16
+    x: 304
+    y: 64
+  - name: "purple-poker-top-hurt"
+    width: 16
+    height: 16
+    x: 320
+    y: 64
+  - name: "purple-poker-top-meh"
+    width: 16
+    height: 16
+    x: 336
+    y: 64
+  - name: "purple-poker-top-noface"
+    width: 16
+    height: 16
+    x: 352
+    y: 64
+  - name: "purple-poker-top-sad"
+    width: 16
+    height: 16
+    x: 368
+    y: 64
+  - name: "purple-poker-top-sigh"
+    width: 16
+    height: 16
+    x: 384
+    y: 64
+  - name: "purple-shrub-1"
+    width: 16
+    height: 16
+    x: 400
+    y: 64
+  - name: "purple-shrub-2"
+    width: 16
+    height: 16
+    x: 416
+    y: 64
+  - name: "purple-shrub-3a"
+    width: 16
+    height: 16
+    x: 432
+    y: 64
+  - name: "purple-shrub-3b"
+    width: 16
+    height: 16
+    x: 448
+    y: 64
+  - name: "red-brick-block"
+    width: 16
+    height: 16
+    x: 464
+    y: 64
+  - name: "red-fireball-1"
+    width: 16
+    height: 16
+    x: 480
+    y: 64
+  - name: "red-fireball-2"
+    width: 16
+    height: 16
+    x: 496
+    y: 64
+  - name: "red-fireball-3"
+    width: 16
+    height: 16
+    x: 512
+    y: 64
+  - name: "red-fireball-4"
+    width: 16
+    height: 16
+    x: 528
+    y: 64
+  - name: "red-flag-1"
+    width: 16
+    height: 16
+    x: 544
+    y: 64
+  - name: "red-flag-2"
+    width: 16
+    height: 16
+    x: 560
+    y: 64
+  - name: "red-flag-droop"
+    width: 16
+    height: 16
+    x: 576
+    y: 64
+  - name: "red-gem"
+    width: 16
+    height: 16
+    x: 592
+    y: 64
+  - name: "red-key"
+    width: 16
+    height: 16
+    x: 608
+    y: 64
+  - name: "red-lock-block"
+    width: 16
+    height: 16
+    x: 624
+    y: 64
+  - name: "red-mushroom-large"
+    width: 16
+    height: 16
+    x: 640
+    y: 64
+  - name: "red-mushroom-medium"
+    width: 16
+    height: 16
+    x: 656
+    y: 64
+  - name: "red-mushroom-platform-ends-1"
+    width: 16
+    height: 16
+    x: 672
+    y: 64
+  - name: "red-mushroom-platform-ends-2"
+    width: 16
+    height: 16
+    x: 688
+    y: 64
+  - name: "red-mushroom-platform-middles-1"
+    width: 16
+    height: 16
+    x: 704
+    y: 64
+  - name: "red-mushroom-platform-middles-2"
+    width: 16
+    height: 16
+    x: 720
+    y: 64
+  - name: "red-mushroom-platform-middles-3"
+    width: 16
+    height: 16
+    x: 736
+    y: 64
+  - name: "red-mushroom-small"
+    width: 16
+    height: 16
+    x: 752
+    y: 64
+  - name: "red-pole-base"
+    width: 16
+    height: 16
+    x: 768
+    y: 64
+  - name: "red-pole-mid"
+    width: 16
+    height: 16
+    x: 784
+    y: 64
+  - name: "red-pole-top"
+    width: 16
+    height: 16
+    x: 800
+    y: 64
+  - name: "red-switch"
+    width: 16
+    height: 16
+    x: 816
+    y: 64
+  - name: "red-switch-b"
+    width: 16
+    height: 16
+    x: 832
+    y: 64
+  - name: "red-switch-b-down"
+    width: 16
+    height: 16
+    x: 848
+    y: 64
+  - name: "red-switch-down"
+    width: 16
+    height: 16
+    x: 864
+    y: 64
+  - name: "rope-middle"
+    width: 16
+    height: 16
+    x: 880
+    y: 64
+  - name: "rope-top"
+    width: 16
+    height: 16
+    x: 896
+    y: 64
+  - name: "shrub-1"
+    width: 16
+    height: 16
+    x: 912
+    y: 64
+  - name: "shrub-2"
+    width: 16
+    height: 16
+    x: 928
+    y: 64
+  - name: "shrub-3a"
+    width: 16
+    height: 16
+    x: 944
+    y: 64
+  - name: "shrub-3b"
+    width: 16
+    height: 16
+    x: 960
+    y: 64
+  - name: "sign-cash"
+    width: 16
+    height: 16
+    x: 976
+    y: 64
+  - name: "sign-empty"
+    width: 16
+    height: 16
+    x: 992
+    y: 64
+  - name: "sign-exclamation"
+    width: 16
+    height: 16
+    x: 1008
+    y: 64
+  - name: "sign-exit"
+    width: 16
+    height: 16
+    x: 0
+    y: 80
+  - name: "sign-left-arrow"
+    width: 16
+    height: 16
+    x: 16
+    y: 80
+  - name: "sign-medic"
+    width: 16
+    height: 16
+    x: 32
+    y: 80
+  - name: "sign-question"
+    width: 16
+    height: 16
+    x: 48
+    y: 80
+  - name: "sign-right-arrow"
+    width: 16
+    height: 16
+    x: 64
+    y: 80
+  - name: "sign-save"
+    width: 16
+    height: 16
+    x: 80
+    y: 80
+  - name: "sign-shield"
+    width: 16
+    height: 16
+    x: 96
+    y: 80
+  - name: "sign-skull"
+    width: 16
+    height: 16
+    x: 112
+    y: 80
+  - name: "skyblue"
+    width: 16
+    height: 16
+    x: 128
+    y: 80
+  - name: "slime-blue-1"
+    width: 16
+    height: 16
+    x: 144
+    y: 80
+  - name: "slime-blue-2"
+    width: 16
+    height: 16
+    x: 160
+    y: 80
+  - name: "slime-blue-dead"
+    width: 16
+    height: 16
+    x: 176
+    y: 80
+  - name: "slime-bottom"
+    width: 16
+    height: 16
+    x: 192
+    y: 80
+  - name: "slime-dark-1"
+    width: 16
+    height: 16
+    x: 208
+    y: 80
+  - name: "slime-dark-2"
+    width: 16
+    height: 16
+    x: 224
+    y: 80
+  - name: "slime-dark-dead"
+    width: 16
+    height: 16
+    x: 240
+    y: 80
+  - name: "slime-green-1"
+    width: 16
+    height: 16
+    x: 256
+    y: 80
+  - name: "slime-green-2"
+    width: 16
+    height: 16
+    x: 272
+    y: 80
+  - name: "slime-green-dead"
+    width: 16
+    height: 16
+    x: 288
+    y: 80
+  - name: "slime-pink-1"
+    width: 16
+    height: 16
+    x: 304
+    y: 80
+  - name: "slime-pink-2"
+    width: 16
+    height: 16
+    x: 320
+    y: 80
+  - name: "slime-pink-dead"
+    width: 16
+    height: 16
+    x: 336
+    y: 80
+  - name: "slime-red-1"
+    width: 16
+    height: 16
+    x: 352
+    y: 80
+  - name: "slime-red-2"
+    width: 16
+    height: 16
+    x: 368
+    y: 80
+  - name: "slime-red-dead"
+    width: 16
+    height: 16
+    x: 384
+    y: 80
+  - name: "slime-top"
+    width: 16
+    height: 16
+    x: 400
+    y: 80
+  - name: "slime-yellow-1"
+    width: 16
+    height: 16
+    x: 416
+    y: 80
+  - name: "slime-yellow-2"
+    width: 16
+    height: 16
+    x: 432
+    y: 80
+  - name: "slime-yellow-dead"
+    width: 16
+    height: 16
+    x: 448
+    y: 80
+  - name: "snail-blue-1"
+    width: 16
+    height: 16
+    x: 464
+    y: 80
+  - name: "snail-blue-2"
+    width: 16
+    height: 16
+    x: 480
+    y: 80
+  - name: "snail-blue-shell"
+    width: 16
+    height: 16
+    x: 496
+    y: 80
+  - name: "snail-blue-shell-upsidedown"
+    width: 16
+    height: 16
+    x: 512
+    y: 80
+  - name: "snail-yellow-1"
+    width: 16
+    height: 16
+    x: 528
+    y: 80
+  - name: "snail-yellow-2"
+    width: 16
+    height: 16
+    x: 544
+    y: 80
+  - name: "snail-yellow-shell"
+    width: 16
+    height: 16
+    x: 560
+    y: 80
+  - name: "snail-yellow-shell-upsidedown"
+    width: 16
+    height: 16
+    x: 576
+    y: 80
+  - name: "spikes-small"
+    width: 16
+    height: 16
+    x: 592
+    y: 80
+  - name: "spikes-tall"
+    width: 16
+    height: 16
+    x: 608
+    y: 80
+  - name: "spring-down"
+    width: 16
+    height: 16
+    x: 624
+    y: 80
+  - name: "spring-sprung"
+    width: 16
+    height: 16
+    x: 640
+    y: 80
+  - name: "spring-up"
+    width: 16
+    height: 16
+    x: 656
+    y: 80
+  - name: "sprite_1545"
+    width: 16
+    height: 16
+    x: 672
+    y: 80
+  - name: "sprite_1546"
+    width: 16
+    height: 16
+    x: 688
+    y: 80
+  - name: "sprite_1807"
+    width: 16
+    height: 16
+    x: 704
+    y: 80
+  - name: "sprite_1856"
+    width: 16
+    height: 16
+    x: 720
+    y: 80
+  - name: "sprite_1857"
+    width: 16
+    height: 16
+    x: 736
+    y: 80
+  - name: "sprite_1920"
+    width: 16
+    height: 16
+    x: 752
+    y: 80
+  - name: "sprite_1921"
+    width: 16
+    height: 16
+    x: 768
+    y: 80
+  - name: "sprite_2310-tiletop-horz-grass-grey"
+    width: 16
+    height: 16
+    x: 784
+    y: 80
+  - name: "sprite_2311-tiletop-horz-grass-grey-rounded"
+    width: 16
+    height: 16
+    x: 800
+    y: 80
+  - name: "sprite_2312-tiletop-horz-grass-grey-rounded"
+    width: 16
+    height: 16
+    x: 816
+    y: 80
+  - name: "sprite_2314-tiletop-horz-grass-grey-rounded"
+    width: 16
+    height: 16
+    x: 832
+    y: 80
+  - name: "sprite_2319-tiletop-horz-grass-grey-rounded"
+    width: 16
+    height: 16
+    x: 848
+    y: 80
+  - name: "sprite_2320-tiletop-horz-grass-green"
+    width: 16
+    height: 16
+    x: 864
+    y: 80
+  - name: "sprite_2321-tiletop-horz-grass-green-rounded"
+    width: 16
+    height: 16
+    x: 880
+    y: 80
+  - name: "sprite_2322-tiletop-horz-grass-green-rounded"
+    width: 16
+    height: 16
+    x: 896
+    y: 80
+  - name: "sprite_2324-tiletop-horz-grass-green-rounded"
+    width: 16
+    height: 16
+    x: 912
+    y: 80
+  - name: "sprite_2329-tiletop-horz-grass-green-rounded"
+    width: 16
+    height: 16
+    x: 928
+    y: 80
+  - name: "sprite_2330-tiletop-horz-grass-yellow"
+    width: 16
+    height: 16
+    x: 944
+    y: 80
+  - name: "sprite_2331-tiletop-horz-grass-yellow-rounded"
+    width: 16
+    height: 16
+    x: 960
+    y: 80
+  - name: "sprite_2332-tiletop-horz-grass-yellow-rounded"
+    width: 16
+    height: 16
+    x: 976
+    y: 80
+  - name: "sprite_2334-tiletop-horz-grass-yellow-rounded"
+    width: 16
+    height: 16
+    x: 992
+    y: 80
+  - name: "sprite_2335-tiletop-horz-grass-yellow-rounded"
+    width: 16
+    height: 16
+    x: 1008
+    y: 80
+  - name: "sprite_2336-tile-diagzigzag-yellow-single-vert"
+    width: 16
+    height: 16
+    x: 0
+    y: 96
+  - name: "sprite_2337-tile-diagzigzag-yellow-platform-left"
+    width: 16
+    height: 16
+    x: 16
+    y: 96
+  - name: "sprite_2339-tile-diagzigzag-yellow"
+    width: 16
+    height: 16
+    x: 32
+    y: 96
+  - name: "sprite_2340-tile-diagzigzag-yellow-platform-right"
+    width: 16
+    height: 16
+    x: 48
+    y: 96
+  - name: "sprite_2341-tile-zigzag-yellow-single-vert"
+    width: 16
+    height: 16
+    x: 64
+    y: 96
+  - name: "sprite_2342-tile-zigzag-yellow-platform-left"
+    width: 16
+    height: 16
+    x: 80
+    y: 96
+  - name: "sprite_2344-tile-zigzag-yellow"
+    width: 16
+    height: 16
+    x: 96
+    y: 96
+  - name: "sprite_2345-tile-zigzag-yellow-platform-right"
+    width: 16
+    height: 16
+    x: 112
+    y: 96
+  - name: "sprite_2346-tile-diagzigzag-grey-single-vert"
+    width: 16
+    height: 16
+    x: 128
+    y: 96
+  - name: "sprite_2347-tile-diagzigzag-grey-platform-left"
+    width: 16
+    height: 16
+    x: 144
+    y: 96
+  - name: "sprite_2349-tile-diagzigzag-grey"
+    width: 16
+    height: 16
+    x: 160
+    y: 96
+  - name: "sprite_2350-tile-diagzigzag-grey-platform-right"
+    width: 16
+    height: 16
+    x: 176
+    y: 96
+  - name: "sprite_2351-tile-zigzag-grey-single-vert"
+    width: 16
+    height: 16
+    x: 192
+    y: 96
+  - name: "sprite_2352-tile-zigzag-grey-platform-left"
+    width: 16
+    height: 16
+    x: 208
+    y: 96
+  - name: "sprite_2354-tile-zigzag-grey"
+    width: 16
+    height: 16
+    x: 224
+    y: 96
+  - name: "sprite_2355-tile-zigzag-grey-platform-right"
+    width: 16
+    height: 16
+    x: 240
+    y: 96
+  - name: "sprite_2356-tile-diagzigzag-dark-platform-left"
+    width: 16
+    height: 16
+    x: 256
+    y: 96
+  - name: "sprite_2357-tile-diagzigzag-dark-halfdiag-left"
+    width: 16
+    height: 16
+    x: 272
+    y: 96
+  - name: "sprite_2359-tile-diagzigzag-dark"
+    width: 16
+    height: 16
+    x: 288
+    y: 96
+  - name: "sprite_2360-tile-diagzigzag-dark-platform-right"
+    width: 16
+    height: 16
+    x: 304
+    y: 96
+  - name: "sprite_2361-tile-zigzag-dark-single-vertical-platform-stalactite"
+    width: 16
+    height: 16
+    x: 320
+    y: 96
+  - name: "sprite_2362-tile-zigzag-dark-left-vertical-platform-stalactite"
+    width: 16
+    height: 16
+    x: 336
+    y: 96
+  - name: "sprite_2369-tile-zigzag-dark"
+    width: 16
+    height: 16
+    x: 352
+    y: 96
+  - name: "sprite_2371-tile-zigzag-dark-right-vertical-platform-stalactite"
+    width: 16
+    height: 16
+    x: 368
+    y: 96
+  - name: "sprite_2374-slope-top--bottom-left-to-top-right"
+    width: 16
+    height: 16
+    x: 384
+    y: 96
+  - name: "sprite_2376-slope-top--bottom-right-to-top-left"
+    width: 16
+    height: 16
+    x: 400
+    y: 96
+  - name: "sprite_2379-slope-top--bottom-left-to-top-right"
+    width: 16
+    height: 16
+    x: 416
+    y: 96
+  - name: "sprite_2381-slope-top--bottom-right-to-top-left"
+    width: 16
+    height: 16
+    x: 432
+    y: 96
+  - name: "sprite_2384-slope-top--bottom-left-to-top-right"
+    width: 16
+    height: 16
+    x: 448
+    y: 96
+  - name: "sprite_2386-slope-top--bottom-right-to-top-left"
+    width: 16
+    height: 16
+    x: 464
+    y: 96
+  - name: "sprite_2389-slope-top--bottom-left-to-top-right"
+    width: 16
+    height: 16
+    x: 480
+    y: 96
+  - name: "sprite_2391-slope-top--bottom-right-to-top-left"
+    width: 16
+    height: 16
+    x: 496
+    y: 96
+  - name: "sprite_2394-slope-top--bottom-left-to-top-right"
+    width: 16
+    height: 16
+    x: 512
+    y: 96
+  - name: "sprite_2396-slope-top--bottom-right-to-top-left"
+    width: 16
+    height: 16
+    x: 528
+    y: 96
+  - name: "sprite_2399-slope-top--bottom-left-to-top-right"
+    width: 16
+    height: 16
+    x: 544
+    y: 96
+  - name: "sprite_2401-slope-top--bottom-right-to-top-left"
+    width: 16
+    height: 16
+    x: 560
+    y: 96
+  - name: "sprite_2404"
+    width: 16
+    height: 16
+    x: 576
+    y: 96
+  - name: "sprite_2406"
+    width: 16
+    height: 16
+    x: 592
+    y: 96
+  - name: "sprite_2409"
+    width: 16
+    height: 16
+    x: 608
+    y: 96
+  - name: "sprite_2411"
+    width: 16
+    height: 16
+    x: 624
+    y: 96
+  - name: "sprite_2414"
+    width: 16
+    height: 16
+    x: 640
+    y: 96
+  - name: "sprite_2416"
+    width: 16
+    height: 16
+    x: 656
+    y: 96
+  - name: "sprite_2419"
+    width: 16
+    height: 16
+    x: 672
+    y: 96
+  - name: "sprite_2421"
+    width: 16
+    height: 16
+    x: 688
+    y: 96
+  - name: "sprite_2424"
+    width: 16
+    height: 16
+    x: 704
+    y: 96
+  - name: "sprite_2426"
+    width: 16
+    height: 16
+    x: 720
+    y: 96
+  - name: "sprite_2433"
+    width: 16
+    height: 16
+    x: 736
+    y: 96
+  - name: "sprite_2435"
+    width: 16
+    height: 16
+    x: 752
+    y: 96
+  - name: "sprite_2438"
+    width: 16
+    height: 16
+    x: 768
+    y: 96
+  - name: "sprite_2440"
+    width: 16
+    height: 16
+    x: 784
+    y: 96
+  - name: "sprite_2443"
+    width: 16
+    height: 16
+    x: 800
+    y: 96
+  - name: "sprite_2445"
+    width: 16
+    height: 16
+    x: 816
+    y: 96
+  - name: "sprite_2448"
+    width: 16
+    height: 16
+    x: 832
+    y: 96
+  - name: "sprite_2450"
+    width: 16
+    height: 16
+    x: 848
+    y: 96
+  - name: "sprite_2453"
+    width: 16
+    height: 16
+    x: 864
+    y: 96
+  - name: "sprite_2455"
+    width: 16
+    height: 16
+    x: 880
+    y: 96
+  - name: "sprite_2458"
+    width: 16
+    height: 16
+    x: 896
+    y: 96
+  - name: "sprite_2460"
+    width: 16
+    height: 16
+    x: 912
+    y: 96
+  - name: "sprite_2560"
+    width: 16
+    height: 16
+    x: 928
+    y: 96
+  - name: "sprite_2561"
+    width: 16
+    height: 16
+    x: 944
+    y: 96
+  - name: "sprite_2562"
+    width: 16
+    height: 16
+    x: 960
+    y: 96
+  - name: "sprite_2563"
+    width: 16
+    height: 16
+    x: 976
+    y: 96
+  - name: "sprite_2565"
+    width: 16
+    height: 16
+    x: 992
+    y: 96
+  - name: "sprite_2566"
+    width: 16
+    height: 16
+    x: 1008
+    y: 96
+  - name: "sprite_2567"
+    width: 16
+    height: 16
+    x: 0
+    y: 112
+  - name: "sprite_2568"
+    width: 16
+    height: 16
+    x: 16
+    y: 112
+  - name: "sprite_2570"
+    width: 16
+    height: 16
+    x: 32
+    y: 112
+  - name: "sprite_2571"
+    width: 16
+    height: 16
+    x: 48
+    y: 112
+  - name: "sprite_2572"
+    width: 16
+    height: 16
+    x: 64
+    y: 112
+  - name: "sprite_2573"
+    width: 16
+    height: 16
+    x: 80
+    y: 112
+  - name: "sprite_2575"
+    width: 16
+    height: 16
+    x: 96
+    y: 112
+  - name: "sprite_2576"
+    width: 16
+    height: 16
+    x: 112
+    y: 112
+  - name: "sprite_2577"
+    width: 16
+    height: 16
+    x: 128
+    y: 112
+  - name: "sprite_2578"
+    width: 16
+    height: 16
+    x: 144
+    y: 112
+  - name: "sprite_2580"
+    width: 16
+    height: 16
+    x: 160
+    y: 112
+  - name: "sprite_2581"
+    width: 16
+    height: 16
+    x: 176
+    y: 112
+  - name: "sprite_2582"
+    width: 16
+    height: 16
+    x: 192
+    y: 112
+  - name: "sprite_2583"
+    width: 16
+    height: 16
+    x: 208
+    y: 112
+  - name: "sprite_2585"
+    width: 16
+    height: 16
+    x: 224
+    y: 112
+  - name: "sprite_2586"
+    width: 16
+    height: 16
+    x: 240
+    y: 112
+  - name: "sprite_2587"
+    width: 16
+    height: 16
+    x: 256
+    y: 112
+  - name: "sprite_2588"
+    width: 16
+    height: 16
+    x: 272
+    y: 112
+  - name: "sprite_2590"
+    width: 16
+    height: 16
+    x: 288
+    y: 112
+  - name: "sprite_2591"
+    width: 16
+    height: 16
+    x: 304
+    y: 112
+  - name: "sprite_2592"
+    width: 16
+    height: 16
+    x: 320
+    y: 112
+  - name: "sprite_2593"
+    width: 16
+    height: 16
+    x: 336
+    y: 112
+  - name: "sprite_2595"
+    width: 16
+    height: 16
+    x: 352
+    y: 112
+  - name: "sprite_2596"
+    width: 16
+    height: 16
+    x: 368
+    y: 112
+  - name: "sprite_2598"
+    width: 16
+    height: 16
+    x: 384
+    y: 112
+  - name: "sprite_2600"
+    width: 16
+    height: 16
+    x: 400
+    y: 112
+  - name: "sprite_2601"
+    width: 16
+    height: 16
+    x: 416
+    y: 112
+  - name: "sprite_2602"
+    width: 16
+    height: 16
+    x: 432
+    y: 112
+  - name: "sprite_2603"
+    width: 16
+    height: 16
+    x: 448
+    y: 112
+  - name: "sprite_2605"
+    width: 16
+    height: 16
+    x: 464
+    y: 112
+  - name: "sprite_2606"
+    width: 16
+    height: 16
+    x: 480
+    y: 112
+  - name: "sprite_2607"
+    width: 16
+    height: 16
+    x: 496
+    y: 112
+  - name: "sprite_2608"
+    width: 16
+    height: 16
+    x: 512
+    y: 112
+  - name: "sprite_2610"
+    width: 16
+    height: 16
+    x: 528
+    y: 112
+  - name: "sprite_2611"
+    width: 16
+    height: 16
+    x: 544
+    y: 112
+  - name: "sprite_2612"
+    width: 16
+    height: 16
+    x: 560
+    y: 112
+  - name: "sprite_2613"
+    width: 16
+    height: 16
+    x: 576
+    y: 112
+  - name: "sprite_2615"
+    width: 16
+    height: 16
+    x: 592
+    y: 112
+  - name: "sprite_2616"
+    width: 16
+    height: 16
+    x: 608
+    y: 112
+  - name: "sprite_2618"
+    width: 16
+    height: 16
+    x: 624
+    y: 112
+  - name: "sprite_2625"
+    width: 16
+    height: 16
+    x: 640
+    y: 112
+  - name: "sprite_2627"
+    width: 16
+    height: 16
+    x: 656
+    y: 112
+  - name: "sprite_2630"
+    width: 16
+    height: 16
+    x: 672
+    y: 112
+  - name: "sprite_2632"
+    width: 16
+    height: 16
+    x: 688
+    y: 112
+  - name: "sprite_2635"
+    width: 16
+    height: 16
+    x: 704
+    y: 112
+  - name: "sprite_2637"
+    width: 16
+    height: 16
+    x: 720
+    y: 112
+  - name: "sprite_2640"
+    width: 16
+    height: 16
+    x: 736
+    y: 112
+  - name: "sprite_2642"
+    width: 16
+    height: 16
+    x: 752
+    y: 112
+  - name: "sprite_2645"
+    width: 16
+    height: 16
+    x: 768
+    y: 112
+  - name: "sprite_2647"
+    width: 16
+    height: 16
+    x: 784
+    y: 112
+  - name: "sprite_2650"
+    width: 16
+    height: 16
+    x: 800
+    y: 112
+  - name: "sprite_2652"
+    width: 16
+    height: 16
+    x: 816
+    y: 112
+  - name: "sprite_2655"
+    width: 16
+    height: 16
+    x: 832
+    y: 112
+  - name: "sprite_2657"
+    width: 16
+    height: 16
+    x: 848
+    y: 112
+  - name: "sprite_2660"
+    width: 16
+    height: 16
+    x: 864
+    y: 112
+  - name: "sprite_2662"
+    width: 16
+    height: 16
+    x: 880
+    y: 112
+  - name: "sprite_2665"
+    width: 16
+    height: 16
+    x: 896
+    y: 112
+  - name: "sprite_2667"
+    width: 16
+    height: 16
+    x: 912
+    y: 112
+  - name: "sprite_2670"
+    width: 16
+    height: 16
+    x: 928
+    y: 112
+  - name: "sprite_2672"
+    width: 16
+    height: 16
+    x: 944
+    y: 112
+  - name: "sprite_2675"
+    width: 16
+    height: 16
+    x: 960
+    y: 112
+  - name: "sprite_2677"
+    width: 16
+    height: 16
+    x: 976
+    y: 112
+  - name: "sprite_2680"
+    width: 16
+    height: 16
+    x: 992
+    y: 112
+  - name: "sprite_2682"
+    width: 16
+    height: 16
+    x: 1008
+    y: 112
+  - name: "sprite_2689"
+    width: 16
+    height: 16
+    x: 0
+    y: 128
+  - name: "sprite_2691"
+    width: 16
+    height: 16
+    x: 16
+    y: 128
+  - name: "sprite_2694"
+    width: 16
+    height: 16
+    x: 32
+    y: 128
+  - name: "sprite_2696"
+    width: 16
+    height: 16
+    x: 48
+    y: 128
+  - name: "sprite_2699"
+    width: 16
+    height: 16
+    x: 64
+    y: 128
+  - name: "sprite_2701"
+    width: 16
+    height: 16
+    x: 80
+    y: 128
+  - name: "sprite_2704"
+    width: 16
+    height: 16
+    x: 96
+    y: 128
+  - name: "sprite_2706"
+    width: 16
+    height: 16
+    x: 112
+    y: 128
+  - name: "sprite_2709"
+    width: 16
+    height: 16
+    x: 128
+    y: 128
+  - name: "sprite_2711"
+    width: 16
+    height: 16
+    x: 144
+    y: 128
+  - name: "sprite_2714"
+    width: 16
+    height: 16
+    x: 160
+    y: 128
+  - name: "sprite_2716"
+    width: 16
+    height: 16
+    x: 176
+    y: 128
+  - name: "sprite_2816"
+    width: 16
+    height: 16
+    x: 192
+    y: 128
+  - name: "sprite_2817"
+    width: 16
+    height: 16
+    x: 208
+    y: 128
+  - name: "sprite_2818"
+    width: 16
+    height: 16
+    x: 224
+    y: 128
+  - name: "sprite_2819"
+    width: 16
+    height: 16
+    x: 240
+    y: 128
+  - name: "sprite_2821"
+    width: 16
+    height: 16
+    x: 256
+    y: 128
+  - name: "sprite_2822"
+    width: 16
+    height: 16
+    x: 272
+    y: 128
+  - name: "sprite_2823"
+    width: 16
+    height: 16
+    x: 288
+    y: 128
+  - name: "sprite_2824"
+    width: 16
+    height: 16
+    x: 304
+    y: 128
+  - name: "sprite_2826"
+    width: 16
+    height: 16
+    x: 320
+    y: 128
+  - name: "sprite_2827"
+    width: 16
+    height: 16
+    x: 336
+    y: 128
+  - name: "sprite_2828"
+    width: 16
+    height: 16
+    x: 352
+    y: 128
+  - name: "sprite_2829"
+    width: 16
+    height: 16
+    x: 368
+    y: 128
+  - name: "sprite_2831"
+    width: 16
+    height: 16
+    x: 384
+    y: 128
+  - name: "sprite_2832"
+    width: 16
+    height: 16
+    x: 400
+    y: 128
+  - name: "sprite_2833"
+    width: 16
+    height: 16
+    x: 416
+    y: 128
+  - name: "sprite_2834"
+    width: 16
+    height: 16
+    x: 432
+    y: 128
+  - name: "sprite_2836"
+    width: 16
+    height: 16
+    x: 448
+    y: 128
+  - name: "sprite_2837"
+    width: 16
+    height: 16
+    x: 464
+    y: 128
+  - name: "sprite_2838"
+    width: 16
+    height: 16
+    x: 480
+    y: 128
+  - name: "sprite_2839"
+    width: 16
+    height: 16
+    x: 496
+    y: 128
+  - name: "sprite_2841"
+    width: 16
+    height: 16
+    x: 512
+    y: 128
+  - name: "sprite_2842"
+    width: 16
+    height: 16
+    x: 528
+    y: 128
+  - name: "sprite_2843"
+    width: 16
+    height: 16
+    x: 544
+    y: 128
+  - name: "sprite_2844"
+    width: 16
+    height: 16
+    x: 560
+    y: 128
+  - name: "sprite_2846"
+    width: 16
+    height: 16
+    x: 576
+    y: 128
+  - name: "sprite_2847"
+    width: 16
+    height: 16
+    x: 592
+    y: 128
+  - name: "sprite_2848"
+    width: 16
+    height: 16
+    x: 608
+    y: 128
+  - name: "sprite_2849"
+    width: 16
+    height: 16
+    x: 624
+    y: 128
+  - name: "sprite_2851"
+    width: 16
+    height: 16
+    x: 640
+    y: 128
+  - name: "sprite_2852"
+    width: 16
+    height: 16
+    x: 656
+    y: 128
+  - name: "sprite_2853"
+    width: 16
+    height: 16
+    x: 672
+    y: 128
+  - name: "sprite_2854"
+    width: 16
+    height: 16
+    x: 688
+    y: 128
+  - name: "sprite_2856"
+    width: 16
+    height: 16
+    x: 704
+    y: 128
+  - name: "sprite_2857"
+    width: 16
+    height: 16
+    x: 720
+    y: 128
+  - name: "sprite_2858"
+    width: 16
+    height: 16
+    x: 736
+    y: 128
+  - name: "sprite_2859"
+    width: 16
+    height: 16
+    x: 752
+    y: 128
+  - name: "sprite_2861"
+    width: 16
+    height: 16
+    x: 768
+    y: 128
+  - name: "sprite_2862"
+    width: 16
+    height: 16
+    x: 784
+    y: 128
+  - name: "sprite_2863"
+    width: 16
+    height: 16
+    x: 800
+    y: 128
+  - name: "sprite_2864"
+    width: 16
+    height: 16
+    x: 816
+    y: 128
+  - name: "sprite_2866"
+    width: 16
+    height: 16
+    x: 832
+    y: 128
+  - name: "sprite_2867"
+    width: 16
+    height: 16
+    x: 848
+    y: 128
+  - name: "sprite_2868"
+    width: 16
+    height: 16
+    x: 864
+    y: 128
+  - name: "sprite_2869"
+    width: 16
+    height: 16
+    x: 880
+    y: 128
+  - name: "sprite_2871"
+    width: 16
+    height: 16
+    x: 896
+    y: 128
+  - name: "sprite_2872"
+    width: 16
+    height: 16
+    x: 912
+    y: 128
+  - name: "sprite_2873"
+    width: 16
+    height: 16
+    x: 928
+    y: 128
+  - name: "sprite_2874"
+    width: 16
+    height: 16
+    x: 944
+    y: 128
+  - name: "sprite_2881"
+    width: 16
+    height: 16
+    x: 960
+    y: 128
+  - name: "sprite_2883"
+    width: 16
+    height: 16
+    x: 976
+    y: 128
+  - name: "sprite_2886"
+    width: 16
+    height: 16
+    x: 992
+    y: 128
+  - name: "sprite_2888"
+    width: 16
+    height: 16
+    x: 1008
+    y: 128
+  - name: "sprite_2891"
+    width: 16
+    height: 16
+    x: 0
+    y: 144
+  - name: "sprite_2893"
+    width: 16
+    height: 16
+    x: 16
+    y: 144
+  - name: "sprite_2896"
+    width: 16
+    height: 16
+    x: 32
+    y: 144
+  - name: "sprite_2898"
+    width: 16
+    height: 16
+    x: 48
+    y: 144
+  - name: "sprite_2901"
+    width: 16
+    height: 16
+    x: 64
+    y: 144
+  - name: "sprite_2903"
+    width: 16
+    height: 16
+    x: 80
+    y: 144
+  - name: "sprite_2906"
+    width: 16
+    height: 16
+    x: 96
+    y: 144
+  - name: "sprite_2908"
+    width: 16
+    height: 16
+    x: 112
+    y: 144
+  - name: "sprite_2911"
+    width: 16
+    height: 16
+    x: 128
+    y: 144
+  - name: "sprite_2913"
+    width: 16
+    height: 16
+    x: 144
+    y: 144
+  - name: "sprite_2916"
+    width: 16
+    height: 16
+    x: 160
+    y: 144
+  - name: "sprite_2918"
+    width: 16
+    height: 16
+    x: 176
+    y: 144
+  - name: "sprite_2921"
+    width: 16
+    height: 16
+    x: 192
+    y: 144
+  - name: "sprite_2923"
+    width: 16
+    height: 16
+    x: 208
+    y: 144
+  - name: "sprite_2926"
+    width: 16
+    height: 16
+    x: 224
+    y: 144
+  - name: "sprite_2928"
+    width: 16
+    height: 16
+    x: 240
+    y: 144
+  - name: "sprite_2931"
+    width: 16
+    height: 16
+    x: 256
+    y: 144
+  - name: "sprite_2933"
+    width: 16
+    height: 16
+    x: 272
+    y: 144
+  - name: "sprite_2936"
+    width: 16
+    height: 16
+    x: 288
+    y: 144
+  - name: "sprite_2938"
+    width: 16
+    height: 16
+    x: 304
+    y: 144
+  - name: "sprite_2945"
+    width: 16
+    height: 16
+    x: 320
+    y: 144
+  - name: "sprite_2947"
+    width: 16
+    height: 16
+    x: 336
+    y: 144
+  - name: "sprite_2950"
+    width: 16
+    height: 16
+    x: 352
+    y: 144
+  - name: "sprite_2952"
+    width: 16
+    height: 16
+    x: 368
+    y: 144
+  - name: "sprite_2955"
+    width: 16
+    height: 16
+    x: 384
+    y: 144
+  - name: "sprite_2957"
+    width: 16
+    height: 16
+    x: 400
+    y: 144
+  - name: "sprite_2960"
+    width: 16
+    height: 16
+    x: 416
+    y: 144
+  - name: "sprite_2962"
+    width: 16
+    height: 16
+    x: 432
+    y: 144
+  - name: "sprite_2965"
+    width: 16
+    height: 16
+    x: 448
+    y: 144
+  - name: "sprite_2967"
+    width: 16
+    height: 16
+    x: 464
+    y: 144
+  - name: "sprite_2970"
+    width: 16
+    height: 16
+    x: 480
+    y: 144
+  - name: "sprite_2972"
+    width: 16
+    height: 16
+    x: 496
+    y: 144
+  - name: "sprite_3072"
+    width: 16
+    height: 16
+    x: 512
+    y: 144
+  - name: "sprite_3073"
+    width: 16
+    height: 16
+    x: 528
+    y: 144
+  - name: "sprite_3074"
+    width: 16
+    height: 16
+    x: 544
+    y: 144
+  - name: "sprite_3075"
+    width: 16
+    height: 16
+    x: 560
+    y: 144
+  - name: "sprite_3077"
+    width: 16
+    height: 16
+    x: 576
+    y: 144
+  - name: "sprite_3078"
+    width: 16
+    height: 16
+    x: 592
+    y: 144
+  - name: "sprite_3079"
+    width: 16
+    height: 16
+    x: 608
+    y: 144
+  - name: "sprite_3080"
+    width: 16
+    height: 16
+    x: 624
+    y: 144
+  - name: "sprite_3082"
+    width: 16
+    height: 16
+    x: 640
+    y: 144
+  - name: "sprite_3083"
+    width: 16
+    height: 16
+    x: 656
+    y: 144
+  - name: "sprite_3084"
+    width: 16
+    height: 16
+    x: 672
+    y: 144
+  - name: "sprite_3085"
+    width: 16
+    height: 16
+    x: 688
+    y: 144
+  - name: "sprite_3087"
+    width: 16
+    height: 16
+    x: 704
+    y: 144
+  - name: "sprite_3088"
+    width: 16
+    height: 16
+    x: 720
+    y: 144
+  - name: "sprite_3089"
+    width: 16
+    height: 16
+    x: 736
+    y: 144
+  - name: "sprite_3090"
+    width: 16
+    height: 16
+    x: 752
+    y: 144
+  - name: "sprite_3092"
+    width: 16
+    height: 16
+    x: 768
+    y: 144
+  - name: "sprite_3093"
+    width: 16
+    height: 16
+    x: 784
+    y: 144
+  - name: "sprite_3094"
+    width: 16
+    height: 16
+    x: 800
+    y: 144
+  - name: "sprite_3095"
+    width: 16
+    height: 16
+    x: 816
+    y: 144
+  - name: "sprite_3097"
+    width: 16
+    height: 16
+    x: 832
+    y: 144
+  - name: "sprite_3098"
+    width: 16
+    height: 16
+    x: 848
+    y: 144
+  - name: "sprite_3099"
+    width: 16
+    height: 16
+    x: 864
+    y: 144
+  - name: "sprite_3100"
+    width: 16
+    height: 16
+    x: 880
+    y: 144
+  - name: "sprite_3102"
+    width: 16
+    height: 16
+    x: 896
+    y: 144
+  - name: "sprite_3103"
+    width: 16
+    height: 16
+    x: 912
+    y: 144
+  - name: "sprite_3104"
+    width: 16
+    height: 16
+    x: 928
+    y: 144
+  - name: "sprite_3105"
+    width: 16
+    height: 16
+    x: 944
+    y: 144
+  - name: "sprite_3107"
+    width: 16
+    height: 16
+    x: 960
+    y: 144
+  - name: "sprite_3108"
+    width: 16
+    height: 16
+    x: 976
+    y: 144
+  - name: "sprite_3109"
+    width: 16
+    height: 16
+    x: 992
+    y: 144
+  - name: "sprite_3110"
+    width: 16
+    height: 16
+    x: 1008
+    y: 144
+  - name: "sprite_3112"
+    width: 16
+    height: 16
+    x: 0
+    y: 160
+  - name: "sprite_3113"
+    width: 16
+    height: 16
+    x: 16
+    y: 160
+  - name: "sprite_3114"
+    width: 16
+    height: 16
+    x: 32
+    y: 160
+  - name: "sprite_3115"
+    width: 16
+    height: 16
+    x: 48
+    y: 160
+  - name: "sprite_3117"
+    width: 16
+    height: 16
+    x: 64
+    y: 160
+  - name: "sprite_3118"
+    width: 16
+    height: 16
+    x: 80
+    y: 160
+  - name: "sprite_3119"
+    width: 16
+    height: 16
+    x: 96
+    y: 160
+  - name: "sprite_3120"
+    width: 16
+    height: 16
+    x: 112
+    y: 160
+  - name: "sprite_3122"
+    width: 16
+    height: 16
+    x: 128
+    y: 160
+  - name: "sprite_3123"
+    width: 16
+    height: 16
+    x: 144
+    y: 160
+  - name: "sprite_3124"
+    width: 16
+    height: 16
+    x: 160
+    y: 160
+  - name: "sprite_3125"
+    width: 16
+    height: 16
+    x: 176
+    y: 160
+  - name: "sprite_3127"
+    width: 16
+    height: 16
+    x: 192
+    y: 160
+  - name: "sprite_3128"
+    width: 16
+    height: 16
+    x: 208
+    y: 160
+  - name: "sprite_3129"
+    width: 16
+    height: 16
+    x: 224
+    y: 160
+  - name: "sprite_3130"
+    width: 16
+    height: 16
+    x: 240
+    y: 160
+  - name: "sprite_3137"
+    width: 16
+    height: 16
+    x: 256
+    y: 160
+  - name: "sprite_3139"
+    width: 16
+    height: 16
+    x: 272
+    y: 160
+  - name: "sprite_3142"
+    width: 16
+    height: 16
+    x: 288
+    y: 160
+  - name: "sprite_3144"
+    width: 16
+    height: 16
+    x: 304
+    y: 160
+  - name: "sprite_3147"
+    width: 16
+    height: 16
+    x: 320
+    y: 160
+  - name: "sprite_3149"
+    width: 16
+    height: 16
+    x: 336
+    y: 160
+  - name: "sprite_3152"
+    width: 16
+    height: 16
+    x: 352
+    y: 160
+  - name: "sprite_3154"
+    width: 16
+    height: 16
+    x: 368
+    y: 160
+  - name: "sprite_3157"
+    width: 16
+    height: 16
+    x: 384
+    y: 160
+  - name: "sprite_3159"
+    width: 16
+    height: 16
+    x: 400
+    y: 160
+  - name: "sprite_3162"
+    width: 16
+    height: 16
+    x: 416
+    y: 160
+  - name: "sprite_3164"
+    width: 16
+    height: 16
+    x: 432
+    y: 160
+  - name: "sprite_3167"
+    width: 16
+    height: 16
+    x: 448
+    y: 160
+  - name: "sprite_3169"
+    width: 16
+    height: 16
+    x: 464
+    y: 160
+  - name: "sprite_3172"
+    width: 16
+    height: 16
+    x: 480
+    y: 160
+  - name: "sprite_3174"
+    width: 16
+    height: 16
+    x: 496
+    y: 160
+  - name: "sprite_3177"
+    width: 16
+    height: 16
+    x: 512
+    y: 160
+  - name: "sprite_3179"
+    width: 16
+    height: 16
+    x: 528
+    y: 160
+  - name: "sprite_3182"
+    width: 16
+    height: 16
+    x: 544
+    y: 160
+  - name: "sprite_3184"
+    width: 16
+    height: 16
+    x: 560
+    y: 160
+  - name: "sprite_3187"
+    width: 16
+    height: 16
+    x: 576
+    y: 160
+  - name: "sprite_3189"
+    width: 16
+    height: 16
+    x: 592
+    y: 160
+  - name: "sprite_3192"
+    width: 16
+    height: 16
+    x: 608
+    y: 160
+  - name: "sprite_3194"
+    width: 16
+    height: 16
+    x: 624
+    y: 160
+  - name: "sprite_3201"
+    width: 16
+    height: 16
+    x: 640
+    y: 160
+  - name: "sprite_3203"
+    width: 16
+    height: 16
+    x: 656
+    y: 160
+  - name: "sprite_3206"
+    width: 16
+    height: 16
+    x: 672
+    y: 160
+  - name: "sprite_3208"
+    width: 16
+    height: 16
+    x: 688
+    y: 160
+  - name: "sprite_3211"
+    width: 16
+    height: 16
+    x: 704
+    y: 160
+  - name: "sprite_3213"
+    width: 16
+    height: 16
+    x: 720
+    y: 160
+  - name: "sprite_3216"
+    width: 16
+    height: 16
+    x: 736
+    y: 160
+  - name: "sprite_3218"
+    width: 16
+    height: 16
+    x: 752
+    y: 160
+  - name: "sprite_3221"
+    width: 16
+    height: 16
+    x: 768
+    y: 160
+  - name: "sprite_3223"
+    width: 16
+    height: 16
+    x: 784
+    y: 160
+  - name: "sprite_3226"
+    width: 16
+    height: 16
+    x: 800
+    y: 160
+  - name: "sprite_3228"
+    width: 16
+    height: 16
+    x: 816
+    y: 160
+  - name: "sprite_3328"
+    width: 16
+    height: 16
+    x: 832
+    y: 160
+  - name: "sprite_3333"
+    width: 16
+    height: 16
+    x: 848
+    y: 160
+  - name: "sprite_3334"
+    width: 16
+    height: 16
+    x: 864
+    y: 160
+  - name: "sprite_3335"
+    width: 16
+    height: 16
+    x: 880
+    y: 160
+  - name: "sprite_3336"
+    width: 16
+    height: 16
+    x: 896
+    y: 160
+  - name: "sprite_3338"
+    width: 16
+    height: 16
+    x: 912
+    y: 160
+  - name: "sprite_3343"
+    width: 16
+    height: 16
+    x: 928
+    y: 160
+  - name: "sprite_3344"
+    width: 16
+    height: 16
+    x: 944
+    y: 160
+  - name: "sprite_3345"
+    width: 16
+    height: 16
+    x: 960
+    y: 160
+  - name: "sprite_3346"
+    width: 16
+    height: 16
+    x: 976
+    y: 160
+  - name: "sprite_3348"
+    width: 16
+    height: 16
+    x: 992
+    y: 160
+  - name: "sprite_3353"
+    width: 16
+    height: 16
+    x: 1008
+    y: 160
+  - name: "sprite_3354"
+    width: 16
+    height: 16
+    x: 0
+    y: 176
+  - name: "sprite_3355"
+    width: 16
+    height: 16
+    x: 16
+    y: 176
+  - name: "sprite_3356"
+    width: 16
+    height: 16
+    x: 32
+    y: 176
+  - name: "sprite_3358"
+    width: 16
+    height: 16
+    x: 48
+    y: 176
+  - name: "sprite_3359"
+    width: 16
+    height: 16
+    x: 64
+    y: 176
+  - name: "sprite_3360"
+    width: 16
+    height: 16
+    x: 80
+    y: 176
+  - name: "sprite_3361"
+    width: 16
+    height: 16
+    x: 96
+    y: 176
+  - name: "sprite_3363"
+    width: 16
+    height: 16
+    x: 112
+    y: 176
+  - name: "sprite_3364"
+    width: 16
+    height: 16
+    x: 128
+    y: 176
+  - name: "sprite_3365"
+    width: 16
+    height: 16
+    x: 144
+    y: 176
+  - name: "sprite_3366"
+    width: 16
+    height: 16
+    x: 160
+    y: 176
+  - name: "sprite_3368"
+    width: 16
+    height: 16
+    x: 176
+    y: 176
+  - name: "sprite_3369"
+    width: 16
+    height: 16
+    x: 192
+    y: 176
+  - name: "sprite_3370"
+    width: 16
+    height: 16
+    x: 208
+    y: 176
+  - name: "sprite_3371"
+    width: 16
+    height: 16
+    x: 224
+    y: 176
+  - name: "sprite_3373"
+    width: 16
+    height: 16
+    x: 240
+    y: 176
+  - name: "sprite_3374"
+    width: 16
+    height: 16
+    x: 256
+    y: 176
+  - name: "sprite_3375"
+    width: 16
+    height: 16
+    x: 272
+    y: 176
+  - name: "sprite_3376"
+    width: 16
+    height: 16
+    x: 288
+    y: 176
+  - name: "sprite_3378"
+    width: 16
+    height: 16
+    x: 304
+    y: 176
+  - name: "sprite_3379"
+    width: 16
+    height: 16
+    x: 320
+    y: 176
+  - name: "sprite_3380"
+    width: 16
+    height: 16
+    x: 336
+    y: 176
+  - name: "sprite_3381"
+    width: 16
+    height: 16
+    x: 352
+    y: 176
+  - name: "sprite_3383"
+    width: 16
+    height: 16
+    x: 368
+    y: 176
+  - name: "sprite_3384"
+    width: 16
+    height: 16
+    x: 384
+    y: 176
+  - name: "sprite_3386"
+    width: 16
+    height: 16
+    x: 400
+    y: 176
+  - name: "sprite_3393"
+    width: 16
+    height: 16
+    x: 416
+    y: 176
+  - name: "sprite_3395"
+    width: 16
+    height: 16
+    x: 432
+    y: 176
+  - name: "sprite_3398"
+    width: 16
+    height: 16
+    x: 448
+    y: 176
+  - name: "sprite_3400"
+    width: 16
+    height: 16
+    x: 464
+    y: 176
+  - name: "sprite_3403"
+    width: 16
+    height: 16
+    x: 480
+    y: 176
+  - name: "sprite_3405"
+    width: 16
+    height: 16
+    x: 496
+    y: 176
+  - name: "sprite_3408"
+    width: 16
+    height: 16
+    x: 512
+    y: 176
+  - name: "sprite_3410"
+    width: 16
+    height: 16
+    x: 528
+    y: 176
+  - name: "sprite_3413"
+    width: 16
+    height: 16
+    x: 544
+    y: 176
+  - name: "sprite_3415"
+    width: 16
+    height: 16
+    x: 560
+    y: 176
+  - name: "sprite_3418"
+    width: 16
+    height: 16
+    x: 576
+    y: 176
+  - name: "sprite_3420"
+    width: 16
+    height: 16
+    x: 592
+    y: 176
+  - name: "sprite_3423"
+    width: 16
+    height: 16
+    x: 608
+    y: 176
+  - name: "sprite_3425"
+    width: 16
+    height: 16
+    x: 624
+    y: 176
+  - name: "sprite_3428"
+    width: 16
+    height: 16
+    x: 640
+    y: 176
+  - name: "sprite_3430"
+    width: 16
+    height: 16
+    x: 656
+    y: 176
+  - name: "sprite_3433"
+    width: 16
+    height: 16
+    x: 672
+    y: 176
+  - name: "sprite_3435"
+    width: 16
+    height: 16
+    x: 688
+    y: 176
+  - name: "sprite_3438"
+    width: 16
+    height: 16
+    x: 704
+    y: 176
+  - name: "sprite_3440"
+    width: 16
+    height: 16
+    x: 720
+    y: 176
+  - name: "sprite_3443"
+    width: 16
+    height: 16
+    x: 736
+    y: 176
+  - name: "sprite_3445"
+    width: 16
+    height: 16
+    x: 752
+    y: 176
+  - name: "sprite_3448"
+    width: 16
+    height: 16
+    x: 768
+    y: 176
+  - name: "sprite_3450"
+    width: 16
+    height: 16
+    x: 784
+    y: 176
+  - name: "sprite_3457"
+    width: 16
+    height: 16
+    x: 800
+    y: 176
+  - name: "sprite_3459"
+    width: 16
+    height: 16
+    x: 816
+    y: 176
+  - name: "sprite_3462"
+    width: 16
+    height: 16
+    x: 832
+    y: 176
+  - name: "sprite_3464"
+    width: 16
+    height: 16
+    x: 848
+    y: 176
+  - name: "sprite_3467"
+    width: 16
+    height: 16
+    x: 864
+    y: 176
+  - name: "sprite_3469"
+    width: 16
+    height: 16
+    x: 880
+    y: 176
+  - name: "sprite_3472"
+    width: 16
+    height: 16
+    x: 896
+    y: 176
+  - name: "sprite_3474"
+    width: 16
+    height: 16
+    x: 912
+    y: 176
+  - name: "sprite_3477"
+    width: 16
+    height: 16
+    x: 928
+    y: 176
+  - name: "sprite_3479"
+    width: 16
+    height: 16
+    x: 944
+    y: 176
+  - name: "sprite_3482"
+    width: 16
+    height: 16
+    x: 960
+    y: 176
+  - name: "sprite_3484"
+    width: 16
+    height: 16
+    x: 976
+    y: 176
+  - name: "sprite_3584"
+    width: 16
+    height: 16
+    x: 992
+    y: 176
+  - name: "sprite_3589"
+    width: 16
+    height: 16
+    x: 1008
+    y: 176
+  - name: "sprite_3594"
+    width: 16
+    height: 16
+    x: 0
+    y: 192
+  - name: "sprite_3599"
+    width: 16
+    height: 16
+    x: 16
+    y: 192
+  - name: "sprite_3604"
+    width: 16
+    height: 16
+    x: 32
+    y: 192
+  - name: "sprite_3609"
+    width: 16
+    height: 16
+    x: 48
+    y: 192
+  - name: "sprite_3614"
+    width: 16
+    height: 16
+    x: 64
+    y: 192
+  - name: "sprite_3615"
+    width: 16
+    height: 16
+    x: 80
+    y: 192
+  - name: "sprite_3622"
+    width: 16
+    height: 16
+    x: 96
+    y: 192
+  - name: "sprite_3624"
+    width: 16
+    height: 16
+    x: 112
+    y: 192
+  - name: "sprite_3625"
+    width: 16
+    height: 16
+    x: 128
+    y: 192
+  - name: "sprite_3626"
+    width: 16
+    height: 16
+    x: 144
+    y: 192
+  - name: "sprite_3627"
+    width: 16
+    height: 16
+    x: 160
+    y: 192
+  - name: "sprite_3629"
+    width: 16
+    height: 16
+    x: 176
+    y: 192
+  - name: "sprite_3630"
+    width: 16
+    height: 16
+    x: 192
+    y: 192
+  - name: "sprite_3631"
+    width: 16
+    height: 16
+    x: 208
+    y: 192
+  - name: "sprite_3632"
+    width: 16
+    height: 16
+    x: 224
+    y: 192
+  - name: "sprite_3634"
+    width: 16
+    height: 16
+    x: 240
+    y: 192
+  - name: "sprite_3635"
+    width: 16
+    height: 16
+    x: 256
+    y: 192
+  - name: "sprite_3636"
+    width: 16
+    height: 16
+    x: 272
+    y: 192
+  - name: "sprite_3637"
+    width: 16
+    height: 16
+    x: 288
+    y: 192
+  - name: "sprite_3639"
+    width: 16
+    height: 16
+    x: 304
+    y: 192
+  - name: "sprite_3640"
+    width: 16
+    height: 16
+    x: 320
+    y: 192
+  - name: "sprite_3641"
+    width: 16
+    height: 16
+    x: 336
+    y: 192
+  - name: "sprite_3642"
+    width: 16
+    height: 16
+    x: 352
+    y: 192
+  - name: "sprite_3649"
+    width: 16
+    height: 16
+    x: 368
+    y: 192
+  - name: "sprite_3651"
+    width: 16
+    height: 16
+    x: 384
+    y: 192
+  - name: "sprite_3654"
+    width: 16
+    height: 16
+    x: 400
+    y: 192
+  - name: "sprite_3656"
+    width: 16
+    height: 16
+    x: 416
+    y: 192
+  - name: "sprite_3659"
+    width: 16
+    height: 16
+    x: 432
+    y: 192
+  - name: "sprite_3661"
+    width: 16
+    height: 16
+    x: 448
+    y: 192
+  - name: "sprite_3664"
+    width: 16
+    height: 16
+    x: 464
+    y: 192
+  - name: "sprite_3666"
+    width: 16
+    height: 16
+    x: 480
+    y: 192
+  - name: "sprite_3669"
+    width: 16
+    height: 16
+    x: 496
+    y: 192
+  - name: "sprite_3671"
+    width: 16
+    height: 16
+    x: 512
+    y: 192
+  - name: "sprite_3674"
+    width: 16
+    height: 16
+    x: 528
+    y: 192
+  - name: "sprite_3676"
+    width: 16
+    height: 16
+    x: 544
+    y: 192
+  - name: "sprite_3679"
+    width: 16
+    height: 16
+    x: 560
+    y: 192
+  - name: "sprite_3681"
+    width: 16
+    height: 16
+    x: 576
+    y: 192
+  - name: "sprite_3689"
+    width: 16
+    height: 16
+    x: 592
+    y: 192
+  - name: "sprite_3691"
+    width: 16
+    height: 16
+    x: 608
+    y: 192
+  - name: "sprite_3694"
+    width: 16
+    height: 16
+    x: 624
+    y: 192
+  - name: "sprite_3696"
+    width: 16
+    height: 16
+    x: 640
+    y: 192
+  - name: "sprite_3699"
+    width: 16
+    height: 16
+    x: 656
+    y: 192
+  - name: "sprite_3701"
+    width: 16
+    height: 16
+    x: 672
+    y: 192
+  - name: "sprite_3704"
+    width: 16
+    height: 16
+    x: 688
+    y: 192
+  - name: "sprite_3706"
+    width: 16
+    height: 16
+    x: 704
+    y: 192
+  - name: "sprite_3713"
+    width: 16
+    height: 16
+    x: 720
+    y: 192
+  - name: "sprite_3715"
+    width: 16
+    height: 16
+    x: 736
+    y: 192
+  - name: "sprite_3718"
+    width: 16
+    height: 16
+    x: 752
+    y: 192
+  - name: "sprite_3720"
+    width: 16
+    height: 16
+    x: 768
+    y: 192
+  - name: "sprite_3723"
+    width: 16
+    height: 16
+    x: 784
+    y: 192
+  - name: "sprite_3725"
+    width: 16
+    height: 16
+    x: 800
+    y: 192
+  - name: "sprite_3728"
+    width: 16
+    height: 16
+    x: 816
+    y: 192
+  - name: "sprite_3730"
+    width: 16
+    height: 16
+    x: 832
+    y: 192
+  - name: "sprite_3733"
+    width: 16
+    height: 16
+    x: 848
+    y: 192
+  - name: "sprite_3735"
+    width: 16
+    height: 16
+    x: 864
+    y: 192
+  - name: "sprite_3738"
+    width: 16
+    height: 16
+    x: 880
+    y: 192
+  - name: "sprite_3740"
+    width: 16
+    height: 16
+    x: 896
+    y: 192
+  - name: "sprite_3742"
+    width: 16
+    height: 16
+    x: 912
+    y: 192
+  - name: "sprite_3743"
+    width: 16
+    height: 16
+    x: 928
+    y: 192
+  - name: "sprite_3840"
+    width: 16
+    height: 16
+    x: 944
+    y: 192
+  - name: "sprite_3845"
+    width: 16
+    height: 16
+    x: 960
+    y: 192
+  - name: "sprite_3846"
+    width: 16
+    height: 16
+    x: 976
+    y: 192
+  - name: "sprite_3847"
+    width: 16
+    height: 16
+    x: 992
+    y: 192
+  - name: "sprite_3848"
+    width: 16
+    height: 16
+    x: 1008
+    y: 192
+  - name: "sprite_3850"
+    width: 16
+    height: 16
+    x: 0
+    y: 208
+  - name: "sprite_3855"
+    width: 16
+    height: 16
+    x: 16
+    y: 208
+  - name: "sprite_3856"
+    width: 16
+    height: 16
+    x: 32
+    y: 208
+  - name: "sprite_3857"
+    width: 16
+    height: 16
+    x: 48
+    y: 208
+  - name: "sprite_3858"
+    width: 16
+    height: 16
+    x: 64
+    y: 208
+  - name: "sprite_3860"
+    width: 16
+    height: 16
+    x: 80
+    y: 208
+  - name: "sprite_3865"
+    width: 16
+    height: 16
+    x: 96
+    y: 208
+  - name: "sprite_3866"
+    width: 16
+    height: 16
+    x: 112
+    y: 208
+  - name: "sprite_3867"
+    width: 16
+    height: 16
+    x: 128
+    y: 208
+  - name: "sprite_3868"
+    width: 16
+    height: 16
+    x: 144
+    y: 208
+  - name: "sprite_3870"
+    width: 16
+    height: 16
+    x: 160
+    y: 208
+  - name: "sprite_3871"
+    width: 16
+    height: 16
+    x: 176
+    y: 208
+  - name: "sprite_3873"
+    width: 16
+    height: 16
+    x: 192
+    y: 208
+  - name: "sprite_3875"
+    width: 16
+    height: 16
+    x: 208
+    y: 208
+  - name: "sprite_3876"
+    width: 16
+    height: 16
+    x: 224
+    y: 208
+  - name: "sprite_3878"
+    width: 16
+    height: 16
+    x: 240
+    y: 208
+  - name: "sprite_3880"
+    width: 16
+    height: 16
+    x: 256
+    y: 208
+  - name: "sprite_3881"
+    width: 16
+    height: 16
+    x: 272
+    y: 208
+  - name: "sprite_3883"
+    width: 16
+    height: 16
+    x: 288
+    y: 208
+  - name: "sprite_3885"
+    width: 16
+    height: 16
+    x: 304
+    y: 208
+  - name: "sprite_3886"
+    width: 16
+    height: 16
+    x: 320
+    y: 208
+  - name: "sprite_3887"
+    width: 16
+    height: 16
+    x: 336
+    y: 208
+  - name: "sprite_3888"
+    width: 16
+    height: 16
+    x: 352
+    y: 208
+  - name: "sprite_3890"
+    width: 16
+    height: 16
+    x: 368
+    y: 208
+  - name: "sprite_3891"
+    width: 16
+    height: 16
+    x: 384
+    y: 208
+  - name: "sprite_3892"
+    width: 16
+    height: 16
+    x: 400
+    y: 208
+  - name: "sprite_3893"
+    width: 16
+    height: 16
+    x: 416
+    y: 208
+  - name: "sprite_3895"
+    width: 16
+    height: 16
+    x: 432
+    y: 208
+  - name: "sprite_3896"
+    width: 16
+    height: 16
+    x: 448
+    y: 208
+  - name: "sprite_3898"
+    width: 16
+    height: 16
+    x: 464
+    y: 208
+  - name: "sprite_3905"
+    width: 16
+    height: 16
+    x: 480
+    y: 208
+  - name: "sprite_3907"
+    width: 16
+    height: 16
+    x: 496
+    y: 208
+  - name: "sprite_3910"
+    width: 16
+    height: 16
+    x: 512
+    y: 208
+  - name: "sprite_3912"
+    width: 16
+    height: 16
+    x: 528
+    y: 208
+  - name: "sprite_3915"
+    width: 16
+    height: 16
+    x: 544
+    y: 208
+  - name: "sprite_3917"
+    width: 16
+    height: 16
+    x: 560
+    y: 208
+  - name: "sprite_3920"
+    width: 16
+    height: 16
+    x: 576
+    y: 208
+  - name: "sprite_3922"
+    width: 16
+    height: 16
+    x: 592
+    y: 208
+  - name: "sprite_3925"
+    width: 16
+    height: 16
+    x: 608
+    y: 208
+  - name: "sprite_3927"
+    width: 16
+    height: 16
+    x: 624
+    y: 208
+  - name: "sprite_3930"
+    width: 16
+    height: 16
+    x: 640
+    y: 208
+  - name: "sprite_3932"
+    width: 16
+    height: 16
+    x: 656
+    y: 208
+  - name: "sprite_3935"
+    width: 16
+    height: 16
+    x: 672
+    y: 208
+  - name: "sprite_3937"
+    width: 16
+    height: 16
+    x: 688
+    y: 208
+  - name: "sprite_3940"
+    width: 16
+    height: 16
+    x: 704
+    y: 208
+  - name: "sprite_3942"
+    width: 16
+    height: 16
+    x: 720
+    y: 208
+  - name: "sprite_3945"
+    width: 16
+    height: 16
+    x: 736
+    y: 208
+  - name: "sprite_3947"
+    width: 16
+    height: 16
+    x: 752
+    y: 208
+  - name: "sprite_3950"
+    width: 16
+    height: 16
+    x: 768
+    y: 208
+  - name: "sprite_3952"
+    width: 16
+    height: 16
+    x: 784
+    y: 208
+  - name: "sprite_3955"
+    width: 16
+    height: 16
+    x: 800
+    y: 208
+  - name: "sprite_3957"
+    width: 16
+    height: 16
+    x: 816
+    y: 208
+  - name: "sprite_3960"
+    width: 16
+    height: 16
+    x: 832
+    y: 208
+  - name: "sprite_3962"
+    width: 16
+    height: 16
+    x: 848
+    y: 208
+  - name: "sprite_3969"
+    width: 16
+    height: 16
+    x: 864
+    y: 208
+  - name: "sprite_3971"
+    width: 16
+    height: 16
+    x: 880
+    y: 208
+  - name: "sprite_3974"
+    width: 16
+    height: 16
+    x: 896
+    y: 208
+  - name: "sprite_3976"
+    width: 16
+    height: 16
+    x: 912
+    y: 208
+  - name: "sprite_3979"
+    width: 16
+    height: 16
+    x: 928
+    y: 208
+  - name: "sprite_3981"
+    width: 16
+    height: 16
+    x: 944
+    y: 208
+  - name: "sprite_3984"
+    width: 16
+    height: 16
+    x: 960
+    y: 208
+  - name: "sprite_3986"
+    width: 16
+    height: 16
+    x: 976
+    y: 208
+  - name: "sprite_3989"
+    width: 16
+    height: 16
+    x: 992
+    y: 208
+  - name: "sprite_3991"
+    width: 16
+    height: 16
+    x: 1008
+    y: 208
+  - name: "sprite_3994"
+    width: 16
+    height: 16
+    x: 0
+    y: 224
+  - name: "sprite_3996"
+    width: 16
+    height: 16
+    x: 16
+    y: 224
+  - name: "sprite_4096"
+    width: 16
+    height: 16
+    x: 32
+    y: 224
+  - name: "sprite_4097"
+    width: 16
+    height: 16
+    x: 48
+    y: 224
+  - name: "sprite_4098"
+    width: 16
+    height: 16
+    x: 64
+    y: 224
+  - name: "sprite_4099"
+    width: 16
+    height: 16
+    x: 80
+    y: 224
+  - name: "sprite_4101"
+    width: 16
+    height: 16
+    x: 96
+    y: 224
+  - name: "sprite_4102"
+    width: 16
+    height: 16
+    x: 112
+    y: 224
+  - name: "sprite_4103"
+    width: 16
+    height: 16
+    x: 128
+    y: 224
+  - name: "sprite_4104"
+    width: 16
+    height: 16
+    x: 144
+    y: 224
+  - name: "sprite_4106"
+    width: 16
+    height: 16
+    x: 160
+    y: 224
+  - name: "sprite_4107"
+    width: 16
+    height: 16
+    x: 176
+    y: 224
+  - name: "sprite_4108"
+    width: 16
+    height: 16
+    x: 192
+    y: 224
+  - name: "sprite_4109"
+    width: 16
+    height: 16
+    x: 208
+    y: 224
+  - name: "sprite_4111"
+    width: 16
+    height: 16
+    x: 224
+    y: 224
+  - name: "sprite_4112"
+    width: 16
+    height: 16
+    x: 240
+    y: 224
+  - name: "sprite_4113"
+    width: 16
+    height: 16
+    x: 256
+    y: 224
+  - name: "sprite_4114"
+    width: 16
+    height: 16
+    x: 272
+    y: 224
+  - name: "sprite_4116"
+    width: 16
+    height: 16
+    x: 288
+    y: 224
+  - name: "sprite_4117"
+    width: 16
+    height: 16
+    x: 304
+    y: 224
+  - name: "sprite_4118"
+    width: 16
+    height: 16
+    x: 320
+    y: 224
+  - name: "sprite_4119"
+    width: 16
+    height: 16
+    x: 336
+    y: 224
+  - name: "sprite_4121"
+    width: 16
+    height: 16
+    x: 352
+    y: 224
+  - name: "sprite_4122"
+    width: 16
+    height: 16
+    x: 368
+    y: 224
+  - name: "sprite_4123"
+    width: 16
+    height: 16
+    x: 384
+    y: 224
+  - name: "sprite_4124"
+    width: 16
+    height: 16
+    x: 400
+    y: 224
+  - name: "sprite_4126"
+    width: 16
+    height: 16
+    x: 416
+    y: 224
+  - name: "sprite_4127"
+    width: 16
+    height: 16
+    x: 432
+    y: 224
+  - name: "sprite_4129"
+    width: 16
+    height: 16
+    x: 448
+    y: 224
+  - name: "sprite_4131"
+    width: 16
+    height: 16
+    x: 464
+    y: 224
+  - name: "sprite_4132"
+    width: 16
+    height: 16
+    x: 480
+    y: 224
+  - name: "sprite_4134"
+    width: 16
+    height: 16
+    x: 496
+    y: 224
+  - name: "sprite_4136"
+    width: 16
+    height: 16
+    x: 512
+    y: 224
+  - name: "sprite_4137"
+    width: 16
+    height: 16
+    x: 528
+    y: 224
+  - name: "sprite_4138"
+    width: 16
+    height: 16
+    x: 544
+    y: 224
+  - name: "sprite_4139"
+    width: 16
+    height: 16
+    x: 560
+    y: 224
+  - name: "sprite_4141"
+    width: 16
+    height: 16
+    x: 576
+    y: 224
+  - name: "sprite_4142"
+    width: 16
+    height: 16
+    x: 592
+    y: 224
+  - name: "sprite_4143"
+    width: 16
+    height: 16
+    x: 608
+    y: 224
+  - name: "sprite_4144"
+    width: 16
+    height: 16
+    x: 624
+    y: 224
+  - name: "sprite_4146"
+    width: 16
+    height: 16
+    x: 640
+    y: 224
+  - name: "sprite_4147"
+    width: 16
+    height: 16
+    x: 656
+    y: 224
+  - name: "sprite_4148"
+    width: 16
+    height: 16
+    x: 672
+    y: 224
+  - name: "sprite_4149"
+    width: 16
+    height: 16
+    x: 688
+    y: 224
+  - name: "sprite_4151"
+    width: 16
+    height: 16
+    x: 704
+    y: 224
+  - name: "sprite_4152"
+    width: 16
+    height: 16
+    x: 720
+    y: 224
+  - name: "sprite_4153"
+    width: 16
+    height: 16
+    x: 736
+    y: 224
+  - name: "sprite_4154"
+    width: 16
+    height: 16
+    x: 752
+    y: 224
+  - name: "sprite_4161"
+    width: 16
+    height: 16
+    x: 768
+    y: 224
+  - name: "sprite_4163"
+    width: 16
+    height: 16
+    x: 784
+    y: 224
+  - name: "sprite_4166"
+    width: 16
+    height: 16
+    x: 800
+    y: 224
+  - name: "sprite_4168"
+    width: 16
+    height: 16
+    x: 816
+    y: 224
+  - name: "sprite_4171"
+    width: 16
+    height: 16
+    x: 832
+    y: 224
+  - name: "sprite_4173"
+    width: 16
+    height: 16
+    x: 848
+    y: 224
+  - name: "sprite_4176"
+    width: 16
+    height: 16
+    x: 864
+    y: 224
+  - name: "sprite_4178"
+    width: 16
+    height: 16
+    x: 880
+    y: 224
+  - name: "sprite_4181"
+    width: 16
+    height: 16
+    x: 896
+    y: 224
+  - name: "sprite_4183"
+    width: 16
+    height: 16
+    x: 912
+    y: 224
+  - name: "sprite_4186"
+    width: 16
+    height: 16
+    x: 928
+    y: 224
+  - name: "sprite_4188"
+    width: 16
+    height: 16
+    x: 944
+    y: 224
+  - name: "sprite_4191"
+    width: 16
+    height: 16
+    x: 960
+    y: 224
+  - name: "sprite_4193"
+    width: 16
+    height: 16
+    x: 976
+    y: 224
+  - name: "sprite_4196"
+    width: 16
+    height: 16
+    x: 992
+    y: 224
+  - name: "sprite_4198"
+    width: 16
+    height: 16
+    x: 1008
+    y: 224
+  - name: "sprite_4201"
+    width: 16
+    height: 16
+    x: 0
+    y: 240
+  - name: "sprite_4203"
+    width: 16
+    height: 16
+    x: 16
+    y: 240
+  - name: "sprite_4206"
+    width: 16
+    height: 16
+    x: 32
+    y: 240
+  - name: "sprite_4208"
+    width: 16
+    height: 16
+    x: 48
+    y: 240
+  - name: "sprite_4211"
+    width: 16
+    height: 16
+    x: 64
+    y: 240
+  - name: "sprite_4213"
+    width: 16
+    height: 16
+    x: 80
+    y: 240
+  - name: "sprite_4216"
+    width: 16
+    height: 16
+    x: 96
+    y: 240
+  - name: "sprite_4218"
+    width: 16
+    height: 16
+    x: 112
+    y: 240
+  - name: "sprite_4225"
+    width: 16
+    height: 16
+    x: 128
+    y: 240
+  - name: "sprite_4227"
+    width: 16
+    height: 16
+    x: 144
+    y: 240
+  - name: "sprite_4230"
+    width: 16
+    height: 16
+    x: 160
+    y: 240
+  - name: "sprite_4232"
+    width: 16
+    height: 16
+    x: 176
+    y: 240
+  - name: "sprite_4235"
+    width: 16
+    height: 16
+    x: 192
+    y: 240
+  - name: "sprite_4237"
+    width: 16
+    height: 16
+    x: 208
+    y: 240
+  - name: "sprite_4240"
+    width: 16
+    height: 16
+    x: 224
+    y: 240
+  - name: "sprite_4242"
+    width: 16
+    height: 16
+    x: 240
+    y: 240
+  - name: "sprite_4245"
+    width: 16
+    height: 16
+    x: 256
+    y: 240
+  - name: "sprite_4247"
+    width: 16
+    height: 16
+    x: 272
+    y: 240
+  - name: "sprite_4250"
+    width: 16
+    height: 16
+    x: 288
+    y: 240
+  - name: "sprite_4252"
+    width: 16
+    height: 16
+    x: 304
+    y: 240
+  - name: "sprite_4352"
+    width: 16
+    height: 16
+    x: 320
+    y: 240
+  - name: "sprite_4353"
+    width: 16
+    height: 16
+    x: 336
+    y: 240
+  - name: "sprite_4354"
+    width: 16
+    height: 16
+    x: 352
+    y: 240
+  - name: "sprite_4355"
+    width: 16
+    height: 16
+    x: 368
+    y: 240
+  - name: "sprite_4357"
+    width: 16
+    height: 16
+    x: 384
+    y: 240
+  - name: "sprite_4358"
+    width: 16
+    height: 16
+    x: 400
+    y: 240
+  - name: "sprite_4359"
+    width: 16
+    height: 16
+    x: 416
+    y: 240
+  - name: "sprite_4360"
+    width: 16
+    height: 16
+    x: 432
+    y: 240
+  - name: "sprite_4362"
+    width: 16
+    height: 16
+    x: 448
+    y: 240
+  - name: "sprite_4363"
+    width: 16
+    height: 16
+    x: 464
+    y: 240
+  - name: "sprite_4364"
+    width: 16
+    height: 16
+    x: 480
+    y: 240
+  - name: "sprite_4365"
+    width: 16
+    height: 16
+    x: 496
+    y: 240
+  - name: "sprite_4367"
+    width: 16
+    height: 16
+    x: 512
+    y: 240
+  - name: "sprite_4368"
+    width: 16
+    height: 16
+    x: 528
+    y: 240
+  - name: "sprite_4369"
+    width: 16
+    height: 16
+    x: 544
+    y: 240
+  - name: "sprite_4370"
+    width: 16
+    height: 16
+    x: 560
+    y: 240
+  - name: "sprite_4372"
+    width: 16
+    height: 16
+    x: 576
+    y: 240
+  - name: "sprite_4373"
+    width: 16
+    height: 16
+    x: 592
+    y: 240
+  - name: "sprite_4374"
+    width: 16
+    height: 16
+    x: 608
+    y: 240
+  - name: "sprite_4375"
+    width: 16
+    height: 16
+    x: 624
+    y: 240
+  - name: "sprite_4377"
+    width: 16
+    height: 16
+    x: 640
+    y: 240
+  - name: "sprite_4378"
+    width: 16
+    height: 16
+    x: 656
+    y: 240
+  - name: "sprite_4379"
+    width: 16
+    height: 16
+    x: 672
+    y: 240
+  - name: "sprite_4380"
+    width: 16
+    height: 16
+    x: 688
+    y: 240
+  - name: "sprite_4382"
+    width: 16
+    height: 16
+    x: 704
+    y: 240
+  - name: "sprite_4383"
+    width: 16
+    height: 16
+    x: 720
+    y: 240
+  - name: "sprite_4385"
+    width: 16
+    height: 16
+    x: 736
+    y: 240
+  - name: "sprite_4387"
+    width: 16
+    height: 16
+    x: 752
+    y: 240
+  - name: "sprite_4388"
+    width: 16
+    height: 16
+    x: 768
+    y: 240
+  - name: "sprite_4390"
+    width: 16
+    height: 16
+    x: 784
+    y: 240
+  - name: "sprite_4392"
+    width: 16
+    height: 16
+    x: 800
+    y: 240
+  - name: "sprite_4393"
+    width: 16
+    height: 16
+    x: 816
+    y: 240
+  - name: "sprite_4394"
+    width: 16
+    height: 16
+    x: 832
+    y: 240
+  - name: "sprite_4395"
+    width: 16
+    height: 16
+    x: 848
+    y: 240
+  - name: "sprite_4397"
+    width: 16
+    height: 16
+    x: 864
+    y: 240
+  - name: "sprite_4398"
+    width: 16
+    height: 16
+    x: 880
+    y: 240
+  - name: "sprite_4399"
+    width: 16
+    height: 16
+    x: 896
+    y: 240
+  - name: "sprite_4400"
+    width: 16
+    height: 16
+    x: 912
+    y: 240
+  - name: "sprite_4402"
+    width: 16
+    height: 16
+    x: 928
+    y: 240
+  - name: "sprite_4403"
+    width: 16
+    height: 16
+    x: 944
+    y: 240
+  - name: "sprite_4404"
+    width: 16
+    height: 16
+    x: 960
+    y: 240
+  - name: "sprite_4405"
+    width: 16
+    height: 16
+    x: 976
+    y: 240
+  - name: "sprite_4407"
+    width: 16
+    height: 16
+    x: 992
+    y: 240
+  - name: "sprite_4408"
+    width: 16
+    height: 16
+    x: 1008
+    y: 240
+  - name: "sprite_4409"
+    width: 16
+    height: 16
+    x: 0
+    y: 256
+  - name: "sprite_4410"
+    width: 16
+    height: 16
+    x: 16
+    y: 256
+  - name: "sprite_4417"
+    width: 16
+    height: 16
+    x: 32
+    y: 256
+  - name: "sprite_4419"
+    width: 16
+    height: 16
+    x: 48
+    y: 256
+  - name: "sprite_4422"
+    width: 16
+    height: 16
+    x: 64
+    y: 256
+  - name: "sprite_4424"
+    width: 16
+    height: 16
+    x: 80
+    y: 256
+  - name: "sprite_4427"
+    width: 16
+    height: 16
+    x: 96
+    y: 256
+  - name: "sprite_4429"
+    width: 16
+    height: 16
+    x: 112
+    y: 256
+  - name: "sprite_4432"
+    width: 16
+    height: 16
+    x: 128
+    y: 256
+  - name: "sprite_4434"
+    width: 16
+    height: 16
+    x: 144
+    y: 256
+  - name: "sprite_4437"
+    width: 16
+    height: 16
+    x: 160
+    y: 256
+  - name: "sprite_4439"
+    width: 16
+    height: 16
+    x: 176
+    y: 256
+  - name: "sprite_4442"
+    width: 16
+    height: 16
+    x: 192
+    y: 256
+  - name: "sprite_4444"
+    width: 16
+    height: 16
+    x: 208
+    y: 256
+  - name: "sprite_4447"
+    width: 16
+    height: 16
+    x: 224
+    y: 256
+  - name: "sprite_4449"
+    width: 16
+    height: 16
+    x: 240
+    y: 256
+  - name: "sprite_4452"
+    width: 16
+    height: 16
+    x: 256
+    y: 256
+  - name: "sprite_4454"
+    width: 16
+    height: 16
+    x: 272
+    y: 256
+  - name: "sprite_4457"
+    width: 16
+    height: 16
+    x: 288
+    y: 256
+  - name: "sprite_4459"
+    width: 16
+    height: 16
+    x: 304
+    y: 256
+  - name: "sprite_4462"
+    width: 16
+    height: 16
+    x: 320
+    y: 256
+  - name: "sprite_4464"
+    width: 16
+    height: 16
+    x: 336
+    y: 256
+  - name: "sprite_4467"
+    width: 16
+    height: 16
+    x: 352
+    y: 256
+  - name: "sprite_4469"
+    width: 16
+    height: 16
+    x: 368
+    y: 256
+  - name: "sprite_4472"
+    width: 16
+    height: 16
+    x: 384
+    y: 256
+  - name: "sprite_4474"
+    width: 16
+    height: 16
+    x: 400
+    y: 256
+  - name: "sprite_4481"
+    width: 16
+    height: 16
+    x: 416
+    y: 256
+  - name: "sprite_4483"
+    width: 16
+    height: 16
+    x: 432
+    y: 256
+  - name: "sprite_4486"
+    width: 16
+    height: 16
+    x: 448
+    y: 256
+  - name: "sprite_4488"
+    width: 16
+    height: 16
+    x: 464
+    y: 256
+  - name: "sprite_4491"
+    width: 16
+    height: 16
+    x: 480
+    y: 256
+  - name: "sprite_4493"
+    width: 16
+    height: 16
+    x: 496
+    y: 256
+  - name: "sprite_4496"
+    width: 16
+    height: 16
+    x: 512
+    y: 256
+  - name: "sprite_4498"
+    width: 16
+    height: 16
+    x: 528
+    y: 256
+  - name: "sprite_4501"
+    width: 16
+    height: 16
+    x: 544
+    y: 256
+  - name: "sprite_4503"
+    width: 16
+    height: 16
+    x: 560
+    y: 256
+  - name: "sprite_4506"
+    width: 16
+    height: 16
+    x: 576
+    y: 256
+  - name: "sprite_4508"
+    width: 16
+    height: 16
+    x: 592
+    y: 256
+  - name: "sprite_4608"
+    width: 16
+    height: 16
+    x: 608
+    y: 256
+  - name: "sprite_4609"
+    width: 16
+    height: 16
+    x: 624
+    y: 256
+  - name: "sprite_4610"
+    width: 16
+    height: 16
+    x: 640
+    y: 256
+  - name: "sprite_4611"
+    width: 16
+    height: 16
+    x: 656
+    y: 256
+  - name: "sprite_4613"
+    width: 16
+    height: 16
+    x: 672
+    y: 256
+  - name: "sprite_4614"
+    width: 16
+    height: 16
+    x: 688
+    y: 256
+  - name: "sprite_4615"
+    width: 16
+    height: 16
+    x: 704
+    y: 256
+  - name: "sprite_4616"
+    width: 16
+    height: 16
+    x: 720
+    y: 256
+  - name: "sprite_4618"
+    width: 16
+    height: 16
+    x: 736
+    y: 256
+  - name: "sprite_4619"
+    width: 16
+    height: 16
+    x: 752
+    y: 256
+  - name: "sprite_4620"
+    width: 16
+    height: 16
+    x: 768
+    y: 256
+  - name: "sprite_4621"
+    width: 16
+    height: 16
+    x: 784
+    y: 256
+  - name: "sprite_4623"
+    width: 16
+    height: 16
+    x: 800
+    y: 256
+  - name: "sprite_4624"
+    width: 16
+    height: 16
+    x: 816
+    y: 256
+  - name: "sprite_4625"
+    width: 16
+    height: 16
+    x: 832
+    y: 256
+  - name: "sprite_4626"
+    width: 16
+    height: 16
+    x: 848
+    y: 256
+  - name: "sprite_4628"
+    width: 16
+    height: 16
+    x: 864
+    y: 256
+  - name: "sprite_4629"
+    width: 16
+    height: 16
+    x: 880
+    y: 256
+  - name: "sprite_4630"
+    width: 16
+    height: 16
+    x: 896
+    y: 256
+  - name: "sprite_4631"
+    width: 16
+    height: 16
+    x: 912
+    y: 256
+  - name: "sprite_4633"
+    width: 16
+    height: 16
+    x: 928
+    y: 256
+  - name: "sprite_4634"
+    width: 16
+    height: 16
+    x: 944
+    y: 256
+  - name: "sprite_4635"
+    width: 16
+    height: 16
+    x: 960
+    y: 256
+  - name: "sprite_4636"
+    width: 16
+    height: 16
+    x: 976
+    y: 256
+  - name: "sprite_4638"
+    width: 16
+    height: 16
+    x: 992
+    y: 256
+  - name: "sprite_4639"
+    width: 16
+    height: 16
+    x: 1008
+    y: 256
+  - name: "sprite_4641"
+    width: 16
+    height: 16
+    x: 0
+    y: 272
+  - name: "sprite_4643"
+    width: 16
+    height: 16
+    x: 16
+    y: 272
+  - name: "sprite_4644"
+    width: 16
+    height: 16
+    x: 32
+    y: 272
+  - name: "sprite_4646"
+    width: 16
+    height: 16
+    x: 48
+    y: 272
+  - name: "sprite_4648"
+    width: 16
+    height: 16
+    x: 64
+    y: 272
+  - name: "sprite_4649"
+    width: 16
+    height: 16
+    x: 80
+    y: 272
+  - name: "sprite_4650"
+    width: 16
+    height: 16
+    x: 96
+    y: 272
+  - name: "sprite_4651"
+    width: 16
+    height: 16
+    x: 112
+    y: 272
+  - name: "sprite_4653"
+    width: 16
+    height: 16
+    x: 128
+    y: 272
+  - name: "sprite_4654"
+    width: 16
+    height: 16
+    x: 144
+    y: 272
+  - name: "sprite_4655"
+    width: 16
+    height: 16
+    x: 160
+    y: 272
+  - name: "sprite_4656"
+    width: 16
+    height: 16
+    x: 176
+    y: 272
+  - name: "sprite_4658"
+    width: 16
+    height: 16
+    x: 192
+    y: 272
+  - name: "sprite_4659"
+    width: 16
+    height: 16
+    x: 208
+    y: 272
+  - name: "sprite_4660"
+    width: 16
+    height: 16
+    x: 224
+    y: 272
+  - name: "sprite_4661"
+    width: 16
+    height: 16
+    x: 240
+    y: 272
+  - name: "sprite_4663"
+    width: 16
+    height: 16
+    x: 256
+    y: 272
+  - name: "sprite_4664"
+    width: 16
+    height: 16
+    x: 272
+    y: 272
+  - name: "sprite_4665"
+    width: 16
+    height: 16
+    x: 288
+    y: 272
+  - name: "sprite_4666"
+    width: 16
+    height: 16
+    x: 304
+    y: 272
+  - name: "sprite_4673"
+    width: 16
+    height: 16
+    x: 320
+    y: 272
+  - name: "sprite_4675"
+    width: 16
+    height: 16
+    x: 336
+    y: 272
+  - name: "sprite_4678"
+    width: 16
+    height: 16
+    x: 352
+    y: 272
+  - name: "sprite_4680"
+    width: 16
+    height: 16
+    x: 368
+    y: 272
+  - name: "sprite_4683"
+    width: 16
+    height: 16
+    x: 384
+    y: 272
+  - name: "sprite_4685"
+    width: 16
+    height: 16
+    x: 400
+    y: 272
+  - name: "sprite_4688"
+    width: 16
+    height: 16
+    x: 416
+    y: 272
+  - name: "sprite_4690"
+    width: 16
+    height: 16
+    x: 432
+    y: 272
+  - name: "sprite_4693"
+    width: 16
+    height: 16
+    x: 448
+    y: 272
+  - name: "sprite_4695"
+    width: 16
+    height: 16
+    x: 464
+    y: 272
+  - name: "sprite_4698"
+    width: 16
+    height: 16
+    x: 480
+    y: 272
+  - name: "sprite_4700"
+    width: 16
+    height: 16
+    x: 496
+    y: 272
+  - name: "sprite_4703"
+    width: 16
+    height: 16
+    x: 512
+    y: 272
+  - name: "sprite_4705"
+    width: 16
+    height: 16
+    x: 528
+    y: 272
+  - name: "sprite_4708"
+    width: 16
+    height: 16
+    x: 544
+    y: 272
+  - name: "sprite_4710"
+    width: 16
+    height: 16
+    x: 560
+    y: 272
+  - name: "sprite_4713"
+    width: 16
+    height: 16
+    x: 576
+    y: 272
+  - name: "sprite_4715"
+    width: 16
+    height: 16
+    x: 592
+    y: 272
+  - name: "sprite_4718"
+    width: 16
+    height: 16
+    x: 608
+    y: 272
+  - name: "sprite_4720"
+    width: 16
+    height: 16
+    x: 624
+    y: 272
+  - name: "sprite_4723"
+    width: 16
+    height: 16
+    x: 640
+    y: 272
+  - name: "sprite_4725"
+    width: 16
+    height: 16
+    x: 656
+    y: 272
+  - name: "sprite_4728"
+    width: 16
+    height: 16
+    x: 672
+    y: 272
+  - name: "sprite_4730"
+    width: 16
+    height: 16
+    x: 688
+    y: 272
+  - name: "sprite_4737"
+    width: 16
+    height: 16
+    x: 704
+    y: 272
+  - name: "sprite_4739"
+    width: 16
+    height: 16
+    x: 720
+    y: 272
+  - name: "sprite_4742"
+    width: 16
+    height: 16
+    x: 736
+    y: 272
+  - name: "sprite_4744"
+    width: 16
+    height: 16
+    x: 752
+    y: 272
+  - name: "sprite_4747"
+    width: 16
+    height: 16
+    x: 768
+    y: 272
+  - name: "sprite_4749"
+    width: 16
+    height: 16
+    x: 784
+    y: 272
+  - name: "sprite_4752"
+    width: 16
+    height: 16
+    x: 800
+    y: 272
+  - name: "sprite_4754"
+    width: 16
+    height: 16
+    x: 816
+    y: 272
+  - name: "sprite_4757"
+    width: 16
+    height: 16
+    x: 832
+    y: 272
+  - name: "sprite_4759"
+    width: 16
+    height: 16
+    x: 848
+    y: 272
+  - name: "sprite_4762"
+    width: 16
+    height: 16
+    x: 864
+    y: 272
+  - name: "sprite_4764"
+    width: 16
+    height: 16
+    x: 880
+    y: 272
+  - name: "sprite_4864"
+    width: 16
+    height: 16
+    x: 896
+    y: 272
+  - name: "sprite_4869"
+    width: 16
+    height: 16
+    x: 912
+    y: 272
+  - name: "sprite_4870"
+    width: 16
+    height: 16
+    x: 928
+    y: 272
+  - name: "sprite_4871"
+    width: 16
+    height: 16
+    x: 944
+    y: 272
+  - name: "sprite_4872"
+    width: 16
+    height: 16
+    x: 960
+    y: 272
+  - name: "sprite_4874"
+    width: 16
+    height: 16
+    x: 976
+    y: 272
+  - name: "sprite_4879"
+    width: 16
+    height: 16
+    x: 992
+    y: 272
+  - name: "sprite_4880"
+    width: 16
+    height: 16
+    x: 1008
+    y: 272
+  - name: "sprite_4881"
+    width: 16
+    height: 16
+    x: 0
+    y: 288
+  - name: "sprite_4882"
+    width: 16
+    height: 16
+    x: 16
+    y: 288
+  - name: "sprite_4884"
+    width: 16
+    height: 16
+    x: 32
+    y: 288
+  - name: "sprite_4889"
+    width: 16
+    height: 16
+    x: 48
+    y: 288
+  - name: "sprite_4890"
+    width: 16
+    height: 16
+    x: 64
+    y: 288
+  - name: "sprite_4891"
+    width: 16
+    height: 16
+    x: 80
+    y: 288
+  - name: "sprite_4892"
+    width: 16
+    height: 16
+    x: 96
+    y: 288
+  - name: "sprite_4929"
+    width: 16
+    height: 16
+    x: 112
+    y: 288
+  - name: "sprite_4931"
+    width: 16
+    height: 16
+    x: 128
+    y: 288
+  - name: "sprite_4934"
+    width: 16
+    height: 16
+    x: 144
+    y: 288
+  - name: "sprite_4936"
+    width: 16
+    height: 16
+    x: 160
+    y: 288
+  - name: "sprite_4939"
+    width: 16
+    height: 16
+    x: 176
+    y: 288
+  - name: "sprite_4941"
+    width: 16
+    height: 16
+    x: 192
+    y: 288
+  - name: "sprite_4944"
+    width: 16
+    height: 16
+    x: 208
+    y: 288
+  - name: "sprite_4946"
+    width: 16
+    height: 16
+    x: 224
+    y: 288
+  - name: "sprite_4949"
+    width: 16
+    height: 16
+    x: 240
+    y: 288
+  - name: "sprite_4951"
+    width: 16
+    height: 16
+    x: 256
+    y: 288
+  - name: "sprite_4954"
+    width: 16
+    height: 16
+    x: 272
+    y: 288
+  - name: "sprite_4956"
+    width: 16
+    height: 16
+    x: 288
+    y: 288
+  - name: "sprite_4993"
+    width: 16
+    height: 16
+    x: 304
+    y: 288
+  - name: "sprite_4995"
+    width: 16
+    height: 16
+    x: 320
+    y: 288
+  - name: "sprite_4998"
+    width: 16
+    height: 16
+    x: 336
+    y: 288
+  - name: "sprite_5000"
+    width: 16
+    height: 16
+    x: 352
+    y: 288
+  - name: "sprite_5003"
+    width: 16
+    height: 16
+    x: 368
+    y: 288
+  - name: "sprite_5005"
+    width: 16
+    height: 16
+    x: 384
+    y: 288
+  - name: "sprite_5008"
+    width: 16
+    height: 16
+    x: 400
+    y: 288
+  - name: "sprite_5010"
+    width: 16
+    height: 16
+    x: 416
+    y: 288
+  - name: "sprite_5013"
+    width: 16
+    height: 16
+    x: 432
+    y: 288
+  - name: "sprite_5015"
+    width: 16
+    height: 16
+    x: 448
+    y: 288
+  - name: "sprite_5018"
+    width: 16
+    height: 16
+    x: 464
+    y: 288
+  - name: "sprite_5020"
+    width: 16
+    height: 16
+    x: 480
+    y: 288
+  - name: "sprite_5120"
+    width: 16
+    height: 16
+    x: 496
+    y: 288
+  - name: "sprite_5125"
+    width: 16
+    height: 16
+    x: 512
+    y: 288
+  - name: "sprite_5130"
+    width: 16
+    height: 16
+    x: 528
+    y: 288
+  - name: "sprite_5135"
+    width: 16
+    height: 16
+    x: 544
+    y: 288
+  - name: "sprite_5140"
+    width: 16
+    height: 16
+    x: 560
+    y: 288
+  - name: "sprite_5145"
+    width: 16
+    height: 16
+    x: 576
+    y: 288
+  - name: "sprite_5185"
+    width: 16
+    height: 16
+    x: 592
+    y: 288
+  - name: "sprite_5187"
+    width: 16
+    height: 16
+    x: 608
+    y: 288
+  - name: "sprite_5190"
+    width: 16
+    height: 16
+    x: 624
+    y: 288
+  - name: "sprite_5192"
+    width: 16
+    height: 16
+    x: 640
+    y: 288
+  - name: "sprite_5195"
+    width: 16
+    height: 16
+    x: 656
+    y: 288
+  - name: "sprite_5197"
+    width: 16
+    height: 16
+    x: 672
+    y: 288
+  - name: "sprite_5200"
+    width: 16
+    height: 16
+    x: 688
+    y: 288
+  - name: "sprite_5202"
+    width: 16
+    height: 16
+    x: 704
+    y: 288
+  - name: "sprite_5205"
+    width: 16
+    height: 16
+    x: 720
+    y: 288
+  - name: "sprite_5207"
+    width: 16
+    height: 16
+    x: 736
+    y: 288
+  - name: "sprite_5210"
+    width: 16
+    height: 16
+    x: 752
+    y: 288
+  - name: "sprite_5212"
+    width: 16
+    height: 16
+    x: 768
+    y: 288
+  - name: "sprite_5249"
+    width: 16
+    height: 16
+    x: 784
+    y: 288
+  - name: "sprite_5251"
+    width: 16
+    height: 16
+    x: 800
+    y: 288
+  - name: "sprite_5254"
+    width: 16
+    height: 16
+    x: 816
+    y: 288
+  - name: "sprite_5256"
+    width: 16
+    height: 16
+    x: 832
+    y: 288
+  - name: "sprite_5259"
+    width: 16
+    height: 16
+    x: 848
+    y: 288
+  - name: "sprite_5261"
+    width: 16
+    height: 16
+    x: 864
+    y: 288
+  - name: "sprite_5264"
+    width: 16
+    height: 16
+    x: 880
+    y: 288
+  - name: "sprite_5266"
+    width: 16
+    height: 16
+    x: 896
+    y: 288
+  - name: "sprite_5269"
+    width: 16
+    height: 16
+    x: 912
+    y: 288
+  - name: "sprite_5271"
+    width: 16
+    height: 16
+    x: 928
+    y: 288
+  - name: "sprite_5274"
+    width: 16
+    height: 16
+    x: 944
+    y: 288
+  - name: "sprite_5276"
+    width: 16
+    height: 16
+    x: 960
+    y: 288
+  - name: "sprite_5376"
+    width: 16
+    height: 16
+    x: 976
+    y: 288
+  - name: "sprite_5381"
+    width: 16
+    height: 16
+    x: 992
+    y: 288
+  - name: "sprite_5382"
+    width: 16
+    height: 16
+    x: 1008
+    y: 288
+  - name: "sprite_5383"
+    width: 16
+    height: 16
+    x: 0
+    y: 304
+  - name: "sprite_5384"
+    width: 16
+    height: 16
+    x: 16
+    y: 304
+  - name: "sprite_5386"
+    width: 16
+    height: 16
+    x: 32
+    y: 304
+  - name: "sprite_5391"
+    width: 16
+    height: 16
+    x: 48
+    y: 304
+  - name: "sprite_5392"
+    width: 16
+    height: 16
+    x: 64
+    y: 304
+  - name: "sprite_5393"
+    width: 16
+    height: 16
+    x: 80
+    y: 304
+  - name: "sprite_5394"
+    width: 16
+    height: 16
+    x: 96
+    y: 304
+  - name: "sprite_5396"
+    width: 16
+    height: 16
+    x: 112
+    y: 304
+  - name: "sprite_5401"
+    width: 16
+    height: 16
+    x: 128
+    y: 304
+  - name: "sprite_5402"
+    width: 16
+    height: 16
+    x: 144
+    y: 304
+  - name: "sprite_5403"
+    width: 16
+    height: 16
+    x: 160
+    y: 304
+  - name: "sprite_5404"
+    width: 16
+    height: 16
+    x: 176
+    y: 304
+  - name: "sprite_5441"
+    width: 16
+    height: 16
+    x: 192
+    y: 304
+  - name: "sprite_5443"
+    width: 16
+    height: 16
+    x: 208
+    y: 304
+  - name: "sprite_5446"
+    width: 16
+    height: 16
+    x: 224
+    y: 304
+  - name: "sprite_5448"
+    width: 16
+    height: 16
+    x: 240
+    y: 304
+  - name: "sprite_5451"
+    width: 16
+    height: 16
+    x: 256
+    y: 304
+  - name: "sprite_5453"
+    width: 16
+    height: 16
+    x: 272
+    y: 304
+  - name: "sprite_5456"
+    width: 16
+    height: 16
+    x: 288
+    y: 304
+  - name: "sprite_5458"
+    width: 16
+    height: 16
+    x: 304
+    y: 304
+  - name: "sprite_5461"
+    width: 16
+    height: 16
+    x: 320
+    y: 304
+  - name: "sprite_5463"
+    width: 16
+    height: 16
+    x: 336
+    y: 304
+  - name: "sprite_5466"
+    width: 16
+    height: 16
+    x: 352
+    y: 304
+  - name: "sprite_5468"
+    width: 16
+    height: 16
+    x: 368
+    y: 304
+  - name: "sprite_5505"
+    width: 16
+    height: 16
+    x: 384
+    y: 304
+  - name: "sprite_5507"
+    width: 16
+    height: 16
+    x: 400
+    y: 304
+  - name: "sprite_5510"
+    width: 16
+    height: 16
+    x: 416
+    y: 304
+  - name: "sprite_5512"
+    width: 16
+    height: 16
+    x: 432
+    y: 304
+  - name: "sprite_5515"
+    width: 16
+    height: 16
+    x: 448
+    y: 304
+  - name: "sprite_5517"
+    width: 16
+    height: 16
+    x: 464
+    y: 304
+  - name: "sprite_5520"
+    width: 16
+    height: 16
+    x: 480
+    y: 304
+  - name: "sprite_5522"
+    width: 16
+    height: 16
+    x: 496
+    y: 304
+  - name: "sprite_5525"
+    width: 16
+    height: 16
+    x: 512
+    y: 304
+  - name: "sprite_5527"
+    width: 16
+    height: 16
+    x: 528
+    y: 304
+  - name: "sprite_5530"
+    width: 16
+    height: 16
+    x: 544
+    y: 304
+  - name: "sprite_5532"
+    width: 16
+    height: 16
+    x: 560
+    y: 304
+  - name: "sprite_5632"
+    width: 16
+    height: 16
+    x: 576
+    y: 304
+  - name: "sprite_5633"
+    width: 16
+    height: 16
+    x: 592
+    y: 304
+  - name: "sprite_5634"
+    width: 16
+    height: 16
+    x: 608
+    y: 304
+  - name: "sprite_5635"
+    width: 16
+    height: 16
+    x: 624
+    y: 304
+  - name: "sprite_5637"
+    width: 16
+    height: 16
+    x: 640
+    y: 304
+  - name: "sprite_5638"
+    width: 16
+    height: 16
+    x: 656
+    y: 304
+  - name: "sprite_5639"
+    width: 16
+    height: 16
+    x: 672
+    y: 304
+  - name: "sprite_5640"
+    width: 16
+    height: 16
+    x: 688
+    y: 304
+  - name: "sprite_5642"
+    width: 16
+    height: 16
+    x: 704
+    y: 304
+  - name: "sprite_5643"
+    width: 16
+    height: 16
+    x: 720
+    y: 304
+  - name: "sprite_5644"
+    width: 16
+    height: 16
+    x: 736
+    y: 304
+  - name: "sprite_5645"
+    width: 16
+    height: 16
+    x: 752
+    y: 304
+  - name: "sprite_5647"
+    width: 16
+    height: 16
+    x: 768
+    y: 304
+  - name: "sprite_5648"
+    width: 16
+    height: 16
+    x: 784
+    y: 304
+  - name: "sprite_5649"
+    width: 16
+    height: 16
+    x: 800
+    y: 304
+  - name: "sprite_5650"
+    width: 16
+    height: 16
+    x: 816
+    y: 304
+  - name: "sprite_5652"
+    width: 16
+    height: 16
+    x: 832
+    y: 304
+  - name: "sprite_5653"
+    width: 16
+    height: 16
+    x: 848
+    y: 304
+  - name: "sprite_5654"
+    width: 16
+    height: 16
+    x: 864
+    y: 304
+  - name: "sprite_5655"
+    width: 16
+    height: 16
+    x: 880
+    y: 304
+  - name: "sprite_5657"
+    width: 16
+    height: 16
+    x: 896
+    y: 304
+  - name: "sprite_5658"
+    width: 16
+    height: 16
+    x: 912
+    y: 304
+  - name: "sprite_5659"
+    width: 16
+    height: 16
+    x: 928
+    y: 304
+  - name: "sprite_5660"
+    width: 16
+    height: 16
+    x: 944
+    y: 304
+  - name: "sprite_5697"
+    width: 16
+    height: 16
+    x: 960
+    y: 304
+  - name: "sprite_5699"
+    width: 16
+    height: 16
+    x: 976
+    y: 304
+  - name: "sprite_5702"
+    width: 16
+    height: 16
+    x: 992
+    y: 304
+  - name: "sprite_5704"
+    width: 16
+    height: 16
+    x: 1008
+    y: 304
+  - name: "sprite_5707"
+    width: 16
+    height: 16
+    x: 0
+    y: 320
+  - name: "sprite_5709"
+    width: 16
+    height: 16
+    x: 16
+    y: 320
+  - name: "sprite_5712"
+    width: 16
+    height: 16
+    x: 32
+    y: 320
+  - name: "sprite_5714"
+    width: 16
+    height: 16
+    x: 48
+    y: 320
+  - name: "sprite_5717"
+    width: 16
+    height: 16
+    x: 64
+    y: 320
+  - name: "sprite_5719"
+    width: 16
+    height: 16
+    x: 80
+    y: 320
+  - name: "sprite_5722"
+    width: 16
+    height: 16
+    x: 96
+    y: 320
+  - name: "sprite_5724"
+    width: 16
+    height: 16
+    x: 112
+    y: 320
+  - name: "sprite_5761"
+    width: 16
+    height: 16
+    x: 128
+    y: 320
+  - name: "sprite_5763"
+    width: 16
+    height: 16
+    x: 144
+    y: 320
+  - name: "sprite_5766"
+    width: 16
+    height: 16
+    x: 160
+    y: 320
+  - name: "sprite_5768"
+    width: 16
+    height: 16
+    x: 176
+    y: 320
+  - name: "sprite_5771"
+    width: 16
+    height: 16
+    x: 192
+    y: 320
+  - name: "sprite_5773"
+    width: 16
+    height: 16
+    x: 208
+    y: 320
+  - name: "sprite_5776"
+    width: 16
+    height: 16
+    x: 224
+    y: 320
+  - name: "sprite_5778"
+    width: 16
+    height: 16
+    x: 240
+    y: 320
+  - name: "sprite_5781"
+    width: 16
+    height: 16
+    x: 256
+    y: 320
+  - name: "sprite_5783"
+    width: 16
+    height: 16
+    x: 272
+    y: 320
+  - name: "sprite_5786"
+    width: 16
+    height: 16
+    x: 288
+    y: 320
+  - name: "sprite_5788"
+    width: 16
+    height: 16
+    x: 304
+    y: 320
+  - name: "sprite_5888"
+    width: 16
+    height: 16
+    x: 320
+    y: 320
+  - name: "sprite_5889"
+    width: 16
+    height: 16
+    x: 336
+    y: 320
+  - name: "sprite_5890"
+    width: 16
+    height: 16
+    x: 352
+    y: 320
+  - name: "sprite_5891"
+    width: 16
+    height: 16
+    x: 368
+    y: 320
+  - name: "sprite_5893"
+    width: 16
+    height: 16
+    x: 384
+    y: 320
+  - name: "sprite_5894"
+    width: 16
+    height: 16
+    x: 400
+    y: 320
+  - name: "sprite_5895"
+    width: 16
+    height: 16
+    x: 416
+    y: 320
+  - name: "sprite_5896"
+    width: 16
+    height: 16
+    x: 432
+    y: 320
+  - name: "sprite_5898"
+    width: 16
+    height: 16
+    x: 448
+    y: 320
+  - name: "sprite_5899"
+    width: 16
+    height: 16
+    x: 464
+    y: 320
+  - name: "sprite_5900"
+    width: 16
+    height: 16
+    x: 480
+    y: 320
+  - name: "sprite_5901"
+    width: 16
+    height: 16
+    x: 496
+    y: 320
+  - name: "sprite_5903"
+    width: 16
+    height: 16
+    x: 512
+    y: 320
+  - name: "sprite_5904"
+    width: 16
+    height: 16
+    x: 528
+    y: 320
+  - name: "sprite_5905"
+    width: 16
+    height: 16
+    x: 544
+    y: 320
+  - name: "sprite_5906"
+    width: 16
+    height: 16
+    x: 560
+    y: 320
+  - name: "sprite_5908"
+    width: 16
+    height: 16
+    x: 576
+    y: 320
+  - name: "sprite_5909"
+    width: 16
+    height: 16
+    x: 592
+    y: 320
+  - name: "sprite_5910"
+    width: 16
+    height: 16
+    x: 608
+    y: 320
+  - name: "sprite_5911"
+    width: 16
+    height: 16
+    x: 624
+    y: 320
+  - name: "sprite_5913"
+    width: 16
+    height: 16
+    x: 640
+    y: 320
+  - name: "sprite_5914"
+    width: 16
+    height: 16
+    x: 656
+    y: 320
+  - name: "sprite_5915"
+    width: 16
+    height: 16
+    x: 672
+    y: 320
+  - name: "sprite_5916"
+    width: 16
+    height: 16
+    x: 688
+    y: 320
+  - name: "sprite_5953"
+    width: 16
+    height: 16
+    x: 704
+    y: 320
+  - name: "sprite_5955"
+    width: 16
+    height: 16
+    x: 720
+    y: 320
+  - name: "sprite_5958"
+    width: 16
+    height: 16
+    x: 736
+    y: 320
+  - name: "sprite_5960"
+    width: 16
+    height: 16
+    x: 752
+    y: 320
+  - name: "sprite_5963"
+    width: 16
+    height: 16
+    x: 768
+    y: 320
+  - name: "sprite_5965"
+    width: 16
+    height: 16
+    x: 784
+    y: 320
+  - name: "sprite_5968"
+    width: 16
+    height: 16
+    x: 800
+    y: 320
+  - name: "sprite_5970"
+    width: 16
+    height: 16
+    x: 816
+    y: 320
+  - name: "sprite_5973"
+    width: 16
+    height: 16
+    x: 832
+    y: 320
+  - name: "sprite_5975"
+    width: 16
+    height: 16
+    x: 848
+    y: 320
+  - name: "sprite_5978"
+    width: 16
+    height: 16
+    x: 864
+    y: 320
+  - name: "sprite_5980"
+    width: 16
+    height: 16
+    x: 880
+    y: 320
+  - name: "sprite_6017"
+    width: 16
+    height: 16
+    x: 896
+    y: 320
+  - name: "sprite_6019"
+    width: 16
+    height: 16
+    x: 912
+    y: 320
+  - name: "sprite_6022"
+    width: 16
+    height: 16
+    x: 928
+    y: 320
+  - name: "sprite_6024"
+    width: 16
+    height: 16
+    x: 944
+    y: 320
+  - name: "sprite_6027"
+    width: 16
+    height: 16
+    x: 960
+    y: 320
+  - name: "sprite_6029"
+    width: 16
+    height: 16
+    x: 976
+    y: 320
+  - name: "sprite_6032"
+    width: 16
+    height: 16
+    x: 992
+    y: 320
+  - name: "sprite_6034"
+    width: 16
+    height: 16
+    x: 1008
+    y: 320
+  - name: "sprite_6037"
+    width: 16
+    height: 16
+    x: 0
+    y: 336
+  - name: "sprite_6039"
+    width: 16
+    height: 16
+    x: 16
+    y: 336
+  - name: "sprite_6042"
+    width: 16
+    height: 16
+    x: 32
+    y: 336
+  - name: "sprite_6044"
+    width: 16
+    height: 16
+    x: 48
+    y: 336
+  - name: "sprite_6144"
+    width: 16
+    height: 16
+    x: 64
+    y: 336
+  - name: "sprite_6145"
+    width: 16
+    height: 16
+    x: 80
+    y: 336
+  - name: "sprite_6146"
+    width: 16
+    height: 16
+    x: 96
+    y: 336
+  - name: "sprite_6147"
+    width: 16
+    height: 16
+    x: 112
+    y: 336
+  - name: "sprite_6149"
+    width: 16
+    height: 16
+    x: 128
+    y: 336
+  - name: "sprite_6150"
+    width: 16
+    height: 16
+    x: 144
+    y: 336
+  - name: "sprite_6151"
+    width: 16
+    height: 16
+    x: 160
+    y: 336
+  - name: "sprite_6152"
+    width: 16
+    height: 16
+    x: 176
+    y: 336
+  - name: "sprite_6154"
+    width: 16
+    height: 16
+    x: 192
+    y: 336
+  - name: "sprite_6155"
+    width: 16
+    height: 16
+    x: 208
+    y: 336
+  - name: "sprite_6156"
+    width: 16
+    height: 16
+    x: 224
+    y: 336
+  - name: "sprite_6157"
+    width: 16
+    height: 16
+    x: 240
+    y: 336
+  - name: "sprite_6159"
+    width: 16
+    height: 16
+    x: 256
+    y: 336
+  - name: "sprite_6160"
+    width: 16
+    height: 16
+    x: 272
+    y: 336
+  - name: "sprite_6161"
+    width: 16
+    height: 16
+    x: 288
+    y: 336
+  - name: "sprite_6162"
+    width: 16
+    height: 16
+    x: 304
+    y: 336
+  - name: "sprite_6164"
+    width: 16
+    height: 16
+    x: 320
+    y: 336
+  - name: "sprite_6165"
+    width: 16
+    height: 16
+    x: 336
+    y: 336
+  - name: "sprite_6166"
+    width: 16
+    height: 16
+    x: 352
+    y: 336
+  - name: "sprite_6167"
+    width: 16
+    height: 16
+    x: 368
+    y: 336
+  - name: "sprite_6169"
+    width: 16
+    height: 16
+    x: 384
+    y: 336
+  - name: "sprite_6170"
+    width: 16
+    height: 16
+    x: 400
+    y: 336
+  - name: "sprite_6171"
+    width: 16
+    height: 16
+    x: 416
+    y: 336
+  - name: "sprite_6172"
+    width: 16
+    height: 16
+    x: 432
+    y: 336
+  - name: "sprite_6209"
+    width: 16
+    height: 16
+    x: 448
+    y: 336
+  - name: "sprite_6211"
+    width: 16
+    height: 16
+    x: 464
+    y: 336
+  - name: "sprite_6214"
+    width: 16
+    height: 16
+    x: 480
+    y: 336
+  - name: "sprite_6216"
+    width: 16
+    height: 16
+    x: 496
+    y: 336
+  - name: "sprite_6219"
+    width: 16
+    height: 16
+    x: 512
+    y: 336
+  - name: "sprite_6221"
+    width: 16
+    height: 16
+    x: 528
+    y: 336
+  - name: "sprite_6224"
+    width: 16
+    height: 16
+    x: 544
+    y: 336
+  - name: "sprite_6226"
+    width: 16
+    height: 16
+    x: 560
+    y: 336
+  - name: "sprite_6229"
+    width: 16
+    height: 16
+    x: 576
+    y: 336
+  - name: "sprite_6231"
+    width: 16
+    height: 16
+    x: 592
+    y: 336
+  - name: "sprite_6234"
+    width: 16
+    height: 16
+    x: 608
+    y: 336
+  - name: "sprite_6236"
+    width: 16
+    height: 16
+    x: 624
+    y: 336
+  - name: "sprite_6273"
+    width: 16
+    height: 16
+    x: 640
+    y: 336
+  - name: "sprite_6275"
+    width: 16
+    height: 16
+    x: 656
+    y: 336
+  - name: "sprite_6278"
+    width: 16
+    height: 16
+    x: 672
+    y: 336
+  - name: "sprite_6280"
+    width: 16
+    height: 16
+    x: 688
+    y: 336
+  - name: "sprite_6283"
+    width: 16
+    height: 16
+    x: 704
+    y: 336
+  - name: "sprite_6285"
+    width: 16
+    height: 16
+    x: 720
+    y: 336
+  - name: "sprite_6288"
+    width: 16
+    height: 16
+    x: 736
+    y: 336
+  - name: "sprite_6290"
+    width: 16
+    height: 16
+    x: 752
+    y: 336
+  - name: "sprite_6293"
+    width: 16
+    height: 16
+    x: 768
+    y: 336
+  - name: "sprite_6295"
+    width: 16
+    height: 16
+    x: 784
+    y: 336
+  - name: "sprite_6298"
+    width: 16
+    height: 16
+    x: 800
+    y: 336
+  - name: "sprite_6300"
+    width: 16
+    height: 16
+    x: 816
+    y: 336
+  - name: "sprite_6400"
+    width: 16
+    height: 16
+    x: 832
+    y: 336
+  - name: "sprite_6405"
+    width: 16
+    height: 16
+    x: 848
+    y: 336
+  - name: "sprite_6406"
+    width: 16
+    height: 16
+    x: 864
+    y: 336
+  - name: "sprite_6407"
+    width: 16
+    height: 16
+    x: 880
+    y: 336
+  - name: "sprite_6408"
+    width: 16
+    height: 16
+    x: 896
+    y: 336
+  - name: "sprite_6410"
+    width: 16
+    height: 16
+    x: 912
+    y: 336
+  - name: "sprite_6415"
+    width: 16
+    height: 16
+    x: 928
+    y: 336
+  - name: "sprite_6416"
+    width: 16
+    height: 16
+    x: 944
+    y: 336
+  - name: "sprite_6417"
+    width: 16
+    height: 16
+    x: 960
+    y: 336
+  - name: "sprite_6418"
+    width: 16
+    height: 16
+    x: 976
+    y: 336
+  - name: "sprite_6420"
+    width: 16
+    height: 16
+    x: 992
+    y: 336
+  - name: "sprite_6425"
+    width: 16
+    height: 16
+    x: 1008
+    y: 336
+  - name: "sprite_6426"
+    width: 16
+    height: 16
+    x: 0
+    y: 352
+  - name: "sprite_6427"
+    width: 16
+    height: 16
+    x: 16
+    y: 352
+  - name: "sprite_6428"
+    width: 16
+    height: 16
+    x: 32
+    y: 352
+  - name: "sprite_6465"
+    width: 16
+    height: 16
+    x: 48
+    y: 352
+  - name: "sprite_6467"
+    width: 16
+    height: 16
+    x: 64
+    y: 352
+  - name: "sprite_6470"
+    width: 16
+    height: 16
+    x: 80
+    y: 352
+  - name: "sprite_6472"
+    width: 16
+    height: 16
+    x: 96
+    y: 352
+  - name: "sprite_6475"
+    width: 16
+    height: 16
+    x: 112
+    y: 352
+  - name: "sprite_6477"
+    width: 16
+    height: 16
+    x: 128
+    y: 352
+  - name: "sprite_6480"
+    width: 16
+    height: 16
+    x: 144
+    y: 352
+  - name: "sprite_6482"
+    width: 16
+    height: 16
+    x: 160
+    y: 352
+  - name: "sprite_6485"
+    width: 16
+    height: 16
+    x: 176
+    y: 352
+  - name: "sprite_6487"
+    width: 16
+    height: 16
+    x: 192
+    y: 352
+  - name: "sprite_6490"
+    width: 16
+    height: 16
+    x: 208
+    y: 352
+  - name: "sprite_6492"
+    width: 16
+    height: 16
+    x: 224
+    y: 352
+  - name: "sprite_6529"
+    width: 16
+    height: 16
+    x: 240
+    y: 352
+  - name: "sprite_6531"
+    width: 16
+    height: 16
+    x: 256
+    y: 352
+  - name: "sprite_6534"
+    width: 16
+    height: 16
+    x: 272
+    y: 352
+  - name: "sprite_6536"
+    width: 16
+    height: 16
+    x: 288
+    y: 352
+  - name: "sprite_6539"
+    width: 16
+    height: 16
+    x: 304
+    y: 352
+  - name: "sprite_6541"
+    width: 16
+    height: 16
+    x: 320
+    y: 352
+  - name: "sprite_6544"
+    width: 16
+    height: 16
+    x: 336
+    y: 352
+  - name: "sprite_6546"
+    width: 16
+    height: 16
+    x: 352
+    y: 352
+  - name: "sprite_6549"
+    width: 16
+    height: 16
+    x: 368
+    y: 352
+  - name: "sprite_6551"
+    width: 16
+    height: 16
+    x: 384
+    y: 352
+  - name: "sprite_6554"
+    width: 16
+    height: 16
+    x: 400
+    y: 352
+  - name: "sprite_6556"
+    width: 16
+    height: 16
+    x: 416
+    y: 352
+  - name: "sprite_6656"
+    width: 16
+    height: 16
+    x: 432
+    y: 352
+  - name: "sprite_6661"
+    width: 16
+    height: 16
+    x: 448
+    y: 352
+  - name: "sprite_6666"
+    width: 16
+    height: 16
+    x: 464
+    y: 352
+  - name: "sprite_6671"
+    width: 16
+    height: 16
+    x: 480
+    y: 352
+  - name: "sprite_6676"
+    width: 16
+    height: 16
+    x: 496
+    y: 352
+  - name: "sprite_6681"
+    width: 16
+    height: 16
+    x: 512
+    y: 352
+  - name: "sprite_6721"
+    width: 16
+    height: 16
+    x: 528
+    y: 352
+  - name: "sprite_6723"
+    width: 16
+    height: 16
+    x: 544
+    y: 352
+  - name: "sprite_6726"
+    width: 16
+    height: 16
+    x: 560
+    y: 352
+  - name: "sprite_6728"
+    width: 16
+    height: 16
+    x: 576
+    y: 352
+  - name: "sprite_6731"
+    width: 16
+    height: 16
+    x: 592
+    y: 352
+  - name: "sprite_6733"
+    width: 16
+    height: 16
+    x: 608
+    y: 352
+  - name: "sprite_6736"
+    width: 16
+    height: 16
+    x: 624
+    y: 352
+  - name: "sprite_6738"
+    width: 16
+    height: 16
+    x: 640
+    y: 352
+  - name: "sprite_6741"
+    width: 16
+    height: 16
+    x: 656
+    y: 352
+  - name: "sprite_6743"
+    width: 16
+    height: 16
+    x: 672
+    y: 352
+  - name: "sprite_6746"
+    width: 16
+    height: 16
+    x: 688
+    y: 352
+  - name: "sprite_6748"
+    width: 16
+    height: 16
+    x: 704
+    y: 352
+  - name: "sprite_6785"
+    width: 16
+    height: 16
+    x: 720
+    y: 352
+  - name: "sprite_6787"
+    width: 16
+    height: 16
+    x: 736
+    y: 352
+  - name: "sprite_6790"
+    width: 16
+    height: 16
+    x: 752
+    y: 352
+  - name: "sprite_6792"
+    width: 16
+    height: 16
+    x: 768
+    y: 352
+  - name: "sprite_6795"
+    width: 16
+    height: 16
+    x: 784
+    y: 352
+  - name: "sprite_6797"
+    width: 16
+    height: 16
+    x: 800
+    y: 352
+  - name: "sprite_6800"
+    width: 16
+    height: 16
+    x: 816
+    y: 352
+  - name: "sprite_6802"
+    width: 16
+    height: 16
+    x: 832
+    y: 352
+  - name: "sprite_6805"
+    width: 16
+    height: 16
+    x: 848
+    y: 352
+  - name: "sprite_6807"
+    width: 16
+    height: 16
+    x: 864
+    y: 352
+  - name: "sprite_6810"
+    width: 16
+    height: 16
+    x: 880
+    y: 352
+  - name: "sprite_6812"
+    width: 16
+    height: 16
+    x: 896
+    y: 352
+  - name: "star"
+    width: 16
+    height: 16
+    x: 912
+    y: 352
+  - name: "tan-bricks"
+    width: 16
+    height: 16
+    x: 928
+    y: 352
+  - name: "tan-castle"
+    width: 16
+    height: 16
+    x: 944
+    y: 352
+  - name: "tan-coin-b-block"
+    width: 16
+    height: 16
+    x: 960
+    y: 352
+  - name: "tan-coin-block"
+    width: 16
+    height: 16
+    x: 976
+    y: 352
+  - name: "tan-exclam-b-block"
+    width: 16
+    height: 16
+    x: 992
+    y: 352
+  - name: "tan-exclam-block"
+    width: 16
+    height: 16
+    x: 1008
+    y: 352
+  - name: "tan-explos-b-block"
+    width: 16
+    height: 16
+    x: 0
+    y: 368
+  - name: "tan-explos-block"
+    width: 16
+    height: 16
+    x: 16
+    y: 368
+  - name: "tan-pattern-1"
+    width: 16
+    height: 16
+    x: 32
+    y: 368
+  - name: "tan-pattern-2"
+    width: 16
+    height: 16
+    x: 48
+    y: 368
+  - name: "tan-pattern-3"
+    width: 16
+    height: 16
+    x: 64
+    y: 368
+  - name: "tan-pattern-4"
+    width: 16
+    height: 16
+    x: 80
+    y: 368
+  - name: "tan-pattern-5"
+    width: 16
+    height: 16
+    x: 96
+    y: 368
+  - name: "tan-pattern-6"
+    width: 16
+    height: 16
+    x: 112
+    y: 368
+  - name: "tan-pattern-7"
+    width: 16
+    height: 16
+    x: 128
+    y: 368
+  - name: "tan-pattern-8"
+    width: 16
+    height: 16
+    x: 144
+    y: 368
+  - name: "tan-pattern-9"
+    width: 16
+    height: 16
+    x: 160
+    y: 368
+  - name: "tan-pattern-10"
+    width: 16
+    height: 16
+    x: 176
+    y: 368
+  - name: "tan-wood"
+    width: 16
+    height: 16
+    x: 192
+    y: 368
+  - name: "torch-1"
+    width: 16
+    height: 16
+    x: 208
+    y: 368
+  - name: "torch-2"
+    width: 16
+    height: 16
+    x: 224
+    y: 368
+  - name: "torch-unlit"
+    width: 16
+    height: 16
+    x: 240
+    y: 368
+  - name: "ui-blue-gem"
+    width: 16
+    height: 16
+    x: 256
+    y: 368
+  - name: "ui-green-gem"
+    width: 16
+    height: 16
+    x: 272
+    y: 368
+  - name: "ui-heart-25"
+    width: 16
+    height: 16
+    x: 288
+    y: 368
+  - name: "ui-heart-50"
+    width: 16
+    height: 16
+    x: 304
+    y: 368
+  - name: "ui-heart-75"
+    width: 16
+    height: 16
+    x: 320
+    y: 368
+  - name: "ui-heart-empty"
+    width: 16
+    height: 16
+    x: 336
+    y: 368
+  - name: "ui-heart-full"
+    width: 16
+    height: 16
+    x: 352
+    y: 368
+  - name: "ui-red-gem"
+    width: 16
+    height: 16
+    x: 368
+    y: 368
+  - name: "ui-yellow-gem"
+    width: 16
+    height: 16
+    x: 384
+    y: 368
+  - name: "water-bottom"
+    width: 16
+    height: 16
+    x: 400
+    y: 368
+  - name: "water-bottom-b"
+    width: 16
+    height: 16
+    x: 416
+    y: 368
+  - name: "water-top"
+    width: 16
+    height: 16
+    x: 432
+    y: 368
+  - name: "water-top-b"
+    width: 16
+    height: 16
+    x: 448
+    y: 368
+  - name: "win-arched"
+    width: 16
+    height: 16
+    x: 464
+    y: 368
+  - name: "win-arched-castle"
+    width: 16
+    height: 16
+    x: 480
+    y: 368
+  - name: "win-arched-pane"
+    width: 16
+    height: 16
+    x: 496
+    y: 368
+  - name: "win-arched-pane-castle"
+    width: 16
+    height: 16
+    x: 512
+    y: 368
+  - name: "win-square"
+    width: 16
+    height: 16
+    x: 528
+    y: 368
+  - name: "win-square-castle"
+    width: 16
+    height: 16
+    x: 544
+    y: 368
+  - name: "win-square-pane"
+    width: 16
+    height: 16
+    x: 560
+    y: 368
+  - name: "win-square-pane-castle"
+    width: 16
+    height: 16
+    x: 576
+    y: 368
+  - name: "yellow-bricks"
+    width: 16
+    height: 16
+    x: 592
+    y: 368
+  - name: "yellow-cacti"
+    width: 16
+    height: 16
+    x: 608
+    y: 368
+  - name: "yellow-castle"
+    width: 16
+    height: 16
+    x: 624
+    y: 368
+  - name: "yellow-coin-b-block"
+    width: 16
+    height: 16
+    x: 640
+    y: 368
+  - name: "yellow-coin-block"
+    width: 16
+    height: 16
+    x: 656
+    y: 368
+  - name: "yellow-exclam-b-block"
+    width: 16
+    height: 16
+    x: 672
+    y: 368
+  - name: "yellow-exclam-block"
+    width: 16
+    height: 16
+    x: 688
+    y: 368
+  - name: "yellow-explos-b-block"
+    width: 16
+    height: 16
+    x: 704
+    y: 368
+  - name: "yellow-explos-block"
+    width: 16
+    height: 16
+    x: 720
+    y: 368
+  - name: "yellow-fireball-1"
+    width: 16
+    height: 16
+    x: 736
+    y: 368
+  - name: "yellow-fireball-1"
+    width: 16
+    height: 16
+    x: 752
+    y: 368
+  - name: "yellow-fireball-2"
+    width: 16
+    height: 16
+    x: 768
+    y: 368
+  - name: "yellow-fireball-2"
+    width: 16
+    height: 16
+    x: 784
+    y: 368
+  - name: "yellow-fireball-3"
+    width: 16
+    height: 16
+    x: 800
+    y: 368
+  - name: "yellow-fireball-3"
+    width: 16
+    height: 16
+    x: 816
+    y: 368
+  - name: "yellow-fireball-4"
+    width: 16
+    height: 16
+    x: 832
+    y: 368
+  - name: "yellow-fireball-4"
+    width: 16
+    height: 16
+    x: 848
+    y: 368
+  - name: "yellow-flag-1"
+    width: 16
+    height: 16
+    x: 864
+    y: 368
+  - name: "yellow-flag-2"
+    width: 16
+    height: 16
+    x: 880
+    y: 368
+  - name: "yellow-flag-droop"
+    width: 16
+    height: 16
+    x: 896
+    y: 368
+  - name: "yellow-gem"
+    width: 16
+    height: 16
+    x: 912
+    y: 368
+  - name: "yellow-grass-1"
+    width: 16
+    height: 16
+    x: 928
+    y: 368
+  - name: "yellow-grass-2"
+    width: 16
+    height: 16
+    x: 944
+    y: 368
+  - name: "yellow-key"
+    width: 16
+    height: 16
+    x: 960
+    y: 368
+  - name: "yellow-lock-block"
+    width: 16
+    height: 16
+    x: 976
+    y: 368
+  - name: "yellow-mushroom-large"
+    width: 16
+    height: 16
+    x: 992
+    y: 368
+  - name: "yellow-mushroom-medium"
+    width: 16
+    height: 16
+    x: 1008
+    y: 368
+  - name: "yellow-mushroom-platform-ends-1"
+    width: 16
+    height: 16
+    x: 0
+    y: 384
+  - name: "yellow-mushroom-platform-ends-2"
+    width: 16
+    height: 16
+    x: 16
+    y: 384
+  - name: "yellow-mushroom-platform-middles-1"
+    width: 16
+    height: 16
+    x: 32
+    y: 384
+  - name: "yellow-mushroom-platform-middles-2"
+    width: 16
+    height: 16
+    x: 48
+    y: 384
+  - name: "yellow-mushroom-platform-middles-3"
+    width: 16
+    height: 16
+    x: 64
+    y: 384
+  - name: "yellow-mushroom-small"
+    width: 16
+    height: 16
+    x: 80
+    y: 384
+  - name: "yellow-pole-base"
+    width: 16
+    height: 16
+    x: 96
+    y: 384
+  - name: "yellow-pole-mid"
+    width: 16
+    height: 16
+    x: 112
+    y: 384
+  - name: "yellow-pole-top"
+    width: 16
+    height: 16
+    x: 128
+    y: 384
+  - name: "yellow-shrub-1"
+    width: 16
+    height: 16
+    x: 144
+    y: 384
+  - name: "yellow-shrub-2"
+    width: 16
+    height: 16
+    x: 160
+    y: 384
+  - name: "yellow-shrub-3a"
+    width: 16
+    height: 16
+    x: 176
+    y: 384
+  - name: "yellow-shrub-3b"
+    width: 16
+    height: 16
+    x: 192
+    y: 384
+  - name: "yellow-switch"
+    width: 16
+    height: 16
+    x: 208
+    y: 384
+  - name: "yellow-switch-b"
+    width: 16
+    height: 16
+    x: 224
+    y: 384
+  - name: "yellow-switch-b-down"
+    width: 16
+    height: 16
+    x: 240
+    y: 384
+  - name: "yellow-switch-down"
+    width: 16
+    height: 16
+    x: 256
+    y: 384
+  - name: "yellow-water-bottom"
+    width: 16
+    height: 16
+    x: 272
+    y: 384
+  - name: "yellow-water-top"
+    width: 16
+    height: 16
+    x: 288
+    y: 384
+  - name: "yellow-wood"
+    width: 16
+    height: 16
+    x: 304
+    y: 384

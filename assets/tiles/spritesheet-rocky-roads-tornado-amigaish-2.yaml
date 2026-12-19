@@ -1,0 +1,31 @@
+title: Rocky Roads Tornado Amigaish 2
+author: Essssam & Raymond Dukes
+copyright: CC0
+license: CC0
+sprite_width: 48
+sprite_height: 48
+frames:
+  - name: Rocky-Roads-Tornado-Amigaish-2-Frame-1
+    x: 0
+    y: 0
+  - name: Rocky-Roads-Tornado-Amigaish-2-Frame-2
+    x: 48
+    y: 0
+  - name: Rocky-Roads-Tornado-Amigaish-2-Frame-3
+    x: 96
+    y: 0
+  - name: Rocky-Roads-Tornado-Amigaish-2-Frame-4
+    x: 144
+    y: 0
+  - name: Rocky-Roads-Tornado-Amigaish-2-Frame-5
+    x: 0
+    y: 48
+  - name: Rocky-Roads-Tornado-Amigaish-2-Frame-6
+    x: 48
+    y: 48
+  - name: Rocky-Roads-Tornado-Amigaish-2-Frame-7
+    x: 96
+    y: 48
+  - name: Rocky-Roads-Tornado-Amigaish-2-Frame-8
+    x: 144
+    y: 48

@@ -1,0 +1,103 @@
+{
+  "id": "conveyor-kenney-set-turn",
+  "description": "A Kenney conveyor-set belt (props.kenneyPixelPlatformerConveyorSet) turned by a conveyor lever (behavior conveyor, targetConveyorId c2). Direction changes right -> down -> left as in the plain set, but the tile id stays on the base tile (belt) because the Kenney set has no _rot tiles. The level does not turn (levelRotation stays 0).",
+  "map": {
+    "tileSize": 16,
+    "tiles": [
+      ".......................................#",
+      ".......................................#",
+      ".......................................#",
+      ".......................................#",
+      ".......................................#",
+      ".......................................#",
+      ".......................................#",
+      "########################################"
+    ]
+  },
+  "entities": [
+    {
+      "id": "spawn",
+      "type": "spawnpoint",
+      "subtype": "player",
+      "x": 3,
+      "y": 6,
+      "props": {}
+    },
+    {
+      "id": "lvk",
+      "type": "obstacle",
+      "subtype": "lever",
+      "x": 3,
+      "y": 6,
+      "tileId": "lever-middle",
+      "props": {
+        "position": "middle",
+        "validPositions": [
+          "middle",
+          "left",
+          "right"
+        ],
+        "behavior": "conveyor",
+        "targetConveyorId": "c2",
+        "conveyorTurnDirection": "clockwise"
+      }
+    },
+    {
+      "id": "c2",
+      "type": "obstacle",
+      "subtype": "conveyor",
+      "x": 10,
+      "y": 6,
+      "tileId": "belt",
+      "props": {
+        "kenneyPixelPlatformerConveyorSet": true
+      }
+    }
+  ],
+  "inputs": [
+    {
+      "frames": 1,
+      "hold": [
+        "action"
+      ]
+    },
+    {
+      "frames": 1
+    },
+    {
+      "frames": 1,
+      "hold": [
+        "action"
+      ]
+    },
+    {
+      "frames": 27
+    }
+  ],
+  "expect": [
+    {
+      "frame": 1,
+      "conveyorDirection": "down",
+      "conveyorTileId": "belt",
+      "levelRotation": 0
+    },
+    {
+      "frame": 2,
+      "conveyorDirection": "down",
+      "conveyorTileId": "belt",
+      "levelRotation": 0
+    },
+    {
+      "frame": 3,
+      "conveyorDirection": "left",
+      "conveyorTileId": "belt",
+      "levelRotation": 0
+    },
+    {
+      "frame": 30,
+      "conveyorDirection": "left",
+      "conveyorTileId": "belt",
+      "levelRotation": 0
+    }
+  ]
+}

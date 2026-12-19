@@ -1,0 +1,32 @@
+{
+  "id": "hazard-lava-fireball",
+  "note": "Lava fireball on a floor with the player standing on its cell: it jumps out of its origin every 2 s and hurts on overlap.",
+  "map": {
+    "tileSize": 32,
+    "tiles": [
+      "................",
+      "................",
+      "................",
+      "................",
+      "................",
+      "................",
+      "................",
+      "################"
+    ]
+  },
+  "entities": [
+    {
+      "type": "obstacle",
+      "subtype": "lava_fireball",
+      "x": 6,
+      "y": 6,
+      "props": {},
+      "tileId": "lava_fireball"
+    }
+  ],
+  "player": {
+    "x": 6,
+    "y": 6.1
+  },
+  "frames": 240
+}

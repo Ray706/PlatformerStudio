@@ -1,0 +1,55 @@
+{
+  "id": "sign-exit-centre",
+  "description": "A sign exit fires once the player is past its centre line (x > sign.x + half a tile), not on first touch.",
+  "map": {
+    "tileSize": 16,
+    "tiles": [
+      "........................................",
+      "........................................",
+      "........................................",
+      "........................................",
+      "........................................",
+      "........................................",
+      "........................................",
+      "########################################"
+    ]
+  },
+  "entities": [
+    {
+      "id": "spawn",
+      "type": "spawnpoint",
+      "subtype": "player",
+      "x": 3,
+      "y": 6,
+      "props": {}
+    },
+    {
+      "id": "sign",
+      "type": "goalpost",
+      "subtype": "sign_exit",
+      "x": 10,
+      "y": 6,
+      "props": {
+        "nextMapId": ""
+      }
+    }
+  ],
+  "inputs": [
+    {
+      "frames": 100,
+      "hold": [
+        "right"
+      ]
+    }
+  ],
+  "expect": [
+    {
+      "frame": 40,
+      "exit": false
+    },
+    {
+      "frame": 100,
+      "exit": true
+    }
+  ]
+}

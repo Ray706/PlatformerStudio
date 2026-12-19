@@ -1,0 +1,7 @@
+'@imagePath': spritesheet-tiles-default.png
+SubTexture:
+  - '@name': steppable_block_base
+    '@x': '1105'
+    '@y': '0'
+    '@width': '64'
+    '@height': '64'

@@ -1,0 +1,25 @@
+title: Rocky Roads Silver Coin Amigaish 2
+author: Essssam & Raymond Dukes
+copyright: CC0
+license: CC0
+sprite_width: 16
+sprite_height: 16
+frames:
+  - name: Rocky-Roads-Silver-Coin-Amigaish-2-Frame-1
+    x: 0
+    y: 0
+  - name: Rocky-Roads-Silver-Coin-Amigaish-2-Frame-2
+    x: 16
+    y: 0
+  - name: Rocky-Roads-Silver-Coin-Amigaish-2-Frame-3
+    x: 32
+    y: 0
+  - name: Rocky-Roads-Silver-Coin-Amigaish-2-Frame-4
+    x: 48
+    y: 0
+  - name: Rocky-Roads-Silver-Coin-Amigaish-2-Frame-5
+    x: 0
+    y: 16
+  - name: Rocky-Roads-Silver-Coin-Amigaish-2-Frame-6
+    x: 16
+    y: 16

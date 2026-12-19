@@ -1,0 +1,27 @@
+{
+  "id": "slime-wall-walk",
+  "note": "slime_wall climbs a left-side wall column and reverses at the wall's top end (PR61.4).",
+  "map": {
+    "tileSize": 32,
+    "tiles": [
+      "#.........",
+      "#.........",
+      "#.........",
+      "#.........",
+      "##########"
+    ]
+  },
+  "entities": [
+    {
+      "type": "enemy",
+      "subtype": "slime_wall",
+      "x": 1,
+      "y": 2,
+      "props": {
+        "speed": 1.5,
+        "direction": -1
+      }
+    }
+  ],
+  "frames": 240
+}

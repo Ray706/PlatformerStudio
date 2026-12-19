@@ -1,0 +1,22 @@
+title: Rocky Roads Bat Greyish Amigaish B
+author: Essssam & Raymond Dukes
+copyright: CC0
+license: CC0
+sprite_width: 24
+sprite_height: 18
+frames:
+  - name: Rocky-Roads-Bat-Greyish-Amigaish-B-Idle
+    x: 0
+    y: 0
+  - name: Rocky-Roads-Bat-Greyish-Amigaish-B-Flying-Frame-1
+    x: 24
+    y: 0
+  - name: Rocky-Roads-Bat-Greyish-Amigaish-B-Flying-Frame-2
+    x: 48
+    y: 0
+  - name: Rocky-Roads-Bat-Greyish-Amigaish-B-Flying-Frame-3
+    x: 72
+    y: 0
+  - name: Rocky-Roads-Bat-Greyish-Amigaish-B-Flying-Frame-4
+    x: 0
+    y: 18

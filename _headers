@@ -1,0 +1,91 @@
+# _headers file for Netlify, Cloudflare Pages, and other static hosts
+# Ensures text-based files are served with UTF-8 charset.
+# This prevents mojibake (e.g., emoji showing as "â¬" instead of "⬛")
+# on hosting platforms that default to ISO-8859-1.
+#
+# IMPORTANT: Do NOT use a catch-all /* with Content-Type override — that
+# forces ALL files (including .js, .css, .png) to be served as text/html,
+# breaking the app with MIME type errors that appear as 404s.
+# Each file type must have its own rule with the correct Content-Type.
+#
+# E1e: COOP/COEP headers are REQUIRED for the SharedArrayBuffer fast paths
+# (sab-sync and sab-async). Without these headers, Chrome and Safari users
+# fall back to the postMessage path. Safari users without COOP/COEP use
+# the postMessage fallback regardless of Atomics.waitAsync support.
+
+# COOP/COEP: required for SharedArrayBuffer (SAB) fast paths
+/*
+  Cross-Origin-Opener-Policy: same-origin
+  Cross-Origin-Embedder-Policy: require-corp
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Content-Security-Policy-Report-Only: default-src 'self'; script-src 'self' https://esm.sh 'unsafe-eval' 'sha256-l4lsGfqlVmxgJrDkI/kM2HJ+bfKscSDU9s5Fnm8O3/4='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: blob:; media-src 'self' blob:; connect-src 'self' https://esm.sh blob: data:; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'
+
+# PR55.1: author scripts require unsafe-eval. PR59.2: no script loads from a blob: URL (the preview script is inline), so script-src carries no blob: source.
+# The sha256 source authorizes only the exact index.html import map (including whitespace).
+# Changing the import map requires updating this hash; security-headers.mjs verifies it.
+# No unsafe-inline for scripts. This is NOT a sandbox for untrusted project code.
+# Security headers: enforce the CSP above only after the browser run (PR53.8)
+# reports no violations. style-src keeps 'unsafe-inline' because exported
+# games write inline style attributes into their HTML.
+
+# HTML pages
+/*/index.html
+  Content-Type: text/html; charset=utf-8
+
+# JavaScript
+/*.js
+  Content-Type: text/javascript; charset=utf-8
+/*.mjs
+  Content-Type: text/javascript; charset=utf-8
+
+# Subdirectory JavaScript
+/*/*.js
+  Content-Type: text/javascript; charset=utf-8
+/*/*.mjs
+  Content-Type: text/javascript; charset=utf-8
+
+# Stylesheets
+/*.css
+  Content-Type: text/css; charset=utf-8
+/*/*.css
+  Content-Type: text/css; charset=utf-8
+
+# JSON
+/*.json
+  Content-Type: application/json; charset=utf-8
+/*/*.json
+  Content-Type: application/json; charset=utf-8
+
+# Templates
+/*.tpl
+  Content-Type: text/plain; charset=utf-8
+/*/*.tpl
+  Content-Type: text/plain; charset=utf-8
+
+# YAML
+/*.yaml
+  Content-Type: text/yaml; charset=utf-8
+/*/*.yaml
+  Content-Type: text/yaml; charset=utf-8
+/*.yml
+  Content-Type: text/yaml; charset=utf-8
+/*/*.yml
+  Content-Type: text/yaml; charset=utf-8
+
+# Audio
+# Safari is stricter than Chromium about the response MIME type for media
+# files. Keep the type aligned with the library metadata so bundled Ogg
+# previews are considered playable.
+/*.ogg
+  Content-Type: audio/ogg
+/*/*.ogg
+  Content-Type: audio/ogg
+/*.oga
+  Content-Type: audio/ogg
+/*/*.oga
+  Content-Type: audio/ogg
+/*.mp3
+  Content-Type: audio/mpeg
+/*/*.mp3
+  Content-Type: audio/mpeg

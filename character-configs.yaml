@@ -1,0 +1,39 @@
+characters:
+  default:
+    walkSpeed: 200
+    runSpeed: 350
+    jumpForce: -420
+    inertia: 0.15
+    resistance: 0.7
+    gravityScale: 1.0
+  character_beige:
+    walkSpeed: 210
+    jumpForce: -400
+    inertia: 0.12
+  character_green:
+    walkSpeed: 180
+    jumpForce: -460
+    inertia: 0.2
+  character_pink:
+    walkSpeed: 250
+    runSpeed: 400
+    jumpForce: -380
+    resistance: 0.6
+  character_purple:
+    walkSpeed: 190
+    jumpForce: -440
+    gravityScale: 0.8
+  character_yellow:
+    walkSpeed: 160
+    jumpForce: -500
+    resistance: 0.8
+  Stomper_Player:
+    walkSpeed: 200
+    jumpForce: -420
+    gravityScale: 1.0
+    resistance: 0.7
+    dashSpeed: 420
+    stompSpeed: 720
+    blastForce: 620
+    wallJumpSpeed: 400
+    duckChargeSeconds: 0.55

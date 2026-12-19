@@ -1,0 +1,46 @@
+{
+  "id": "bomb-input-pick-up-overlapping-bomb",
+  "note": "A live bomb overlaps the standing player. Holding action + jump picks it up on the first frame, once; without the bomb nothing happens.",
+  "map": {
+    "tileSize": 32,
+    "tiles": [
+      "....................",
+      "....................",
+      "....................",
+      "....................",
+      "....................",
+      "....................",
+      "....................",
+      "####################"
+    ]
+  },
+  "characterConfigs": {},
+  "entities": [
+    {
+      "type": "spawnpoint",
+      "subtype": "player",
+      "x": 8,
+      "y": 6,
+      "props": {}
+    }
+  ],
+  "bombs": [
+    {
+      "x": 264,
+      "y": 200
+    }
+  ],
+  "inputs": [
+    {
+      "frames": 10,
+      "hold": [
+        "action",
+        "jump"
+      ]
+    },
+    {
+      "frames": 10,
+      "hold": []
+    }
+  ]
+}

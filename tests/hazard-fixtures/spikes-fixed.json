@@ -1,0 +1,35 @@
+{
+  "id": "hazard-spikes-fixed",
+  "note": "Kenney spikes-small stay fixed in their cell (no pop-up motion) and hurt the standing player on overlap.",
+  "map": {
+    "tileSize": 32,
+    "tiles": [
+      "................",
+      "................",
+      "................",
+      "................",
+      "................",
+      "................",
+      "................",
+      "################"
+    ]
+  },
+  "entities": [
+    {
+      "type": "obstacle",
+      "subtype": "pop_up_spikes",
+      "x": 6,
+      "y": 6,
+      "props": {
+        "dropDirection": "up",
+        "triggerRange": 3
+      },
+      "tileId": "spikes-small"
+    }
+  ],
+  "player": {
+    "x": 6,
+    "y": 6.1
+  },
+  "frames": 120
+}

@@ -1,0 +1,134 @@
+title: Rocky Roads Terrain Dirt B2 Flip X Rot 270
+sprite_width: 16
+sprite_height: 16
+frames:
+  - name: Dirt-B2-R2-C3
+    x: 32
+    y: 16
+    width: 16
+    height: 16
+  - name: Dirt-B2-R2-C4
+    x: 48
+    y: 16
+    width: 16
+    height: 16
+  - name: Dirt-B2-R2-C5
+    x: 64
+    y: 16
+    width: 16
+    height: 16
+  - name: Dirt-B2-R2-C6
+    x: 80
+    y: 16
+    width: 16
+    height: 16
+  - name: Dirt-B2-R2-C9
+    x: 128
+    y: 16
+    width: 16
+    height: 16
+  - name: Dirt-B2-R3-C2
+    x: 16
+    y: 32
+    width: 16
+    height: 16
+  - name: Dirt-B2-R3-C3
+    x: 32
+    y: 32
+    width: 16
+    height: 16
+  - name: Dirt-B2-R3-C4
+    x: 48
+    y: 32
+    width: 16
+    height: 16
+  - name: Dirt-B2-R3-C5
+    x: 64
+    y: 32
+    width: 16
+    height: 16
+  - name: Dirt-B2-R3-C6
+    x: 80
+    y: 32
+    width: 16
+    height: 16
+  - name: Dirt-B2-R3-C7
+    x: 96
+    y: 32
+    width: 16
+    height: 16
+  - name: Dirt-B2-R4-C2
+    x: 16
+    y: 48
+    width: 16
+    height: 16
+  - name: Dirt-B2-R4-C3
+    x: 32
+    y: 48
+    width: 16
+    height: 16
+  - name: Dirt-B2-R4-C4
+    x: 48
+    y: 48
+    width: 16
+    height: 16
+  - name: Dirt-B2-R4-C5
+    x: 64
+    y: 48
+    width: 16
+    height: 16
+  - name: Dirt-B2-R4-C6
+    x: 80
+    y: 48
+    width: 16
+    height: 16
+  - name: Dirt-B2-R4-C7
+    x: 96
+    y: 48
+    width: 16
+    height: 16
+  - name: Dirt-B2-R4-C9
+    x: 128
+    y: 48
+    width: 16
+    height: 16
+  - name: Dirt-B2-R4-C10
+    x: 144
+    y: 48
+    width: 16
+    height: 16
+  - name: Dirt-B2-R4-C11
+    x: 160
+    y: 48
+    width: 16
+    height: 16
+  - name: Dirt-B2-R5-C2
+    x: 16
+    y: 64
+    width: 16
+    height: 16
+  - name: Dirt-B2-R5-C3
+    x: 32
+    y: 64
+    width: 16
+    height: 16
+  - name: Dirt-B2-R5-C4
+    x: 48
+    y: 64
+    width: 16
+    height: 16
+  - name: Dirt-B2-R5-C5
+    x: 64
+    y: 64
+    width: 16
+    height: 16
+  - name: Dirt-B2-R5-C6
+    x: 80
+    y: 64
+    width: 16
+    height: 16
+  - name: Dirt-B2-R5-C7
+    x: 96
+    y: 64
+    width: 16
+    height: 16

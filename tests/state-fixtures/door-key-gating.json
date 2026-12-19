@@ -1,0 +1,92 @@
+{
+  "id": "door-key-gating",
+  "description": "One blue key opens the first locked door it reaches and is used up, so the second locked door stays shut. A small door opens on touch. Walking right from x 1 tile, the player picks up the key at x 4, opens locked door A at x 7, leaves B (x 10) shut, and opens the small door at x 13.",
+  "map": {
+    "tileSize": 16,
+    "tiles": [
+      "........................................",
+      "........................................",
+      "........................................",
+      "........................................",
+      "........................................",
+      "........................................",
+      "........................................",
+      "########################################"
+    ]
+  },
+  "entities": [
+    {
+      "id": "spawn",
+      "type": "spawnpoint",
+      "subtype": "player",
+      "x": 1,
+      "y": 6,
+      "props": {}
+    },
+    {
+      "id": "key1",
+      "type": "item",
+      "subtype": "key_blue",
+      "x": 4,
+      "y": 6,
+      "props": {}
+    },
+    {
+      "id": "door_locked_a",
+      "type": "goalpost",
+      "subtype": "locked_door",
+      "x": 7,
+      "y": 6,
+      "props": {
+        "keyColor": "blue"
+      }
+    },
+    {
+      "id": "door_locked_b",
+      "type": "goalpost",
+      "subtype": "locked_door",
+      "x": 10,
+      "y": 6,
+      "props": {
+        "keyColor": "blue"
+      }
+    },
+    {
+      "id": "door_small",
+      "type": "goalpost",
+      "subtype": "small_door",
+      "x": 13,
+      "y": 6,
+      "props": {}
+    }
+  ],
+  "inputs": [
+    {
+      "frames": 20
+    },
+    {
+      "frames": 300,
+      "hold": [
+        "right"
+      ]
+    }
+  ],
+  "expect": [
+    {
+      "frame": 20,
+      "doors": {
+        "door_locked_a": false,
+        "door_locked_b": false,
+        "door_small": false
+      }
+    },
+    {
+      "frame": 320,
+      "doors": {
+        "door_locked_a": true,
+        "door_locked_b": false,
+        "door_small": true
+      }
+    }
+  ]
+}

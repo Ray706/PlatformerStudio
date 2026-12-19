@@ -1,0 +1,16 @@
+# switch-blocks.yaml
+# R103: Dynamic Switch-Toggle Blocks
+# Maps color IDs to "Dashed" (non-solid) and "Solid" tile IDs.
+colors:
+  red:
+    dashed: 'block_switch_red_dashed'
+    solid: 'block_red'
+  yellow:
+    dashed: 'block_switch_yellow_dashed'
+    solid: 'block_yellow'
+  blue:
+    dashed: 'block_switch_blue_dashed'
+    solid: 'block_blue'
+  green:
+    dashed: 'block_switch_green_dashed'
+    solid: 'block_green'

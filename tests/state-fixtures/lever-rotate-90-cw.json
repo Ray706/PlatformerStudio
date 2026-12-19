@@ -1,0 +1,77 @@
+{
+  "id": "lever-rotate-90-cw",
+  "description": "A lever (rotate_level, 90 clockwise) turns the level. The turn eases over 0.38 s (frames 2-24), then gravity points right and the player falls onto the right wall (x 624 - 12.8 = 611.2).",
+  "map": {
+    "tileSize": 16,
+    "tiles": [
+      ".......................................#",
+      ".......................................#",
+      ".......................................#",
+      ".......................................#",
+      ".......................................#",
+      ".......................................#",
+      ".......................................#",
+      "########################################"
+    ]
+  },
+  "entities": [
+    {
+      "id": "spawn",
+      "type": "spawnpoint",
+      "subtype": "player",
+      "x": 3,
+      "y": 6,
+      "props": {}
+    },
+    {
+      "id": "lever",
+      "type": "obstacle",
+      "subtype": "lever",
+      "x": 3,
+      "y": 6,
+      "tileId": "lever-middle",
+      "props": {
+        "position": "middle",
+        "validPositions": [
+          "middle",
+          "left",
+          "right"
+        ],
+        "behavior": "rotate_level",
+        "rotationDegrees": 90,
+        "rotationDirection": "clockwise"
+      }
+    }
+  ],
+  "inputs": [
+    {
+      "frames": 1,
+      "hold": [
+        "action"
+      ]
+    },
+    {
+      "frames": 199
+    }
+  ],
+  "expect": [
+    {
+      "frame": 10,
+      "levelRotation": 28.05
+    },
+    {
+      "frame": 40,
+      "levelRotation": 90,
+      "gravityX": 400,
+      "gravityY": 0
+    },
+    {
+      "frame": 200,
+      "x": 611.2,
+      "grounded": true,
+      "levelRotation": 90,
+      "gravityX": 400,
+      "gravityY": 0
+    }
+  ]
+}

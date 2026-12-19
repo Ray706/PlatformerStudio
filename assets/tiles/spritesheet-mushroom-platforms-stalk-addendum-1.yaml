@@ -1,0 +1,91 @@
+sprites:
+  - name: "mushroom-stalk-1-left"
+    width: 32
+    height: 32
+    x: 0
+    y: 0
+  - name: "mushroom-stalk-2-left"
+    width: 32
+    height: 32
+    x: 0
+    y: 32
+  - name: "mushroom-stalk-2-left-b-bottom"
+    width: 32
+    height: 32
+    x: 0
+    y: 64
+  - name: "mushroom-stalk-2-left-b-top"
+    width: 32
+    height: 32
+    x: 0
+    y: 96
+  - name: "mushroom-stalk-2-mid"
+    width: 32
+    height: 32
+    x: 0
+    y: 128
+  - name: "mushroom-stalk-3-left"
+    width: 32
+    height: 32
+    x: 0
+    y: 160
+  - name: "mushroom-stalk-3-mid"
+    width: 32
+    height: 32
+    x: 0
+    y: 192
+  - name: "mushroom-stalk-3-mid-b"
+    width: 32
+    height: 32
+    x: 0
+    y: 224
+  - name: "mushroom-stalk-3-mid-c"
+    width: 32
+    height: 32
+    x: 0
+    y: 256
+  - name: "mushroom-stalk-3-mid-ext-1"
+    width: 32
+    height: 32
+    x: 0
+    y: 288
+  - name: "mushroom-stalk-3-mid-ext-2"
+    width: 32
+    height: 32
+    x: 0
+    y: 320
+  - name: "mushroom-stalk-4-left"
+    width: 32
+    height: 32
+    x: 0
+    y: 352
+  - name: "mushroom-stalk-4-left-b"
+    width: 32
+    height: 32
+    x: 0
+    y: 384
+  - name: "mushroom-stalk-4-mid"
+    width: 32
+    height: 32
+    x: 0
+    y: 416
+  - name: "mushroom-stalk-4-mid-ext"
+    width: 32
+    height: 32
+    x: 0
+    y: 448
+  - name: "mushroom-stalk-5-left"
+    width: 32
+    height: 32
+    x: 0
+    y: 480
+  - name: "mushroom-stalk-5-mid"
+    width: 32
+    height: 32
+    x: 0
+    y: 512
+  - name: "mushroom-stalk-plain"
+    width: 32
+    height: 32
+    x: 0
+    y: 544

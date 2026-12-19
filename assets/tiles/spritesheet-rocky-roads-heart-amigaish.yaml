@@ -1,0 +1,22 @@
+title: Rocky Roads Heart Amigaish
+author: Essssam & Raymond Dukes
+copyright: CC0
+license: CC0
+sprite_width: 16
+sprite_height: 16
+frames:
+  - name: Rocky-Roads-Heart-Amigaish-Frame-1
+    x: 0
+    y: 0
+    width: 16
+    height: 16
+  - name: Rocky-Roads-Heart-Amigaish-Frame-2
+    x: 16
+    y: 0
+    width: 16
+    height: 16
+  - name: Rocky-Roads-Heart-Amigaish-Frame-3
+    x: 32
+    y: 0
+    width: 16
+    height: 16

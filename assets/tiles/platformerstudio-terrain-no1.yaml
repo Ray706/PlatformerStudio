@@ -1,0 +1,460 @@
+title: PlatformerStudio Terrain Sprites no1
+author: Raymond Curtis Dukes
+copyright: Copyright (C) 2026, Raymond Curtis Dukes
+license: MIT License
+sprite_width: 16
+sprite_height: 16
+frames:
+  - name: Collectible-Orange-Frame-1
+    x: 0
+    y: 0
+  - name: Collectible-Orange-Frame-2
+    x: 16
+    y: 0
+  - name: Collectible-Orange-Frame-3
+    x: 32
+    y: 0
+  - name: Collectible-Orange-Frame-4
+    x: 48
+    y: 0
+  - name: Blue-Collectible-Frame-1
+    x: 64
+    y: 0
+  - name: Blue-Collectible-Frame-2
+    x: 80
+    y: 0
+  - name: Blue-Collectible-Frame-3
+    x: 96
+    y: 0
+  - name: Blue-Collectible-Frame-1b
+    x: 112
+    y: 0
+  - name: Blue-Collectible-Frame-2b
+    x: 128
+    y: 0
+  - name: Blue-Collectible-Frame-3b
+    x: 144
+    y: 0
+  - name: Blue-Collectible-Frame-4b
+    x: 0
+    y: 16
+  - name: Blue-Collectible-Frame-5b
+    x: 16
+    y: 16
+  - name: Blue-Collectible-Frame-6b
+    x: 32
+    y: 16
+  - name: Blue-Collectible-Frame-7b
+    x: 48
+    y: 16
+  - name: Blue-Collectible-Frame-8b
+    x: 64
+    y: 16
+  - name: Blue-Collectible-Frame-9b
+    x: 80
+    y: 16
+  - name: Blue-Collectible-Frame-10b
+    x: 96
+    y: 16
+  - name: Green-Exclam-Maroon-Border
+    x: 112
+    y: 16
+  - name: Green-Exclam-Blue-Border
+    x: 128
+    y: 16
+  - name: Green-Block-Maroon-Border
+    x: 144
+    y: 16
+  - name: Green-Block-Blue-Border
+    x: 0
+    y: 32
+  - name: Green-Lock-Block-Maroon-Border
+    x: 16
+    y: 32
+  - name: Green-Lock-Block-Blue-Border
+    x: 32
+    y: 32
+  - name: Green-Blue-Exclam
+    x: 48
+    y: 32
+  - name: Green-Blue-Block
+    x: 64
+    y: 32
+  - name: Green-Blue-Lock-Block
+    x: 80
+    y: 32
+  - name: Light-Blue-Exclam
+    x: 96
+    y: 32
+  - name: Light-Blue-Block
+    x: 112
+    y: 32
+  - name: Light-Blue-Lock
+    x: 128
+    y: 32
+  - name: Dark-Blue-Exclam
+    x: 144
+    y: 32
+  - name: Dark-Blue-Block
+    x: 0
+    y: 48
+  - name: Dark-Blue-Lock-Block
+    x: 16
+    y: 48
+  - name: Orange-Exclam
+    x: 32
+    y: 48
+  - name: Orange-Block
+    x: 48
+    y: 48
+  - name: Orange-Lock-Block
+    x: 64
+    y: 48
+  - name: Light-Orange-Exclam
+    x: 80
+    y: 48
+  - name: Light-Orange-Block
+    x: 96
+    y: 48
+  - name: Light-Orange-Lock-Block
+    x: 112
+    y: 48
+  - name: Yellow-Exclam
+    x: 128
+    y: 48
+  - name: Yellow-Block
+    x: 144
+    y: 48
+  - name: Yellow-Lock-Block
+    x: 0
+    y: 64
+  - name: Red-Exclam
+    x: 16
+    y: 64
+  - name: Red-Block
+    x: 32
+    y: 64
+  - name: Red-Lock-Block
+    x: 48
+    y: 64
+  - name: Light-Blue-Exclam-2
+    x: 64
+    y: 64
+  - name: Light-Blue-Block-2
+    x: 80
+    y: 64
+  - name: Light-Blue-Lock-2
+    x: 96
+    y: 64
+  - name: ice-exclam
+    x: 112
+    y: 64
+  - name: ice-block
+    x: 128
+    y: 64
+  - name: ice-lock-block
+    x: 144
+    y: 64
+  - name: rocks-darker-left
+    x: 0
+    y: 80
+  - name: rocks-darker-middle
+    x: 16
+    y: 80
+  - name: rocks-darker-right
+    x: 32
+    y: 80
+  - name: rocks-transition-darker-left
+    x: 48
+    y: 80
+  - name: rocks-transitiin-darker-middle
+    x: 64
+    y: 80
+  - name: rocks-transition-darker-right
+    x: 80
+    y: 80
+  - name: rocks-dark-right
+    x: 96
+    y: 80
+  - name: rocks-dark-middle
+    x: 112
+    y: 80
+  - name: rocks-dark-right
+    x: 128
+    y: 80
+  - name: rocks-transition-dark-left
+    x: 144
+    y: 80
+  - name: rocks-transition-dark-middle
+    x: 0
+    y: 96
+  - name: rocks-transition-dark-right
+    x: 16
+    y: 96
+  - name: rocks-left
+    x: 32
+    y: 96
+  - name: rocks-middle
+    x: 48
+    y: 96
+  - name: rocks-right
+    x: 64
+    y: 96
+  - name: barren-left
+    x: 80
+    y: 96
+  - name: barren-middle
+    x: 96
+    y: 96
+  - name: barren-right
+    x: 112
+    y: 96
+  - name: barren-cliff-left
+    x: 128
+    y: 96
+  - name: barren-cliff-middle
+    x: 144
+    y: 96
+  - name: barren-cliff-right
+    x: 0
+    y: 112
+  - name: cliff-left
+    x: 16
+    y: 112
+  - name: cliff-middle
+    x: 32
+    y: 112
+  - name: cliff-right
+    x: 48
+    y: 112
+  - name: plateau-right
+    x: 64
+    y: 112
+  - name: plateau-middle
+    x: 80
+    y: 112
+  - name: plateau-right
+    x: 96
+    y: 112
+  - name: Water-Frame-1
+    x: 112
+    y: 112
+  - name: Water-Frame-2
+    x: 128
+    y: 112
+  - name: Water-Frame-3
+    x: 144
+    y: 112
+  - name: Water-Frame-4
+    x: 0
+    y: 128
+  - name: Water-Frame-5
+    x: 16
+    y: 128
+  - name: Water-Frame-6
+    x: 32
+    y: 128
+  - name: Water-Frame-7
+    x: 48
+    y: 128
+  - name: Water-Frame-8
+    x: 64
+    y: 128
+  - name: Water-Ledge-Frame-1
+    x: 80
+    y: 128
+  - name: Water-Ledge-Frame-2
+    x: 96
+    y: 128
+  - name: Water-Rock-Frame-1
+    x: 112
+    y: 128
+  - name: Water-Rock-Frame-2
+    x: 128
+    y: 128
+  - name: Water-Ledge-Bottom-Frame-1
+    x: 144
+    y: 128
+  - name: Water-Ledge-Bottom-Frame-2
+    x: 0
+    y: 144
+  - name: Water-Fall-1-Frame-1
+    x: 16
+    y: 144
+  - name: Water-Fall-1-Frame-2
+    x: 32
+    y: 144
+  - name: Water-Fall-1-Frame-3
+    x: 48
+    y: 144
+  - name: Water-Fall-1-Frame-4
+    x: 64
+    y: 144
+  - name: Water-Fall-1-Frame-5
+    x: 80
+    y: 144
+  - name: Water-Fall-1-Frame-6
+    x: 96
+    y: 144
+  - name: Water-Fall-1-Frame-7
+    x: 112
+    y: 144
+  - name: Water-Fall-1-Frame-8
+    x: 128
+    y: 144
+  - name: Water-Fall-2-Frame-1
+    x: 144
+    y: 144
+  - name: Water-Fall-2-Frame-2
+    x: 0
+    y: 160
+  - name: Water-Fall-2-Frame-3
+    x: 16
+    y: 160
+  - name: Water-Fall-2-Frame-3
+    x: 32
+    y: 160
+  - name: Water-Fall-2-Frame-4
+    x: 48
+    y: 160
+  - name: Water-Fall-2-Frame-5
+    x: 64
+    y: 160
+  - name: Water-Fall-2-Frame-6
+    x: 80
+    y: 160
+  - name: Water-Fall-2-Frame-7
+    x: 96
+    y: 160
+  - name: Water-Fall-3-Frame-1
+    x: 112
+    y: 160
+  - name: Water-Fall-3-Frame-2
+    x: 128
+    y: 160
+  - name: Water-Fall-3-Frame-3
+    x: 144
+    y: 160
+  - name: Water-Fall-3-Frame-4
+    x: 0
+    y: 176
+  - name: Water-Fall-3-Frame-5
+    x: 16
+    y: 176
+  - name: Water-Fall-3-Frame-6
+    x: 32
+    y: 176
+  - name: Water-Fall-3-Frame-7
+    x: 48
+    y: 176
+  - name: Water-Fall-3-Frame-8
+    x: 64
+    y: 176
+  - name: Water-Fall-Overlay-Frame-1
+    x: 80
+    y: 176
+  - name: Water-Fall-Overlay-Frame-2
+    x: 96
+    y: 176
+  - name: Water-Fall-Overlay-Frame-3
+    x: 112
+    y: 176
+  - name: Water-Fall-Overlay-Frame-4
+    x: 128
+    y: 176
+  - name: Water-Fall-Overlay-Frame-5
+    x: 144
+    y: 176
+  - name: Water-Fall-Overlay-Frame-6
+    x: 0
+    y: 192
+  - name: Water-Fall-Overlay-Frame-7
+    x: 16
+    y: 192
+  - name: Water-Fall-Overlay-Frame-8
+    x: 32
+    y: 192
+  - name: Water-Fall-Overlay-2-Frame-1
+    x: 48
+    y: 192
+  - name: Water-Fall-Overlay-2-Frame-2
+    x: 64
+    y: 192
+  - name: Water-Fall-Overlay-2-Frame-3
+    x: 80
+    y: 192
+  - name: Water-Fall-Overlay-2-Frame-4
+    x: 96
+    y: 192
+  - name: Water-Fall-Overlay-2-Frame-5
+    x: 112
+    y: 192
+  - name: Water-Fall-Overlay-2-Frame-6
+    x: 128
+    y: 192
+  - name: Water-Fall-Overlay-2-Frame-7
+    x: 144
+    y: 192
+  - name: Water-Fall-Overlay-2-Frame-8
+    x: 0
+    y: 208
+  - name: Water-Fall-Overlay-2-Frame-9
+    x: 16
+    y: 208
+  - name: Water-Fall-Overlay-2-Frame-10
+    x: 32
+    y: 208
+  - name: Rain-Horizontal-Particle
+    x: 48
+    y: 208
+  - name: Rain-Particle
+    x: 64
+    y: 208
+  - name: swatch-1
+    x: 80
+    y: 208
+  - name: swatch-2
+    x: 96
+    y: 208
+  - name: swatch-3
+    x: 112
+    y: 208
+  - name: swatch-4
+    x: 128
+    y: 208
+  - name: swatch-5
+    x: 144
+    y: 208
+  - name: swatch-6
+    x: 0
+    y: 224
+  - name: swatch-7
+    x: 16
+    y: 224
+  - name: swatch-8
+    x: 32
+    y: 224
+  - name: swatch-9
+    x: 48
+    y: 224
+  - name: swatch-10
+    x: 64
+    y: 224
+  - name: swatch-11
+    x: 80
+    y: 224
+  - name: swatch-12
+    x: 96
+    y: 224
+  - name: swatch-13
+    x: 112
+    y: 224
+  - name: swatch-14
+    x: 128
+    y: 224
+  - name: swatch-15
+    x: 144
+    y: 224
+  - name: swatch-16
+    x: 0
+    y: 240

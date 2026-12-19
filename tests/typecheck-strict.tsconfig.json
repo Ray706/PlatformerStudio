@@ -1,0 +1,10 @@
+{
+  "extends": "./typecheck.tsconfig.json",
+  "compilerOptions": {
+    "strict": true
+  },
+  "include": [
+    "../utils/**/*.js",
+    "typecheck-vendor.d.ts"
+  ]
+}

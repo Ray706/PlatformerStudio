@@ -1,0 +1,27 @@
+{
+  "id": "snail-ceiling-walk",
+  "note": "snail_ceiling crawls along a ceiling and reverses at the far wall (PR61.4).",
+  "map": {
+    "tileSize": 32,
+    "tiles": [
+      "##########",
+      "..........",
+      "..........",
+      "..........",
+      ".........."
+    ]
+  },
+  "entities": [
+    {
+      "type": "enemy",
+      "subtype": "snail_ceiling",
+      "x": 1,
+      "y": 1,
+      "props": {
+        "speed": 1.5,
+        "direction": 1
+      }
+    }
+  ],
+  "frames": 240
+}

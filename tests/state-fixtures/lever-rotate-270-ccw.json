@@ -1,0 +1,77 @@
+{
+  "id": "lever-rotate-270-ccw",
+  "description": "A lever (rotate_level, 270 counter-clockwise) turns the level. The turn swings through negative angles over 0.70 s, ends at 90 (-270 wrapped), and the player falls onto the right wall.",
+  "map": {
+    "tileSize": 16,
+    "tiles": [
+      ".......................................#",
+      ".......................................#",
+      ".......................................#",
+      ".......................................#",
+      ".......................................#",
+      ".......................................#",
+      ".......................................#",
+      "########################################"
+    ]
+  },
+  "entities": [
+    {
+      "id": "spawn",
+      "type": "spawnpoint",
+      "subtype": "player",
+      "x": 3,
+      "y": 6,
+      "props": {}
+    },
+    {
+      "id": "lever",
+      "type": "obstacle",
+      "subtype": "lever",
+      "x": 3,
+      "y": 6,
+      "tileId": "lever-middle",
+      "props": {
+        "position": "middle",
+        "validPositions": [
+          "middle",
+          "left",
+          "right"
+        ],
+        "behavior": "rotate_level",
+        "rotationDegrees": 270,
+        "rotationDirection": "counterclockwise"
+      }
+    }
+  ],
+  "inputs": [
+    {
+      "frames": 1,
+      "hold": [
+        "action"
+      ]
+    },
+    {
+      "frames": 199
+    }
+  ],
+  "expect": [
+    {
+      "frame": 10,
+      "levelRotation": -24.8
+    },
+    {
+      "frame": 60,
+      "levelRotation": 90,
+      "gravityX": 400,
+      "gravityY": 0
+    },
+    {
+      "frame": 200,
+      "x": 611.2,
+      "grounded": true,
+      "levelRotation": 90,
+      "gravityX": 400,
+      "gravityY": 0
+    }
+  ]
+}

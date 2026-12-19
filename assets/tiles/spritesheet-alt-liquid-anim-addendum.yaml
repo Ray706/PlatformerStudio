@@ -1,0 +1,441 @@
+sprites:
+  - name: "bumbl-blk"
+    width: 16
+    height: 16
+    x: 0
+    y: 0
+  - name: "bumbl-1"
+    width: 16
+    height: 16
+    x: 16
+    y: 0
+  - name: "bumbl-2"
+    width: 16
+    height: 16
+    x: 32
+    y: 0
+  - name: "bumbl-3"
+    width: 16
+    height: 16
+    x: 48
+    y: 0
+  - name: "bumbl-4"
+    width: 16
+    height: 16
+    x: 0
+    y: 16
+  - name: "bumbl-5"
+    width: 16
+    height: 16
+    x: 16
+    y: 16
+  - name: "bumbl-6"
+    width: 16
+    height: 16
+    x: 32
+    y: 16
+  - name: "bumbl-7"
+    width: 16
+    height: 16
+    x: 48
+    y: 16
+  - name: "bumbl-8"
+    width: 16
+    height: 16
+    x: 0
+    y: 32
+  - name: "y"
+    width: 16
+    height: 16
+    x: 16
+    y: 32
+  - name: "y-1"
+    width: 16
+    height: 16
+    x: 32
+    y: 32
+  - name: "y-2"
+    width: 16
+    height: 16
+    x: 48
+    y: 32
+  - name: "y-3"
+    width: 16
+    height: 16
+    x: 0
+    y: 48
+  - name: "y-4"
+    width: 16
+    height: 16
+    x: 16
+    y: 48
+  - name: "y-5"
+    width: 16
+    height: 16
+    x: 32
+    y: 48
+  - name: "y-6"
+    width: 16
+    height: 16
+    x: 48
+    y: 48
+  - name: "y-7"
+    width: 16
+    height: 16
+    x: 0
+    y: 64
+  - name: "y-8"
+    width: 16
+    height: 16
+    x: 16
+    y: 64
+  - name: "blue-1"
+    width: 16
+    height: 16
+    x: 32
+    y: 64
+  - name: "blue-2"
+    width: 16
+    height: 16
+    x: 48
+    y: 64
+  - name: "blue-3"
+    width: 16
+    height: 16
+    x: 0
+    y: 80
+  - name: "blue-4"
+    width: 16
+    height: 16
+    x: 16
+    y: 80
+  - name: "blue-5"
+    width: 16
+    height: 16
+    x: 32
+    y: 80
+  - name: "blue-6"
+    width: 16
+    height: 16
+    x: 48
+    y: 80
+  - name: "blue-7"
+    width: 16
+    height: 16
+    x: 0
+    y: 96
+  - name: "blue-8"
+    width: 16
+    height: 16
+    x: 16
+    y: 96
+  - name: "dblue-contd"
+    width: 16
+    height: 16
+    x: 32
+    y: 96
+  - name: "blue-contd"
+    width: 16
+    height: 16
+    x: 48
+    y: 96
+  - name: "dblue-2"
+    width: 16
+    height: 16
+    x: 0
+    y: 112
+  - name: "dblue-1"
+    width: 16
+    height: 16
+    x: 16
+    y: 112
+  - name: "dblue-3"
+    width: 16
+    height: 16
+    x: 32
+    y: 112
+  - name: "dblue-4"
+    width: 16
+    height: 16
+    x: 48
+    y: 112
+  - name: "dblue-5"
+    width: 16
+    height: 16
+    x: 0
+    y: 128
+  - name: "dblue-6"
+    width: 16
+    height: 16
+    x: 16
+    y: 128
+  - name: "dblue-7"
+    width: 16
+    height: 16
+    x: 32
+    y: 128
+  - name: "dblue-8"
+    width: 16
+    height: 16
+    x: 48
+    y: 128
+  - name: "l-red"
+    width: 16
+    height: 16
+    x: 0
+    y: 144
+  - name: "l-1"
+    width: 16
+    height: 16
+    x: 16
+    y: 144
+  - name: "l-2"
+    width: 16
+    height: 16
+    x: 32
+    y: 144
+  - name: "l-3"
+    width: 16
+    height: 16
+    x: 48
+    y: 144
+  - name: "l-4"
+    width: 16
+    height: 16
+    x: 0
+    y: 160
+  - name: "l-5"
+    width: 16
+    height: 16
+    x: 16
+    y: 160
+  - name: "l-6"
+    width: 16
+    height: 16
+    x: 32
+    y: 160
+  - name: "l-7"
+    width: 16
+    height: 16
+    x: 48
+    y: 160
+  - name: "l-8"
+    width: 16
+    height: 16
+    x: 0
+    y: 176
+  - name: "dred"
+    width: 16
+    height: 16
+    x: 16
+    y: 176
+  - name: "dred-1"
+    width: 16
+    height: 16
+    x: 32
+    y: 176
+  - name: "dred-2"
+    width: 16
+    height: 16
+    x: 48
+    y: 176
+  - name: "dred-3"
+    width: 16
+    height: 16
+    x: 0
+    y: 192
+  - name: "dred-4"
+    width: 16
+    height: 16
+    x: 16
+    y: 192
+  - name: "dred-5"
+    width: 16
+    height: 16
+    x: 32
+    y: 192
+  - name: "dred-6"
+    width: 16
+    height: 16
+    x: 48
+    y: 192
+  - name: "dred-7"
+    width: 16
+    height: 16
+    x: 0
+    y: 208
+  - name: "dred-8"
+    width: 16
+    height: 16
+    x: 16
+    y: 208
+  - name: "clash-green"
+    width: 16
+    height: 16
+    x: 32
+    y: 208
+  - name: "clash-1"
+    width: 16
+    height: 16
+    x: 48
+    y: 208
+  - name: "clash-2"
+    width: 16
+    height: 16
+    x: 0
+    y: 224
+  - name: "clash-3"
+    width: 16
+    height: 16
+    x: 16
+    y: 224
+  - name: "clash-4"
+    width: 16
+    height: 16
+    x: 32
+    y: 224
+  - name: "clash-5"
+    width: 16
+    height: 16
+    x: 48
+    y: 224
+  - name: "clash-6"
+    width: 16
+    height: 16
+    x: 0
+    y: 240
+  - name: "clash-7"
+    width: 16
+    height: 16
+    x: 16
+    y: 240
+  - name: "clash-8"
+    width: 16
+    height: 16
+    x: 32
+    y: 240
+  - name: "sprite_68"
+    width: 16
+    height: 16
+    x: 48
+    y: 240
+  - name: "sprite_69"
+    width: 16
+    height: 16
+    x: 0
+    y: 256
+  - name: "sprite_70"
+    width: 16
+    height: 16
+    x: 16
+    y: 256
+  - name: "sprite_71"
+    width: 16
+    height: 16
+    x: 32
+    y: 256
+  - name: "sprite_72"
+    width: 16
+    height: 16
+    x: 48
+    y: 256
+  - name: "sprite_73"
+    width: 16
+    height: 16
+    x: 0
+    y: 272
+  - name: "sprite_74"
+    width: 16
+    height: 16
+    x: 16
+    y: 272
+  - name: "sprite_75"
+    width: 16
+    height: 16
+    x: 32
+    y: 272
+  - name: "br"
+    width: 16
+    height: 16
+    x: 48
+    y: 272
+  - name: "br-1"
+    width: 16
+    height: 16
+    x: 0
+    y: 288
+  - name: "br-2"
+    width: 16
+    height: 16
+    x: 16
+    y: 288
+  - name: "br-3"
+    width: 16
+    height: 16
+    x: 32
+    y: 288
+  - name: "br-4"
+    width: 16
+    height: 16
+    x: 48
+    y: 288
+  - name: "br-5"
+    width: 16
+    height: 16
+    x: 0
+    y: 304
+  - name: "br-6"
+    width: 16
+    height: 16
+    x: 16
+    y: 304
+  - name: "br-7"
+    width: 16
+    height: 16
+    x: 32
+    y: 304
+  - name: "br-8"
+    width: 16
+    height: 16
+    x: 48
+    y: 304
+  - name: "blk-1"
+    width: 16
+    height: 16
+    x: 0
+    y: 320
+  - name: "blk-2"
+    width: 16
+    height: 16
+    x: 16
+    y: 320
+  - name: "blk-3"
+    width: 16
+    height: 16
+    x: 32
+    y: 320
+  - name: "blk-4"
+    width: 16
+    height: 16
+    x: 48
+    y: 320
+  - name: "blk-5"
+    width: 16
+    height: 16
+    x: 0
+    y: 336
+  - name: "blk-6"
+    width: 16
+    height: 16
+    x: 16
+    y: 336
+  - name: "blk-7"
+    width: 16
+    height: 16
+    x: 32
+    y: 336
+  - name: "blk-8"
+    width: 16
+    height: 16
+    x: 48
+    y: 336

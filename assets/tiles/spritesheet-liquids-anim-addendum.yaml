@@ -1,0 +1,1441 @@
+sprites:
+  - name: "bumbl-2-bottom-frame-1"
+    width: 16
+    height: 16
+    x: 0
+    y: 0
+  - name: "bumbl-2-bottom-frame-2"
+    width: 16
+    height: 16
+    x: 16
+    y: 0
+  - name: "bumbl-2-bottom-frame-3"
+    width: 16
+    height: 16
+    x: 32
+    y: 0
+  - name: "bumbl-2-bottom-frame-4"
+    width: 16
+    height: 16
+    x: 48
+    y: 0
+  - name: "bumbl-2-bottom-frame-5"
+    width: 16
+    height: 16
+    x: 0
+    y: 16
+  - name: "bumbl-2-bottom-frame-6"
+    width: 16
+    height: 16
+    x: 16
+    y: 16
+  - name: "bumbl-2-bottom-frame-7"
+    width: 16
+    height: 16
+    x: 32
+    y: 16
+  - name: "bumbl-2-bottom-frame-8"
+    width: 16
+    height: 16
+    x: 48
+    y: 16
+  - name: "bumbl-2-top-frame-1"
+    width: 16
+    height: 16
+    x: 0
+    y: 32
+  - name: "bumbl-2-top-frame-2"
+    width: 16
+    height: 16
+    x: 16
+    y: 32
+  - name: "bumbl-2-top-frame-3"
+    width: 16
+    height: 16
+    x: 32
+    y: 32
+  - name: "bumbl-2-top-frame-4"
+    width: 16
+    height: 16
+    x: 48
+    y: 32
+  - name: "bumbl-2-top-frame-5"
+    width: 16
+    height: 16
+    x: 0
+    y: 48
+  - name: "bumbl-2-top-frame-6"
+    width: 16
+    height: 16
+    x: 16
+    y: 48
+  - name: "bumbl-2-top-frame-7"
+    width: 16
+    height: 16
+    x: 32
+    y: 48
+  - name: "bumbl-2-top-frame-8"
+    width: 16
+    height: 16
+    x: 48
+    y: 48
+  - name: "lava-1-bottom-frame-1"
+    width: 16
+    height: 16
+    x: 0
+    y: 64
+  - name: "lava-1-bottom-frame-2"
+    width: 16
+    height: 16
+    x: 16
+    y: 64
+  - name: "lava-1-bottom-frame-3"
+    width: 16
+    height: 16
+    x: 32
+    y: 64
+  - name: "lava-1-bottom-frame-4"
+    width: 16
+    height: 16
+    x: 48
+    y: 64
+  - name: "lava-1-bottom-frame-5"
+    width: 16
+    height: 16
+    x: 0
+    y: 80
+  - name: "lava-1-bottom-frame-6"
+    width: 16
+    height: 16
+    x: 16
+    y: 80
+  - name: "lava-1-bottom-frame-7"
+    width: 16
+    height: 16
+    x: 32
+    y: 80
+  - name: "lava-1-bottom-frame-8"
+    width: 16
+    height: 16
+    x: 48
+    y: 80
+  - name: "lava-1-top-frame-1"
+    width: 16
+    height: 16
+    x: 0
+    y: 96
+  - name: "lava-1-top-frame-2"
+    width: 16
+    height: 16
+    x: 16
+    y: 96
+  - name: "lava-1-top-frame-3"
+    width: 16
+    height: 16
+    x: 32
+    y: 96
+  - name: "lava-1-top-frame-4"
+    width: 16
+    height: 16
+    x: 48
+    y: 96
+  - name: "lava-1-top-frame-5"
+    width: 16
+    height: 16
+    x: 0
+    y: 112
+  - name: "lava-1-top-frame-6"
+    width: 16
+    height: 16
+    x: 16
+    y: 112
+  - name: "lava-1-top-frame-7"
+    width: 16
+    height: 16
+    x: 32
+    y: 112
+  - name: "lava-1-top-frame-8"
+    width: 16
+    height: 16
+    x: 48
+    y: 112
+  - name: "lava-1b-bottom-frame-1"
+    width: 16
+    height: 16
+    x: 0
+    y: 128
+  - name: "lava-1b-bottom-frame-2"
+    width: 16
+    height: 16
+    x: 16
+    y: 128
+  - name: "lava-1b-bottom-frame-3"
+    width: 16
+    height: 16
+    x: 32
+    y: 128
+  - name: "lava-1b-bottom-frame-4"
+    width: 16
+    height: 16
+    x: 48
+    y: 128
+  - name: "lava-1b-bottom-frame-5"
+    width: 16
+    height: 16
+    x: 0
+    y: 144
+  - name: "lava-1b-bottom-frame-6"
+    width: 16
+    height: 16
+    x: 16
+    y: 144
+  - name: "lava-1b-bottom-frame-7"
+    width: 16
+    height: 16
+    x: 32
+    y: 144
+  - name: "lava-1b-bottom-frame-8"
+    width: 16
+    height: 16
+    x: 48
+    y: 144
+  - name: "lava-2-bottom-frame-1"
+    width: 16
+    height: 16
+    x: 0
+    y: 160
+  - name: "lava-2-bottom-frame-2"
+    width: 16
+    height: 16
+    x: 16
+    y: 160
+  - name: "lava-2-bottom-frame-3"
+    width: 16
+    height: 16
+    x: 32
+    y: 160
+  - name: "lava-2-bottom-frame-4"
+    width: 16
+    height: 16
+    x: 48
+    y: 160
+  - name: "lava-2-bottom-frame-5"
+    width: 16
+    height: 16
+    x: 0
+    y: 176
+  - name: "lava-2-bottom-frame-6"
+    width: 16
+    height: 16
+    x: 16
+    y: 176
+  - name: "lava-2-bottom-frame-7"
+    width: 16
+    height: 16
+    x: 32
+    y: 176
+  - name: "lava-2-bottom-frame-8"
+    width: 16
+    height: 16
+    x: 48
+    y: 176
+  - name: "lava-2-top-frame-1"
+    width: 16
+    height: 16
+    x: 0
+    y: 192
+  - name: "lava-2-top-frame-2"
+    width: 16
+    height: 16
+    x: 16
+    y: 192
+  - name: "lava-2-top-frame-3"
+    width: 16
+    height: 16
+    x: 32
+    y: 192
+  - name: "lava-2-top-frame-4"
+    width: 16
+    height: 16
+    x: 48
+    y: 192
+  - name: "lava-2-top-frame-5"
+    width: 16
+    height: 16
+    x: 0
+    y: 208
+  - name: "lava-2-top-frame-6"
+    width: 16
+    height: 16
+    x: 16
+    y: 208
+  - name: "lava-2-top-frame-7"
+    width: 16
+    height: 16
+    x: 32
+    y: 208
+  - name: "lava-2-top-frame-8"
+    width: 16
+    height: 16
+    x: 48
+    y: 208
+  - name: "lava-2b-bottom-frame-1"
+    width: 16
+    height: 16
+    x: 0
+    y: 224
+  - name: "lava-2b-bottom-frame-2"
+    width: 16
+    height: 16
+    x: 16
+    y: 224
+  - name: "lava-2b-bottom-frame-3"
+    width: 16
+    height: 16
+    x: 32
+    y: 224
+  - name: "lava-2b-bottom-frame-4"
+    width: 16
+    height: 16
+    x: 48
+    y: 224
+  - name: "lava-2b-bottom-frame-5"
+    width: 16
+    height: 16
+    x: 0
+    y: 240
+  - name: "lava-2b-bottom-frame-6"
+    width: 16
+    height: 16
+    x: 16
+    y: 240
+  - name: "lava-2b-bottom-frame-7"
+    width: 16
+    height: 16
+    x: 32
+    y: 240
+  - name: "lava-2b-bottom-frame-8"
+    width: 16
+    height: 16
+    x: 48
+    y: 240
+  - name: "lava-3-top-frame-1"
+    width: 16
+    height: 16
+    x: 0
+    y: 256
+  - name: "lava-3-top-frame-2"
+    width: 16
+    height: 16
+    x: 16
+    y: 256
+  - name: "lava-3-top-frame-3"
+    width: 16
+    height: 16
+    x: 32
+    y: 256
+  - name: "lava-3-top-frame-4"
+    width: 16
+    height: 16
+    x: 48
+    y: 256
+  - name: "lava-3-top-frame-5"
+    width: 16
+    height: 16
+    x: 0
+    y: 272
+  - name: "lava-3-top-frame-6"
+    width: 16
+    height: 16
+    x: 16
+    y: 272
+  - name: "lava-3-top-frame-7"
+    width: 16
+    height: 16
+    x: 32
+    y: 272
+  - name: "lava-3-top-frame-8"
+    width: 16
+    height: 16
+    x: 48
+    y: 272
+  - name: "lava-4-top-frame-1"
+    width: 16
+    height: 16
+    x: 0
+    y: 288
+  - name: "lava-4-top-frame-2"
+    width: 16
+    height: 16
+    x: 16
+    y: 288
+  - name: "lava-4-top-frame-3"
+    width: 16
+    height: 16
+    x: 32
+    y: 288
+  - name: "lava-4-top-frame-4"
+    width: 16
+    height: 16
+    x: 48
+    y: 288
+  - name: "lava-4-top-frame-5"
+    width: 16
+    height: 16
+    x: 0
+    y: 304
+  - name: "lava-4-top-frame-6"
+    width: 16
+    height: 16
+    x: 16
+    y: 304
+  - name: "lava-4-top-frame-7"
+    width: 16
+    height: 16
+    x: 32
+    y: 304
+  - name: "lava-4-top-frame-8"
+    width: 16
+    height: 16
+    x: 48
+    y: 304
+  - name: "mud-1-bottom-frame-1"
+    width: 16
+    height: 16
+    x: 0
+    y: 320
+  - name: "mud-1-bottom-frame-2"
+    width: 16
+    height: 16
+    x: 16
+    y: 320
+  - name: "mud-1-bottom-frame-3"
+    width: 16
+    height: 16
+    x: 32
+    y: 320
+  - name: "mud-1-bottom-frame-4"
+    width: 16
+    height: 16
+    x: 48
+    y: 320
+  - name: "mud-1-bottom-frame-5"
+    width: 16
+    height: 16
+    x: 0
+    y: 336
+  - name: "mud-1-bottom-frame-6"
+    width: 16
+    height: 16
+    x: 16
+    y: 336
+  - name: "mud-1-bottom-frame-7"
+    width: 16
+    height: 16
+    x: 32
+    y: 336
+  - name: "mud-1-bottom-frame-8"
+    width: 16
+    height: 16
+    x: 48
+    y: 336
+  - name: "mud-1-top-frame-1"
+    width: 16
+    height: 16
+    x: 0
+    y: 352
+  - name: "mud-1-top-frame-2"
+    width: 16
+    height: 16
+    x: 16
+    y: 352
+  - name: "mud-1-top-frame-3"
+    width: 16
+    height: 16
+    x: 32
+    y: 352
+  - name: "mud-1-top-frame-4"
+    width: 16
+    height: 16
+    x: 48
+    y: 352
+  - name: "mud-1-top-frame-5"
+    width: 16
+    height: 16
+    x: 0
+    y: 368
+  - name: "mud-1-top-frame-6"
+    width: 16
+    height: 16
+    x: 16
+    y: 368
+  - name: "mud-1-top-frame-7"
+    width: 16
+    height: 16
+    x: 32
+    y: 368
+  - name: "mud-1-top-frame-8"
+    width: 16
+    height: 16
+    x: 48
+    y: 368
+  - name: "mud-1b-bottom-frame-1"
+    width: 16
+    height: 16
+    x: 0
+    y: 384
+  - name: "mud-1b-bottom-frame-2"
+    width: 16
+    height: 16
+    x: 16
+    y: 384
+  - name: "mud-1b-bottom-frame-3"
+    width: 16
+    height: 16
+    x: 32
+    y: 384
+  - name: "mud-1b-bottom-frame-4"
+    width: 16
+    height: 16
+    x: 48
+    y: 384
+  - name: "mud-1b-bottom-frame-5"
+    width: 16
+    height: 16
+    x: 0
+    y: 400
+  - name: "mud-1b-bottom-frame-6"
+    width: 16
+    height: 16
+    x: 16
+    y: 400
+  - name: "mud-1b-bottom-frame-7"
+    width: 16
+    height: 16
+    x: 32
+    y: 400
+  - name: "mud-1b-bottom-frame-8"
+    width: 16
+    height: 16
+    x: 48
+    y: 400
+  - name: "mud-2-top-frame-1"
+    width: 16
+    height: 16
+    x: 0
+    y: 416
+  - name: "mud-2-top-frame-2"
+    width: 16
+    height: 16
+    x: 16
+    y: 416
+  - name: "mud-2-top-frame-3"
+    width: 16
+    height: 16
+    x: 32
+    y: 416
+  - name: "mud-2-top-frame-4"
+    width: 16
+    height: 16
+    x: 48
+    y: 416
+  - name: "mud-2-top-frame-5"
+    width: 16
+    height: 16
+    x: 0
+    y: 432
+  - name: "mud-2-top-frame-6"
+    width: 16
+    height: 16
+    x: 16
+    y: 432
+  - name: "mud-2-top-frame-7"
+    width: 16
+    height: 16
+    x: 32
+    y: 432
+  - name: "mud-2-top-frame-8"
+    width: 16
+    height: 16
+    x: 48
+    y: 432
+  - name: "oil-1-bottom-frame-1"
+    width: 16
+    height: 16
+    x: 0
+    y: 448
+  - name: "oil-1-bottom-frame-2"
+    width: 16
+    height: 16
+    x: 16
+    y: 448
+  - name: "oil-1-bottom-frame-3"
+    width: 16
+    height: 16
+    x: 32
+    y: 448
+  - name: "oil-1-bottom-frame-4"
+    width: 16
+    height: 16
+    x: 48
+    y: 448
+  - name: "oil-1-bottom-frame-5"
+    width: 16
+    height: 16
+    x: 0
+    y: 464
+  - name: "oil-1-bottom-frame-6"
+    width: 16
+    height: 16
+    x: 16
+    y: 464
+  - name: "oil-1-bottom-frame-7"
+    width: 16
+    height: 16
+    x: 32
+    y: 464
+  - name: "oil-1-bottom-frame-8"
+    width: 16
+    height: 16
+    x: 48
+    y: 464
+  - name: "oil-1-top-frame-1"
+    width: 16
+    height: 16
+    x: 0
+    y: 480
+  - name: "oil-1-top-frame-2"
+    width: 16
+    height: 16
+    x: 16
+    y: 480
+  - name: "oil-1-top-frame-3"
+    width: 16
+    height: 16
+    x: 32
+    y: 480
+  - name: "oil-1-top-frame-4"
+    width: 16
+    height: 16
+    x: 48
+    y: 480
+  - name: "oil-1-top-frame-5"
+    width: 16
+    height: 16
+    x: 0
+    y: 496
+  - name: "oil-1-top-frame-6"
+    width: 16
+    height: 16
+    x: 16
+    y: 496
+  - name: "oil-1-top-frame-7"
+    width: 16
+    height: 16
+    x: 32
+    y: 496
+  - name: "oil-1-top-frame-8"
+    width: 16
+    height: 16
+    x: 48
+    y: 496
+  - name: "oil-1b-bottom-frame-1"
+    width: 16
+    height: 16
+    x: 0
+    y: 512
+  - name: "oil-1b-bottom-frame-2"
+    width: 16
+    height: 16
+    x: 16
+    y: 512
+  - name: "oil-1b-bottom-frame-3"
+    width: 16
+    height: 16
+    x: 32
+    y: 512
+  - name: "oil-1b-bottom-frame-4"
+    width: 16
+    height: 16
+    x: 48
+    y: 512
+  - name: "oil-1b-bottom-frame-5"
+    width: 16
+    height: 16
+    x: 0
+    y: 528
+  - name: "oil-1b-bottom-frame-6"
+    width: 16
+    height: 16
+    x: 16
+    y: 528
+  - name: "oil-1b-bottom-frame-7"
+    width: 16
+    height: 16
+    x: 32
+    y: 528
+  - name: "oil-1b-bottom-frame-8"
+    width: 16
+    height: 16
+    x: 48
+    y: 528
+  - name: "oil-2-top-frame-1"
+    width: 16
+    height: 16
+    x: 0
+    y: 544
+  - name: "oil-2-top-frame-2"
+    width: 16
+    height: 16
+    x: 16
+    y: 544
+  - name: "oil-2-top-frame-3"
+    width: 16
+    height: 16
+    x: 32
+    y: 544
+  - name: "oil-2-top-frame-4"
+    width: 16
+    height: 16
+    x: 48
+    y: 544
+  - name: "oil-2-top-frame-5"
+    width: 16
+    height: 16
+    x: 0
+    y: 560
+  - name: "oil-2-top-frame-6"
+    width: 16
+    height: 16
+    x: 16
+    y: 560
+  - name: "oil-2-top-frame-7"
+    width: 16
+    height: 16
+    x: 32
+    y: 560
+  - name: "oil-2-top-frame-8"
+    width: 16
+    height: 16
+    x: 48
+    y: 560
+  - name: "slime-1-bottom-frame-1"
+    width: 16
+    height: 16
+    x: 0
+    y: 576
+  - name: "slime-1-bottom-frame-2"
+    width: 16
+    height: 16
+    x: 16
+    y: 576
+  - name: "slime-1-bottom-frame-3"
+    width: 16
+    height: 16
+    x: 32
+    y: 576
+  - name: "slime-1-bottom-frame-4"
+    width: 16
+    height: 16
+    x: 48
+    y: 576
+  - name: "slime-1-bottom-frame-5"
+    width: 16
+    height: 16
+    x: 0
+    y: 592
+  - name: "slime-1-bottom-frame-6"
+    width: 16
+    height: 16
+    x: 16
+    y: 592
+  - name: "slime-1-bottom-frame-7"
+    width: 16
+    height: 16
+    x: 32
+    y: 592
+  - name: "slime-1-bottom-frame-8"
+    width: 16
+    height: 16
+    x: 48
+    y: 592
+  - name: "slime-1-top-frame-1"
+    width: 16
+    height: 16
+    x: 0
+    y: 608
+  - name: "slime-1-top-frame-2"
+    width: 16
+    height: 16
+    x: 16
+    y: 608
+  - name: "slime-1-top-frame-3"
+    width: 16
+    height: 16
+    x: 32
+    y: 608
+  - name: "slime-1-top-frame-4"
+    width: 16
+    height: 16
+    x: 48
+    y: 608
+  - name: "slime-1-top-frame-5"
+    width: 16
+    height: 16
+    x: 0
+    y: 624
+  - name: "slime-1-top-frame-6"
+    width: 16
+    height: 16
+    x: 16
+    y: 624
+  - name: "slime-1-top-frame-7"
+    width: 16
+    height: 16
+    x: 32
+    y: 624
+  - name: "slime-1-top-frame-8"
+    width: 16
+    height: 16
+    x: 48
+    y: 624
+  - name: "slime-1b-bottom-frame-1"
+    width: 16
+    height: 16
+    x: 0
+    y: 640
+  - name: "slime-1b-bottom-frame-2"
+    width: 16
+    height: 16
+    x: 16
+    y: 640
+  - name: "slime-1b-bottom-frame-3"
+    width: 16
+    height: 16
+    x: 32
+    y: 640
+  - name: "slime-1b-bottom-frame-4"
+    width: 16
+    height: 16
+    x: 48
+    y: 640
+  - name: "slime-1b-bottom-frame-5"
+    width: 16
+    height: 16
+    x: 0
+    y: 656
+  - name: "slime-1b-bottom-frame-6"
+    width: 16
+    height: 16
+    x: 16
+    y: 656
+  - name: "slime-1b-bottom-frame-7"
+    width: 16
+    height: 16
+    x: 32
+    y: 656
+  - name: "slime-1b-bottom-frame-8"
+    width: 16
+    height: 16
+    x: 48
+    y: 656
+  - name: "slime-2-top-frame-1"
+    width: 16
+    height: 16
+    x: 0
+    y: 672
+  - name: "slime-2-top-frame-2"
+    width: 16
+    height: 16
+    x: 16
+    y: 672
+  - name: "slime-2-top-frame-3"
+    width: 16
+    height: 16
+    x: 32
+    y: 672
+  - name: "slime-2-top-frame-4"
+    width: 16
+    height: 16
+    x: 48
+    y: 672
+  - name: "slime-2-top-frame-5"
+    width: 16
+    height: 16
+    x: 0
+    y: 688
+  - name: "slime-2-top-frame-6"
+    width: 16
+    height: 16
+    x: 16
+    y: 688
+  - name: "slime-2-top-frame-7"
+    width: 16
+    height: 16
+    x: 32
+    y: 688
+  - name: "slime-2-top-frame-8"
+    width: 16
+    height: 16
+    x: 48
+    y: 688
+  - name: "strange-bottom-frame-1"
+    width: 16
+    height: 16
+    x: 0
+    y: 704
+  - name: "strange-bottom-frame-2"
+    width: 16
+    height: 16
+    x: 16
+    y: 704
+  - name: "strange-bottom-frame-3"
+    width: 16
+    height: 16
+    x: 32
+    y: 704
+  - name: "strange-bottom-frame-4"
+    width: 16
+    height: 16
+    x: 48
+    y: 704
+  - name: "strange-bottom-frame-5"
+    width: 16
+    height: 16
+    x: 0
+    y: 720
+  - name: "strange-bottom-frame-6"
+    width: 16
+    height: 16
+    x: 16
+    y: 720
+  - name: "strange-bottom-frame-7"
+    width: 16
+    height: 16
+    x: 32
+    y: 720
+  - name: "strange-bottom-frame-8"
+    width: 16
+    height: 16
+    x: 48
+    y: 720
+  - name: "strange-top-frame-1"
+    width: 16
+    height: 16
+    x: 0
+    y: 736
+  - name: "strange-top-frame-2"
+    width: 16
+    height: 16
+    x: 16
+    y: 736
+  - name: "strange-top-frame-3"
+    width: 16
+    height: 16
+    x: 32
+    y: 736
+  - name: "strange-top-frame-4"
+    width: 16
+    height: 16
+    x: 48
+    y: 736
+  - name: "strange-top-frame-5"
+    width: 16
+    height: 16
+    x: 0
+    y: 752
+  - name: "strange-top-frame-6"
+    width: 16
+    height: 16
+    x: 16
+    y: 752
+  - name: "strange-top-frame-7"
+    width: 16
+    height: 16
+    x: 32
+    y: 752
+  - name: "strange-top-frame-8"
+    width: 16
+    height: 16
+    x: 48
+    y: 752
+  - name: "water-1-bottom-frame-1"
+    width: 16
+    height: 16
+    x: 0
+    y: 768
+  - name: "water-1-bottom-frame-2"
+    width: 16
+    height: 16
+    x: 16
+    y: 768
+  - name: "water-1-bottom-frame-3"
+    width: 16
+    height: 16
+    x: 32
+    y: 768
+  - name: "water-1-bottom-frame-4"
+    width: 16
+    height: 16
+    x: 48
+    y: 768
+  - name: "water-1-bottom-frame-5"
+    width: 16
+    height: 16
+    x: 0
+    y: 784
+  - name: "water-1-bottom-frame-6"
+    width: 16
+    height: 16
+    x: 16
+    y: 784
+  - name: "water-1-bottom-frame-7"
+    width: 16
+    height: 16
+    x: 32
+    y: 784
+  - name: "water-1-bottom-frame-8"
+    width: 16
+    height: 16
+    x: 48
+    y: 784
+  - name: "water-1-top-frame-1"
+    width: 16
+    height: 16
+    x: 0
+    y: 800
+  - name: "water-1-top-frame-2"
+    width: 16
+    height: 16
+    x: 16
+    y: 800
+  - name: "water-1-top-frame-3"
+    width: 16
+    height: 16
+    x: 32
+    y: 800
+  - name: "water-1-top-frame-4"
+    width: 16
+    height: 16
+    x: 48
+    y: 800
+  - name: "water-1-top-frame-5"
+    width: 16
+    height: 16
+    x: 0
+    y: 816
+  - name: "water-1-top-frame-6"
+    width: 16
+    height: 16
+    x: 16
+    y: 816
+  - name: "water-1-top-frame-7"
+    width: 16
+    height: 16
+    x: 32
+    y: 816
+  - name: "water-1-top-frame-8"
+    width: 16
+    height: 16
+    x: 48
+    y: 816
+  - name: "water-1b-bottom-frame-1"
+    width: 16
+    height: 16
+    x: 0
+    y: 832
+  - name: "water-1b-bottom-frame-2"
+    width: 16
+    height: 16
+    x: 16
+    y: 832
+  - name: "water-1b-bottom-frame-3"
+    width: 16
+    height: 16
+    x: 32
+    y: 832
+  - name: "water-1b-bottom-frame-4"
+    width: 16
+    height: 16
+    x: 48
+    y: 832
+  - name: "water-1b-bottom-frame-5"
+    width: 16
+    height: 16
+    x: 0
+    y: 848
+  - name: "water-1b-bottom-frame-6"
+    width: 16
+    height: 16
+    x: 16
+    y: 848
+  - name: "water-1b-bottom-frame-7"
+    width: 16
+    height: 16
+    x: 32
+    y: 848
+  - name: "water-1b-bottom-frame-8"
+    width: 16
+    height: 16
+    x: 48
+    y: 848
+  - name: "water-2-bottom-frame-1"
+    width: 16
+    height: 16
+    x: 0
+    y: 864
+  - name: "water-2-bottom-frame-2"
+    width: 16
+    height: 16
+    x: 16
+    y: 864
+  - name: "water-2-bottom-frame-3"
+    width: 16
+    height: 16
+    x: 32
+    y: 864
+  - name: "water-2-bottom-frame-4"
+    width: 16
+    height: 16
+    x: 48
+    y: 864
+  - name: "water-2-bottom-frame-5"
+    width: 16
+    height: 16
+    x: 0
+    y: 880
+  - name: "water-2-bottom-frame-6"
+    width: 16
+    height: 16
+    x: 16
+    y: 880
+  - name: "water-2-bottom-frame-7"
+    width: 16
+    height: 16
+    x: 32
+    y: 880
+  - name: "water-2-bottom-frame-8"
+    width: 16
+    height: 16
+    x: 48
+    y: 880
+  - name: "water-2-top-frame-1"
+    width: 16
+    height: 16
+    x: 0
+    y: 896
+  - name: "water-2-top-frame-2"
+    width: 16
+    height: 16
+    x: 16
+    y: 896
+  - name: "water-2-top-frame-3"
+    width: 16
+    height: 16
+    x: 32
+    y: 896
+  - name: "water-2-top-frame-4"
+    width: 16
+    height: 16
+    x: 48
+    y: 896
+  - name: "water-2-top-frame-5"
+    width: 16
+    height: 16
+    x: 0
+    y: 912
+  - name: "water-2-top-frame-6"
+    width: 16
+    height: 16
+    x: 16
+    y: 912
+  - name: "water-2-top-frame-7"
+    width: 16
+    height: 16
+    x: 32
+    y: 912
+  - name: "water-2-top-frame-8"
+    width: 16
+    height: 16
+    x: 48
+    y: 912
+  - name: "water-2b-bottom-frame-1"
+    width: 16
+    height: 16
+    x: 0
+    y: 928
+  - name: "water-2b-bottom-frame-2"
+    width: 16
+    height: 16
+    x: 16
+    y: 928
+  - name: "water-2b-bottom-frame-3"
+    width: 16
+    height: 16
+    x: 32
+    y: 928
+  - name: "water-2b-bottom-frame-4"
+    width: 16
+    height: 16
+    x: 48
+    y: 928
+  - name: "water-2b-bottom-frame-5"
+    width: 16
+    height: 16
+    x: 0
+    y: 944
+  - name: "water-2b-bottom-frame-6"
+    width: 16
+    height: 16
+    x: 16
+    y: 944
+  - name: "water-2b-bottom-frame-7"
+    width: 16
+    height: 16
+    x: 32
+    y: 944
+  - name: "water-2b-bottom-frame-8"
+    width: 16
+    height: 16
+    x: 48
+    y: 944
+  - name: "water-3-top-frame-1"
+    width: 16
+    height: 16
+    x: 0
+    y: 960
+  - name: "water-3-top-frame-2"
+    width: 16
+    height: 16
+    x: 16
+    y: 960
+  - name: "water-3-top-frame-3"
+    width: 16
+    height: 16
+    x: 32
+    y: 960
+  - name: "water-3-top-frame-4"
+    width: 16
+    height: 16
+    x: 48
+    y: 960
+  - name: "water-3-top-frame-5"
+    width: 16
+    height: 16
+    x: 0
+    y: 976
+  - name: "water-3-top-frame-6"
+    width: 16
+    height: 16
+    x: 16
+    y: 976
+  - name: "water-3-top-frame-7"
+    width: 16
+    height: 16
+    x: 32
+    y: 976
+  - name: "water-3-top-frame-8"
+    width: 16
+    height: 16
+    x: 48
+    y: 976
+  - name: "water-4-top-frame-1"
+    width: 16
+    height: 16
+    x: 0
+    y: 992
+  - name: "water-4-top-frame-2"
+    width: 16
+    height: 16
+    x: 16
+    y: 992
+  - name: "water-4-top-frame-3"
+    width: 16
+    height: 16
+    x: 32
+    y: 992
+  - name: "water-4-top-frame-4"
+    width: 16
+    height: 16
+    x: 48
+    y: 992
+  - name: "water-4-top-frame-5"
+    width: 16
+    height: 16
+    x: 0
+    y: 1008
+  - name: "water-4-top-frame-6"
+    width: 16
+    height: 16
+    x: 16
+    y: 1008
+  - name: "water-4-top-frame-7"
+    width: 16
+    height: 16
+    x: 32
+    y: 1008
+  - name: "water-4-top-frame-8"
+    width: 16
+    height: 16
+    x: 48
+    y: 1008
+  - name: "yellow-water-1-bottom-frame-1"
+    width: 16
+    height: 16
+    x: 0
+    y: 1024
+  - name: "yellow-water-1-bottom-frame-2"
+    width: 16
+    height: 16
+    x: 16
+    y: 1024
+  - name: "yellow-water-1-bottom-frame-3"
+    width: 16
+    height: 16
+    x: 32
+    y: 1024
+  - name: "yellow-water-1-bottom-frame-4"
+    width: 16
+    height: 16
+    x: 48
+    y: 1024
+  - name: "yellow-water-1-bottom-frame-5"
+    width: 16
+    height: 16
+    x: 0
+    y: 1040
+  - name: "yellow-water-1-bottom-frame-6"
+    width: 16
+    height: 16
+    x: 16
+    y: 1040
+  - name: "yellow-water-1-bottom-frame-7"
+    width: 16
+    height: 16
+    x: 32
+    y: 1040
+  - name: "yellow-water-1-bottom-frame-8"
+    width: 16
+    height: 16
+    x: 48
+    y: 1040
+  - name: "yellow-water-1b-bottom-frame-1"
+    width: 16
+    height: 16
+    x: 0
+    y: 1056
+  - name: "yellow-water-1b-bottom-frame-2"
+    width: 16
+    height: 16
+    x: 16
+    y: 1056
+  - name: "yellow-water-1b-bottom-frame-3"
+    width: 16
+    height: 16
+    x: 32
+    y: 1056
+  - name: "yellow-water-1b-bottom-frame-4"
+    width: 16
+    height: 16
+    x: 48
+    y: 1056
+  - name: "yellow-water-1b-bottom-frame-5"
+    width: 16
+    height: 16
+    x: 0
+    y: 1072
+  - name: "yellow-water-1b-bottom-frame-6"
+    width: 16
+    height: 16
+    x: 16
+    y: 1072
+  - name: "yellow-water-1b-bottom-frame-7"
+    width: 16
+    height: 16
+    x: 32
+    y: 1072
+  - name: "yellow-water-1b-bottom-frame-8"
+    width: 16
+    height: 16
+    x: 48
+    y: 1072
+  - name: "yellow-water-2-top-frame-1"
+    width: 16
+    height: 16
+    x: 0
+    y: 1088
+  - name: "yellow-water-2-top-frame-2"
+    width: 16
+    height: 16
+    x: 16
+    y: 1088
+  - name: "yellow-water-2-top-frame-3"
+    width: 16
+    height: 16
+    x: 32
+    y: 1088
+  - name: "yellow-water-2-top-frame-4"
+    width: 16
+    height: 16
+    x: 48
+    y: 1088
+  - name: "yellow-water-2-top-frame-5"
+    width: 16
+    height: 16
+    x: 0
+    y: 1104
+  - name: "yellow-water-2-top-frame-6"
+    width: 16
+    height: 16
+    x: 16
+    y: 1104
+  - name: "yellow-water-2-top-frame-7"
+    width: 16
+    height: 16
+    x: 32
+    y: 1104
+  - name: "yellow-water-2-top-frame-8"
+    width: 16
+    height: 16
+    x: 48
+    y: 1104
+  - name: "yellow-water-top-frame-1"
+    width: 16
+    height: 16
+    x: 0
+    y: 1120
+  - name: "yellow-water-top-frame-2"
+    width: 16
+    height: 16
+    x: 16
+    y: 1120
+  - name: "yellow-water-top-frame-3"
+    width: 16
+    height: 16
+    x: 32
+    y: 1120
+  - name: "yellow-water-top-frame-4"
+    width: 16
+    height: 16
+    x: 48
+    y: 1120
+  - name: "yellow-water-top-frame-5"
+    width: 16
+    height: 16
+    x: 0
+    y: 1136
+  - name: "yellow-water-top-frame-6"
+    width: 16
+    height: 16
+    x: 16
+    y: 1136
+  - name: "yellow-water-top-frame-7"
+    width: 16
+    height: 16
+    x: 32
+    y: 1136
+  - name: "yellow-water-top-frame-8"
+    width: 16
+    height: 16
+    x: 48
+    y: 1136

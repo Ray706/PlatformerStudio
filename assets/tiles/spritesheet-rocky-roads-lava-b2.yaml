@@ -1,0 +1,199 @@
+title: Rocky Roads Lava Anim B2
+author: Essssam & Raymond Dukes
+copyright: CC0
+license: CC0
+sprite_width: 24
+sprite_height: 48
+frames:
+  - name: Rocky-Roads-Lava-Anim-Amigaish-B2-Frame-1
+    x: 0
+    y: 0
+    width: 24
+    height: 48
+    fxAnimationId: rocky-roads.lava-b2
+    fxFrame: 1
+    fxSpeed: 10
+    fxLoop: true
+    fxMode: overlay
+    fxAnchor: center
+    fxSourceTileSize: 48
+  - name: Rocky-Roads-Lava-Anim-Amigaish-B2-Frame-2
+    x: 24
+    y: 0
+    width: 24
+    height: 48
+    fxAnimationId: rocky-roads.lava-b2
+    fxFrame: 2
+    fxSpeed: 10
+    fxLoop: true
+    fxMode: overlay
+    fxAnchor: center
+    fxSourceTileSize: 48
+  - name: Rocky-Roads-Lava-Anim-Amigaish-B2-Frame-3
+    x: 48
+    y: 0
+    width: 24
+    height: 48
+    fxAnimationId: rocky-roads.lava-b2
+    fxFrame: 3
+    fxSpeed: 10
+    fxLoop: true
+    fxMode: overlay
+    fxAnchor: center
+    fxSourceTileSize: 48
+  - name: Rocky-Roads-Lava-Anim-Amigaish-B2-Frame-4
+    x: 72
+    y: 0
+    width: 24
+    height: 48
+    fxAnimationId: rocky-roads.lava-b2
+    fxFrame: 4
+    fxSpeed: 10
+    fxLoop: true
+    fxMode: overlay
+    fxAnchor: center
+    fxSourceTileSize: 48
+  - name: Rocky-Roads-Lava-Anim-Amigaish-B2-Frame-5
+    x: 96
+    y: 0
+    width: 24
+    height: 48
+    fxAnimationId: rocky-roads.lava-b2
+    fxFrame: 5
+    fxSpeed: 10
+    fxLoop: true
+    fxMode: overlay
+    fxAnchor: center
+    fxSourceTileSize: 48
+  - name: Rocky-Roads-Lava-Anim-Amigaish-B2-Frame-6
+    x: 120
+    y: 0
+    width: 24
+    height: 48
+    fxAnimationId: rocky-roads.lava-b2
+    fxFrame: 6
+    fxSpeed: 10
+    fxLoop: true
+    fxMode: overlay
+    fxAnchor: center
+    fxSourceTileSize: 48
+  - name: Rocky-Roads-Lava-Anim-Amigaish-B2-Frame-7
+    x: 144
+    y: 0
+    width: 24
+    height: 48
+    fxAnimationId: rocky-roads.lava-b2
+    fxFrame: 7
+    fxSpeed: 10
+    fxLoop: true
+    fxMode: overlay
+    fxAnchor: center
+    fxSourceTileSize: 48
+  - name: Rocky-Roads-Lava-Anim-Amigaish-B2-Frame-8
+    x: 168
+    y: 0
+    width: 24
+    height: 48
+    fxAnimationId: rocky-roads.lava-b2
+    fxFrame: 8
+    fxSpeed: 10
+    fxLoop: true
+    fxMode: overlay
+    fxAnchor: center
+    fxSourceTileSize: 48
+  - name: Rocky-Roads-Lava-Anim-Amigaish-B2-Frame-9
+    x: 192
+    y: 0
+    width: 24
+    height: 48
+    fxAnimationId: rocky-roads.lava-b2
+    fxFrame: 9
+    fxSpeed: 10
+    fxLoop: true
+    fxMode: overlay
+    fxAnchor: center
+    fxSourceTileSize: 48
+  - name: Rocky-Roads-Lava-Anim-Amigaish-B2-Frame-10
+    x: 216
+    y: 0
+    width: 24
+    height: 48
+    fxAnimationId: rocky-roads.lava-b2
+    fxFrame: 10
+    fxSpeed: 10
+    fxLoop: true
+    fxMode: overlay
+    fxAnchor: center
+    fxSourceTileSize: 48
+  - name: Rocky-Roads-Lava-Anim-Amigaish-B2-Frame-11
+    x: 240
+    y: 0
+    width: 24
+    height: 48
+    fxAnimationId: rocky-roads.lava-b2
+    fxFrame: 11
+    fxSpeed: 10
+    fxLoop: true
+    fxMode: overlay
+    fxAnchor: center
+    fxSourceTileSize: 48
+  - name: Rocky-Roads-Lava-Anim-Amigaish-B2-Frame-12
+    x: 264
+    y: 0
+    width: 24
+    height: 48
+    fxAnimationId: rocky-roads.lava-b2
+    fxFrame: 12
+    fxSpeed: 10
+    fxLoop: true
+    fxMode: overlay
+    fxAnchor: center
+    fxSourceTileSize: 48
+  - name: Rocky-Roads-Lava-Anim-Amigaish-B2-Frame-13
+    x: 288
+    y: 0
+    width: 24
+    height: 48
+    fxAnimationId: rocky-roads.lava-b2
+    fxFrame: 13
+    fxSpeed: 10
+    fxLoop: true
+    fxMode: overlay
+    fxAnchor: center
+    fxSourceTileSize: 48
+  - name: Rocky-Roads-Lava-Anim-Amigaish-B2-Frame-14
+    x: 312
+    y: 0
+    width: 24
+    height: 48
+    fxAnimationId: rocky-roads.lava-b2
+    fxFrame: 14
+    fxSpeed: 10
+    fxLoop: true
+    fxMode: overlay
+    fxAnchor: center
+    fxSourceTileSize: 48
+  - name: Rocky-Roads-Lava-Anim-Amigaish-B2-Frame-15
+    x: 336
+    y: 0
+    width: 24
+    height: 48
+    fxAnimationId: rocky-roads.lava-b2
+    fxFrame: 15
+    fxSpeed: 10
+    fxLoop: true
+    fxMode: overlay
+    fxAnchor: center
+    fxSourceTileSize: 48
+  - name: Rocky-Roads-Lava-Anim-Amigaish-B2-Frame-16
+    x: 360
+    y: 0
+    width: 24
+    height: 48
+    fxAnimationId: rocky-roads.lava-b2
+    fxFrame: 16
+    fxSpeed: 10
+    fxLoop: true
+    fxMode: overlay
+    fxAnchor: center
+    fxSourceTileSize: 48

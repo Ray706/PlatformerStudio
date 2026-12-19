@@ -1,0 +1,79 @@
+{
+  "id": "kenney16_hill_poker-death",
+  "frames": 300,
+  "slimeRoll": 0.5,
+  "map": {
+    "tileSize": 32,
+    "tiles": [
+      "########################",
+      "#.......................",
+      "#.......................",
+      "#.......................",
+      "#.......................",
+      "#.......................",
+      "########################",
+      "########################"
+    ]
+  },
+  "entities": [
+    {
+      "id": "subject",
+      "type": "enemy",
+      "subtype": "kenney16_hill_poker",
+      "x": 8,
+      "y": 5,
+      "props": {
+        "speed": 1,
+        "direction": 1,
+        "deathTileId": "hill-top-hurt",
+        "deathDuration": 0.6,
+        "score": 200,
+        "drop": "heart"
+      }
+    },
+    {
+      "id": "target",
+      "type": "goalpost",
+      "subtype": "goal_flag",
+      "x": 18,
+      "y": 5
+    },
+    {
+      "id": "spawn",
+      "type": "spawnpoint",
+      "subtype": "player_stomper",
+      "x": 2,
+      "y": 2
+    }
+  ],
+  "probes": [
+    {
+      "frame": 100,
+      "pose": "side",
+      "star": true
+    },
+    {
+      "frame": 101,
+      "pose": "side",
+      "star": true
+    }
+  ],
+  "expect": [
+    {
+      "frame": 100,
+      "alive": true,
+      "state": "death",
+      "dying": true,
+      "drops": 1
+    },
+    {
+      "frame": 101,
+      "drops": 1
+    },
+    {
+      "frame": 138,
+      "alive": false,
+      "drops": 1
+    }
+  ]
+}

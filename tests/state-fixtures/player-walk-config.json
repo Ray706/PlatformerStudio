@@ -1,0 +1,61 @@
+{
+  "id": "player-walk-config",
+  "description": "Walk speed comes from characterConfigs.default (150) on a flat floor at tileSize 16, scaled by tileSize / 32. 40 frames of right from x 64 gives 64 + 150 * 0.5 * 40 / 60 = 114.",
+  "characterConfigs": {
+    "default": {
+      "walkSpeed": 150,
+      "jumpForce": -300,
+      "gravityScale": 1
+    }
+  },
+  "map": {
+    "tileSize": 16,
+    "tiles": [
+      "............",
+      "............",
+      "............",
+      "............",
+      "............",
+      "............",
+      "............",
+      "............",
+      "............",
+      "............",
+      "............",
+      "............",
+      "############",
+      "############"
+    ]
+  },
+  "entities": [
+    {
+      "id": "sp",
+      "type": "spawnpoint",
+      "subtype": "player",
+      "x": 4,
+      "y": 8,
+      "props": {}
+    }
+  ],
+  "inputs": [
+    {
+      "frames": 80
+    },
+    {
+      "hold": [
+        "right"
+      ],
+      "frames": 40
+    }
+  ],
+  "expect": [
+    {
+      "frame": 80,
+      "grounded": true
+    },
+    {
+      "frame": 120,
+      "x": 114
+    }
+  ]
+}

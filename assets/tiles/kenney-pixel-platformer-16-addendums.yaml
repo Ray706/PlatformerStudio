@@ -1,0 +1,91 @@
+title: Kenney Pixel Platformer 16 Addendums
+author: Kenney.nl and Raymond Dukes
+copyright: CC0
+license: CC0
+sprite_width: 16
+sprite_height: 16
+frames:
+  - name: Mushroom-Top-Var-Brown-Middle
+    x: 0
+    y: 0
+  - name: Mushroom-Top-Var-Brown-Beside-Middle
+    x: 16
+    y: 0
+  - name: Mushroom-Top-Var-Brown-Left
+    x: 32
+    y: 0
+  - name: Mushroom-Top-Var-Brown-Right
+    x: 48
+    y: 0
+  - name: Ladder-Middle-b
+    x: 0
+    y: 16
+  - name: Water-Middle
+    x: 16
+    y: 16
+  - name: Rung
+    x: 32
+    y: 16
+  - name: Roper-Vertical-Middle-B
+    x: 48
+    y: 16
+  - name: Tree-Trunk-Green-Foliage-Middle
+    x: 0
+    y: 32
+  - name: Pipe-Straight-Vertical
+    x: 16
+    y: 32
+  - name: Snowy-Grass-2
+    x: 32
+    y: 32
+  - name: Snowy-Grass-3
+    x: 48
+    y: 32
+  - name: Snowy-Fir-Tree
+    x: 0
+    y: 48
+  - name: Snowy-Cactus
+    x: 16
+    y: 48
+  - name: Pipe-Horizontal-Straight
+    x: 32
+    y: 48
+  - name: Green-Vegetation
+    x: 48
+    y: 48
+  - name: Shrub-Cloud-Snow-1
+    x: 0
+    y: 64
+  - name: Shrub-Cloud-Snow-2
+    x: 16
+    y: 64
+  - name: Shrub-Cloud-Snow-3
+    x: 32
+    y: 64
+  - name: Shrub-Cloud-Snow-4
+    x: 48
+    y: 64
+  - name: Empty
+    x: 0
+    y: 80
+  - name: Roper-Vertical-Middle-C
+    x: 16
+    y: 80
+  - name: Green-Sludge-Middle-B
+    x: 32
+    y: 80
+  - name: Grey-Pipe-Head-Down-No-Sludge
+    x: 48
+    y: 80
+  - name: Sludge-Calm-1
+    x: 0
+    y: 96
+  - name: Sludge-Calm-2
+    x: 16
+    y: 96
+  - name: Sunflower-Top-B
+    x: 32
+    y: 96
+  - name: Tree-Trunk-Fall-Foliage-B
+    x: 48
+    y: 96

@@ -1,0 +1,73 @@
+{
+  "id": "slime_block-full-contact",
+  "frames": 220,
+  "slimeRoll": 0.5,
+  "map": {
+    "tileSize": 32,
+    "tiles": [
+      "########################",
+      "#.......................",
+      "#.......................",
+      "#.......................",
+      "#.......................",
+      "#.......................",
+      "########################",
+      "########################"
+    ]
+  },
+  "entities": [
+    {
+      "id": "subject",
+      "type": "enemy",
+      "subtype": "slime_block",
+      "x": 8,
+      "y": 5,
+      "props": {
+        "speed": 1,
+        "direction": 1,
+        "pattern": "jump"
+      }
+    },
+    {
+      "id": "target",
+      "type": "goalpost",
+      "subtype": "goal_flag",
+      "x": 18,
+      "y": 5
+    },
+    {
+      "id": "spawn",
+      "type": "spawnpoint",
+      "subtype": "player_stomper",
+      "x": 2,
+      "y": 2
+    }
+  ],
+  "probes": [
+    {
+      "frame": 1,
+      "pose": "far"
+    },
+    {
+      "frame": 90,
+      "pose": "side"
+    },
+    {
+      "frame": 91,
+      "pose": "far"
+    },
+    {
+      "frame": 150,
+      "pose": "above"
+    },
+    {
+      "frame": 151,
+      "pose": "far"
+    },
+    {
+      "frame": 219,
+      "pose": "side",
+      "star": true
+    }
+  ]
+}

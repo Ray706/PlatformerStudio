@@ -1,0 +1,8 @@
+SUPA FX Library
+
+The SUPA FX Library of sound effects is dedicated to the public domain under
+the Creative Commons Zero (CC0) 1.0 Universal dedication, as supplied with
+this project.
+
+No attribution is required. Keep this notice with redistributed copies when
+practical.

@@ -1,0 +1,9 @@
+title: Rocky Roads Cactus Projectile Amigaish B
+sprite_width: 8
+sprite_height: 7
+frames:
+  - name: Rocky-Roads-Cactus-Projectile-Amigaish-B
+    x: 0
+    y: 0
+    width: 8
+    height: 7

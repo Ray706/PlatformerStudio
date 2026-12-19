@@ -1,0 +1,21 @@
+sprites:
+  - name: "pfpa:spikes-up:frame-01"
+    width: 16
+    height: 16
+    x: 0
+    y: 0
+  - name: "pfpa:spikes-down:frame-01"
+    width: 16
+    height: 16
+    x: 16
+    y: 0
+  - name: "pfpa:spikes-left:frame-01"
+    width: 16
+    height: 16
+    x: 32
+    y: 0
+  - name: "pfpa:spikes-right:frame-01"
+    width: 16
+    height: 16
+    x: 48
+    y: 0

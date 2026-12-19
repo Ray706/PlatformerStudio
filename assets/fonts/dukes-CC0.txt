@@ -1,0 +1,7 @@
+Raymond Curtis Dukes fonts (assets/fonts/chonky-chippers*, dubba-classic-*, retros-caps-*, tilt-*)
+
+Author: Raymond Curtis Dukes
+Licence: CC0 1.0 Universal (Creative Commons Public Domain Dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+The font files' name tables link to the CC0 1.0 Universal dedication. The author has waived all copyright and related rights in these fonts worldwide, to the extent allowed by law. You may copy, modify, distribute and use the fonts, including for commercial purposes, without asking permission.

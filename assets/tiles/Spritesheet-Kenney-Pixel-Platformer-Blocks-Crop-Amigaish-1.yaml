@@ -1,0 +1,871 @@
+title: Untitled Project
+author: 
+copyright: 
+license: 
+sprite_width: 16
+sprite_height: 16
+frames:
+  - name: Orange-1
+    x: 0
+    y: 0
+  - name: Orange-2
+    x: 16
+    y: 0
+  - name: Orange-3
+    x: 32
+    y: 0
+  - name: Orange-4
+    x: 48
+    y: 0
+  - name: Orange-5
+    x: 0
+    y: 16
+  - name: Orange-6
+    x: 16
+    y: 16
+  - name: Orange-7
+    x: 32
+    y: 16
+  - name: Orange-8
+    x: 48
+    y: 16
+  - name: Orange-9
+    x: 0
+    y: 32
+  - name: Orange-10
+    x: 16
+    y: 32
+  - name: Orange-11
+    x: 32
+    y: 32
+  - name: Orange-12
+    x: 48
+    y: 32
+  - name: Orange-13
+    x: 0
+    y: 48
+  - name: Orange-14
+    x: 16
+    y: 48
+  - name: Orange-15
+    x: 32
+    y: 48
+  - name: Orange-16
+    x: 48
+    y: 48
+  - name: Orange-17
+    x: 0
+    y: 64
+  - name: Orange-18
+    x: 16
+    y: 64
+  - name: Orange-19
+    x: 32
+    y: 64
+  - name: Orange-20
+    x: 48
+    y: 64
+  - name: Orange-21
+    x: 0
+    y: 80
+  - name: Orange-22
+    x: 16
+    y: 80
+  - name: Orange-23
+    x: 32
+    y: 80
+  - name: Orange-24
+    x: 48
+    y: 80
+  - name: Orange-25
+    x: 0
+    y: 96
+  - name: Orange-26
+    x: 16
+    y: 96
+  - name: Orange-27
+    x: 32
+    y: 96
+  - name: Orange-28-Top-Left
+    x: 48
+    y: 96
+  - name: Orange-29-Top-Middle
+    x: 0
+    y: 112
+  - name: Orange-30-Top-Right
+    x: 16
+    y: 112
+  - name: Orange-31-Top-Left
+    x: 32
+    y: 112
+  - name: Orange-32-Top-Middle
+    x: 48
+    y: 112
+  - name: Orange-33-Top-Right
+    x: 0
+    y: 128
+  - name: Orange-34-Top-Left
+    x: 16
+    y: 128
+  - name: Orange-35-Top-Middle
+    x: 32
+    y: 128
+  - name: Orange-36-Top-Right
+    x: 48
+    y: 128
+  - name: Orange-37-Middle-Left
+    x: 0
+    y: 144
+  - name: Orange-38-Center
+    x: 16
+    y: 144
+  - name: Orange-39-Middle-Right
+    x: 32
+    y: 144
+  - name: Orange-40-Middle-Left
+    x: 48
+    y: 144
+  - name: Orange-41-Center
+    x: 0
+    y: 160
+  - name: Orange-42-Middle-Right
+    x: 16
+    y: 160
+  - name: Orange-43-Middle-Left
+    x: 32
+    y: 160
+  - name: Orange-44-Center
+    x: 48
+    y: 160
+  - name: Orange-45-Middle-Right
+    x: 0
+    y: 176
+  - name: Orange-46-Bottom-Right
+    x: 16
+    y: 176
+  - name: Orange-47-Bottom-Middle
+    x: 32
+    y: 176
+  - name: Orange-48-Bottom-Right
+    x: 48
+    y: 176
+  - name: Orange-49-Bottom-Right
+    x: 0
+    y: 192
+  - name: Orange-50-Bottom-Middle
+    x: 16
+    y: 192
+  - name: Orange-51-Bottom-Right
+    x: 32
+    y: 192
+  - name: Orange-52-Bottom-Left
+    x: 48
+    y: 192
+  - name: Orange-53-Bottom-Middle
+    x: 0
+    y: 208
+  - name: Orange-54-Bottom-Right
+    x: 16
+    y: 208
+  - name: Orange-55-Top-Left
+    x: 32
+    y: 208
+  - name: Orange-56-Top-Right
+    x: 48
+    y: 208
+  - name: Orange-57-Top-Left
+    x: 0
+    y: 224
+  - name: Orange-58-Top-Right
+    x: 16
+    y: 224
+  - name: Orange-59-Top-Left
+    x: 32
+    y: 224
+  - name: Orange-60-Top-Right
+    x: 48
+    y: 224
+  - name: Orange-61-Center
+    x: 0
+    y: 240
+  - name: Orange-62-Center
+    x: 16
+    y: 240
+  - name: Orange-63-Middle-Left
+    x: 32
+    y: 240
+  - name: Orange-64-Center
+    x: 48
+    y: 240
+  - name: Orange-65-Middle-Right
+    x: 0
+    y: 256
+  - name: Orange-66-Bottom-Left
+    x: 16
+    y: 256
+  - name: Orange-67-Bottom-Right
+    x: 32
+    y: 256
+  - name: Orange-68-Bottom-Left
+    x: 48
+    y: 256
+  - name: Orange-69-Bottom-Right
+    x: 0
+    y: 272
+  - name: Orange-70-Bottom-Left
+    x: 16
+    y: 272
+  - name: Orange-71-Bottom-Middle
+    x: 32
+    y: 272
+  - name: Orange-72-Bottom-Right
+    x: 48
+    y: 272
+  - name: Yellow-1
+    x: 0
+    y: 288
+  - name: Yellow-2
+    x: 16
+    y: 288
+  - name: Yellow-3
+    x: 32
+    y: 288
+  - name: Yellow-4
+    x: 48
+    y: 288
+  - name: Yellow-5
+    x: 0
+    y: 304
+  - name: Yellow-6
+    x: 16
+    y: 304
+  - name: Yellow-7
+    x: 32
+    y: 304
+  - name: Yellow-8
+    x: 48
+    y: 304
+  - name: Yellow-9
+    x: 0
+    y: 320
+  - name: Yellow-10
+    x: 16
+    y: 320
+  - name: Yellow-11
+    x: 32
+    y: 320
+  - name: Yellow-12
+    x: 48
+    y: 320
+  - name: Yellow-13
+    x: 0
+    y: 336
+  - name: Yellow-14
+    x: 16
+    y: 336
+  - name: Yellow-15
+    x: 32
+    y: 336
+  - name: Yellow-16
+    x: 48
+    y: 336
+  - name: Yellow-17
+    x: 0
+    y: 352
+  - name: Yellow-18
+    x: 16
+    y: 352
+  - name: Yellow-19
+    x: 32
+    y: 352
+  - name: Yellow-20
+    x: 48
+    y: 352
+  - name: Yellow-21
+    x: 0
+    y: 368
+  - name: Yellow-22
+    x: 16
+    y: 368
+  - name: Yellow-23
+    x: 32
+    y: 368
+  - name: Yellow-24
+    x: 48
+    y: 368
+  - name: Yellow-25
+    x: 0
+    y: 384
+  - name: Yellow-26
+    x: 16
+    y: 384
+  - name: Yellow-27
+    x: 32
+    y: 384
+  - name: Yellow-28-Top-Left
+    x: 48
+    y: 384
+  - name: Yellow-29-Top-Middle
+    x: 0
+    y: 400
+  - name: Yellow-30-Top-Right
+    x: 16
+    y: 400
+  - name: Yellow-31-Top-Left
+    x: 32
+    y: 400
+  - name: Yellow-32-Top-Middle
+    x: 48
+    y: 400
+  - name: Yellow-33-Top-Right
+    x: 0
+    y: 416
+  - name: Yellow-34-Top-Left
+    x: 16
+    y: 416
+  - name: Yellow-35-Top-Middle
+    x: 32
+    y: 416
+  - name: Yellow-36-Top-Right
+    x: 48
+    y: 416
+  - name: Yellow-37-Middle-Left
+    x: 0
+    y: 432
+  - name: Yellow-38-Center
+    x: 16
+    y: 432
+  - name: Yellow-39-Middle-Right
+    x: 32
+    y: 432
+  - name: Yellow-40-Middle-Left
+    x: 48
+    y: 432
+  - name: Yellow-41-Center
+    x: 0
+    y: 448
+  - name: Yellow-42-Middle-Right
+    x: 16
+    y: 448
+  - name: Yellow-43-Middle-Left
+    x: 32
+    y: 448
+  - name: Yellow-44-Center
+    x: 48
+    y: 448
+  - name: Yellow-45-Middle-Right
+    x: 0
+    y: 464
+  - name: Yellow-46-Bottom-Right
+    x: 16
+    y: 464
+  - name: Yellow-47-Bottom-Middle
+    x: 32
+    y: 464
+  - name: Yellow-48-Bottom-Right
+    x: 48
+    y: 464
+  - name: Yellow-49-Bottom-Right
+    x: 0
+    y: 480
+  - name: Yellow-50-Bottom-Middle
+    x: 16
+    y: 480
+  - name: Yellow-51-Bottom-Right
+    x: 32
+    y: 480
+  - name: Yellow-52-Bottom-Left
+    x: 48
+    y: 480
+  - name: Yellow-53-Bottom-Middle
+    x: 0
+    y: 496
+  - name: Yellow-54-Bottom-Right
+    x: 16
+    y: 496
+  - name: Yellow-55-Top-Left
+    x: 32
+    y: 496
+  - name: Yellow-56-Top-Right
+    x: 48
+    y: 496
+  - name: Yellow-57-Top-Left
+    x: 0
+    y: 512
+  - name: Yellow-58-Top-Right
+    x: 16
+    y: 512
+  - name: Yellow-59-Top-Left
+    x: 32
+    y: 512
+  - name: Yellow-60-Top-Right
+    x: 48
+    y: 512
+  - name: Yellow-61-Center
+    x: 0
+    y: 528
+  - name: Yellow-62-Center
+    x: 16
+    y: 528
+  - name: Yellow-63-Middle-Left
+    x: 32
+    y: 528
+  - name: Yellow-64-Center
+    x: 48
+    y: 528
+  - name: Yellow-65-Middle-Right
+    x: 0
+    y: 544
+  - name: Yellow-66-Bottom-Left
+    x: 16
+    y: 544
+  - name: Yellow-67-Bottom-Right
+    x: 32
+    y: 544
+  - name: Yellow-68-Bottom-Left
+    x: 48
+    y: 544
+  - name: Yellow-69-Bottom-Right
+    x: 0
+    y: 560
+  - name: Yellow-70-Bottom-Left
+    x: 16
+    y: 560
+  - name: Yellow-71-Bottom-Middle
+    x: 32
+    y: 560
+  - name: Yellow-72-Bottom-Right
+    x: 48
+    y: 560
+  - name: Greyish-1
+    x: 0
+    y: 576
+  - name: Greyish-2
+    x: 16
+    y: 576
+  - name: Greyish-3
+    x: 32
+    y: 576
+  - name: Greyish-4
+    x: 48
+    y: 576
+  - name: Greyish-5
+    x: 0
+    y: 592
+  - name: Greyish-6
+    x: 16
+    y: 592
+  - name: Greyish-7
+    x: 32
+    y: 592
+  - name: Greyish-8
+    x: 48
+    y: 592
+  - name: Greyish-9
+    x: 0
+    y: 608
+  - name: Greyish-10
+    x: 16
+    y: 608
+  - name: Greyish-11
+    x: 32
+    y: 608
+  - name: Greyish-12
+    x: 48
+    y: 608
+  - name: Greyish-13
+    x: 0
+    y: 624
+  - name: Greyish-14
+    x: 16
+    y: 624
+  - name: Greyish-15
+    x: 32
+    y: 624
+  - name: Greyish-16
+    x: 48
+    y: 624
+  - name: Greyish-17
+    x: 0
+    y: 640
+  - name: Greyish-18
+    x: 16
+    y: 640
+  - name: Greyish-19
+    x: 32
+    y: 640
+  - name: Greyish-20
+    x: 48
+    y: 640
+  - name: Greyish-21
+    x: 0
+    y: 656
+  - name: Greyish-22
+    x: 16
+    y: 656
+  - name: Greyish-23
+    x: 32
+    y: 656
+  - name: Greyish-24
+    x: 48
+    y: 656
+  - name: Greyish-25
+    x: 0
+    y: 672
+  - name: Greyish-26
+    x: 16
+    y: 672
+  - name: Greyish-27
+    x: 32
+    y: 672
+  - name: Greyish-28-Top-Left
+    x: 48
+    y: 672
+  - name: Greyish-29-Top-Middle
+    x: 0
+    y: 688
+  - name: Greyish-30-Top-Right
+    x: 16
+    y: 688
+  - name: Greyish-31-Top-Left
+    x: 32
+    y: 688
+  - name: Greyish-32-Top-Middle
+    x: 48
+    y: 688
+  - name: Greyish-33-Top-Right
+    x: 0
+    y: 704
+  - name: Greyish-34-Top-Left
+    x: 16
+    y: 704
+  - name: Greyish-35-Top-Middle
+    x: 32
+    y: 704
+  - name: Greyish-36-Top-Right
+    x: 48
+    y: 704
+  - name: Greyish-37-Middle-Left
+    x: 0
+    y: 720
+  - name: Greyish-38-Center
+    x: 16
+    y: 720
+  - name: Greyish-39-Middle-Right
+    x: 32
+    y: 720
+  - name: Greyish-40-Middle-Left
+    x: 48
+    y: 720
+  - name: Greyish-41-Center
+    x: 0
+    y: 736
+  - name: Greyish-42-Middle-Right
+    x: 16
+    y: 736
+  - name: Greyish-43-Middle-Left
+    x: 32
+    y: 736
+  - name: Greyish-44-Center
+    x: 48
+    y: 736
+  - name: Greyish-45-Middle-Right
+    x: 0
+    y: 752
+  - name: Greyish-46-Bottom-Right
+    x: 16
+    y: 752
+  - name: Greyish-47-Bottom-Middle
+    x: 32
+    y: 752
+  - name: Greyish-48-Bottom-Right
+    x: 48
+    y: 752
+  - name: Greyish-49-Bottom-Right
+    x: 0
+    y: 768
+  - name: Greyish-50-Bottom-Middle
+    x: 16
+    y: 768
+  - name: Greyish-51-Bottom-Right
+    x: 32
+    y: 768
+  - name: Greyish-52-Bottom-Left
+    x: 48
+    y: 768
+  - name: Greyish-53-Bottom-Middle
+    x: 0
+    y: 784
+  - name: Greyish-54-Bottom-Right
+    x: 16
+    y: 784
+  - name: Greyish-55-Top-Left
+    x: 32
+    y: 784
+  - name: Greyish-56-Top-Right
+    x: 48
+    y: 784
+  - name: Greyish-57-Top-Left
+    x: 0
+    y: 800
+  - name: Greyish-58-Top-Right
+    x: 16
+    y: 800
+  - name: Greyish-59-Top-Left
+    x: 32
+    y: 800
+  - name: Greyish-60-Top-Right
+    x: 48
+    y: 800
+  - name: Greyish-61-Center
+    x: 0
+    y: 816
+  - name: Greyish-62-Center
+    x: 16
+    y: 816
+  - name: Greyish-63-Middle-Left
+    x: 32
+    y: 816
+  - name: Greyish-64-Center
+    x: 48
+    y: 816
+  - name: Greyish-65-Middle-Right
+    x: 0
+    y: 832
+  - name: Greyish-66-Bottom-Left
+    x: 16
+    y: 832
+  - name: Greyish-67-Bottom-Right
+    x: 32
+    y: 832
+  - name: Greyish-68-Bottom-Left
+    x: 48
+    y: 832
+  - name: Greyish-69-Bottom-Right
+    x: 0
+    y: 848
+  - name: Greyish-70-Bottom-Left
+    x: 16
+    y: 848
+  - name: Greyish-71-Bottom-Middle
+    x: 32
+    y: 848
+  - name: Greyish-72-Bottom-Right
+    x: 48
+    y: 848
+  - name: FlatBluish-1
+    x: 0
+    y: 864
+  - name: FlatBluish-2
+    x: 16
+    y: 864
+  - name: FlatBluish-3
+    x: 32
+    y: 864
+  - name: FlatBluish-4
+    x: 48
+    y: 864
+  - name: FlatBluish-5
+    x: 0
+    y: 880
+  - name: FlatBluish-6
+    x: 16
+    y: 880
+  - name: FlatBluish-7
+    x: 32
+    y: 880
+  - name: FlatBluish-8
+    x: 48
+    y: 880
+  - name: FlatBluish-9
+    x: 0
+    y: 896
+  - name: FlatBluish-10
+    x: 16
+    y: 896
+  - name: FlatBluish-11
+    x: 32
+    y: 896
+  - name: FlatBluish-12
+    x: 48
+    y: 896
+  - name: FlatBluish-13
+    x: 0
+    y: 912
+  - name: FlatBluish-14
+    x: 16
+    y: 912
+  - name: FlatBluish-15
+    x: 32
+    y: 912
+  - name: FlatBluish-16
+    x: 48
+    y: 912
+  - name: FlatBluish-17
+    x: 0
+    y: 928
+  - name: FlatBluish-18
+    x: 16
+    y: 928
+  - name: FlatBluish-19
+    x: 32
+    y: 928
+  - name: FlatBluish-20
+    x: 48
+    y: 928
+  - name: FlatBluish-21
+    x: 0
+    y: 944
+  - name: FlatBluish-22
+    x: 16
+    y: 944
+  - name: FlatBluish-23
+    x: 32
+    y: 944
+  - name: FlatBluish-24
+    x: 48
+    y: 944
+  - name: FlatBluish-25
+    x: 0
+    y: 960
+  - name: FlatBluish-26
+    x: 16
+    y: 960
+  - name: FlatBluish-27
+    x: 32
+    y: 960
+  - name: FlatBluish-28-Top-Left
+    x: 48
+    y: 960
+  - name: FlatBluish-29-Top-Middle
+    x: 0
+    y: 976
+  - name: FlatBluish-30-Top-Right
+    x: 16
+    y: 976
+  - name: FlatBluish-31-Top-Left
+    x: 32
+    y: 976
+  - name: FlatBluish-32-Top-Middle
+    x: 48
+    y: 976
+  - name: FlatBluish-33-Top-Right
+    x: 0
+    y: 992
+  - name: FlatBluish-34-Top-Left
+    x: 16
+    y: 992
+  - name: FlatBluish-35-Top-Middle
+    x: 32
+    y: 992
+  - name: FlatBluish-36-Top-Right
+    x: 48
+    y: 992
+  - name: FlatBluish-37-Middle-Left
+    x: 0
+    y: 1008
+  - name: FlatBluish-38-Center
+    x: 16
+    y: 1008
+  - name: FlatBluish-39-Middle-Right
+    x: 32
+    y: 1008
+  - name: FlatBluish-40-Middle-Left
+    x: 48
+    y: 1008
+  - name: FlatBluish-41-Center
+    x: 0
+    y: 1024
+  - name: FlatBluish-42-Middle-Right
+    x: 16
+    y: 1024
+  - name: FlatBluish-43-Middle-Left
+    x: 32
+    y: 1024
+  - name: FlatBluish-44-Center
+    x: 48
+    y: 1024
+  - name: FlatBluish-45-Middle-Right
+    x: 0
+    y: 1040
+  - name: FlatBluish-46-Bottom-Right
+    x: 16
+    y: 1040
+  - name: FlatBluish-47-Bottom-Middle
+    x: 32
+    y: 1040
+  - name: FlatBluish-48-Bottom-Right
+    x: 48
+    y: 1040
+  - name: FlatBluish-49-Bottom-Right
+    x: 0
+    y: 1056
+  - name: FlatBluish-50-Bottom-Middle
+    x: 16
+    y: 1056
+  - name: FlatBluish-51-Bottom-Right
+    x: 32
+    y: 1056
+  - name: FlatBluish-52-Bottom-Left
+    x: 48
+    y: 1056
+  - name: FlatBluish-53-Bottom-Middle
+    x: 0
+    y: 1072
+  - name: FlatBluish-54-Bottom-Right
+    x: 16
+    y: 1072
+  - name: FlatBluish-55-Top-Left
+    x: 32
+    y: 1072
+  - name: FlatBluish-56-Top-Right
+    x: 48
+    y: 1072
+  - name: FlatBluish-57-Top-Left
+    x: 0
+    y: 1088
+  - name: FlatBluish-58-Top-Right
+    x: 16
+    y: 1088
+  - name: FlatBluish-59-Top-Left
+    x: 32
+    y: 1088
+  - name: FlatBluish-60-Top-Right
+    x: 48
+    y: 1088
+  - name: FlatBluish-61-Center
+    x: 0
+    y: 1104
+  - name: FlatBluish-62-Center
+    x: 16
+    y: 1104
+  - name: FlatBluish-63-Middle-Left
+    x: 32
+    y: 1104
+  - name: FlatBluish-64-Center
+    x: 48
+    y: 1104
+  - name: FlatBluish-65-Middle-Right
+    x: 0
+    y: 1120
+  - name: FlatBluish-66-Bottom-Left
+    x: 16
+    y: 1120
+  - name: FlatBluish-67-Bottom-Right
+    x: 32
+    y: 1120
+  - name: FlatBluish-68-Bottom-Left
+    x: 48
+    y: 1120
+  - name: FlatBluish-69-Bottom-Right
+    x: 0
+    y: 1136
+  - name: FlatBluish-70-Bottom-Left
+    x: 16
+    y: 1136
+  - name: FlatBluish-71-Bottom-Middle
+    x: 32
+    y: 1136
+  - name: FlatBluish-72-Bottom-Right
+    x: 48
+    y: 1136

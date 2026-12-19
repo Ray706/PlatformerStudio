@@ -1,0 +1,3161 @@
+sprites:
+  - name: "pfpa:enemies-angrypig-hit-1-36x30:frame-01"
+    width: 36
+    height: 30
+    x: 2
+    y: 2
+  - name: "pfpa:enemies-angrypig-hit-1-36x30:frame-02"
+    width: 36
+    height: 30
+    x: 40
+    y: 2
+  - name: "pfpa:enemies-angrypig-hit-1-36x30:frame-03"
+    width: 36
+    height: 30
+    x: 78
+    y: 2
+  - name: "pfpa:enemies-angrypig-hit-1-36x30:frame-04"
+    width: 36
+    height: 30
+    x: 116
+    y: 2
+  - name: "pfpa:enemies-angrypig-hit-1-36x30:frame-05"
+    width: 36
+    height: 30
+    x: 154
+    y: 2
+  - name: "pfpa:enemies-angrypig-hit-2-36x30:frame-01"
+    width: 36
+    height: 30
+    x: 192
+    y: 2
+  - name: "pfpa:enemies-angrypig-hit-2-36x30:frame-02"
+    width: 36
+    height: 30
+    x: 230
+    y: 2
+  - name: "pfpa:enemies-angrypig-hit-2-36x30:frame-03"
+    width: 36
+    height: 30
+    x: 268
+    y: 2
+  - name: "pfpa:enemies-angrypig-hit-2-36x30:frame-04"
+    width: 36
+    height: 30
+    x: 306
+    y: 2
+  - name: "pfpa:enemies-angrypig-hit-2-36x30:frame-05"
+    width: 36
+    height: 30
+    x: 344
+    y: 2
+  - name: "pfpa:enemies-angrypig-idle-36x30:frame-01"
+    width: 36
+    height: 30
+    x: 382
+    y: 2
+  - name: "pfpa:enemies-angrypig-idle-36x30:frame-02"
+    width: 36
+    height: 30
+    x: 420
+    y: 2
+  - name: "pfpa:enemies-angrypig-idle-36x30:frame-03"
+    width: 36
+    height: 30
+    x: 458
+    y: 2
+  - name: "pfpa:enemies-angrypig-idle-36x30:frame-04"
+    width: 36
+    height: 30
+    x: 496
+    y: 2
+  - name: "pfpa:enemies-angrypig-idle-36x30:frame-05"
+    width: 36
+    height: 30
+    x: 534
+    y: 2
+  - name: "pfpa:enemies-angrypig-idle-36x30:frame-06"
+    width: 36
+    height: 30
+    x: 572
+    y: 2
+  - name: "pfpa:enemies-angrypig-idle-36x30:frame-07"
+    width: 36
+    height: 30
+    x: 610
+    y: 2
+  - name: "pfpa:enemies-angrypig-idle-36x30:frame-08"
+    width: 36
+    height: 30
+    x: 648
+    y: 2
+  - name: "pfpa:enemies-angrypig-idle-36x30:frame-09"
+    width: 36
+    height: 30
+    x: 686
+    y: 2
+  - name: "pfpa:enemies-angrypig-run-36x30:frame-01"
+    width: 36
+    height: 30
+    x: 724
+    y: 2
+  - name: "pfpa:enemies-angrypig-run-36x30:frame-02"
+    width: 36
+    height: 30
+    x: 762
+    y: 2
+  - name: "pfpa:enemies-angrypig-run-36x30:frame-03"
+    width: 36
+    height: 30
+    x: 800
+    y: 2
+  - name: "pfpa:enemies-angrypig-run-36x30:frame-04"
+    width: 36
+    height: 30
+    x: 838
+    y: 2
+  - name: "pfpa:enemies-angrypig-run-36x30:frame-05"
+    width: 36
+    height: 30
+    x: 876
+    y: 2
+  - name: "pfpa:enemies-angrypig-run-36x30:frame-06"
+    width: 36
+    height: 30
+    x: 914
+    y: 2
+  - name: "pfpa:enemies-angrypig-run-36x30:frame-07"
+    width: 36
+    height: 30
+    x: 952
+    y: 2
+  - name: "pfpa:enemies-angrypig-run-36x30:frame-08"
+    width: 36
+    height: 30
+    x: 990
+    y: 2
+  - name: "pfpa:enemies-angrypig-run-36x30:frame-09"
+    width: 36
+    height: 30
+    x: 1028
+    y: 2
+  - name: "pfpa:enemies-angrypig-run-36x30:frame-10"
+    width: 36
+    height: 30
+    x: 1066
+    y: 2
+  - name: "pfpa:enemies-angrypig-run-36x30:frame-11"
+    width: 36
+    height: 30
+    x: 1104
+    y: 2
+  - name: "pfpa:enemies-angrypig-run-36x30:frame-12"
+    width: 36
+    height: 30
+    x: 1142
+    y: 2
+  - name: "pfpa:enemies-angrypig-walk-36x30:frame-01"
+    width: 36
+    height: 30
+    x: 1180
+    y: 2
+  - name: "pfpa:enemies-angrypig-walk-36x30:frame-02"
+    width: 36
+    height: 30
+    x: 1218
+    y: 2
+  - name: "pfpa:enemies-angrypig-walk-36x30:frame-03"
+    width: 36
+    height: 30
+    x: 1256
+    y: 2
+  - name: "pfpa:enemies-angrypig-walk-36x30:frame-04"
+    width: 36
+    height: 30
+    x: 1294
+    y: 2
+  - name: "pfpa:enemies-angrypig-walk-36x30:frame-05"
+    width: 36
+    height: 30
+    x: 1332
+    y: 2
+  - name: "pfpa:enemies-angrypig-walk-36x30:frame-06"
+    width: 36
+    height: 30
+    x: 1370
+    y: 2
+  - name: "pfpa:enemies-angrypig-walk-36x30:frame-07"
+    width: 36
+    height: 30
+    x: 1408
+    y: 2
+  - name: "pfpa:enemies-angrypig-walk-36x30:frame-08"
+    width: 36
+    height: 30
+    x: 1446
+    y: 2
+  - name: "pfpa:enemies-angrypig-walk-36x30:frame-09"
+    width: 36
+    height: 30
+    x: 1484
+    y: 2
+  - name: "pfpa:enemies-angrypig-walk-36x30:frame-10"
+    width: 36
+    height: 30
+    x: 1522
+    y: 2
+  - name: "pfpa:enemies-angrypig-walk-36x30:frame-11"
+    width: 36
+    height: 30
+    x: 1560
+    y: 2
+  - name: "pfpa:enemies-angrypig-walk-36x30:frame-12"
+    width: 36
+    height: 30
+    x: 1598
+    y: 2
+  - name: "pfpa:enemies-angrypig-walk-36x30:frame-13"
+    width: 36
+    height: 30
+    x: 1636
+    y: 2
+  - name: "pfpa:enemies-angrypig-walk-36x30:frame-14"
+    width: 36
+    height: 30
+    x: 1674
+    y: 2
+  - name: "pfpa:enemies-angrypig-walk-36x30:frame-15"
+    width: 36
+    height: 30
+    x: 1712
+    y: 2
+  - name: "pfpa:enemies-angrypig-walk-36x30:frame-16"
+    width: 36
+    height: 30
+    x: 1750
+    y: 2
+  - name: "pfpa:enemies-bat-ceiling-in-46x30:frame-01"
+    width: 46
+    height: 30
+    x: 1788
+    y: 2
+  - name: "pfpa:enemies-bat-ceiling-in-46x30:frame-02"
+    width: 46
+    height: 30
+    x: 1836
+    y: 2
+  - name: "pfpa:enemies-bat-ceiling-in-46x30:frame-03"
+    width: 46
+    height: 30
+    x: 1884
+    y: 2
+  - name: "pfpa:enemies-bat-ceiling-in-46x30:frame-04"
+    width: 46
+    height: 30
+    x: 1932
+    y: 2
+  - name: "pfpa:enemies-bat-ceiling-in-46x30:frame-05"
+    width: 46
+    height: 30
+    x: 1980
+    y: 2
+  - name: "pfpa:enemies-bat-ceiling-in-46x30:frame-06"
+    width: 46
+    height: 30
+    x: 2
+    y: 34
+  - name: "pfpa:enemies-bat-ceiling-in-46x30:frame-07"
+    width: 46
+    height: 30
+    x: 50
+    y: 34
+  - name: "pfpa:enemies-bat-ceiling-out-46x30:frame-01"
+    width: 46
+    height: 30
+    x: 98
+    y: 34
+  - name: "pfpa:enemies-bat-ceiling-out-46x30:frame-02"
+    width: 46
+    height: 30
+    x: 146
+    y: 34
+  - name: "pfpa:enemies-bat-ceiling-out-46x30:frame-03"
+    width: 46
+    height: 30
+    x: 194
+    y: 34
+  - name: "pfpa:enemies-bat-ceiling-out-46x30:frame-04"
+    width: 46
+    height: 30
+    x: 242
+    y: 34
+  - name: "pfpa:enemies-bat-ceiling-out-46x30:frame-05"
+    width: 46
+    height: 30
+    x: 290
+    y: 34
+  - name: "pfpa:enemies-bat-ceiling-out-46x30:frame-06"
+    width: 46
+    height: 30
+    x: 338
+    y: 34
+  - name: "pfpa:enemies-bat-ceiling-out-46x30:frame-07"
+    width: 46
+    height: 30
+    x: 386
+    y: 34
+  - name: "pfpa:enemies-bat-flying-46x30:frame-01"
+    width: 46
+    height: 30
+    x: 434
+    y: 34
+  - name: "pfpa:enemies-bat-flying-46x30:frame-02"
+    width: 46
+    height: 30
+    x: 482
+    y: 34
+  - name: "pfpa:enemies-bat-flying-46x30:frame-03"
+    width: 46
+    height: 30
+    x: 530
+    y: 34
+  - name: "pfpa:enemies-bat-flying-46x30:frame-04"
+    width: 46
+    height: 30
+    x: 578
+    y: 34
+  - name: "pfpa:enemies-bat-flying-46x30:frame-05"
+    width: 46
+    height: 30
+    x: 626
+    y: 34
+  - name: "pfpa:enemies-bat-flying-46x30:frame-06"
+    width: 46
+    height: 30
+    x: 674
+    y: 34
+  - name: "pfpa:enemies-bat-flying-46x30:frame-07"
+    width: 46
+    height: 30
+    x: 722
+    y: 34
+  - name: "pfpa:enemies-bat-hit-46x30:frame-01"
+    width: 46
+    height: 30
+    x: 770
+    y: 34
+  - name: "pfpa:enemies-bat-hit-46x30:frame-02"
+    width: 46
+    height: 30
+    x: 818
+    y: 34
+  - name: "pfpa:enemies-bat-hit-46x30:frame-03"
+    width: 46
+    height: 30
+    x: 866
+    y: 34
+  - name: "pfpa:enemies-bat-hit-46x30:frame-04"
+    width: 46
+    height: 30
+    x: 914
+    y: 34
+  - name: "pfpa:enemies-bat-hit-46x30:frame-05"
+    width: 46
+    height: 30
+    x: 962
+    y: 34
+  - name: "pfpa:enemies-bat-idle-46x30:frame-01"
+    width: 46
+    height: 30
+    x: 1010
+    y: 34
+  - name: "pfpa:enemies-bat-idle-46x30:frame-02"
+    width: 46
+    height: 30
+    x: 1058
+    y: 34
+  - name: "pfpa:enemies-bat-idle-46x30:frame-03"
+    width: 46
+    height: 30
+    x: 1106
+    y: 34
+  - name: "pfpa:enemies-bat-idle-46x30:frame-04"
+    width: 46
+    height: 30
+    x: 1154
+    y: 34
+  - name: "pfpa:enemies-bat-idle-46x30:frame-05"
+    width: 46
+    height: 30
+    x: 1202
+    y: 34
+  - name: "pfpa:enemies-bat-idle-46x30:frame-06"
+    width: 46
+    height: 30
+    x: 1250
+    y: 34
+  - name: "pfpa:enemies-bat-idle-46x30:frame-07"
+    width: 46
+    height: 30
+    x: 1298
+    y: 34
+  - name: "pfpa:enemies-bat-idle-46x30:frame-08"
+    width: 46
+    height: 30
+    x: 1346
+    y: 34
+  - name: "pfpa:enemies-bat-idle-46x30:frame-09"
+    width: 46
+    height: 30
+    x: 1394
+    y: 34
+  - name: "pfpa:enemies-bat-idle-46x30:frame-10"
+    width: 46
+    height: 30
+    x: 1442
+    y: 34
+  - name: "pfpa:enemies-bat-idle-46x30:frame-11"
+    width: 46
+    height: 30
+    x: 1490
+    y: 34
+  - name: "pfpa:enemies-bat-idle-46x30:frame-12"
+    width: 46
+    height: 30
+    x: 1538
+    y: 34
+  - name: "pfpa:enemies-bee-attack-36x34:frame-01"
+    width: 36
+    height: 34
+    x: 1586
+    y: 34
+  - name: "pfpa:enemies-bee-attack-36x34:frame-02"
+    width: 36
+    height: 34
+    x: 1624
+    y: 34
+  - name: "pfpa:enemies-bee-attack-36x34:frame-03"
+    width: 36
+    height: 34
+    x: 1662
+    y: 34
+  - name: "pfpa:enemies-bee-attack-36x34:frame-04"
+    width: 36
+    height: 34
+    x: 1700
+    y: 34
+  - name: "pfpa:enemies-bee-attack-36x34:frame-05"
+    width: 36
+    height: 34
+    x: 1738
+    y: 34
+  - name: "pfpa:enemies-bee-attack-36x34:frame-06"
+    width: 36
+    height: 34
+    x: 1776
+    y: 34
+  - name: "pfpa:enemies-bee-attack-36x34:frame-07"
+    width: 36
+    height: 34
+    x: 1814
+    y: 34
+  - name: "pfpa:enemies-bee-attack-36x34:frame-08"
+    width: 36
+    height: 34
+    x: 1852
+    y: 34
+  - name: "pfpa:enemies-bee-bullet-pieces:frame-01"
+    width: 16
+    height: 16
+    x: 1890
+    y: 34
+  - name: "pfpa:enemies-bee-bullet-pieces:frame-02"
+    width: 16
+    height: 16
+    x: 1908
+    y: 34
+  - name: "pfpa:enemies-bee-bullet:frame-01"
+    width: 16
+    height: 16
+    x: 1926
+    y: 34
+  - name: "pfpa:enemies-bee-hit-36x34:frame-01"
+    width: 36
+    height: 34
+    x: 1944
+    y: 34
+  - name: "pfpa:enemies-bee-hit-36x34:frame-02"
+    width: 36
+    height: 34
+    x: 1982
+    y: 34
+  - name: "pfpa:enemies-bee-hit-36x34:frame-03"
+    width: 36
+    height: 34
+    x: 2
+    y: 70
+  - name: "pfpa:enemies-bee-hit-36x34:frame-04"
+    width: 36
+    height: 34
+    x: 40
+    y: 70
+  - name: "pfpa:enemies-bee-hit-36x34:frame-05"
+    width: 36
+    height: 34
+    x: 78
+    y: 70
+  - name: "pfpa:enemies-bee-idle-36x34:frame-01"
+    width: 36
+    height: 34
+    x: 116
+    y: 70
+  - name: "pfpa:enemies-bee-idle-36x34:frame-02"
+    width: 36
+    height: 34
+    x: 154
+    y: 70
+  - name: "pfpa:enemies-bee-idle-36x34:frame-03"
+    width: 36
+    height: 34
+    x: 192
+    y: 70
+  - name: "pfpa:enemies-bee-idle-36x34:frame-04"
+    width: 36
+    height: 34
+    x: 230
+    y: 70
+  - name: "pfpa:enemies-bee-idle-36x34:frame-05"
+    width: 36
+    height: 34
+    x: 268
+    y: 70
+  - name: "pfpa:enemies-bee-idle-36x34:frame-06"
+    width: 36
+    height: 34
+    x: 306
+    y: 70
+  - name: "pfpa:enemies-bluebird-flying-32x32:frame-01"
+    width: 32
+    height: 32
+    x: 344
+    y: 70
+  - name: "pfpa:enemies-bluebird-flying-32x32:frame-02"
+    width: 32
+    height: 32
+    x: 378
+    y: 70
+  - name: "pfpa:enemies-bluebird-flying-32x32:frame-03"
+    width: 32
+    height: 32
+    x: 412
+    y: 70
+  - name: "pfpa:enemies-bluebird-flying-32x32:frame-04"
+    width: 32
+    height: 32
+    x: 446
+    y: 70
+  - name: "pfpa:enemies-bluebird-flying-32x32:frame-05"
+    width: 32
+    height: 32
+    x: 480
+    y: 70
+  - name: "pfpa:enemies-bluebird-flying-32x32:frame-06"
+    width: 32
+    height: 32
+    x: 514
+    y: 70
+  - name: "pfpa:enemies-bluebird-flying-32x32:frame-07"
+    width: 32
+    height: 32
+    x: 548
+    y: 70
+  - name: "pfpa:enemies-bluebird-flying-32x32:frame-08"
+    width: 32
+    height: 32
+    x: 582
+    y: 70
+  - name: "pfpa:enemies-bluebird-flying-32x32:frame-09"
+    width: 32
+    height: 32
+    x: 616
+    y: 70
+  - name: "pfpa:enemies-bluebird-hit-32x32:frame-01"
+    width: 32
+    height: 32
+    x: 650
+    y: 70
+  - name: "pfpa:enemies-bluebird-hit-32x32:frame-02"
+    width: 32
+    height: 32
+    x: 684
+    y: 70
+  - name: "pfpa:enemies-bluebird-hit-32x32:frame-03"
+    width: 32
+    height: 32
+    x: 718
+    y: 70
+  - name: "pfpa:enemies-bluebird-hit-32x32:frame-04"
+    width: 32
+    height: 32
+    x: 752
+    y: 70
+  - name: "pfpa:enemies-bluebird-hit-32x32:frame-05"
+    width: 32
+    height: 32
+    x: 786
+    y: 70
+  - name: "pfpa:enemies-bunny-fall:frame-01"
+    width: 34
+    height: 44
+    x: 820
+    y: 70
+  - name: "pfpa:enemies-bunny-hit-34x44:frame-01"
+    width: 34
+    height: 44
+    x: 856
+    y: 70
+  - name: "pfpa:enemies-bunny-hit-34x44:frame-02"
+    width: 34
+    height: 44
+    x: 892
+    y: 70
+  - name: "pfpa:enemies-bunny-hit-34x44:frame-03"
+    width: 34
+    height: 44
+    x: 928
+    y: 70
+  - name: "pfpa:enemies-bunny-hit-34x44:frame-04"
+    width: 34
+    height: 44
+    x: 964
+    y: 70
+  - name: "pfpa:enemies-bunny-hit-34x44:frame-05"
+    width: 34
+    height: 44
+    x: 1000
+    y: 70
+  - name: "pfpa:enemies-bunny-idle-34x44:frame-01"
+    width: 34
+    height: 44
+    x: 1036
+    y: 70
+  - name: "pfpa:enemies-bunny-idle-34x44:frame-02"
+    width: 34
+    height: 44
+    x: 1072
+    y: 70
+  - name: "pfpa:enemies-bunny-idle-34x44:frame-03"
+    width: 34
+    height: 44
+    x: 1108
+    y: 70
+  - name: "pfpa:enemies-bunny-idle-34x44:frame-04"
+    width: 34
+    height: 44
+    x: 1144
+    y: 70
+  - name: "pfpa:enemies-bunny-idle-34x44:frame-05"
+    width: 34
+    height: 44
+    x: 1180
+    y: 70
+  - name: "pfpa:enemies-bunny-idle-34x44:frame-06"
+    width: 34
+    height: 44
+    x: 1216
+    y: 70
+  - name: "pfpa:enemies-bunny-idle-34x44:frame-07"
+    width: 34
+    height: 44
+    x: 1252
+    y: 70
+  - name: "pfpa:enemies-bunny-idle-34x44:frame-08"
+    width: 34
+    height: 44
+    x: 1288
+    y: 70
+  - name: "pfpa:enemies-bunny-jump:frame-01"
+    width: 34
+    height: 44
+    x: 1324
+    y: 70
+  - name: "pfpa:enemies-bunny-run-34x44:frame-01"
+    width: 34
+    height: 44
+    x: 1360
+    y: 70
+  - name: "pfpa:enemies-bunny-run-34x44:frame-02"
+    width: 34
+    height: 44
+    x: 1396
+    y: 70
+  - name: "pfpa:enemies-bunny-run-34x44:frame-03"
+    width: 34
+    height: 44
+    x: 1432
+    y: 70
+  - name: "pfpa:enemies-bunny-run-34x44:frame-04"
+    width: 34
+    height: 44
+    x: 1468
+    y: 70
+  - name: "pfpa:enemies-bunny-run-34x44:frame-05"
+    width: 34
+    height: 44
+    x: 1504
+    y: 70
+  - name: "pfpa:enemies-bunny-run-34x44:frame-06"
+    width: 34
+    height: 44
+    x: 1540
+    y: 70
+  - name: "pfpa:enemies-bunny-run-34x44:frame-07"
+    width: 34
+    height: 44
+    x: 1576
+    y: 70
+  - name: "pfpa:enemies-bunny-run-34x44:frame-08"
+    width: 34
+    height: 44
+    x: 1612
+    y: 70
+  - name: "pfpa:enemies-bunny-run-34x44:frame-09"
+    width: 34
+    height: 44
+    x: 1648
+    y: 70
+  - name: "pfpa:enemies-bunny-run-34x44:frame-10"
+    width: 34
+    height: 44
+    x: 1684
+    y: 70
+  - name: "pfpa:enemies-bunny-run-34x44:frame-11"
+    width: 34
+    height: 44
+    x: 1720
+    y: 70
+  - name: "pfpa:enemies-bunny-run-34x44:frame-12"
+    width: 34
+    height: 44
+    x: 1756
+    y: 70
+  - name: "pfpa:enemies-chameleon-attack-84x38:frame-01"
+    width: 84
+    height: 38
+    x: 1792
+    y: 70
+  - name: "pfpa:enemies-chameleon-attack-84x38:frame-02"
+    width: 84
+    height: 38
+    x: 1878
+    y: 70
+  - name: "pfpa:enemies-chameleon-attack-84x38:frame-03"
+    width: 84
+    height: 38
+    x: 2
+    y: 116
+  - name: "pfpa:enemies-chameleon-attack-84x38:frame-04"
+    width: 84
+    height: 38
+    x: 88
+    y: 116
+  - name: "pfpa:enemies-chameleon-attack-84x38:frame-05"
+    width: 84
+    height: 38
+    x: 174
+    y: 116
+  - name: "pfpa:enemies-chameleon-attack-84x38:frame-06"
+    width: 84
+    height: 38
+    x: 260
+    y: 116
+  - name: "pfpa:enemies-chameleon-attack-84x38:frame-07"
+    width: 84
+    height: 38
+    x: 346
+    y: 116
+  - name: "pfpa:enemies-chameleon-attack-84x38:frame-08"
+    width: 84
+    height: 38
+    x: 432
+    y: 116
+  - name: "pfpa:enemies-chameleon-attack-84x38:frame-09"
+    width: 84
+    height: 38
+    x: 518
+    y: 116
+  - name: "pfpa:enemies-chameleon-attack-84x38:frame-10"
+    width: 84
+    height: 38
+    x: 604
+    y: 116
+  - name: "pfpa:enemies-chameleon-hit-84x38:frame-01"
+    width: 84
+    height: 38
+    x: 690
+    y: 116
+  - name: "pfpa:enemies-chameleon-hit-84x38:frame-02"
+    width: 84
+    height: 38
+    x: 776
+    y: 116
+  - name: "pfpa:enemies-chameleon-hit-84x38:frame-03"
+    width: 84
+    height: 38
+    x: 862
+    y: 116
+  - name: "pfpa:enemies-chameleon-hit-84x38:frame-04"
+    width: 84
+    height: 38
+    x: 948
+    y: 116
+  - name: "pfpa:enemies-chameleon-hit-84x38:frame-05"
+    width: 84
+    height: 38
+    x: 1034
+    y: 116
+  - name: "pfpa:enemies-chameleon-idle-84x38:frame-01"
+    width: 84
+    height: 38
+    x: 1120
+    y: 116
+  - name: "pfpa:enemies-chameleon-idle-84x38:frame-02"
+    width: 84
+    height: 38
+    x: 1206
+    y: 116
+  - name: "pfpa:enemies-chameleon-idle-84x38:frame-03"
+    width: 84
+    height: 38
+    x: 1292
+    y: 116
+  - name: "pfpa:enemies-chameleon-idle-84x38:frame-04"
+    width: 84
+    height: 38
+    x: 1378
+    y: 116
+  - name: "pfpa:enemies-chameleon-idle-84x38:frame-05"
+    width: 84
+    height: 38
+    x: 1464
+    y: 116
+  - name: "pfpa:enemies-chameleon-idle-84x38:frame-06"
+    width: 84
+    height: 38
+    x: 1550
+    y: 116
+  - name: "pfpa:enemies-chameleon-idle-84x38:frame-07"
+    width: 84
+    height: 38
+    x: 1636
+    y: 116
+  - name: "pfpa:enemies-chameleon-idle-84x38:frame-08"
+    width: 84
+    height: 38
+    x: 1722
+    y: 116
+  - name: "pfpa:enemies-chameleon-idle-84x38:frame-09"
+    width: 84
+    height: 38
+    x: 1808
+    y: 116
+  - name: "pfpa:enemies-chameleon-idle-84x38:frame-10"
+    width: 84
+    height: 38
+    x: 1894
+    y: 116
+  - name: "pfpa:enemies-chameleon-idle-84x38:frame-11"
+    width: 84
+    height: 38
+    x: 2
+    y: 156
+  - name: "pfpa:enemies-chameleon-idle-84x38:frame-12"
+    width: 84
+    height: 38
+    x: 88
+    y: 156
+  - name: "pfpa:enemies-chameleon-idle-84x38:frame-13"
+    width: 84
+    height: 38
+    x: 174
+    y: 156
+  - name: "pfpa:enemies-chameleon-run-84x38:frame-01"
+    width: 84
+    height: 38
+    x: 260
+    y: 156
+  - name: "pfpa:enemies-chameleon-run-84x38:frame-02"
+    width: 84
+    height: 38
+    x: 346
+    y: 156
+  - name: "pfpa:enemies-chameleon-run-84x38:frame-03"
+    width: 84
+    height: 38
+    x: 432
+    y: 156
+  - name: "pfpa:enemies-chameleon-run-84x38:frame-04"
+    width: 84
+    height: 38
+    x: 518
+    y: 156
+  - name: "pfpa:enemies-chameleon-run-84x38:frame-05"
+    width: 84
+    height: 38
+    x: 604
+    y: 156
+  - name: "pfpa:enemies-chameleon-run-84x38:frame-06"
+    width: 84
+    height: 38
+    x: 690
+    y: 156
+  - name: "pfpa:enemies-chameleon-run-84x38:frame-07"
+    width: 84
+    height: 38
+    x: 776
+    y: 156
+  - name: "pfpa:enemies-chameleon-run-84x38:frame-08"
+    width: 84
+    height: 38
+    x: 862
+    y: 156
+  - name: "pfpa:enemies-chicken-hit-32x34:frame-01"
+    width: 32
+    height: 34
+    x: 948
+    y: 156
+  - name: "pfpa:enemies-chicken-hit-32x34:frame-02"
+    width: 32
+    height: 34
+    x: 982
+    y: 156
+  - name: "pfpa:enemies-chicken-hit-32x34:frame-03"
+    width: 32
+    height: 34
+    x: 1016
+    y: 156
+  - name: "pfpa:enemies-chicken-hit-32x34:frame-04"
+    width: 32
+    height: 34
+    x: 1050
+    y: 156
+  - name: "pfpa:enemies-chicken-hit-32x34:frame-05"
+    width: 32
+    height: 34
+    x: 1084
+    y: 156
+  - name: "pfpa:enemies-chicken-idle-32x34:frame-01"
+    width: 32
+    height: 34
+    x: 1118
+    y: 156
+  - name: "pfpa:enemies-chicken-idle-32x34:frame-02"
+    width: 32
+    height: 34
+    x: 1152
+    y: 156
+  - name: "pfpa:enemies-chicken-idle-32x34:frame-03"
+    width: 32
+    height: 34
+    x: 1186
+    y: 156
+  - name: "pfpa:enemies-chicken-idle-32x34:frame-04"
+    width: 32
+    height: 34
+    x: 1220
+    y: 156
+  - name: "pfpa:enemies-chicken-idle-32x34:frame-05"
+    width: 32
+    height: 34
+    x: 1254
+    y: 156
+  - name: "pfpa:enemies-chicken-idle-32x34:frame-06"
+    width: 32
+    height: 34
+    x: 1288
+    y: 156
+  - name: "pfpa:enemies-chicken-idle-32x34:frame-07"
+    width: 32
+    height: 34
+    x: 1322
+    y: 156
+  - name: "pfpa:enemies-chicken-idle-32x34:frame-08"
+    width: 32
+    height: 34
+    x: 1356
+    y: 156
+  - name: "pfpa:enemies-chicken-idle-32x34:frame-09"
+    width: 32
+    height: 34
+    x: 1390
+    y: 156
+  - name: "pfpa:enemies-chicken-idle-32x34:frame-10"
+    width: 32
+    height: 34
+    x: 1424
+    y: 156
+  - name: "pfpa:enemies-chicken-idle-32x34:frame-11"
+    width: 32
+    height: 34
+    x: 1458
+    y: 156
+  - name: "pfpa:enemies-chicken-idle-32x34:frame-12"
+    width: 32
+    height: 34
+    x: 1492
+    y: 156
+  - name: "pfpa:enemies-chicken-idle-32x34:frame-13"
+    width: 32
+    height: 34
+    x: 1526
+    y: 156
+  - name: "pfpa:enemies-chicken-run-32x34:frame-01"
+    width: 32
+    height: 34
+    x: 1560
+    y: 156
+  - name: "pfpa:enemies-chicken-run-32x34:frame-02"
+    width: 32
+    height: 34
+    x: 1594
+    y: 156
+  - name: "pfpa:enemies-chicken-run-32x34:frame-03"
+    width: 32
+    height: 34
+    x: 1628
+    y: 156
+  - name: "pfpa:enemies-chicken-run-32x34:frame-04"
+    width: 32
+    height: 34
+    x: 1662
+    y: 156
+  - name: "pfpa:enemies-chicken-run-32x34:frame-05"
+    width: 32
+    height: 34
+    x: 1696
+    y: 156
+  - name: "pfpa:enemies-chicken-run-32x34:frame-06"
+    width: 32
+    height: 34
+    x: 1730
+    y: 156
+  - name: "pfpa:enemies-chicken-run-32x34:frame-07"
+    width: 32
+    height: 34
+    x: 1764
+    y: 156
+  - name: "pfpa:enemies-chicken-run-32x34:frame-08"
+    width: 32
+    height: 34
+    x: 1798
+    y: 156
+  - name: "pfpa:enemies-chicken-run-32x34:frame-09"
+    width: 32
+    height: 34
+    x: 1832
+    y: 156
+  - name: "pfpa:enemies-chicken-run-32x34:frame-10"
+    width: 32
+    height: 34
+    x: 1866
+    y: 156
+  - name: "pfpa:enemies-chicken-run-32x34:frame-11"
+    width: 32
+    height: 34
+    x: 1900
+    y: 156
+  - name: "pfpa:enemies-chicken-run-32x34:frame-12"
+    width: 32
+    height: 34
+    x: 1934
+    y: 156
+  - name: "pfpa:enemies-chicken-run-32x34:frame-13"
+    width: 32
+    height: 34
+    x: 1968
+    y: 156
+  - name: "pfpa:enemies-chicken-run-32x34:frame-14"
+    width: 32
+    height: 34
+    x: 2002
+    y: 156
+  - name: "pfpa:enemies-duck-fall-36x36:frame-01"
+    width: 36
+    height: 36
+    x: 2
+    y: 196
+  - name: "pfpa:enemies-duck-hit-36x36:frame-01"
+    width: 36
+    height: 36
+    x: 40
+    y: 196
+  - name: "pfpa:enemies-duck-hit-36x36:frame-02"
+    width: 36
+    height: 36
+    x: 78
+    y: 196
+  - name: "pfpa:enemies-duck-hit-36x36:frame-03"
+    width: 36
+    height: 36
+    x: 116
+    y: 196
+  - name: "pfpa:enemies-duck-hit-36x36:frame-04"
+    width: 36
+    height: 36
+    x: 154
+    y: 196
+  - name: "pfpa:enemies-duck-hit-36x36:frame-05"
+    width: 36
+    height: 36
+    x: 192
+    y: 196
+  - name: "pfpa:enemies-duck-idle-36x36:frame-01"
+    width: 36
+    height: 36
+    x: 230
+    y: 196
+  - name: "pfpa:enemies-duck-idle-36x36:frame-02"
+    width: 36
+    height: 36
+    x: 268
+    y: 196
+  - name: "pfpa:enemies-duck-idle-36x36:frame-03"
+    width: 36
+    height: 36
+    x: 306
+    y: 196
+  - name: "pfpa:enemies-duck-idle-36x36:frame-04"
+    width: 36
+    height: 36
+    x: 344
+    y: 196
+  - name: "pfpa:enemies-duck-idle-36x36:frame-05"
+    width: 36
+    height: 36
+    x: 382
+    y: 196
+  - name: "pfpa:enemies-duck-idle-36x36:frame-06"
+    width: 36
+    height: 36
+    x: 420
+    y: 196
+  - name: "pfpa:enemies-duck-idle-36x36:frame-07"
+    width: 36
+    height: 36
+    x: 458
+    y: 196
+  - name: "pfpa:enemies-duck-idle-36x36:frame-08"
+    width: 36
+    height: 36
+    x: 496
+    y: 196
+  - name: "pfpa:enemies-duck-idle-36x36:frame-09"
+    width: 36
+    height: 36
+    x: 534
+    y: 196
+  - name: "pfpa:enemies-duck-idle-36x36:frame-10"
+    width: 36
+    height: 36
+    x: 572
+    y: 196
+  - name: "pfpa:enemies-duck-jump-36x36:frame-01"
+    width: 36
+    height: 36
+    x: 610
+    y: 196
+  - name: "pfpa:enemies-duck-jump-anticipation-36x36:frame-01"
+    width: 36
+    height: 36
+    x: 648
+    y: 196
+  - name: "pfpa:enemies-duck-jump-anticipation-36x36:frame-02"
+    width: 36
+    height: 36
+    x: 686
+    y: 196
+  - name: "pfpa:enemies-duck-jump-anticipation-36x36:frame-03"
+    width: 36
+    height: 36
+    x: 724
+    y: 196
+  - name: "pfpa:enemies-duck-jump-anticipation-36x36:frame-04"
+    width: 36
+    height: 36
+    x: 762
+    y: 196
+  - name: "pfpa:enemies-fatbird-fall-40x48:frame-01"
+    width: 40
+    height: 48
+    x: 800
+    y: 196
+  - name: "pfpa:enemies-fatbird-fall-40x48:frame-02"
+    width: 40
+    height: 48
+    x: 842
+    y: 196
+  - name: "pfpa:enemies-fatbird-fall-40x48:frame-03"
+    width: 40
+    height: 48
+    x: 884
+    y: 196
+  - name: "pfpa:enemies-fatbird-fall-40x48:frame-04"
+    width: 40
+    height: 48
+    x: 926
+    y: 196
+  - name: "pfpa:enemies-fatbird-ground-40x48:frame-01"
+    width: 40
+    height: 48
+    x: 968
+    y: 196
+  - name: "pfpa:enemies-fatbird-ground-40x48:frame-02"
+    width: 40
+    height: 48
+    x: 1010
+    y: 196
+  - name: "pfpa:enemies-fatbird-ground-40x48:frame-03"
+    width: 40
+    height: 48
+    x: 1052
+    y: 196
+  - name: "pfpa:enemies-fatbird-ground-40x48:frame-04"
+    width: 40
+    height: 48
+    x: 1094
+    y: 196
+  - name: "pfpa:enemies-fatbird-hit-40x48:frame-01"
+    width: 40
+    height: 48
+    x: 1136
+    y: 196
+  - name: "pfpa:enemies-fatbird-hit-40x48:frame-02"
+    width: 40
+    height: 48
+    x: 1178
+    y: 196
+  - name: "pfpa:enemies-fatbird-hit-40x48:frame-03"
+    width: 40
+    height: 48
+    x: 1220
+    y: 196
+  - name: "pfpa:enemies-fatbird-hit-40x48:frame-04"
+    width: 40
+    height: 48
+    x: 1262
+    y: 196
+  - name: "pfpa:enemies-fatbird-hit-40x48:frame-05"
+    width: 40
+    height: 48
+    x: 1304
+    y: 196
+  - name: "pfpa:enemies-fatbird-idle-40x48:frame-01"
+    width: 40
+    height: 48
+    x: 1346
+    y: 196
+  - name: "pfpa:enemies-fatbird-idle-40x48:frame-02"
+    width: 40
+    height: 48
+    x: 1388
+    y: 196
+  - name: "pfpa:enemies-fatbird-idle-40x48:frame-03"
+    width: 40
+    height: 48
+    x: 1430
+    y: 196
+  - name: "pfpa:enemies-fatbird-idle-40x48:frame-04"
+    width: 40
+    height: 48
+    x: 1472
+    y: 196
+  - name: "pfpa:enemies-fatbird-idle-40x48:frame-05"
+    width: 40
+    height: 48
+    x: 1514
+    y: 196
+  - name: "pfpa:enemies-fatbird-idle-40x48:frame-06"
+    width: 40
+    height: 48
+    x: 1556
+    y: 196
+  - name: "pfpa:enemies-fatbird-idle-40x48:frame-07"
+    width: 40
+    height: 48
+    x: 1598
+    y: 196
+  - name: "pfpa:enemies-fatbird-idle-40x48:frame-08"
+    width: 40
+    height: 48
+    x: 1640
+    y: 196
+  - name: "pfpa:enemies-mushroom-hit:frame-01"
+    width: 32
+    height: 32
+    x: 810
+    y: 246
+  - name: "pfpa:enemies-mushroom-hit:frame-02"
+    width: 32
+    height: 32
+    x: 844
+    y: 246
+  - name: "pfpa:enemies-mushroom-hit:frame-03"
+    width: 32
+    height: 32
+    x: 878
+    y: 246
+  - name: "pfpa:enemies-mushroom-hit:frame-04"
+    width: 32
+    height: 32
+    x: 912
+    y: 246
+  - name: "pfpa:enemies-mushroom-hit:frame-05"
+    width: 32
+    height: 32
+    x: 946
+    y: 246
+  - name: "pfpa:enemies-mushroom-idle-32x32:frame-01"
+    width: 32
+    height: 32
+    x: 980
+    y: 246
+  - name: "pfpa:enemies-mushroom-idle-32x32:frame-02"
+    width: 32
+    height: 32
+    x: 1014
+    y: 246
+  - name: "pfpa:enemies-mushroom-idle-32x32:frame-03"
+    width: 32
+    height: 32
+    x: 1048
+    y: 246
+  - name: "pfpa:enemies-mushroom-idle-32x32:frame-04"
+    width: 32
+    height: 32
+    x: 1082
+    y: 246
+  - name: "pfpa:enemies-mushroom-idle-32x32:frame-05"
+    width: 32
+    height: 32
+    x: 1116
+    y: 246
+  - name: "pfpa:enemies-mushroom-idle-32x32:frame-06"
+    width: 32
+    height: 32
+    x: 1150
+    y: 246
+  - name: "pfpa:enemies-mushroom-idle-32x32:frame-07"
+    width: 32
+    height: 32
+    x: 1184
+    y: 246
+  - name: "pfpa:enemies-mushroom-idle-32x32:frame-08"
+    width: 32
+    height: 32
+    x: 1218
+    y: 246
+  - name: "pfpa:enemies-mushroom-idle-32x32:frame-09"
+    width: 32
+    height: 32
+    x: 1252
+    y: 246
+  - name: "pfpa:enemies-mushroom-idle-32x32:frame-10"
+    width: 32
+    height: 32
+    x: 1286
+    y: 246
+  - name: "pfpa:enemies-mushroom-idle-32x32:frame-11"
+    width: 32
+    height: 32
+    x: 1320
+    y: 246
+  - name: "pfpa:enemies-mushroom-idle-32x32:frame-12"
+    width: 32
+    height: 32
+    x: 1354
+    y: 246
+  - name: "pfpa:enemies-mushroom-idle-32x32:frame-13"
+    width: 32
+    height: 32
+    x: 1388
+    y: 246
+  - name: "pfpa:enemies-mushroom-idle-32x32:frame-14"
+    width: 32
+    height: 32
+    x: 1422
+    y: 246
+  - name: "pfpa:enemies-mushroom-run-32x32:frame-01"
+    width: 32
+    height: 32
+    x: 1456
+    y: 246
+  - name: "pfpa:enemies-mushroom-run-32x32:frame-02"
+    width: 32
+    height: 32
+    x: 1490
+    y: 246
+  - name: "pfpa:enemies-mushroom-run-32x32:frame-03"
+    width: 32
+    height: 32
+    x: 1524
+    y: 246
+  - name: "pfpa:enemies-mushroom-run-32x32:frame-04"
+    width: 32
+    height: 32
+    x: 1558
+    y: 246
+  - name: "pfpa:enemies-mushroom-run-32x32:frame-05"
+    width: 32
+    height: 32
+    x: 1592
+    y: 246
+  - name: "pfpa:enemies-mushroom-run-32x32:frame-06"
+    width: 32
+    height: 32
+    x: 1626
+    y: 246
+  - name: "pfpa:enemies-mushroom-run-32x32:frame-07"
+    width: 32
+    height: 32
+    x: 1660
+    y: 246
+  - name: "pfpa:enemies-mushroom-run-32x32:frame-08"
+    width: 32
+    height: 32
+    x: 1694
+    y: 246
+  - name: "pfpa:enemies-mushroom-run-32x32:frame-09"
+    width: 32
+    height: 32
+    x: 1728
+    y: 246
+  - name: "pfpa:enemies-mushroom-run-32x32:frame-10"
+    width: 32
+    height: 32
+    x: 1762
+    y: 246
+  - name: "pfpa:enemies-mushroom-run-32x32:frame-11"
+    width: 32
+    height: 32
+    x: 1796
+    y: 246
+  - name: "pfpa:enemies-mushroom-run-32x32:frame-12"
+    width: 32
+    height: 32
+    x: 1830
+    y: 246
+  - name: "pfpa:enemies-mushroom-run-32x32:frame-13"
+    width: 32
+    height: 32
+    x: 1864
+    y: 246
+  - name: "pfpa:enemies-mushroom-run-32x32:frame-14"
+    width: 32
+    height: 32
+    x: 1898
+    y: 246
+  - name: "pfpa:enemies-mushroom-run-32x32:frame-15"
+    width: 32
+    height: 32
+    x: 1932
+    y: 246
+  - name: "pfpa:enemies-mushroom-run-32x32:frame-16"
+    width: 32
+    height: 32
+    x: 1966
+    y: 246
+  - name: "pfpa:enemies-plant-attack-44x42:frame-01"
+    width: 44
+    height: 42
+    x: 2000
+    y: 246
+  - name: "pfpa:enemies-plant-attack-44x42:frame-02"
+    width: 44
+    height: 42
+    x: 2
+    y: 290
+  - name: "pfpa:enemies-plant-attack-44x42:frame-03"
+    width: 44
+    height: 42
+    x: 48
+    y: 290
+  - name: "pfpa:enemies-plant-attack-44x42:frame-04"
+    width: 44
+    height: 42
+    x: 94
+    y: 290
+  - name: "pfpa:enemies-plant-attack-44x42:frame-05"
+    width: 44
+    height: 42
+    x: 140
+    y: 290
+  - name: "pfpa:enemies-plant-attack-44x42:frame-06"
+    width: 44
+    height: 42
+    x: 186
+    y: 290
+  - name: "pfpa:enemies-plant-attack-44x42:frame-07"
+    width: 44
+    height: 42
+    x: 232
+    y: 290
+  - name: "pfpa:enemies-plant-attack-44x42:frame-08"
+    width: 44
+    height: 42
+    x: 278
+    y: 290
+  - name: "pfpa:enemies-plant-bullet-pieces:frame-01"
+    width: 16
+    height: 16
+    x: 324
+    y: 290
+  - name: "pfpa:enemies-plant-bullet-pieces:frame-02"
+    width: 16
+    height: 16
+    x: 342
+    y: 290
+  - name: "pfpa:enemies-plant-bullet:frame-01"
+    width: 16
+    height: 16
+    x: 360
+    y: 290
+  - name: "pfpa:enemies-plant-hit-44x42:frame-01"
+    width: 44
+    height: 42
+    x: 378
+    y: 290
+  - name: "pfpa:enemies-plant-hit-44x42:frame-02"
+    width: 44
+    height: 42
+    x: 424
+    y: 290
+  - name: "pfpa:enemies-plant-hit-44x42:frame-03"
+    width: 44
+    height: 42
+    x: 470
+    y: 290
+  - name: "pfpa:enemies-plant-hit-44x42:frame-04"
+    width: 44
+    height: 42
+    x: 516
+    y: 290
+  - name: "pfpa:enemies-plant-hit-44x42:frame-05"
+    width: 44
+    height: 42
+    x: 562
+    y: 290
+  - name: "pfpa:enemies-plant-idle-44x42:frame-01"
+    width: 44
+    height: 42
+    x: 608
+    y: 290
+  - name: "pfpa:enemies-plant-idle-44x42:frame-02"
+    width: 44
+    height: 42
+    x: 654
+    y: 290
+  - name: "pfpa:enemies-plant-idle-44x42:frame-03"
+    width: 44
+    height: 42
+    x: 700
+    y: 290
+  - name: "pfpa:enemies-plant-idle-44x42:frame-04"
+    width: 44
+    height: 42
+    x: 746
+    y: 290
+  - name: "pfpa:enemies-plant-idle-44x42:frame-05"
+    width: 44
+    height: 42
+    x: 792
+    y: 290
+  - name: "pfpa:enemies-plant-idle-44x42:frame-06"
+    width: 44
+    height: 42
+    x: 838
+    y: 290
+  - name: "pfpa:enemies-plant-idle-44x42:frame-07"
+    width: 44
+    height: 42
+    x: 884
+    y: 290
+  - name: "pfpa:enemies-plant-idle-44x42:frame-08"
+    width: 44
+    height: 42
+    x: 930
+    y: 290
+  - name: "pfpa:enemies-plant-idle-44x42:frame-09"
+    width: 44
+    height: 42
+    x: 976
+    y: 290
+  - name: "pfpa:enemies-plant-idle-44x42:frame-10"
+    width: 44
+    height: 42
+    x: 1022
+    y: 290
+  - name: "pfpa:enemies-plant-idle-44x42:frame-11"
+    width: 44
+    height: 42
+    x: 1068
+    y: 290
+  - name: "pfpa:enemies-radish-hit-30x38:frame-01"
+    width: 30
+    height: 38
+    x: 1114
+    y: 290
+  - name: "pfpa:enemies-radish-hit-30x38:frame-02"
+    width: 30
+    height: 38
+    x: 1146
+    y: 290
+  - name: "pfpa:enemies-radish-hit-30x38:frame-03"
+    width: 30
+    height: 38
+    x: 1178
+    y: 290
+  - name: "pfpa:enemies-radish-hit-30x38:frame-04"
+    width: 30
+    height: 38
+    x: 1210
+    y: 290
+  - name: "pfpa:enemies-radish-hit-30x38:frame-05"
+    width: 30
+    height: 38
+    x: 1242
+    y: 290
+  - name: "pfpa:enemies-radish-idle-1-30x38:frame-01"
+    width: 30
+    height: 38
+    x: 1274
+    y: 290
+  - name: "pfpa:enemies-radish-idle-1-30x38:frame-02"
+    width: 30
+    height: 38
+    x: 1306
+    y: 290
+  - name: "pfpa:enemies-radish-idle-1-30x38:frame-03"
+    width: 30
+    height: 38
+    x: 1338
+    y: 290
+  - name: "pfpa:enemies-radish-idle-1-30x38:frame-04"
+    width: 30
+    height: 38
+    x: 1370
+    y: 290
+  - name: "pfpa:enemies-radish-idle-1-30x38:frame-05"
+    width: 30
+    height: 38
+    x: 1402
+    y: 290
+  - name: "pfpa:enemies-radish-idle-1-30x38:frame-06"
+    width: 30
+    height: 38
+    x: 1434
+    y: 290
+  - name: "pfpa:enemies-radish-idle-2-30x38:frame-01"
+    width: 30
+    height: 38
+    x: 1466
+    y: 290
+  - name: "pfpa:enemies-radish-idle-2-30x38:frame-02"
+    width: 30
+    height: 38
+    x: 1498
+    y: 290
+  - name: "pfpa:enemies-radish-idle-2-30x38:frame-03"
+    width: 30
+    height: 38
+    x: 1530
+    y: 290
+  - name: "pfpa:enemies-radish-idle-2-30x38:frame-04"
+    width: 30
+    height: 38
+    x: 1562
+    y: 290
+  - name: "pfpa:enemies-radish-idle-2-30x38:frame-05"
+    width: 30
+    height: 38
+    x: 1594
+    y: 290
+  - name: "pfpa:enemies-radish-idle-2-30x38:frame-06"
+    width: 30
+    height: 38
+    x: 1626
+    y: 290
+  - name: "pfpa:enemies-radish-idle-2-30x38:frame-07"
+    width: 30
+    height: 38
+    x: 1658
+    y: 290
+  - name: "pfpa:enemies-radish-idle-2-30x38:frame-08"
+    width: 30
+    height: 38
+    x: 1690
+    y: 290
+  - name: "pfpa:enemies-radish-idle-2-30x38:frame-09"
+    width: 30
+    height: 38
+    x: 1722
+    y: 290
+  - name: "pfpa:enemies-radish-leafs:frame-01"
+    width: 16
+    height: 16
+    x: 1754
+    y: 290
+  - name: "pfpa:enemies-radish-leafs:frame-02"
+    width: 16
+    height: 16
+    x: 1772
+    y: 290
+  - name: "pfpa:enemies-radish-run-30x38:frame-01"
+    width: 30
+    height: 38
+    x: 1790
+    y: 290
+  - name: "pfpa:enemies-radish-run-30x38:frame-02"
+    width: 30
+    height: 38
+    x: 1822
+    y: 290
+  - name: "pfpa:enemies-radish-run-30x38:frame-03"
+    width: 30
+    height: 38
+    x: 1854
+    y: 290
+  - name: "pfpa:enemies-radish-run-30x38:frame-04"
+    width: 30
+    height: 38
+    x: 1886
+    y: 290
+  - name: "pfpa:enemies-radish-run-30x38:frame-05"
+    width: 30
+    height: 38
+    x: 1918
+    y: 290
+  - name: "pfpa:enemies-radish-run-30x38:frame-06"
+    width: 30
+    height: 38
+    x: 1950
+    y: 290
+  - name: "pfpa:enemies-radish-run-30x38:frame-07"
+    width: 30
+    height: 38
+    x: 1982
+    y: 290
+  - name: "pfpa:enemies-radish-run-30x38:frame-08"
+    width: 30
+    height: 38
+    x: 2014
+    y: 290
+  - name: "pfpa:enemies-radish-run-30x38:frame-09"
+    width: 30
+    height: 38
+    x: 2
+    y: 334
+  - name: "pfpa:enemies-radish-run-30x38:frame-10"
+    width: 30
+    height: 38
+    x: 34
+    y: 334
+  - name: "pfpa:enemies-radish-run-30x38:frame-11"
+    width: 30
+    height: 38
+    x: 66
+    y: 334
+  - name: "pfpa:enemies-radish-run-30x38:frame-12"
+    width: 30
+    height: 38
+    x: 98
+    y: 334
+  - name: "pfpa:enemies-rino-hit-52x34:frame-01"
+    width: 52
+    height: 34
+    x: 130
+    y: 334
+  - name: "pfpa:enemies-rino-hit-52x34:frame-02"
+    width: 52
+    height: 34
+    x: 184
+    y: 334
+  - name: "pfpa:enemies-rino-hit-52x34:frame-03"
+    width: 52
+    height: 34
+    x: 238
+    y: 334
+  - name: "pfpa:enemies-rino-hit-52x34:frame-04"
+    width: 52
+    height: 34
+    x: 292
+    y: 334
+  - name: "pfpa:enemies-rino-hit-52x34:frame-05"
+    width: 52
+    height: 34
+    x: 346
+    y: 334
+  - name: "pfpa:enemies-rino-hit-wall-52x34:frame-01"
+    width: 52
+    height: 34
+    x: 400
+    y: 334
+  - name: "pfpa:enemies-rino-hit-wall-52x34:frame-02"
+    width: 52
+    height: 34
+    x: 454
+    y: 334
+  - name: "pfpa:enemies-rino-hit-wall-52x34:frame-03"
+    width: 52
+    height: 34
+    x: 508
+    y: 334
+  - name: "pfpa:enemies-rino-hit-wall-52x34:frame-04"
+    width: 52
+    height: 34
+    x: 562
+    y: 334
+  - name: "pfpa:enemies-rino-idle-52x34:frame-01"
+    width: 52
+    height: 34
+    x: 616
+    y: 334
+  - name: "pfpa:enemies-rino-idle-52x34:frame-02"
+    width: 52
+    height: 34
+    x: 670
+    y: 334
+  - name: "pfpa:enemies-rino-idle-52x34:frame-03"
+    width: 52
+    height: 34
+    x: 724
+    y: 334
+  - name: "pfpa:enemies-rino-idle-52x34:frame-04"
+    width: 52
+    height: 34
+    x: 778
+    y: 334
+  - name: "pfpa:enemies-rino-idle-52x34:frame-05"
+    width: 52
+    height: 34
+    x: 832
+    y: 334
+  - name: "pfpa:enemies-rino-idle-52x34:frame-06"
+    width: 52
+    height: 34
+    x: 886
+    y: 334
+  - name: "pfpa:enemies-rino-idle-52x34:frame-07"
+    width: 52
+    height: 34
+    x: 940
+    y: 334
+  - name: "pfpa:enemies-rino-idle-52x34:frame-08"
+    width: 52
+    height: 34
+    x: 994
+    y: 334
+  - name: "pfpa:enemies-rino-idle-52x34:frame-09"
+    width: 52
+    height: 34
+    x: 1048
+    y: 334
+  - name: "pfpa:enemies-rino-idle-52x34:frame-10"
+    width: 52
+    height: 34
+    x: 1102
+    y: 334
+  - name: "pfpa:enemies-rino-idle-52x34:frame-11"
+    width: 52
+    height: 34
+    x: 1156
+    y: 334
+  - name: "pfpa:enemies-rino-run-52x34:frame-01"
+    width: 52
+    height: 34
+    x: 1210
+    y: 334
+  - name: "pfpa:enemies-rino-run-52x34:frame-02"
+    width: 52
+    height: 34
+    x: 1264
+    y: 334
+  - name: "pfpa:enemies-rino-run-52x34:frame-03"
+    width: 52
+    height: 34
+    x: 1318
+    y: 334
+  - name: "pfpa:enemies-rino-run-52x34:frame-04"
+    width: 52
+    height: 34
+    x: 1372
+    y: 334
+  - name: "pfpa:enemies-rino-run-52x34:frame-05"
+    width: 52
+    height: 34
+    x: 1426
+    y: 334
+  - name: "pfpa:enemies-rino-run-52x34:frame-06"
+    width: 52
+    height: 34
+    x: 1480
+    y: 334
+  - name: "pfpa:enemies-rocks-rock1-hit:frame-01"
+    width: 38
+    height: 34
+    x: 1534
+    y: 334
+  - name: "pfpa:enemies-rocks-rock1-idle-38x34:frame-01"
+    width: 38
+    height: 34
+    x: 1574
+    y: 334
+  - name: "pfpa:enemies-rocks-rock1-idle-38x34:frame-02"
+    width: 38
+    height: 34
+    x: 1614
+    y: 334
+  - name: "pfpa:enemies-rocks-rock1-idle-38x34:frame-03"
+    width: 38
+    height: 34
+    x: 1654
+    y: 334
+  - name: "pfpa:enemies-rocks-rock1-idle-38x34:frame-04"
+    width: 38
+    height: 34
+    x: 1694
+    y: 334
+  - name: "pfpa:enemies-rocks-rock1-idle-38x34:frame-05"
+    width: 38
+    height: 34
+    x: 1734
+    y: 334
+  - name: "pfpa:enemies-rocks-rock1-idle-38x34:frame-06"
+    width: 38
+    height: 34
+    x: 1774
+    y: 334
+  - name: "pfpa:enemies-rocks-rock1-idle-38x34:frame-07"
+    width: 38
+    height: 34
+    x: 1814
+    y: 334
+  - name: "pfpa:enemies-rocks-rock1-idle-38x34:frame-08"
+    width: 38
+    height: 34
+    x: 1854
+    y: 334
+  - name: "pfpa:enemies-rocks-rock1-idle-38x34:frame-09"
+    width: 38
+    height: 34
+    x: 1894
+    y: 334
+  - name: "pfpa:enemies-rocks-rock1-idle-38x34:frame-10"
+    width: 38
+    height: 34
+    x: 1934
+    y: 334
+  - name: "pfpa:enemies-rocks-rock1-idle-38x34:frame-11"
+    width: 38
+    height: 34
+    x: 1974
+    y: 334
+  - name: "pfpa:enemies-rocks-rock1-idle-38x34:frame-12"
+    width: 38
+    height: 34
+    x: 2
+    y: 374
+  - name: "pfpa:enemies-rocks-rock1-idle-38x34:frame-13"
+    width: 38
+    height: 34
+    x: 42
+    y: 374
+  - name: "pfpa:enemies-rocks-rock1-idle-38x34:frame-14"
+    width: 38
+    height: 34
+    x: 82
+    y: 374
+  - name: "pfpa:enemies-rocks-rock1-run-38x34:frame-01"
+    width: 38
+    height: 34
+    x: 122
+    y: 374
+  - name: "pfpa:enemies-rocks-rock1-run-38x34:frame-02"
+    width: 38
+    height: 34
+    x: 162
+    y: 374
+  - name: "pfpa:enemies-rocks-rock1-run-38x34:frame-03"
+    width: 38
+    height: 34
+    x: 202
+    y: 374
+  - name: "pfpa:enemies-rocks-rock1-run-38x34:frame-04"
+    width: 38
+    height: 34
+    x: 242
+    y: 374
+  - name: "pfpa:enemies-rocks-rock1-run-38x34:frame-05"
+    width: 38
+    height: 34
+    x: 282
+    y: 374
+  - name: "pfpa:enemies-rocks-rock1-run-38x34:frame-06"
+    width: 38
+    height: 34
+    x: 322
+    y: 374
+  - name: "pfpa:enemies-rocks-rock1-run-38x34:frame-07"
+    width: 38
+    height: 34
+    x: 362
+    y: 374
+  - name: "pfpa:enemies-rocks-rock1-run-38x34:frame-08"
+    width: 38
+    height: 34
+    x: 402
+    y: 374
+  - name: "pfpa:enemies-rocks-rock1-run-38x34:frame-09"
+    width: 38
+    height: 34
+    x: 442
+    y: 374
+  - name: "pfpa:enemies-rocks-rock1-run-38x34:frame-10"
+    width: 38
+    height: 34
+    x: 482
+    y: 374
+  - name: "pfpa:enemies-rocks-rock1-run-38x34:frame-11"
+    width: 38
+    height: 34
+    x: 522
+    y: 374
+  - name: "pfpa:enemies-rocks-rock1-run-38x34:frame-12"
+    width: 38
+    height: 34
+    x: 562
+    y: 374
+  - name: "pfpa:enemies-rocks-rock1-run-38x34:frame-13"
+    width: 38
+    height: 34
+    x: 602
+    y: 374
+  - name: "pfpa:enemies-rocks-rock1-run-38x34:frame-14"
+    width: 38
+    height: 34
+    x: 642
+    y: 374
+  - name: "pfpa:enemies-rocks-rock2-hit-32x28:frame-01"
+    width: 32
+    height: 28
+    x: 682
+    y: 374
+  - name: "pfpa:enemies-rocks-rock2-idle-32x28:frame-01"
+    width: 32
+    height: 28
+    x: 716
+    y: 374
+  - name: "pfpa:enemies-rocks-rock2-idle-32x28:frame-02"
+    width: 32
+    height: 28
+    x: 750
+    y: 374
+  - name: "pfpa:enemies-rocks-rock2-idle-32x28:frame-03"
+    width: 32
+    height: 28
+    x: 784
+    y: 374
+  - name: "pfpa:enemies-rocks-rock2-idle-32x28:frame-04"
+    width: 32
+    height: 28
+    x: 818
+    y: 374
+  - name: "pfpa:enemies-rocks-rock2-idle-32x28:frame-05"
+    width: 32
+    height: 28
+    x: 852
+    y: 374
+  - name: "pfpa:enemies-rocks-rock2-idle-32x28:frame-06"
+    width: 32
+    height: 28
+    x: 886
+    y: 374
+  - name: "pfpa:enemies-rocks-rock2-idle-32x28:frame-07"
+    width: 32
+    height: 28
+    x: 920
+    y: 374
+  - name: "pfpa:enemies-rocks-rock2-idle-32x28:frame-08"
+    width: 32
+    height: 28
+    x: 954
+    y: 374
+  - name: "pfpa:enemies-rocks-rock2-idle-32x28:frame-09"
+    width: 32
+    height: 28
+    x: 988
+    y: 374
+  - name: "pfpa:enemies-rocks-rock2-idle-32x28:frame-10"
+    width: 32
+    height: 28
+    x: 1022
+    y: 374
+  - name: "pfpa:enemies-rocks-rock2-idle-32x28:frame-11"
+    width: 32
+    height: 28
+    x: 1056
+    y: 374
+  - name: "pfpa:enemies-rocks-rock2-idle-32x28:frame-12"
+    width: 32
+    height: 28
+    x: 1090
+    y: 374
+  - name: "pfpa:enemies-rocks-rock2-idle-32x28:frame-13"
+    width: 32
+    height: 28
+    x: 1124
+    y: 374
+  - name: "pfpa:enemies-rocks-rock2-run-32x28:frame-01"
+    width: 32
+    height: 28
+    x: 1158
+    y: 374
+  - name: "pfpa:enemies-rocks-rock2-run-32x28:frame-02"
+    width: 32
+    height: 28
+    x: 1192
+    y: 374
+  - name: "pfpa:enemies-rocks-rock2-run-32x28:frame-03"
+    width: 32
+    height: 28
+    x: 1226
+    y: 374
+  - name: "pfpa:enemies-rocks-rock2-run-32x28:frame-04"
+    width: 32
+    height: 28
+    x: 1260
+    y: 374
+  - name: "pfpa:enemies-rocks-rock2-run-32x28:frame-05"
+    width: 32
+    height: 28
+    x: 1294
+    y: 374
+  - name: "pfpa:enemies-rocks-rock2-run-32x28:frame-06"
+    width: 32
+    height: 28
+    x: 1328
+    y: 374
+  - name: "pfpa:enemies-rocks-rock2-run-32x28:frame-07"
+    width: 32
+    height: 28
+    x: 1362
+    y: 374
+  - name: "pfpa:enemies-rocks-rock2-run-32x28:frame-08"
+    width: 32
+    height: 28
+    x: 1396
+    y: 374
+  - name: "pfpa:enemies-rocks-rock2-run-32x28:frame-09"
+    width: 32
+    height: 28
+    x: 1430
+    y: 374
+  - name: "pfpa:enemies-rocks-rock2-run-32x28:frame-10"
+    width: 32
+    height: 28
+    x: 1464
+    y: 374
+  - name: "pfpa:enemies-rocks-rock2-run-32x28:frame-11"
+    width: 32
+    height: 28
+    x: 1498
+    y: 374
+  - name: "pfpa:enemies-rocks-rock2-run-32x28:frame-12"
+    width: 32
+    height: 28
+    x: 1532
+    y: 374
+  - name: "pfpa:enemies-rocks-rock2-run-32x28:frame-13"
+    width: 32
+    height: 28
+    x: 1566
+    y: 374
+  - name: "pfpa:enemies-rocks-rock2-run-32x28:frame-14"
+    width: 32
+    height: 28
+    x: 1600
+    y: 374
+  - name: "pfpa:enemies-rocks-rock3-hit-22x18:frame-01"
+    width: 22
+    height: 18
+    x: 1634
+    y: 374
+  - name: "pfpa:enemies-rocks-rock3-hit-22x18:frame-02"
+    width: 22
+    height: 18
+    x: 1658
+    y: 374
+  - name: "pfpa:enemies-rocks-rock3-hit-22x18:frame-03"
+    width: 22
+    height: 18
+    x: 1682
+    y: 374
+  - name: "pfpa:enemies-rocks-rock3-hit-22x18:frame-04"
+    width: 22
+    height: 18
+    x: 1706
+    y: 374
+  - name: "pfpa:enemies-rocks-rock3-hit-22x18:frame-05"
+    width: 22
+    height: 18
+    x: 1730
+    y: 374
+  - name: "pfpa:enemies-rocks-rock3-idle-22x18:frame-01"
+    width: 22
+    height: 18
+    x: 1754
+    y: 374
+  - name: "pfpa:enemies-rocks-rock3-idle-22x18:frame-02"
+    width: 22
+    height: 18
+    x: 1778
+    y: 374
+  - name: "pfpa:enemies-rocks-rock3-idle-22x18:frame-03"
+    width: 22
+    height: 18
+    x: 1802
+    y: 374
+  - name: "pfpa:enemies-rocks-rock3-idle-22x18:frame-04"
+    width: 22
+    height: 18
+    x: 1826
+    y: 374
+  - name: "pfpa:enemies-rocks-rock3-idle-22x18:frame-05"
+    width: 22
+    height: 18
+    x: 1850
+    y: 374
+  - name: "pfpa:enemies-rocks-rock3-idle-22x18:frame-06"
+    width: 22
+    height: 18
+    x: 1874
+    y: 374
+  - name: "pfpa:enemies-rocks-rock3-idle-22x18:frame-07"
+    width: 22
+    height: 18
+    x: 1898
+    y: 374
+  - name: "pfpa:enemies-rocks-rock3-idle-22x18:frame-08"
+    width: 22
+    height: 18
+    x: 1922
+    y: 374
+  - name: "pfpa:enemies-rocks-rock3-idle-22x18:frame-09"
+    width: 22
+    height: 18
+    x: 1946
+    y: 374
+  - name: "pfpa:enemies-rocks-rock3-idle-22x18:frame-10"
+    width: 22
+    height: 18
+    x: 1970
+    y: 374
+  - name: "pfpa:enemies-rocks-rock3-idle-22x18:frame-11"
+    width: 22
+    height: 18
+    x: 1994
+    y: 374
+  - name: "pfpa:enemies-rocks-rock3-run-22x18:frame-01"
+    width: 22
+    height: 18
+    x: 2018
+    y: 374
+  - name: "pfpa:enemies-rocks-rock3-run-22x18:frame-02"
+    width: 22
+    height: 18
+    x: 2
+    y: 410
+  - name: "pfpa:enemies-rocks-rock3-run-22x18:frame-03"
+    width: 22
+    height: 18
+    x: 26
+    y: 410
+  - name: "pfpa:enemies-rocks-rock3-run-22x18:frame-04"
+    width: 22
+    height: 18
+    x: 50
+    y: 410
+  - name: "pfpa:enemies-rocks-rock3-run-22x18:frame-05"
+    width: 22
+    height: 18
+    x: 74
+    y: 410
+  - name: "pfpa:enemies-rocks-rock3-run-22x18:frame-06"
+    width: 22
+    height: 18
+    x: 98
+    y: 410
+  - name: "pfpa:enemies-rocks-rock3-run-22x18:frame-07"
+    width: 22
+    height: 18
+    x: 122
+    y: 410
+  - name: "pfpa:enemies-rocks-rock3-run-22x18:frame-08"
+    width: 22
+    height: 18
+    x: 146
+    y: 410
+  - name: "pfpa:enemies-rocks-rock3-run-22x18:frame-09"
+    width: 22
+    height: 18
+    x: 170
+    y: 410
+  - name: "pfpa:enemies-rocks-rock3-run-22x18:frame-10"
+    width: 22
+    height: 18
+    x: 194
+    y: 410
+  - name: "pfpa:enemies-rocks-rock3-run-22x18:frame-11"
+    width: 22
+    height: 18
+    x: 218
+    y: 410
+  - name: "pfpa:enemies-rocks-rock3-run-22x18:frame-12"
+    width: 22
+    height: 18
+    x: 242
+    y: 410
+  - name: "pfpa:enemies-rocks-rock3-run-22x18:frame-13"
+    width: 22
+    height: 18
+    x: 266
+    y: 410
+  - name: "pfpa:enemies-rocks-rock3-run-22x18:frame-14"
+    width: 22
+    height: 18
+    x: 290
+    y: 410
+  - name: "pfpa:enemies-slime-hit-44x30:frame-01"
+    width: 44
+    height: 30
+    x: 200
+    y: 466
+  - name: "pfpa:enemies-slime-hit-44x30:frame-02"
+    width: 44
+    height: 30
+    x: 246
+    y: 466
+  - name: "pfpa:enemies-slime-hit-44x30:frame-03"
+    width: 44
+    height: 30
+    x: 292
+    y: 466
+  - name: "pfpa:enemies-slime-hit-44x30:frame-04"
+    width: 44
+    height: 30
+    x: 338
+    y: 466
+  - name: "pfpa:enemies-slime-hit-44x30:frame-05"
+    width: 44
+    height: 30
+    x: 384
+    y: 466
+  - name: "pfpa:enemies-slime-idle-run-44x30:frame-01"
+    width: 44
+    height: 30
+    x: 430
+    y: 466
+  - name: "pfpa:enemies-slime-idle-run-44x30:frame-02"
+    width: 44
+    height: 30
+    x: 476
+    y: 466
+  - name: "pfpa:enemies-slime-idle-run-44x30:frame-03"
+    width: 44
+    height: 30
+    x: 522
+    y: 466
+  - name: "pfpa:enemies-slime-idle-run-44x30:frame-04"
+    width: 44
+    height: 30
+    x: 568
+    y: 466
+  - name: "pfpa:enemies-slime-idle-run-44x30:frame-05"
+    width: 44
+    height: 30
+    x: 614
+    y: 466
+  - name: "pfpa:enemies-slime-idle-run-44x30:frame-06"
+    width: 44
+    height: 30
+    x: 660
+    y: 466
+  - name: "pfpa:enemies-slime-idle-run-44x30:frame-07"
+    width: 44
+    height: 30
+    x: 706
+    y: 466
+  - name: "pfpa:enemies-slime-idle-run-44x30:frame-08"
+    width: 44
+    height: 30
+    x: 752
+    y: 466
+  - name: "pfpa:enemies-slime-idle-run-44x30:frame-09"
+    width: 44
+    height: 30
+    x: 798
+    y: 466
+  - name: "pfpa:enemies-slime-idle-run-44x30:frame-10"
+    width: 44
+    height: 30
+    x: 844
+    y: 466
+  - name: "pfpa:enemies-slime-particles-62x16:frame-01"
+    width: 16
+    height: 16
+    x: 890
+    y: 466
+  - name: "pfpa:enemies-slime-particles-62x16:frame-02"
+    width: 16
+    height: 16
+    x: 908
+    y: 466
+  - name: "pfpa:enemies-slime-particles-62x16:frame-03"
+    width: 16
+    height: 16
+    x: 926
+    y: 466
+  - name: "pfpa:enemies-slime-particles-62x16:frame-04"
+    width: 16
+    height: 16
+    x: 944
+    y: 466
+  - name: "pfpa:enemies-snail-hit-38x24:frame-01"
+    width: 38
+    height: 24
+    x: 962
+    y: 466
+  - name: "pfpa:enemies-snail-hit-38x24:frame-02"
+    width: 38
+    height: 24
+    x: 1002
+    y: 466
+  - name: "pfpa:enemies-snail-hit-38x24:frame-03"
+    width: 38
+    height: 24
+    x: 1042
+    y: 466
+  - name: "pfpa:enemies-snail-hit-38x24:frame-04"
+    width: 38
+    height: 24
+    x: 1082
+    y: 466
+  - name: "pfpa:enemies-snail-hit-38x24:frame-05"
+    width: 38
+    height: 24
+    x: 1122
+    y: 466
+  - name: "pfpa:enemies-snail-idle-38x24:frame-01"
+    width: 38
+    height: 24
+    x: 1162
+    y: 466
+  - name: "pfpa:enemies-snail-idle-38x24:frame-02"
+    width: 38
+    height: 24
+    x: 1202
+    y: 466
+  - name: "pfpa:enemies-snail-idle-38x24:frame-03"
+    width: 38
+    height: 24
+    x: 1242
+    y: 466
+  - name: "pfpa:enemies-snail-idle-38x24:frame-04"
+    width: 38
+    height: 24
+    x: 1282
+    y: 466
+  - name: "pfpa:enemies-snail-idle-38x24:frame-05"
+    width: 38
+    height: 24
+    x: 1322
+    y: 466
+  - name: "pfpa:enemies-snail-idle-38x24:frame-06"
+    width: 38
+    height: 24
+    x: 1362
+    y: 466
+  - name: "pfpa:enemies-snail-idle-38x24:frame-07"
+    width: 38
+    height: 24
+    x: 1402
+    y: 466
+  - name: "pfpa:enemies-snail-idle-38x24:frame-08"
+    width: 38
+    height: 24
+    x: 1442
+    y: 466
+  - name: "pfpa:enemies-snail-idle-38x24:frame-09"
+    width: 38
+    height: 24
+    x: 1482
+    y: 466
+  - name: "pfpa:enemies-snail-idle-38x24:frame-10"
+    width: 38
+    height: 24
+    x: 1522
+    y: 466
+  - name: "pfpa:enemies-snail-idle-38x24:frame-11"
+    width: 38
+    height: 24
+    x: 1562
+    y: 466
+  - name: "pfpa:enemies-snail-idle-38x24:frame-12"
+    width: 38
+    height: 24
+    x: 1602
+    y: 466
+  - name: "pfpa:enemies-snail-idle-38x24:frame-13"
+    width: 38
+    height: 24
+    x: 1642
+    y: 466
+  - name: "pfpa:enemies-snail-idle-38x24:frame-14"
+    width: 38
+    height: 24
+    x: 1682
+    y: 466
+  - name: "pfpa:enemies-snail-idle-38x24:frame-15"
+    width: 38
+    height: 24
+    x: 1722
+    y: 466
+  - name: "pfpa:enemies-snail-shell-idle-38x24:frame-01"
+    width: 38
+    height: 24
+    x: 1762
+    y: 466
+  - name: "pfpa:enemies-snail-shell-idle-38x24:frame-02"
+    width: 38
+    height: 24
+    x: 1802
+    y: 466
+  - name: "pfpa:enemies-snail-shell-idle-38x24:frame-03"
+    width: 38
+    height: 24
+    x: 1842
+    y: 466
+  - name: "pfpa:enemies-snail-shell-idle-38x24:frame-04"
+    width: 38
+    height: 24
+    x: 1882
+    y: 466
+  - name: "pfpa:enemies-snail-shell-idle-38x24:frame-05"
+    width: 38
+    height: 24
+    x: 1922
+    y: 466
+  - name: "pfpa:enemies-snail-shell-idle-38x24:frame-06"
+    width: 38
+    height: 24
+    x: 1962
+    y: 466
+  - name: "pfpa:enemies-snail-shell-top-hit-38x24:frame-01"
+    width: 38
+    height: 24
+    x: 2002
+    y: 466
+  - name: "pfpa:enemies-snail-shell-top-hit-38x24:frame-02"
+    width: 38
+    height: 24
+    x: 2
+    y: 522
+  - name: "pfpa:enemies-snail-shell-top-hit-38x24:frame-03"
+    width: 38
+    height: 24
+    x: 42
+    y: 522
+  - name: "pfpa:enemies-snail-shell-top-hit-38x24:frame-04"
+    width: 38
+    height: 24
+    x: 82
+    y: 522
+  - name: "pfpa:enemies-snail-shell-top-hit-38x24:frame-05"
+    width: 38
+    height: 24
+    x: 122
+    y: 522
+  - name: "pfpa:enemies-snail-shell-wall-hit-38x24:frame-01"
+    width: 38
+    height: 24
+    x: 162
+    y: 522
+  - name: "pfpa:enemies-snail-shell-wall-hit-38x24:frame-02"
+    width: 38
+    height: 24
+    x: 202
+    y: 522
+  - name: "pfpa:enemies-snail-shell-wall-hit-38x24:frame-03"
+    width: 38
+    height: 24
+    x: 242
+    y: 522
+  - name: "pfpa:enemies-snail-shell-wall-hit-38x24:frame-04"
+    width: 38
+    height: 24
+    x: 282
+    y: 522
+  - name: "pfpa:enemies-snail-snail-without-shell:frame-01"
+    width: 38
+    height: 24
+    x: 322
+    y: 522
+  - name: "pfpa:enemies-snail-walk-38x24:frame-01"
+    width: 38
+    height: 24
+    x: 362
+    y: 522
+  - name: "pfpa:enemies-snail-walk-38x24:frame-02"
+    width: 38
+    height: 24
+    x: 402
+    y: 522
+  - name: "pfpa:enemies-snail-walk-38x24:frame-03"
+    width: 38
+    height: 24
+    x: 442
+    y: 522
+  - name: "pfpa:enemies-snail-walk-38x24:frame-04"
+    width: 38
+    height: 24
+    x: 482
+    y: 522
+  - name: "pfpa:enemies-snail-walk-38x24:frame-05"
+    width: 38
+    height: 24
+    x: 522
+    y: 522
+  - name: "pfpa:enemies-snail-walk-38x24:frame-06"
+    width: 38
+    height: 24
+    x: 562
+    y: 522
+  - name: "pfpa:enemies-snail-walk-38x24:frame-07"
+    width: 38
+    height: 24
+    x: 602
+    y: 522
+  - name: "pfpa:enemies-snail-walk-38x24:frame-08"
+    width: 38
+    height: 24
+    x: 642
+    y: 522
+  - name: "pfpa:enemies-snail-walk-38x24:frame-09"
+    width: 38
+    height: 24
+    x: 682
+    y: 522
+  - name: "pfpa:enemies-snail-walk-38x24:frame-10"
+    width: 38
+    height: 24
+    x: 722
+    y: 522
+  - name: "pfpa:enemies-trunk-attack-64x32:frame-01"
+    width: 64
+    height: 32
+    x: 762
+    y: 522
+  - name: "pfpa:enemies-trunk-attack-64x32:frame-02"
+    width: 64
+    height: 32
+    x: 828
+    y: 522
+  - name: "pfpa:enemies-trunk-attack-64x32:frame-03"
+    width: 64
+    height: 32
+    x: 894
+    y: 522
+  - name: "pfpa:enemies-trunk-attack-64x32:frame-04"
+    width: 64
+    height: 32
+    x: 960
+    y: 522
+  - name: "pfpa:enemies-trunk-attack-64x32:frame-05"
+    width: 64
+    height: 32
+    x: 1026
+    y: 522
+  - name: "pfpa:enemies-trunk-attack-64x32:frame-06"
+    width: 64
+    height: 32
+    x: 1092
+    y: 522
+  - name: "pfpa:enemies-trunk-attack-64x32:frame-07"
+    width: 64
+    height: 32
+    x: 1158
+    y: 522
+  - name: "pfpa:enemies-trunk-attack-64x32:frame-08"
+    width: 64
+    height: 32
+    x: 1224
+    y: 522
+  - name: "pfpa:enemies-trunk-attack-64x32:frame-09"
+    width: 64
+    height: 32
+    x: 1290
+    y: 522
+  - name: "pfpa:enemies-trunk-attack-64x32:frame-10"
+    width: 64
+    height: 32
+    x: 1356
+    y: 522
+  - name: "pfpa:enemies-trunk-attack-64x32:frame-11"
+    width: 64
+    height: 32
+    x: 1422
+    y: 522
+  - name: "pfpa:enemies-trunk-bullet-pieces:frame-01"
+    width: 16
+    height: 16
+    x: 1488
+    y: 522
+  - name: "pfpa:enemies-trunk-bullet-pieces:frame-02"
+    width: 16
+    height: 16
+    x: 1506
+    y: 522
+  - name: "pfpa:enemies-trunk-bullet:frame-01"
+    width: 16
+    height: 16
+    x: 1524
+    y: 522
+  - name: "pfpa:enemies-trunk-hit-64x32:frame-01"
+    width: 64
+    height: 32
+    x: 1542
+    y: 522
+  - name: "pfpa:enemies-trunk-hit-64x32:frame-02"
+    width: 64
+    height: 32
+    x: 1608
+    y: 522
+  - name: "pfpa:enemies-trunk-hit-64x32:frame-03"
+    width: 64
+    height: 32
+    x: 1674
+    y: 522
+  - name: "pfpa:enemies-trunk-hit-64x32:frame-04"
+    width: 64
+    height: 32
+    x: 1740
+    y: 522
+  - name: "pfpa:enemies-trunk-hit-64x32:frame-05"
+    width: 64
+    height: 32
+    x: 1806
+    y: 522
+  - name: "pfpa:enemies-trunk-idle-64x32:frame-01"
+    width: 64
+    height: 32
+    x: 1872
+    y: 522
+  - name: "pfpa:enemies-trunk-idle-64x32:frame-02"
+    width: 64
+    height: 32
+    x: 1938
+    y: 522
+  - name: "pfpa:enemies-trunk-idle-64x32:frame-03"
+    width: 64
+    height: 32
+    x: 2
+    y: 556
+  - name: "pfpa:enemies-trunk-idle-64x32:frame-04"
+    width: 64
+    height: 32
+    x: 68
+    y: 556
+  - name: "pfpa:enemies-trunk-idle-64x32:frame-05"
+    width: 64
+    height: 32
+    x: 134
+    y: 556
+  - name: "pfpa:enemies-trunk-idle-64x32:frame-06"
+    width: 64
+    height: 32
+    x: 200
+    y: 556
+  - name: "pfpa:enemies-trunk-idle-64x32:frame-07"
+    width: 64
+    height: 32
+    x: 266
+    y: 556
+  - name: "pfpa:enemies-trunk-idle-64x32:frame-08"
+    width: 64
+    height: 32
+    x: 332
+    y: 556
+  - name: "pfpa:enemies-trunk-idle-64x32:frame-09"
+    width: 64
+    height: 32
+    x: 398
+    y: 556
+  - name: "pfpa:enemies-trunk-idle-64x32:frame-10"
+    width: 64
+    height: 32
+    x: 464
+    y: 556
+  - name: "pfpa:enemies-trunk-idle-64x32:frame-11"
+    width: 64
+    height: 32
+    x: 530
+    y: 556
+  - name: "pfpa:enemies-trunk-idle-64x32:frame-12"
+    width: 64
+    height: 32
+    x: 596
+    y: 556
+  - name: "pfpa:enemies-trunk-idle-64x32:frame-13"
+    width: 64
+    height: 32
+    x: 662
+    y: 556
+  - name: "pfpa:enemies-trunk-idle-64x32:frame-14"
+    width: 64
+    height: 32
+    x: 728
+    y: 556
+  - name: "pfpa:enemies-trunk-idle-64x32:frame-15"
+    width: 64
+    height: 32
+    x: 794
+    y: 556
+  - name: "pfpa:enemies-trunk-idle-64x32:frame-16"
+    width: 64
+    height: 32
+    x: 860
+    y: 556
+  - name: "pfpa:enemies-trunk-idle-64x32:frame-17"
+    width: 64
+    height: 32
+    x: 926
+    y: 556
+  - name: "pfpa:enemies-trunk-idle-64x32:frame-18"
+    width: 64
+    height: 32
+    x: 992
+    y: 556
+  - name: "pfpa:enemies-trunk-run-64x32:frame-01"
+    width: 64
+    height: 32
+    x: 1058
+    y: 556
+  - name: "pfpa:enemies-trunk-run-64x32:frame-02"
+    width: 64
+    height: 32
+    x: 1124
+    y: 556
+  - name: "pfpa:enemies-trunk-run-64x32:frame-03"
+    width: 64
+    height: 32
+    x: 1190
+    y: 556
+  - name: "pfpa:enemies-trunk-run-64x32:frame-04"
+    width: 64
+    height: 32
+    x: 1256
+    y: 556
+  - name: "pfpa:enemies-trunk-run-64x32:frame-05"
+    width: 64
+    height: 32
+    x: 1322
+    y: 556
+  - name: "pfpa:enemies-trunk-run-64x32:frame-06"
+    width: 64
+    height: 32
+    x: 1388
+    y: 556
+  - name: "pfpa:enemies-trunk-run-64x32:frame-07"
+    width: 64
+    height: 32
+    x: 1454
+    y: 556
+  - name: "pfpa:enemies-trunk-run-64x32:frame-08"
+    width: 64
+    height: 32
+    x: 1520
+    y: 556
+  - name: "pfpa:enemies-trunk-run-64x32:frame-09"
+    width: 64
+    height: 32
+    x: 1586
+    y: 556
+  - name: "pfpa:enemies-trunk-run-64x32:frame-10"
+    width: 64
+    height: 32
+    x: 1652
+    y: 556
+  - name: "pfpa:enemies-trunk-run-64x32:frame-11"
+    width: 64
+    height: 32
+    x: 1718
+    y: 556
+  - name: "pfpa:enemies-trunk-run-64x32:frame-12"
+    width: 64
+    height: 32
+    x: 1784
+    y: 556
+  - name: "pfpa:enemies-trunk-run-64x32:frame-13"
+    width: 64
+    height: 32
+    x: 1850
+    y: 556
+  - name: "pfpa:enemies-trunk-run-64x32:frame-14"
+    width: 64
+    height: 32
+    x: 1916
+    y: 556
+  - name: "pfpa:enemies-turtle-hit-44x26:frame-01"
+    width: 44
+    height: 26
+    x: 1982
+    y: 556
+  - name: "pfpa:enemies-turtle-hit-44x26:frame-02"
+    width: 44
+    height: 26
+    x: 2
+    y: 590
+  - name: "pfpa:enemies-turtle-hit-44x26:frame-03"
+    width: 44
+    height: 26
+    x: 48
+    y: 590
+  - name: "pfpa:enemies-turtle-hit-44x26:frame-04"
+    width: 44
+    height: 26
+    x: 94
+    y: 590
+  - name: "pfpa:enemies-turtle-hit-44x26:frame-05"
+    width: 44
+    height: 26
+    x: 140
+    y: 590
+  - name: "pfpa:enemies-turtle-idle-1-44x26:frame-01"
+    width: 44
+    height: 26
+    x: 186
+    y: 590
+  - name: "pfpa:enemies-turtle-idle-1-44x26:frame-02"
+    width: 44
+    height: 26
+    x: 232
+    y: 590
+  - name: "pfpa:enemies-turtle-idle-1-44x26:frame-03"
+    width: 44
+    height: 26
+    x: 278
+    y: 590
+  - name: "pfpa:enemies-turtle-idle-1-44x26:frame-04"
+    width: 44
+    height: 26
+    x: 324
+    y: 590
+  - name: "pfpa:enemies-turtle-idle-1-44x26:frame-05"
+    width: 44
+    height: 26
+    x: 370
+    y: 590
+  - name: "pfpa:enemies-turtle-idle-1-44x26:frame-06"
+    width: 44
+    height: 26
+    x: 416
+    y: 590
+  - name: "pfpa:enemies-turtle-idle-1-44x26:frame-07"
+    width: 44
+    height: 26
+    x: 462
+    y: 590
+  - name: "pfpa:enemies-turtle-idle-1-44x26:frame-08"
+    width: 44
+    height: 26
+    x: 508
+    y: 590
+  - name: "pfpa:enemies-turtle-idle-1-44x26:frame-09"
+    width: 44
+    height: 26
+    x: 554
+    y: 590
+  - name: "pfpa:enemies-turtle-idle-1-44x26:frame-10"
+    width: 44
+    height: 26
+    x: 600
+    y: 590
+  - name: "pfpa:enemies-turtle-idle-1-44x26:frame-11"
+    width: 44
+    height: 26
+    x: 646
+    y: 590
+  - name: "pfpa:enemies-turtle-idle-1-44x26:frame-12"
+    width: 44
+    height: 26
+    x: 692
+    y: 590
+  - name: "pfpa:enemies-turtle-idle-1-44x26:frame-13"
+    width: 44
+    height: 26
+    x: 738
+    y: 590
+  - name: "pfpa:enemies-turtle-idle-1-44x26:frame-14"
+    width: 44
+    height: 26
+    x: 784
+    y: 590
+  - name: "pfpa:enemies-turtle-idle-2-44x26:frame-01"
+    width: 44
+    height: 26
+    x: 830
+    y: 590
+  - name: "pfpa:enemies-turtle-idle-2-44x26:frame-02"
+    width: 44
+    height: 26
+    x: 876
+    y: 590
+  - name: "pfpa:enemies-turtle-idle-2-44x26:frame-03"
+    width: 44
+    height: 26
+    x: 922
+    y: 590
+  - name: "pfpa:enemies-turtle-idle-2-44x26:frame-04"
+    width: 44
+    height: 26
+    x: 968
+    y: 590
+  - name: "pfpa:enemies-turtle-idle-2-44x26:frame-05"
+    width: 44
+    height: 26
+    x: 1014
+    y: 590
+  - name: "pfpa:enemies-turtle-idle-2-44x26:frame-06"
+    width: 44
+    height: 26
+    x: 1060
+    y: 590
+  - name: "pfpa:enemies-turtle-idle-2-44x26:frame-07"
+    width: 44
+    height: 26
+    x: 1106
+    y: 590
+  - name: "pfpa:enemies-turtle-idle-2-44x26:frame-08"
+    width: 44
+    height: 26
+    x: 1152
+    y: 590
+  - name: "pfpa:enemies-turtle-idle-2-44x26:frame-09"
+    width: 44
+    height: 26
+    x: 1198
+    y: 590
+  - name: "pfpa:enemies-turtle-idle-2-44x26:frame-10"
+    width: 44
+    height: 26
+    x: 1244
+    y: 590
+  - name: "pfpa:enemies-turtle-idle-2-44x26:frame-11"
+    width: 44
+    height: 26
+    x: 1290
+    y: 590
+  - name: "pfpa:enemies-turtle-idle-2-44x26:frame-12"
+    width: 44
+    height: 26
+    x: 1336
+    y: 590
+  - name: "pfpa:enemies-turtle-idle-2-44x26:frame-13"
+    width: 44
+    height: 26
+    x: 1382
+    y: 590
+  - name: "pfpa:enemies-turtle-idle-2-44x26:frame-14"
+    width: 44
+    height: 26
+    x: 1428
+    y: 590
+  - name: "pfpa:enemies-turtle-spikes-in-44x26:frame-01"
+    width: 44
+    height: 26
+    x: 1474
+    y: 590
+  - name: "pfpa:enemies-turtle-spikes-in-44x26:frame-02"
+    width: 44
+    height: 26
+    x: 1520
+    y: 590
+  - name: "pfpa:enemies-turtle-spikes-in-44x26:frame-03"
+    width: 44
+    height: 26
+    x: 1566
+    y: 590
+  - name: "pfpa:enemies-turtle-spikes-in-44x26:frame-04"
+    width: 44
+    height: 26
+    x: 1612
+    y: 590
+  - name: "pfpa:enemies-turtle-spikes-in-44x26:frame-05"
+    width: 44
+    height: 26
+    x: 1658
+    y: 590
+  - name: "pfpa:enemies-turtle-spikes-in-44x26:frame-06"
+    width: 44
+    height: 26
+    x: 1704
+    y: 590
+  - name: "pfpa:enemies-turtle-spikes-in-44x26:frame-07"
+    width: 44
+    height: 26
+    x: 1750
+    y: 590
+  - name: "pfpa:enemies-turtle-spikes-in-44x26:frame-08"
+    width: 44
+    height: 26
+    x: 1796
+    y: 590
+  - name: "pfpa:enemies-turtle-spikes-out-44x26:frame-01"
+    width: 44
+    height: 26
+    x: 1842
+    y: 590
+  - name: "pfpa:enemies-turtle-spikes-out-44x26:frame-02"
+    width: 44
+    height: 26
+    x: 1888
+    y: 590
+  - name: "pfpa:enemies-turtle-spikes-out-44x26:frame-03"
+    width: 44
+    height: 26
+    x: 1934
+    y: 590
+  - name: "pfpa:enemies-turtle-spikes-out-44x26:frame-04"
+    width: 44
+    height: 26
+    x: 1980
+    y: 590
+  - name: "pfpa:enemies-turtle-spikes-out-44x26:frame-05"
+    width: 44
+    height: 26
+    x: 2
+    y: 618
+  - name: "pfpa:enemies-turtle-spikes-out-44x26:frame-06"
+    width: 44
+    height: 26
+    x: 48
+    y: 618
+  - name: "pfpa:enemies-turtle-spikes-out-44x26:frame-07"
+    width: 44
+    height: 26
+    x: 94
+    y: 618
+  - name: "pfpa:enemies-turtle-spikes-out-44x26:frame-08"
+    width: 44
+    height: 26
+    x: 140
+    y: 618

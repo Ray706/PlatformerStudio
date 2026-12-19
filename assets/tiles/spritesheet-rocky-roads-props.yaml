@@ -1,0 +1,122 @@
+title: Rocky Roads Props
+author: Essssam & Raymond Dukes
+copyright: CC0
+license: CC0
+sprite_width: 16
+sprite_height: 16
+frames:
+  - name: Rocky-Roads-Tree-Amigaish
+    x: 0
+    y: 0
+    width: 48
+    height: 64
+  - name: Rocky-Roads-Tree-Amigaish-2
+    x: 49
+    y: 0
+    width: 48
+    height: 64
+  - name: Rocky-Roads-Tree-Amigaish-B
+    x: 98
+    y: 0
+    width: 48
+    height: 64
+  - name: Rocky-Roads-Palm-Tree-Amigaish-2
+    x: 147
+    y: 0
+    width: 48
+    height: 48
+  - name: Rocky-Roads-Palm-Tree-Amigaish-2-2
+    x: 196
+    y: 0
+    width: 48
+    height: 48
+  - name: Rocky-Roads-Palm-Tree-Amigaish-B
+    x: 0
+    y: 65
+    width: 48
+    height: 48
+  - name: Rocky-Roads-Tree-2-Amigaish
+    x: 49
+    y: 65
+    width: 48
+    height: 48
+  - name: Rocky-Roads-Tree-2-Amigaish-2
+    x: 98
+    y: 65
+    width: 48
+    height: 48
+  - name: Rocky-Roads-Tree-Amigaish-B-2
+    x: 147
+    y: 65
+    width: 48
+    height: 48
+  - name: Rocky-Roads-Log-Wall-Amigaish
+    x: 196
+    y: 65
+    width: 32
+    height: 48
+  - name: Rocky-Roads-Log-Wall-Amigaish-B
+    x: 0
+    y: 114
+    width: 32
+    height: 48
+  - name: Rocky-Roads-Sign-Amigaish
+    x: 33
+    y: 114
+    width: 16
+    height: 32
+  - name: Rocky-Roads-Sign-Amigaish-B
+    x: 50
+    y: 114
+    width: 16
+    height: 32
+  - name: Rocky-Roads-Arrow-Sign-Amigaish
+    x: 67
+    y: 114
+    width: 16
+    height: 32
+  - name: Rocky-Roads-Arrow-Sign-Amigaish-B
+    x: 84
+    y: 114
+    width: 16
+    height: 32
+  - name: Rocky-Roads-Bush-Amigaish
+    x: 101
+    y: 114
+    width: 32
+    height: 16
+  - name: Rocky-Roads-Bush-Amigaish-B
+    x: 134
+    y: 114
+    width: 32
+    height: 16
+  - name: Rocky-Roads-Bush-Amigaish-2
+    x: 167
+    y: 114
+    width: 32
+    height: 16
+  - name: Rocky-Roads-Rock-Amigaish
+    x: 200
+    y: 114
+    width: 16
+    height: 16
+  - name: Rocky-Roads-Rock-Amigaish-B
+    x: 217
+    y: 114
+    width: 16
+    height: 16
+  - name: Rocky-Roads-tree-trunk-Amigaish
+    x: 234
+    y: 114
+    width: 16
+    height: 16
+  - name: Rocky-Roads-tree-trunk-Amigaish-2
+    x: 0
+    y: 163
+    width: 16
+    height: 16
+  - name: Rocky-Roads-tree-trunk-Amigaish-B
+    x: 17
+    y: 163
+    width: 16
+    height: 16

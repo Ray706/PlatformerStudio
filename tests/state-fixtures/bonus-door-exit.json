@@ -1,0 +1,55 @@
+{
+  "id": "bonus-door-exit",
+  "description": "Walking onto a bonus door at tile x 10 clears the level (markLevelCleared). The exit is recorded, not a level switch, which Lua does not port yet.",
+  "map": {
+    "tileSize": 16,
+    "tiles": [
+      "........................................",
+      "........................................",
+      "........................................",
+      "........................................",
+      "........................................",
+      "........................................",
+      "........................................",
+      "########################################"
+    ]
+  },
+  "entities": [
+    {
+      "id": "spawn",
+      "type": "spawnpoint",
+      "subtype": "player",
+      "x": 3,
+      "y": 6,
+      "props": {}
+    },
+    {
+      "id": "bonus",
+      "type": "goalpost",
+      "subtype": "bonus_door",
+      "x": 10,
+      "y": 6,
+      "props": {
+        "nextMapId": ""
+      }
+    }
+  ],
+  "inputs": [
+    {
+      "frames": 60,
+      "hold": [
+        "right"
+      ]
+    }
+  ],
+  "expect": [
+    {
+      "frame": 10,
+      "exit": false
+    },
+    {
+      "frame": 60,
+      "exit": true
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+title: Kenney 16x16 Chain Horizontal Addendum
+author: Raymond Dukes
+copyright: CC0
+license: CC0
+sprite_width: 16
+sprite_height: 16
+frames:
+  - name: Kenney-16x16-Addendum-Chain-Middle-Horizontal
+    x: 0
+    y: 0
+  - name: Kenney-16x16-Addendum-Chain-Middle-Horizontal-Amigaish-B2
+    x: 16
+    y: 0
+  - name: Kenney-16x16-Addendum-Chain-Middle-Horizontal-Amigaish-B
+    x: 32
+    y: 0
+  - name: Kenney-16x16-Addendum-Chain-Middle-Horizontal-Rebe16
+    x: 48
+    y: 0
+  - name: Kenney-16x16-Addendum-Chain-Middle-Horizontal-Amigaish
+    x: 0
+    y: 16

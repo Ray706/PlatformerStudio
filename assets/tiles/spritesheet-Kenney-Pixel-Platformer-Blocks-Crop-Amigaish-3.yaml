@@ -1,0 +1,871 @@
+title: Untitled Project
+author: 
+copyright: 
+license: 
+sprite_width: 16
+sprite_height: 16
+frames:
+  - name: Cerulean-1
+    x: 0
+    y: 0
+  - name: Cerulean-2
+    x: 16
+    y: 0
+  - name: Cerulean-3
+    x: 32
+    y: 0
+  - name: Cerulean-4
+    x: 48
+    y: 0
+  - name: Cerulean-5
+    x: 0
+    y: 16
+  - name: Cerulean-6
+    x: 16
+    y: 16
+  - name: Cerulean-7
+    x: 32
+    y: 16
+  - name: Cerulean-8
+    x: 48
+    y: 16
+  - name: Cerulean-9
+    x: 0
+    y: 32
+  - name: Cerulean-10
+    x: 16
+    y: 32
+  - name: Cerulean-11
+    x: 32
+    y: 32
+  - name: Cerulean-12
+    x: 48
+    y: 32
+  - name: Cerulean-13
+    x: 0
+    y: 48
+  - name: Cerulean-14
+    x: 16
+    y: 48
+  - name: Cerulean-15
+    x: 32
+    y: 48
+  - name: Cerulean-16
+    x: 48
+    y: 48
+  - name: Cerulean-17
+    x: 0
+    y: 64
+  - name: Cerulean-18
+    x: 16
+    y: 64
+  - name: Cerulean-19
+    x: 32
+    y: 64
+  - name: Cerulean-20
+    x: 48
+    y: 64
+  - name: Cerulean-21
+    x: 0
+    y: 80
+  - name: Cerulean-22
+    x: 16
+    y: 80
+  - name: Cerulean-23
+    x: 32
+    y: 80
+  - name: Cerulean-24
+    x: 48
+    y: 80
+  - name: Cerulean-25
+    x: 0
+    y: 96
+  - name: Cerulean-26
+    x: 16
+    y: 96
+  - name: Cerulean-27
+    x: 32
+    y: 96
+  - name: Cerulean-28-Top-Left
+    x: 48
+    y: 96
+  - name: Cerulean-29-Top-Middle
+    x: 0
+    y: 112
+  - name: Cerulean-30-Top-Right
+    x: 16
+    y: 112
+  - name: Cerulean-31-Top-Left
+    x: 32
+    y: 112
+  - name: Cerulean-32-Top-Middle
+    x: 48
+    y: 112
+  - name: Cerulean-33-Top-Right
+    x: 0
+    y: 128
+  - name: Cerulean-34-Top-Left
+    x: 16
+    y: 128
+  - name: Cerulean-35-Top-Middle
+    x: 32
+    y: 128
+  - name: Cerulean-36-Top-Right
+    x: 48
+    y: 128
+  - name: Cerulean-37-Middle-Left
+    x: 0
+    y: 144
+  - name: Cerulean-38-Center
+    x: 16
+    y: 144
+  - name: Cerulean-39-Middle-Right
+    x: 32
+    y: 144
+  - name: Cerulean-40-Middle-Left
+    x: 48
+    y: 144
+  - name: Cerulean-41-Center
+    x: 0
+    y: 160
+  - name: Cerulean-42-Middle-Right
+    x: 16
+    y: 160
+  - name: Cerulean-43-Middle-Left
+    x: 32
+    y: 160
+  - name: Cerulean-44-Center
+    x: 48
+    y: 160
+  - name: Cerulean-45-Middle-Right
+    x: 0
+    y: 176
+  - name: Cerulean-46-Bottom-Right
+    x: 16
+    y: 176
+  - name: Cerulean-47-Bottom-Middle
+    x: 32
+    y: 176
+  - name: Cerulean-48-Bottom-Right
+    x: 48
+    y: 176
+  - name: Cerulean-49-Bottom-Right
+    x: 0
+    y: 192
+  - name: Cerulean-50-Bottom-Middle
+    x: 16
+    y: 192
+  - name: Cerulean-51-Bottom-Right
+    x: 32
+    y: 192
+  - name: Cerulean-52-Bottom-Left
+    x: 48
+    y: 192
+  - name: Cerulean-53-Bottom-Middle
+    x: 0
+    y: 208
+  - name: Cerulean-54-Bottom-Right
+    x: 16
+    y: 208
+  - name: Cerulean-55-Top-Left
+    x: 32
+    y: 208
+  - name: Cerulean-56-Top-Right
+    x: 48
+    y: 208
+  - name: Cerulean-57-Top-Left
+    x: 0
+    y: 224
+  - name: Cerulean-58-Top-Right
+    x: 16
+    y: 224
+  - name: Cerulean-59-Top-Left
+    x: 32
+    y: 224
+  - name: Cerulean-60-Top-Right
+    x: 48
+    y: 224
+  - name: Cerulean-61-Center
+    x: 0
+    y: 240
+  - name: Cerulean-62-Center
+    x: 16
+    y: 240
+  - name: Cerulean-63-Middle-Left
+    x: 32
+    y: 240
+  - name: Cerulean-64-Center
+    x: 48
+    y: 240
+  - name: Cerulean-65-Middle-Right
+    x: 0
+    y: 256
+  - name: Cerulean-66-Bottom-Left
+    x: 16
+    y: 256
+  - name: Cerulean-67-Bottom-Right
+    x: 32
+    y: 256
+  - name: Cerulean-68-Bottom-Left
+    x: 48
+    y: 256
+  - name: Cerulean-69-Bottom-Right
+    x: 0
+    y: 272
+  - name: Cerulean-70-Bottom-Left
+    x: 16
+    y: 272
+  - name: Cerulean-71-Bottom-Middle
+    x: 32
+    y: 272
+  - name: Cerulean-72-Bottom-Right
+    x: 48
+    y: 272
+  - name: Cerulean2-1
+    x: 0
+    y: 288
+  - name: Cerulean2-2
+    x: 16
+    y: 288
+  - name: Cerulean2-3
+    x: 32
+    y: 288
+  - name: Cerulean2-4
+    x: 48
+    y: 288
+  - name: Cerulean2-5
+    x: 0
+    y: 304
+  - name: Cerulean2-6
+    x: 16
+    y: 304
+  - name: Cerulean2-7
+    x: 32
+    y: 304
+  - name: Cerulean2-8
+    x: 48
+    y: 304
+  - name: Cerulean2-9
+    x: 0
+    y: 320
+  - name: Cerulean2-10
+    x: 16
+    y: 320
+  - name: Cerulean2-11
+    x: 32
+    y: 320
+  - name: Cerulean2-12
+    x: 48
+    y: 320
+  - name: Cerulean2-13
+    x: 0
+    y: 336
+  - name: Cerulean2-14
+    x: 16
+    y: 336
+  - name: Cerulean2-15
+    x: 32
+    y: 336
+  - name: Cerulean2-16
+    x: 48
+    y: 336
+  - name: Cerulean2-17
+    x: 0
+    y: 352
+  - name: Cerulean2-18
+    x: 16
+    y: 352
+  - name: Cerulean2-19
+    x: 32
+    y: 352
+  - name: Cerulean2-20
+    x: 48
+    y: 352
+  - name: Cerulean2-21
+    x: 0
+    y: 368
+  - name: Cerulean2-22
+    x: 16
+    y: 368
+  - name: Cerulean2-23
+    x: 32
+    y: 368
+  - name: Cerulean2-24
+    x: 48
+    y: 368
+  - name: Cerulean2-25
+    x: 0
+    y: 384
+  - name: Cerulean2-26
+    x: 16
+    y: 384
+  - name: Cerulean2-27
+    x: 32
+    y: 384
+  - name: Cerulean2-28-Top-Left
+    x: 48
+    y: 384
+  - name: Cerulean2-29-Top-Middle
+    x: 0
+    y: 400
+  - name: Cerulean2-30-Top-Right
+    x: 16
+    y: 400
+  - name: Cerulean2-31-Top-Left
+    x: 32
+    y: 400
+  - name: Cerulean2-32-Top-Middle
+    x: 48
+    y: 400
+  - name: Cerulean2-33-Top-Right
+    x: 0
+    y: 416
+  - name: Cerulean2-34-Top-Left
+    x: 16
+    y: 416
+  - name: Cerulean2-35-Top-Middle
+    x: 32
+    y: 416
+  - name: Cerulean2-36-Top-Right
+    x: 48
+    y: 416
+  - name: Cerulean2-37-Middle-Left
+    x: 0
+    y: 432
+  - name: Cerulean2-38-Center
+    x: 16
+    y: 432
+  - name: Cerulean2-39-Middle-Right
+    x: 32
+    y: 432
+  - name: Cerulean2-40-Middle-Left
+    x: 48
+    y: 432
+  - name: Cerulean2-41-Center
+    x: 0
+    y: 448
+  - name: Cerulean2-42-Middle-Right
+    x: 16
+    y: 448
+  - name: Cerulean2-43-Middle-Left
+    x: 32
+    y: 448
+  - name: Cerulean2-44-Center
+    x: 48
+    y: 448
+  - name: Cerulean2-45-Middle-Right
+    x: 0
+    y: 464
+  - name: Cerulean2-46-Bottom-Right
+    x: 16
+    y: 464
+  - name: Cerulean2-47-Bottom-Middle
+    x: 32
+    y: 464
+  - name: Cerulean2-48-Bottom-Right
+    x: 48
+    y: 464
+  - name: Cerulean2-49-Bottom-Right
+    x: 0
+    y: 480
+  - name: Cerulean2-50-Bottom-Middle
+    x: 16
+    y: 480
+  - name: Cerulean2-51-Bottom-Right
+    x: 32
+    y: 480
+  - name: Cerulean2-52-Bottom-Left
+    x: 48
+    y: 480
+  - name: Cerulean2-53-Bottom-Middle
+    x: 0
+    y: 496
+  - name: Cerulean2-54-Bottom-Right
+    x: 16
+    y: 496
+  - name: Cerulean2-55-Top-Left
+    x: 32
+    y: 496
+  - name: Cerulean2-56-Top-Right
+    x: 48
+    y: 496
+  - name: Cerulean2-57-Top-Left
+    x: 0
+    y: 512
+  - name: Cerulean2-58-Top-Right
+    x: 16
+    y: 512
+  - name: Cerulean2-59-Top-Left
+    x: 32
+    y: 512
+  - name: Cerulean2-60-Top-Right
+    x: 48
+    y: 512
+  - name: Cerulean2-61-Center
+    x: 0
+    y: 528
+  - name: Cerulean2-62-Center
+    x: 16
+    y: 528
+  - name: Cerulean2-63-Middle-Left
+    x: 32
+    y: 528
+  - name: Cerulean2-64-Center
+    x: 48
+    y: 528
+  - name: Cerulean2-65-Middle-Right
+    x: 0
+    y: 544
+  - name: Cerulean2-66-Bottom-Left
+    x: 16
+    y: 544
+  - name: Cerulean2-67-Bottom-Right
+    x: 32
+    y: 544
+  - name: Cerulean2-68-Bottom-Left
+    x: 48
+    y: 544
+  - name: Cerulean2-69-Bottom-Right
+    x: 0
+    y: 560
+  - name: Cerulean2-70-Bottom-Left
+    x: 16
+    y: 560
+  - name: Cerulean2-71-Bottom-Middle
+    x: 32
+    y: 560
+  - name: Cerulean2-72-Bottom-Right
+    x: 48
+    y: 560
+  - name: Green-1
+    x: 0
+    y: 576
+  - name: Green-2
+    x: 16
+    y: 576
+  - name: Green-3
+    x: 32
+    y: 576
+  - name: Green-4
+    x: 48
+    y: 576
+  - name: Green-5
+    x: 0
+    y: 592
+  - name: Green-6
+    x: 16
+    y: 592
+  - name: Green-7
+    x: 32
+    y: 592
+  - name: Green-8
+    x: 48
+    y: 592
+  - name: Green-9
+    x: 0
+    y: 608
+  - name: Green-10
+    x: 16
+    y: 608
+  - name: Green-11
+    x: 32
+    y: 608
+  - name: Green-12
+    x: 48
+    y: 608
+  - name: Green-13
+    x: 0
+    y: 624
+  - name: Green-14
+    x: 16
+    y: 624
+  - name: Green-15
+    x: 32
+    y: 624
+  - name: Green-16
+    x: 48
+    y: 624
+  - name: Green-17
+    x: 0
+    y: 640
+  - name: Green-18
+    x: 16
+    y: 640
+  - name: Green-19
+    x: 32
+    y: 640
+  - name: Green-20
+    x: 48
+    y: 640
+  - name: Green-21
+    x: 0
+    y: 656
+  - name: Green-22
+    x: 16
+    y: 656
+  - name: Green-23
+    x: 32
+    y: 656
+  - name: Green-24
+    x: 48
+    y: 656
+  - name: Green-25
+    x: 0
+    y: 672
+  - name: Green-26
+    x: 16
+    y: 672
+  - name: Green-27
+    x: 32
+    y: 672
+  - name: Green-28-Top-Left
+    x: 48
+    y: 672
+  - name: Green-29-Top-Middle
+    x: 0
+    y: 688
+  - name: Green-30-Top-Right
+    x: 16
+    y: 688
+  - name: Green-31-Top-Left
+    x: 32
+    y: 688
+  - name: Green-32-Top-Middle
+    x: 48
+    y: 688
+  - name: Green-33-Top-Right
+    x: 0
+    y: 704
+  - name: Green-34-Top-Left
+    x: 16
+    y: 704
+  - name: Green-35-Top-Middle
+    x: 32
+    y: 704
+  - name: Green-36-Top-Right
+    x: 48
+    y: 704
+  - name: Green-37-Middle-Left
+    x: 0
+    y: 720
+  - name: Green-38-Center
+    x: 16
+    y: 720
+  - name: Green-39-Middle-Right
+    x: 32
+    y: 720
+  - name: Green-40-Middle-Left
+    x: 48
+    y: 720
+  - name: Green-41-Center
+    x: 0
+    y: 736
+  - name: Green-42-Middle-Right
+    x: 16
+    y: 736
+  - name: Green-43-Middle-Left
+    x: 32
+    y: 736
+  - name: Green-44-Center
+    x: 48
+    y: 736
+  - name: Green-45-Middle-Right
+    x: 0
+    y: 752
+  - name: Green-46-Bottom-Right
+    x: 16
+    y: 752
+  - name: Green-47-Bottom-Middle
+    x: 32
+    y: 752
+  - name: Green-48-Bottom-Right
+    x: 48
+    y: 752
+  - name: Green-49-Bottom-Right
+    x: 0
+    y: 768
+  - name: Green-50-Bottom-Middle
+    x: 16
+    y: 768
+  - name: Green-51-Bottom-Right
+    x: 32
+    y: 768
+  - name: Green-52-Bottom-Left
+    x: 48
+    y: 768
+  - name: Green-53-Bottom-Middle
+    x: 0
+    y: 784
+  - name: Green-54-Bottom-Right
+    x: 16
+    y: 784
+  - name: Green-55-Top-Left
+    x: 32
+    y: 784
+  - name: Green-56-Top-Right
+    x: 48
+    y: 784
+  - name: Green-57-Top-Left
+    x: 0
+    y: 800
+  - name: Green-58-Top-Right
+    x: 16
+    y: 800
+  - name: Green-59-Top-Left
+    x: 32
+    y: 800
+  - name: Green-60-Top-Right
+    x: 48
+    y: 800
+  - name: Green-61-Center
+    x: 0
+    y: 816
+  - name: Green-62-Center
+    x: 16
+    y: 816
+  - name: Green-63-Middle-Left
+    x: 32
+    y: 816
+  - name: Green-64-Center
+    x: 48
+    y: 816
+  - name: Green-65-Middle-Right
+    x: 0
+    y: 832
+  - name: Green-66-Bottom-Left
+    x: 16
+    y: 832
+  - name: Green-67-Bottom-Right
+    x: 32
+    y: 832
+  - name: Green-68-Bottom-Left
+    x: 48
+    y: 832
+  - name: Green-69-Bottom-Right
+    x: 0
+    y: 848
+  - name: Green-70-Bottom-Left
+    x: 16
+    y: 848
+  - name: Green-71-Bottom-Middle
+    x: 32
+    y: 848
+  - name: Green-72-Bottom-Right
+    x: 48
+    y: 848
+  - name: Red-Orange-1
+    x: 0
+    y: 864
+  - name: Red-Orange-2
+    x: 16
+    y: 864
+  - name: Red-Orange-3
+    x: 32
+    y: 864
+  - name: Red-Orange-4
+    x: 48
+    y: 864
+  - name: Red-Orange-5
+    x: 0
+    y: 880
+  - name: Red-Orange-6
+    x: 16
+    y: 880
+  - name: Red-Orange-7
+    x: 32
+    y: 880
+  - name: Red-Orange-8
+    x: 48
+    y: 880
+  - name: Red-Orange-9
+    x: 0
+    y: 896
+  - name: Red-Orange-10
+    x: 16
+    y: 896
+  - name: Red-Orange-11
+    x: 32
+    y: 896
+  - name: Red-Orange-12
+    x: 48
+    y: 896
+  - name: Red-Orange-13
+    x: 0
+    y: 912
+  - name: Red-Orange-14
+    x: 16
+    y: 912
+  - name: Red-Orange-15
+    x: 32
+    y: 912
+  - name: Red-Orange-16
+    x: 48
+    y: 912
+  - name: Red-Orange-17
+    x: 0
+    y: 928
+  - name: Red-Orange-18
+    x: 16
+    y: 928
+  - name: Red-Orange-19
+    x: 32
+    y: 928
+  - name: Red-Orange-20
+    x: 48
+    y: 928
+  - name: Red-Orange-21
+    x: 0
+    y: 944
+  - name: Red-Orange-22
+    x: 16
+    y: 944
+  - name: Red-Orange-23
+    x: 32
+    y: 944
+  - name: Red-Orange-24
+    x: 48
+    y: 944
+  - name: Red-Orange-25
+    x: 0
+    y: 960
+  - name: Red-Orange-26
+    x: 16
+    y: 960
+  - name: Red-Orange-27
+    x: 32
+    y: 960
+  - name: Red-Orange-28-Top-Left
+    x: 48
+    y: 960
+  - name: Red-Orange-29-Top-Middle
+    x: 0
+    y: 976
+  - name: Red-Orange-30-Top-Right
+    x: 16
+    y: 976
+  - name: Red-Orange-31-Top-Left
+    x: 32
+    y: 976
+  - name: Red-Orange-32-Top-Middle
+    x: 48
+    y: 976
+  - name: Red-Orange-33-Top-Right
+    x: 0
+    y: 992
+  - name: Red-Orange-34-Top-Left
+    x: 16
+    y: 992
+  - name: Red-Orange-35-Top-Middle
+    x: 32
+    y: 992
+  - name: Red-Orange-36-Top-Right
+    x: 48
+    y: 992
+  - name: Red-Orange-37-Middle-Left
+    x: 0
+    y: 1008
+  - name: Red-Orange-38-Center
+    x: 16
+    y: 1008
+  - name: Red-Orange-39-Middle-Right
+    x: 32
+    y: 1008
+  - name: Red-Orange-40-Middle-Left
+    x: 48
+    y: 1008
+  - name: Red-Orange-41-Center
+    x: 0
+    y: 1024
+  - name: Red-Orange-42-Middle-Right
+    x: 16
+    y: 1024
+  - name: Red-Orange-43-Middle-Left
+    x: 32
+    y: 1024
+  - name: Red-Orange-44-Center
+    x: 48
+    y: 1024
+  - name: Red-Orange-45-Middle-Right
+    x: 0
+    y: 1040
+  - name: Red-Orange-46-Bottom-Right
+    x: 16
+    y: 1040
+  - name: Red-Orange-47-Bottom-Middle
+    x: 32
+    y: 1040
+  - name: Red-Orange-48-Bottom-Right
+    x: 48
+    y: 1040
+  - name: Red-Orange-49-Bottom-Right
+    x: 0
+    y: 1056
+  - name: Red-Orange-50-Bottom-Middle
+    x: 16
+    y: 1056
+  - name: Red-Orange-51-Bottom-Right
+    x: 32
+    y: 1056
+  - name: Red-Orange-52-Bottom-Left
+    x: 48
+    y: 1056
+  - name: Red-Orange-53-Bottom-Middle
+    x: 0
+    y: 1072
+  - name: Red-Orange-54-Bottom-Right
+    x: 16
+    y: 1072
+  - name: Red-Orange-55-Top-Left
+    x: 32
+    y: 1072
+  - name: Red-Orange-56-Top-Right
+    x: 48
+    y: 1072
+  - name: Red-Orange-57-Top-Left
+    x: 0
+    y: 1088
+  - name: Red-Orange-58-Top-Right
+    x: 16
+    y: 1088
+  - name: Red-Orange-59-Top-Left
+    x: 32
+    y: 1088
+  - name: Red-Orange-60-Top-Right
+    x: 48
+    y: 1088
+  - name: Red-Orange-61-Center
+    x: 0
+    y: 1104
+  - name: Red-Orange-62-Center
+    x: 16
+    y: 1104
+  - name: Red-Orange-63-Middle-Left
+    x: 32
+    y: 1104
+  - name: Red-Orange-64-Center
+    x: 48
+    y: 1104
+  - name: Red-Orange-65-Middle-Right
+    x: 0
+    y: 1120
+  - name: Red-Orange-66-Bottom-Left
+    x: 16
+    y: 1120
+  - name: Red-Orange-67-Bottom-Right
+    x: 32
+    y: 1120
+  - name: Red-Orange-68-Bottom-Left
+    x: 48
+    y: 1120
+  - name: Red-Orange-69-Bottom-Right
+    x: 0
+    y: 1136
+  - name: Red-Orange-70-Bottom-Left
+    x: 16
+    y: 1136
+  - name: Red-Orange-71-Bottom-Middle
+    x: 32
+    y: 1136
+  - name: Red-Orange-72-Bottom-Right
+    x: 48
+    y: 1136

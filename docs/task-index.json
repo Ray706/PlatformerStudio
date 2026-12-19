@@ -1,0 +1,1035 @@
+{
+  "schema": 1,
+  "description": "Canonical task index (PR35.11). partialItems lists every partial ([~]) task with priority, owner role, scope and next action (owner defaults to Project maintainer when the task states none). Each overlapping follow-up maps to one canonical task; each review finding maps to the task that carries it; each open task has priority, owner role, scope and next action. Scope names the acceptance category (Node, browser, device, native, offline).",
+  "canonicalFollowUps": {
+    "E-13": "PR35.8",
+    "E-14": "PR35.9",
+    "E-15": "PR35.6",
+    "E-16": "PR35.7",
+    "E-17": "PR29.4",
+    "E-18": "PR35.4",
+    "E-19": "PR35.3",
+    "E-20": "PR35.11",
+    "F-48": "PR32.12"
+  },
+  "reviewMappings": {
+    "R16-01": "PR53.1",
+    "R16-02": "PR53.8",
+    "R16-03": "PR53.2",
+    "R16-04": "PR53.3",
+    "R16-05": "PR53.4",
+    "R16-06": "PR53.5",
+    "R16-07": "PR53.6",
+    "R16-08": "PR53.7",
+    "R16-09": "PR53.9",
+    "R16-10": "PR53.10",
+    "R16-11": "PR53.11",
+    "R51-01": "PR52.1",
+    "R51-02": "PR52.2",
+    "R51-03": "PR52.3",
+    "R51-04": "PR52.4",
+    "R51-05": "PR52.5",
+    "R51-06": "PR52.6",
+    "R51-07": "PR52.7",
+    "R51-08": "PR52.8",
+    "R51-09": "PR52.9",
+    "R51-10": "PR52.10",
+    "R51-11": "PR52.11",
+    "R52-01": "PR52.12",
+    "R52-02": "PR52.13",
+    "R52-03": "PR52.14",
+    "R17-01": "PR54.1",
+    "R17-02": "PR54.2",
+    "R17-03": "PR54.3",
+    "R17-04": "PR54.4",
+    "R17-05": "PR54.5",
+    "R17-06": "PR53.1",
+    "R17-07": "PR54.6",
+    "R17-08": "E8",
+    "R17-09": "PR54.7",
+    "R17-10": "PR53.7",
+    "R17-11": "F27.1",
+    "R17-12": "PR53.8",
+    "R17-13": "PR54.8",
+    "R17-14": "PR54.9",
+    "R17-15": "PR54.10",
+    "R18-01": "PR55.1",
+    "R18-02": "PR55.2",
+    "R18-03": "PR55.3",
+    "R18-04": "PR55.4",
+    "R18-05": "PR55.5",
+    "R18-06": "PR55.6",
+    "R18-07": "PR55.7",
+    "R18-08": "PR55.8",
+    "R18-09": "PR55.9",
+    "R18-10": "PR55.10",
+    "R18-11": "PR55.11",
+    "R18-12": "PR55.12",
+    "R18-13": "PR55.0",
+    "R19-01": "PR56.1",
+    "R19-02": "PR56.1",
+    "R19-03": "PR55.2",
+    "R19-04": "PR55.1",
+    "R19-05": "PR56.2",
+    "R19-06": "PR55.3",
+    "R19-07": "PR55.8",
+    "R19-08": "PR55.5",
+    "R19-09": "PR55.9",
+    "R19-10": "PR55.7",
+    "R19-11": "PR55.0",
+    "R20-01": "PR57.1",
+    "R20-02": "PR57.2",
+    "R20-03": "PR56.1",
+    "R20-04": "PR57.4",
+    "R20-05": "PR57.5",
+    "R20-06": "PR57.5",
+    "R20-07": "PR57.6",
+    "R21-01": "PR58.1",
+    "R21-02": "PR58.2",
+    "R21-03": "PR58.3",
+    "R21-04": "PR58.4",
+    "R21-05": "PR58.5",
+    "R21-06": "PR58.6",
+    "R22-01": "PR34.11",
+    "R22-02": "PR59.2",
+    "R22-03": "PR35.2",
+    "R22-04": "OW27.18",
+    "R22-05": "PR58.1",
+    "R22-06": "PR59.3",
+    "R22-07": "PR59.4",
+    "R22-08": "PR35.10",
+    "R23-01": "PR58.6",
+    "R23-02": "PR58.4",
+    "R23-03": "PR59.2",
+    "R23-04": "PR60.1",
+    "R23-05": "PR60.2",
+    "R23-06": "PR60.3",
+    "R23-07": "PR60.4",
+    "R23-08": "PR60.5",
+    "R23-09": "PR58.2",
+    "R23-10": "PR34.2"
+  },
+  "openItems": {
+    "OW27.21": {
+      "priority": "High",
+      "owner": "UI maintainer",
+      "scope": "browser",
+      "nextAction": "Implement the built-in transition effects and transitions palette, then verify each effect in the preview and the HTML export."
+    },
+    "PR29.4": {
+      "priority": "Medium",
+      "owner": "UI maintainer",
+      "scope": "browser",
+      "nextAction": "Extract one shared panel shell with semantic headings and focus handling; keep layout; verify the breakpoint/input matrix."
+    },
+    "PR29.7": {
+      "priority": "Medium",
+      "owner": "UI maintainer",
+      "scope": "browser",
+      "nextAction": "Localize specialised-panel strings and add keyboard and focus contract checks."
+    },
+    "PR29.11": {
+      "priority": "Medium",
+      "owner": "Collaboration maintainer",
+      "scope": "Node",
+      "nextAction": "Define an operation-level merge format for one document kind and test concurrent edits."
+    },
+    "PR29.12": {
+      "priority": "Low",
+      "owner": "Project maintainer",
+      "scope": "Node",
+      "nextAction": "Write product contracts for the deferred enhancements in docs."
+    },
+    "PR33.9": {
+      "priority": "High",
+      "owner": "UI maintainer",
+      "scope": "browser",
+      "nextAction": "Build the overworld authoring panel against the overworld schema."
+    },
+    "PR33.12": {
+      "priority": "Low",
+      "owner": "QA maintainer",
+      "scope": "browser",
+      "nextAction": "Run the dialog cancel-path check in a browser."
+    },
+    "PR34.9": {
+      "priority": "High",
+      "owner": "Runtime maintainer",
+      "scope": "native",
+      "nextAction": "Port overworld progression to the Lua runtime with a shared fixture."
+    },
+    "PR34.11": {
+      "priority": "Medium",
+      "owner": "QA maintainer",
+      "scope": "browser",
+      "nextAction": "Run the browser harness where Playwright is installed and record results."
+    },
+    "PR34.19": {
+      "priority": "Medium",
+      "owner": "Content maintainer",
+      "scope": "Node",
+      "nextAction": "Import player behaviours from the source catalogue into the asset registry."
+    },
+    "PR34.20": {
+      "priority": "Medium",
+      "owner": "Content maintainer",
+      "scope": "Node",
+      "nextAction": "Import effects from the source catalogue into the asset registry."
+    },
+    "PR34.24": {
+      "priority": "Medium",
+      "owner": "Content maintainer",
+      "scope": "browser",
+      "nextAction": "Node tests pass (pf_save_point animation, 4x4 draw, respawn to saved point in tests/pixel-frog-save-point.mjs and stomper-runtime.mjs). Remaining: verify the flag animation visually in the browser, and add a Lua save-point export (export/exporter.js has no checkpoint handling yet)."
+    },
+    "PR34.25": {
+      "priority": "Medium",
+      "owner": "Content maintainer",
+      "scope": "browser",
+      "nextAction": "HTML is done in Node (tests/pixel-frog-trophy.mjs): pf_trophy solid body, top-contact one-shot trigger, End (Pressed) once, one 96-piece confetti burst per touch, named 180 particle cap, exit after 2.5 s, input freeze, reduced motion (no confetti, last frame held). Remaining: Lua trophy export and LOVE burst check (PR34.9), and visual verification in the browser."
+    },
+    "PR35.3": {
+      "priority": "High",
+      "owner": "Editor data maintainer",
+      "scope": "Node",
+      "nextAction": "Quarantine corrupt saves with a recoverable state instead of dropping them."
+    },
+    "PR35.6": {
+      "priority": "High",
+      "owner": "QA maintainer",
+      "scope": "browser",
+      "nextAction": "Consolidate real interaction runs into one acceptance suite."
+    },
+    "PR35.7": {
+      "priority": "Medium",
+      "owner": "UI maintainer",
+      "scope": "Node",
+      "nextAction": "Update the minimap and tile usage incrementally rather than rebuilding them."
+    },
+    "RR37.4": {
+      "priority": "Medium",
+      "owner": "Content maintainer",
+      "scope": "browser",
+      "nextAction": "Verify slime death and idle playback in a browser."
+    },
+    "RR38.11": {
+      "priority": "Low",
+      "owner": "Export maintainer",
+      "scope": "native",
+      "nextAction": "Run the LÖVE and Rust parity follow-up."
+    },
+    "RR39.5": {
+      "priority": "Low",
+      "owner": "Export maintainer",
+      "scope": "native",
+      "nextAction": "Run the parity follow-up under RR38.11."
+    },
+    "PR45.4": {
+      "priority": "Medium",
+      "owner": "Export maintainer",
+      "scope": "native",
+      "nextAction": "Bring lava and saw parity to the Lua and Rust exports."
+    },
+    "PR47.1": {
+      "priority": "Medium",
+      "owner": "Export maintainer",
+      "scope": "native",
+      "nextAction": "Bring movement NPC and NPC spawner parity to the Lua and Rust exports."
+    },
+    "PR52.2": {
+      "priority": "High",
+      "owner": "Native runtime maintainer",
+      "scope": "native",
+      "nextAction": "Make the native interface, font and director contracts executable."
+    },
+    "PR52.3": {
+      "priority": "High",
+      "owner": "QA maintainer",
+      "scope": "offline",
+      "nextAction": "Accept full authoring, progression and offline artifacts in one run."
+    },
+    "PR52.11": {
+      "priority": "Medium",
+      "owner": "QA maintainer",
+      "scope": "browser",
+      "nextAction": "Measure large scripts and accessible authoring in a browser."
+    },
+    "PR53.5": {
+      "priority": "High",
+      "owner": "Input maintainer",
+      "scope": "device",
+      "nextAction": "Add the gamepad mapping path with freeze gating, using a stub for Node tests."
+    },
+    "PR53.7": {
+      "priority": "High",
+      "owner": "Export maintainer",
+      "scope": "native",
+      "nextAction": "Run the Lua and Rust parity batch against shared fixtures."
+    },
+    "PR53.11": {
+      "priority": "Medium",
+      "owner": "QA maintainer",
+      "scope": "browser",
+      "nextAction": "Measure memory and large-map budgets in a browser."
+    },
+    "PR54.7": {
+      "priority": "Medium",
+      "owner": "UI maintainer",
+      "scope": "browser",
+      "nextAction": "a Node test fails on an icon-only control without an accessible name in the audited panels; a keyboard pass is recorded from the browser run."
+    },
+    "PR55.3": {
+      "priority": "Medium",
+      "owner": "Editor engineer",
+      "scope": "Node",
+      "nextAction": "Split editor/state.js, rendering-worker.js and properties-panel.js behind the stable exports; keep the overworld and editor contract suites green."
+    },
+    "PR55.5": {
+      "priority": "Medium",
+      "owner": "Asset maintainer",
+      "scope": "offline",
+      "nextAction": "Move root audio under assets/music/, update each reference, drop unneeded duplicate formats, and bump CACHE_NAME."
+    },
+    "PR55.6": {
+      "priority": "High",
+      "owner": "Lua/Rust export owner",
+      "scope": "native",
+      "nextAction": "Run the Lua and Rust parity fixtures in a native LÖVE and cargo environment and record the result per parity item."
+    },
+    "PR55.7": {
+      "priority": "High",
+      "owner": "QA engineer",
+      "scope": "browser",
+      "nextAction": "Run the hosted CI workflow, record a deliberate red run, run the browser harness and the 390x844 touch gesture check."
+    },
+    "PR55.8": {
+      "priority": "Medium",
+      "owner": "Project maintainer",
+      "scope": "Node",
+      "nextAction": "Convert source-text-only suites to behaviour checks as each module is split; record the count in docs/verification.md."
+    },
+    "PR55.10": {
+      "priority": "Medium",
+      "owner": "Accessibility owner",
+      "scope": "browser",
+      "nextAction": "List icon-only controls in the specialised panels, add accessible names, and run a keyboard focus-order pass in the browser harness."
+    },
+    "PR57.6": {
+      "priority": "Low",
+      "owner": "Project maintainer",
+      "scope": "Node",
+      "nextAction": "Ask the owner whether the 3 strict errors in utils/overworld-regression.js are recorded or excluded, then update the strict baseline."
+    },
+    "PR57.8": {
+      "priority": "Medium",
+      "owner": "Editor maintainer",
+      "scope": "browser",
+      "nextAction": "In the Build preview, compare HUD placement, gem sprites and a semi-transparent mask frame against the previous revision."
+    },
+    "PR58.3": {
+      "priority": "High",
+      "owner": "QA maintainer",
+      "scope": "browser",
+      "nextAction": "In the Build preview, place and undo an overworld stamp, read the Command log, and record the result in this task."
+    },
+    "PR58.4": {
+      "priority": "Medium",
+      "owner": "Docs maintainer",
+      "scope": "Node",
+      "nextAction": "Move fully completed phase bodies to docs/archive/ with one-line pointers; confirm the ledger and index counts are unchanged."
+    },
+    "PR61.8": {
+      "priority": "Medium",
+      "owner": "Runtime maintainer",
+      "scope": "Node",
+      "nextAction": "Close each numbered gap in the PR61.8 inventory with its named task or a doc entry; Lua items need a lupa fixture or headless LOVE run, and Rust items need a native build or an explicit unverified status."
+    }
+  },
+  "partialItems": {
+    "E8": {
+      "priority": "Medium",
+      "owner": "Build maintainer",
+      "scope": "Node",
+      "nextAction": "Remaining work: migrate the many legacy strings in the specialized editor panels."
+    },
+    "E14": {
+      "priority": "Medium",
+      "owner": "Build maintainer",
+      "scope": "Node",
+      "nextAction": "Remaining work: resolve/check annotations across the UI and exporter modules before enabling project-wide checking."
+    },
+    "A27.2": {
+      "priority": "High",
+      "owner": "UI maintainer",
+      "scope": "Node",
+      "nextAction": "Acceptance: every visible primary action is discoverable through Ctrl/Cmd+K and invokes the same handler as its toolbar button."
+    },
+    "A27.3": {
+      "priority": "High",
+      "owner": "UI maintainer",
+      "scope": "browser",
+      "nextAction": "Acceptance: an asset can be located and selected from one browser regardless of whether it is used by a level or the overworld."
+    },
+    "A27.4": {
+      "priority": "Medium",
+      "owner": "UI maintainer",
+      "scope": "browser",
+      "nextAction": "Acceptance: a palette change produces the same pixels in the editor, preview, and exported game for representative tiles."
+    },
+    "A27.6": {
+      "priority": "Medium",
+      "owner": "Export maintainer",
+      "scope": "native",
+      "nextAction": "Acceptance: users receive a deterministic preflight result instead of discovering missing runtime behavior after deployment."
+    },
+    "A27.7": {
+      "priority": "Medium",
+      "owner": "UI maintainer",
+      "scope": "Node",
+      "nextAction": "Acceptance: a user can recover a prior level or overworld revision without replacing the whole project."
+    },
+    "A27.8": {
+      "priority": "Medium",
+      "owner": "UI maintainer",
+      "scope": "native",
+      "nextAction": "Acceptance: large-map performance regressions can be diagnosed from the app without browser devtools."
+    },
+    "A27.9": {
+      "priority": "Medium",
+      "owner": "UI maintainer",
+      "scope": "Node",
+      "nextAction": "Acceptance: opening a project with thousands of tiles/entities does not render all cards or decode all images up front."
+    },
+    "A27.10": {
+      "priority": "Medium",
+      "owner": "Collaboration maintainer",
+      "scope": "Node",
+      "nextAction": "Acceptance: simultaneous edits to unrelated cells merge safely, while conflicting edits are visible and reversible."
+    },
+    "A27.11": {
+      "priority": "Low",
+      "owner": "Export maintainer",
+      "scope": "Node",
+      "nextAction": "Acceptance: every supported historical format has a round-trip fixture and an explicit migration result."
+    },
+    "A27.12": {
+      "priority": "High",
+      "owner": "UI maintainer",
+      "scope": "browser",
+      "nextAction": "Acceptance: the editor is operable without a pointer and automated accessibility checks report no critical violations."
+    },
+    "F27.1": {
+      "priority": "Critical",
+      "owner": "Export maintainer",
+      "scope": "browser",
+      "nextAction": "Outstanding: diagnostics coverage of each command and operation-level collaboration handling."
+    },
+    "F27.3": {
+      "priority": "High",
+      "owner": "Export maintainer",
+      "scope": "browser",
+      "nextAction": "Still open: verify New Map, template, and close prompts in a browser run, and the broader origin enum."
+    },
+    "F27.7": {
+      "priority": "High",
+      "owner": "Editor data maintainer",
+      "scope": "Node",
+      "nextAction": "Acceptance: deleting or renaming a level cannot leave silent dead links in the project or export."
+    },
+    "F27.10": {
+      "priority": "High",
+      "owner": "Export maintainer",
+      "scope": "native",
+      "nextAction": "Acceptance: every supported feature has at least one regression fixture and export failures identify the fixture/feature."
+    },
+    "F27.11": {
+      "priority": "High",
+      "owner": "Runtime maintainer",
+      "scope": "native",
+      "nextAction": "Acceptance: collision fixtures pass at low/high frame rates and at sub-pixel positions."
+    },
+    "F27.13": {
+      "priority": "Medium",
+      "owner": "Export maintainer",
+      "scope": "Node",
+      "nextAction": "Outstanding: the relative `storage."
+    },
+    "F27.14": {
+      "priority": "Medium",
+      "owner": "Export maintainer",
+      "scope": "Node",
+      "nextAction": "Acceptance: no unchecked partial migration remains without a documented owner, scope, or blocking reason."
+    },
+    "OW27.2": {
+      "priority": "Critical",
+      "owner": "Editor data maintainer",
+      "scope": "Node",
+      "nextAction": "Acceptance: users can create and reorder multiple overworld tile/decor/route layers without editing raw data."
+    },
+    "OW27.3": {
+      "priority": "High",
+      "owner": "Editor data maintainer",
+      "scope": "Node",
+      "nextAction": "Acceptance: overworld layers use the same memory format and worker transport diagnostics as level layers."
+    },
+    "OW27.4": {
+      "priority": "High",
+      "owner": "Editor data maintainer",
+      "scope": "Node",
+      "nextAction": "Acceptance: standalone and embedded overworld files round-trip with IDs, references, assets, and progression intact."
+    },
+    "OW27.5": {
+      "priority": "Critical",
+      "owner": "Editor data maintainer",
+      "scope": "browser",
+      "nextAction": "Still open: a browser pass of stamp placement and undo, and a parity check against the regular map's shortcut list."
+    },
+    "OW27.6": {
+      "priority": "High",
+      "owner": "UI maintainer",
+      "scope": "browser",
+      "nextAction": "Acceptance: overworld editing works on mouse, touch, pen, and keyboard without browser scrolling or stuck drags."
+    },
+    "OW27.7": {
+      "priority": "High",
+      "owner": "Editor data maintainer",
+      "scope": "Node",
+      "nextAction": "Acceptance: large overworlds can be navigated and focused with the same controls as large regular maps."
+    },
+    "OW27.8": {
+      "priority": "Medium",
+      "owner": "Editor data maintainer",
+      "scope": "Node",
+      "nextAction": "Acceptance: a user can diagnose a node/link/tile issue directly on the canvas without prompts or raw JSON."
+    },
+    "OW27.9": {
+      "priority": "High",
+      "owner": "Editor data maintainer",
+      "scope": "Node",
+      "nextAction": "Acceptance: designers can move or duplicate a group of nodes/decoration without repeating single-object operations."
+    },
+    "OW27.10": {
+      "priority": "High",
+      "owner": "UI maintainer",
+      "scope": "Node",
+      "nextAction": "Acceptance: map-pack assets support the same discovery and maintenance workflows as regular sprites."
+    },
+    "OW27.11": {
+      "priority": "Medium",
+      "owner": "Editor data maintainer",
+      "scope": "Node",
+      "nextAction": "Acceptance: common overworld motifs can be painted or stamped in one action and remain editable after placement."
+    },
+    "OW27.12": {
+      "priority": "Critical",
+      "owner": "UI maintainer",
+      "scope": "browser",
+      "nextAction": "Acceptance: all node fields are editable without prompts and every edit is undoable."
+    },
+    "OW27.13": {
+      "priority": "Critical",
+      "owner": "Editor data maintainer",
+      "scope": "browser",
+      "nextAction": "Still open: handles, transition effects, and runtime enforcement of requirements (OW27."
+    },
+    "OW27.14": {
+      "priority": "Medium",
+      "owner": "Editor data maintainer",
+      "scope": "browser",
+      "nextAction": "Acceptance: the editor can produce a clean progression graph report and repair common graph mistakes."
+    },
+    "OW27.16": {
+      "priority": "High",
+      "owner": "Editor data maintainer",
+      "scope": "native",
+      "nextAction": "Acceptance: exported overworld visuals match the editor at multiple viewport sizes and tile scales."
+    },
+    "OW27.17": {
+      "priority": "High",
+      "owner": "Editor data maintainer",
+      "scope": "Node",
+      "nextAction": "Acceptance: every node transition has deterministic enter/exit behavior and a recoverable failure path."
+    },
+    "OW27.18": {
+      "priority": "Critical",
+      "owner": "Editor data maintainer",
+      "scope": "browser",
+      "nextAction": "Still open: cursor and selected-node presence in the UI, conflict highlighting on the canvas, operation-level undo."
+    },
+    "OW27.20": {
+      "priority": "Critical",
+      "owner": "Editor data maintainer",
+      "scope": "browser",
+      "nextAction": "Still open: painting and selection gestures in the browser, touch gestures, typed-layer conversion through the UI, and HTML/Lua runtime transition fixtures (the Lua runtime cannot run in Node)."
+    },
+    "MAP28.2": {
+      "priority": "Medium",
+      "owner": "Editor data maintainer",
+      "scope": "browser",
+      "nextAction": "Acceptance: switching between Map Editor and Overworld Editor feels structurally consistent; panel headers, scroll areas, focus states, and mobile collapse behavior pass the same UI test matrix."
+    },
+    "MAP28.5": {
+      "priority": "Medium",
+      "owner": "Editor data maintainer",
+      "scope": "Node",
+      "nextAction": "Acceptance: MapPack tiles appear once in Overworld Palette, never as a duplicate Map Editor asset group; existing maps/overworlds still load, render, paint, undo, save, and export with the same stable IDs."
+    },
+    "UX28.1": {
+      "priority": "Medium",
+      "owner": "UI maintainer",
+      "scope": "browser",
+      "nextAction": "Acceptance: the regression suite fails on clipped panel content, duplicate MapPack registration, missing labels/icons, wrong tab placement, or a changed tile ID/source rectangle."
+    },
+    "PR29.1": {
+      "priority": "High",
+      "owner": "Export maintainer",
+      "scope": "browser",
+      "nextAction": "Outstanding: a browser undo/redo check of the new command; the terrain-set and grid/collision audit; alias-write coverage (`const m = state."
+    },
+    "PR29.2": {
+      "priority": "High",
+      "owner": "Export maintainer",
+      "scope": "Node",
+      "nextAction": "Remaining: `utils/assets."
+    },
+    "PR29.3": {
+      "priority": "High",
+      "owner": "Export maintainer",
+      "scope": "browser",
+      "nextAction": "Outstanding: export preflight through `validateExportData`, physics/navigation/state/storage checks, malformed MapPack metadata fixtures, fatal export diagnostic assertions, and a negative self-test that proves the harness fails on a bro..."
+    },
+    "PR29.5": {
+      "priority": "Medium",
+      "owner": "Export maintainer",
+      "scope": "browser",
+      "nextAction": "Outstanding: browser verification of each adapter, and a layer-focus fix (the `layer-focus` event had no listener before this change)."
+    },
+    "PR29.6": {
+      "priority": "Medium",
+      "owner": "Export maintainer",
+      "scope": "browser",
+      "nextAction": "Outstanding: deriving the manifest from one source, and a browser-level offline check."
+    },
+    "PR29.9": {
+      "priority": "High",
+      "owner": "Export maintainer",
+      "scope": "native",
+      "nextAction": "Acceptance: export regressions identify the format, fixture, frame, entity/node, and expected-versus-actual state."
+    },
+    "PR30.6": {
+      "priority": "High",
+      "owner": "Project maintainer",
+      "scope": "native",
+      "nextAction": "Remaining: This is not yet full cross-runtime parity: Lua is source-validated but not behavior-executed, and the editor worker is not exercised by the Node runtime suite."
+    },
+    "PR30.7": {
+      "priority": "High",
+      "owner": "Export maintainer",
+      "scope": "native",
+      "nextAction": "Remaining: PR-014 Stomper mode port runtime checks, HTML-vs-LÖVE generated-map state/frame comparison, and cross-runtime execution. Ladder-block extension and the full interaction-sheet logic are not ported."
+    },
+    "KI": {
+      "priority": "High",
+      "owner": "Project maintainer",
+      "scope": "Node",
+      "nextAction": "Not yet playtested."
+    },
+    "PR31.10": {
+      "priority": "High",
+      "owner": "Project maintainer",
+      "scope": "Node",
+      "nextAction": "Outstanding: bitmap collection, palette transforms, atlas packing, import, and Overworld redraw instrumentation; time-budgeted chunking with cancellation/generation IDs; measured small/large project numbers on desktop and iOS."
+    },
+    "PR31.11": {
+      "priority": "High",
+      "owner": "Project maintainer",
+      "scope": "Node",
+      "nextAction": "Outstanding: retention bounds, playback comparison through pause/restart/level transitions/cutscenes, and divergence reports (time, level, expected vs actual state)."
+    },
+    "PR31.12": {
+      "priority": "High",
+      "owner": "Project maintainer",
+      "scope": "native",
+      "nextAction": "Outstanding: a single declarative rule schema feeding the editor sheets and the HTML/Lua defaults, sparse-override precedence tests, and explicit animation units."
+    },
+    "PR32.3": {
+      "priority": "High",
+      "owner": "Project maintainer",
+      "scope": "browser",
+      "nextAction": "Still open: an alias write (`const m = state."
+    },
+    "PR32.4": {
+      "priority": "High",
+      "owner": "Project maintainer",
+      "scope": "browser",
+      "nextAction": "Still open in Node: `NARRATIVE_UPDATE`, `TERRAIN_SET_*`, `LEVEL_DELETE` undo, and any other command that uses the generic JSON-patch history path, because the real `fast-json-patch` package is not available to Node tests."
+    },
+    "PR32.9": {
+      "priority": "Medium",
+      "owner": "Project maintainer",
+      "scope": "browser",
+      "nextAction": "Still open: flagging optional versus required assets, and the generated list."
+    },
+    "PR32.12": {
+      "priority": "Medium",
+      "owner": "Project maintainer",
+      "scope": "Node",
+      "nextAction": "Outstanding: add these as diagnostics-panel entries whose focus target is the YAML entry."
+    },
+    "PR32.14": {
+      "priority": "High",
+      "owner": "Project maintainer",
+      "scope": "browser",
+      "nextAction": "Still open: the tile-placement and non-blank canvas assertion."
+    },
+    "PR33.1": {
+      "priority": "High",
+      "owner": "Project maintainer",
+      "scope": "Node",
+      "nextAction": "still open: Node has no canvas implementation here, so colours are not checked."
+    },
+    "PR33.2": {
+      "priority": "High",
+      "owner": "QA maintainer",
+      "scope": "browser",
+      "nextAction": "Not yet done: the script file itself, the palette, tile placement, reload, and offline steps, and a level switch under devcheck."
+    },
+    "PR33.3": {
+      "priority": "High",
+      "owner": "Project maintainer",
+      "scope": "native",
+      "nextAction": "Still open: a level switch under devcheck, and an alias write reported in a real page."
+    },
+    "PR33.6": {
+      "priority": "Medium",
+      "owner": "Editor data maintainer",
+      "scope": "Node",
+      "nextAction": "Acceptance: see PR32.12."
+    },
+    "PR33.10": {
+      "priority": "Medium",
+      "owner": "QA maintainer",
+      "scope": "browser",
+      "nextAction": "Acceptance: each item is checked in a browser session or marked unverified in its task."
+    },
+    "PR33.11": {
+      "priority": "Medium",
+      "owner": "Project maintainer",
+      "scope": "Node",
+      "nextAction": "Remaining: the other `editor/`, `utils/`, `export/`, and `tests/` modules, by file size."
+    },
+    "PR33.13": {
+      "priority": "High",
+      "owner": "Editor data maintainer",
+      "scope": "browser",
+      "nextAction": "Acceptance: in the live preview, run the game (Play, with some tiles painted) and close it. The editor canvas keeps its tiles. Repeat with a large map. If the black screen still reproduces, record the console output and `chrome://gpu` status and open a new task."
+    },
+    "PR34.2": {
+      "priority": "Medium",
+      "owner": "Project maintainer",
+      "scope": "browser",
+      "nextAction": "outstanding: the 390×844 touch gesture run (browser, PR33."
+    },
+    "PR34.3": {
+      "priority": "Medium",
+      "owner": "Editor data maintainer",
+      "scope": "native",
+      "nextAction": "Acceptance: the PR33.2 browser script can find every toolbar control by its accessible name; the status line is announced."
+    },
+    "PR34.8": {
+      "priority": "Medium",
+      "owner": "Export maintainer",
+      "scope": "native",
+      "nextAction": "Acceptance: each output format has a Node test; `exporter.js` is under 1,500 lines or split into modules each under that size."
+    },
+    "PR34.12": {
+      "priority": "High",
+      "owner": "Editor data maintainer",
+      "scope": "browser",
+      "nextAction": "Acceptance: a resize that would exceed the budget is refused without allocating and leaves the document unchanged; a test covers the refusal; the chosen budget is documented."
+    },
+    "PR34.13": {
+      "priority": "Medium",
+      "owner": "Editor data maintainer",
+      "scope": "browser",
+      "nextAction": "Not yet verified: the bytes of a real exported ZIP and the browser preview."
+    },
+    "PR34.14": {
+      "priority": "Medium",
+      "owner": "Editor data maintainer",
+      "scope": "browser",
+      "nextAction": "Acceptance: a level above the recommended size shows the label; a smaller level shows nothing; the thresholds live in one constant with a comment on how they were chosen; the threshold logic is covered by a Node test."
+    },
+    "PR34.15": {
+      "priority": "High",
+      "owner": "Editor data maintainer",
+      "scope": "browser",
+      "nextAction": "Acceptance: a 1024 × 40 level with 7 layers never allocates a canvas wider than the view plus margin; the output for visible cells matches a full render (pixel comparison in the browser harness); chunk-cache memory stays under the fixed cap while scrolling across the whole level; the margin test covers the maximum parallax offset."
+    },
+    "PR34.16": {
+      "priority": "Medium",
+      "owner": "Editor data maintainer",
+      "scope": "browser",
+      "nextAction": "Acceptance: each option is measured for heap and serialized size at 1024 × 40 × 7 and at 2048 × 256 × 7, with numbers recorded in Review.md; no saved-file format change lands without a schema version bump and a migration test."
+    },
+    "PR34.22": {
+      "priority": "Medium",
+      "owner": "Editor data maintainer",
+      "scope": "browser",
+      "nextAction": "Open: a browser check of the dust fan and standing in the Build tab, and the LÖVE runtime check of the Lua behaviour (PR34."
+    },
+    "PR34.23": {
+      "priority": "Low",
+      "owner": "Editor data maintainer",
+      "scope": "native",
+      "nextAction": "Open: the on-canvas orientation check in the editor (the user's report triggered this fix, so confirm in the Build tab) and the Lua run under LOVE (PR34."
+    },
+    "PR35.4": {
+      "priority": "High",
+      "owner": "Editor data maintainer",
+      "scope": "Node",
+      "nextAction": "Stage sprite load and MIDI decode before publish, roll back legacy-layer storage writes, and keep the compact sprites normalizer covered by tests/compact-sprites.mjs."
+    },
+    "PR35.8": {
+      "priority": "Medium",
+      "owner": "Runtime maintainer",
+      "scope": "device",
+      "nextAction": "Isolated-tile cache is bounded (16 MiB, 1024 entries; tests/worker-smoke.mjs). Still open: sprite-bitmap budgeting and on-device memory peaks (PR34.16)."
+    },
+    "PR35.10": {
+      "priority": "Medium",
+      "owner": "state/asset maintainer",
+      "scope": "native",
+      "nextAction": "Async API decided 2026-11-14: undo, redo and deserializeMap stay async and their call sites await (14 history/overworld tests pass). Still open: narrow trustedAsync to synchronous commit scopes around each mutation (R22-08)."
+    },
+    "PR36.2": {
+      "priority": "High",
+      "owner": "Rust exporter maintainer",
+      "scope": "native",
+      "nextAction": "Remaining: animation, entity-specific behavior, audio, narrative, overworld, level transitions and full parity are not implemented."
+    },
+    "PR36.3": {
+      "priority": "High",
+      "owner": "build/export maintainer",
+      "scope": "native",
+      "nextAction": "Remaining: no trusted build service is available here, so there is no in-app `."
+    },
+    "PR36.4": {
+      "priority": "Medium",
+      "owner": "UI/export validation maintainer",
+      "scope": "native",
+      "nextAction": "Remaining: targets are available as source packages without checking a local Rust install, and audio/animation/entity-feature-specific diagnostics need expansion."
+    },
+    "PR36.5": {
+      "priority": "High",
+      "owner": "runtime QA maintainer",
+      "scope": "native",
+      "nextAction": "Remaining: this fixture does not compile Rust or inspect a production ZIP."
+    },
+    "PR36.6": {
+      "priority": "High",
+      "owner": "runtime/export maintainer",
+      "scope": "browser",
+      "nextAction": "Open question: which values the user's browser reports (an Export Zoom other than 0."
+    },
+    "PF42.3": {
+      "priority": "High",
+      "owner": "Runtime maintainer",
+      "scope": "native",
+      "nextAction": "Status (partial): Node evidence passes: `tests/pixel-frog-fire."
+    },
+    "PR48.1": {
+      "priority": "Medium",
+      "owner": "Export maintainer",
+      "scope": "native",
+      "nextAction": "Lua liquid table covers k16_*, kpp_* and k11_* (lua-entities.js, Lua 5.5 run, tests/lua-k16-liquids.mjs). Still open: the Rust export and a native LÖVE run.",
+      "status": "partial"
+    },
+    "PR49.1": {
+      "priority": "Medium",
+      "owner": "Export maintainer",
+      "scope": "native",
+      "nextAction": "Lua liquid table covers this family (lua-entities.js, Lua 5.5 run, tests/lua-k16-liquids.mjs). Still open: the Rust export and a native LÖVE run."
+    },
+    "PR50.1": {
+      "priority": "Medium",
+      "owner": "Export maintainer",
+      "scope": "native",
+      "nextAction": "Lua liquid table covers this family (lua-entities.js, Lua 5.5 run, tests/lua-k16-liquids.mjs). Still open: the Rust export and a native LÖVE run."
+    },
+    "OW51.2": {
+      "priority": "High",
+      "owner": "Editor data maintainer",
+      "scope": "native",
+      "nextAction": "still opens the successor), corrupt stored values (non-JSON, non-array, unknown or non-string IDs discarded), a repeat clear (no second write), and two nodes sharing one level."
+    },
+    "UI51.3": {
+      "priority": "High",
+      "owner": "UI maintainer",
+      "scope": "native",
+      "nextAction": "Acceptance: all three styles render at minimum, wide, tall and non-tile-multiple dimensions with intact corners and no seams. Editor preview and HTML game agree at 1× and 4×; text stays inside padding. Existing narrative dialogue keeps its appearance unless explicitly assigned a new style."
+    },
+    "FT51.4": {
+      "priority": "High",
+      "owner": "Project maintainer",
+      "scope": "native",
+      "nextAction": "Remaining: actual offline downloaded artifacts (PR52."
+    },
+    "AD51.2": {
+      "priority": "High",
+      "owner": "UI maintainer",
+      "scope": "browser",
+      "nextAction": "Acceptance: one actor can have Walk, Movement, Speak and later Jump entries; different actors can act at the same time. Time/action edits and reordering undo/redo correctly. Keyboard/touch users can operate the list without drag-only controls, and long scripts scroll within the view."
+    },
+    "AD51.5": {
+      "priority": "High",
+      "owner": "UI maintainer",
+      "scope": "browser",
+      "nextAction": "Outstanding: the runtime has no gamepad path at all (`grep` finds no gamepad input), so gamepad gating is not implemented, not merely untested; it needs an implementation plus device acceptance in PR52."
+    },
+    "QA51.1": {
+      "priority": "High",
+      "owner": "QA maintainer",
+      "scope": "native",
+      "nextAction": "Acceptance: tests identify the direction/actor/time and expected-versus-actual result on failure. Record actual Node, browser interaction, pixel inspection and user-confirmation evidence separately; source checks do not count as executed gameplay or rendered-font proof. No task closes merely because its control exists."
+    },
+    "QA51.2": {
+      "priority": "High",
+      "owner": "QA maintainer",
+      "scope": "native",
+      "nextAction": "outstanding runtime parity work to PR34."
+    },
+    "PR52.4": {
+      "priority": "High",
+      "owner": "Project maintainer",
+      "scope": "browser",
+      "nextAction": "Remaining: palette controls, production project persistence, broader PNG glyph/advance samples, packed runtime equivalence and mobile/browser matrix."
+    },
+    "PR52.5": {
+      "priority": "Medium",
+      "owner": "Project maintainer",
+      "scope": "native",
+      "nextAction": "Outstanding: the node-properties control to opt in; rendering of styled boxes in the editor preview and in the HTML/Lua narrative runtimes (the legacy DOM box has no atlas, so it needs packaged interface tiles); the unsupported-target ga..."
+    },
+    "PR52.13": {
+      "priority": "High",
+      "owner": "Project maintainer",
+      "scope": "browser",
+      "nextAction": "Outstanding: browser evidence that a valid-header truncated TTF/CFF/PNG inside a real bundle is refused with the old project and history intact, plus a real project-switch-during-readiness run."
+    },
+    "PR53.1": {
+      "priority": "High",
+      "owner": "Runtime maintainer",
+      "scope": "Node",
+      "nextAction": "Template line-count limit met: every export/templates file is under 1,500 lines (engine.js.tpl 1,345, renderer.js.tpl 1,218). No code work remains for PR53.1. Browser-load the exported HTML to confirm runtime behaviour (PR53.8)."
+    },
+    "PR53.2": {
+      "priority": "Medium",
+      "owner": "QA maintainer",
+      "scope": "Node",
+      "nextAction": "Status (partial): `docs/task-audit."
+    },
+    "PR53.8": {
+      "priority": "High",
+      "owner": "QA maintainer",
+      "scope": "browser",
+      "nextAction": "Open the Preview from the Build tab (or from an exported HTML game) in a real browser, check the console for errors and CSP reports, and record the result in this task."
+    },
+    "PR53.10": {
+      "priority": "Low",
+      "owner": "Build maintainer",
+      "scope": "Node",
+      "nextAction": "Status (partial): `CREDITS."
+    },
+    "PR54.4": {
+      "priority": "High",
+      "owner": "Security maintainer",
+      "scope": "browser",
+      "nextAction": "Verify the revised report-only policy on a header-capable host in the editor, blob preview, scripted entity, narrative and modular export; include the exact editor import-map hash. Check CSP inheritance and negative controls before PR54.4 enforcement."
+    },
+    "PR54.5": {
+      "priority": "High",
+      "owner": "Build maintainer",
+      "scope": "Node",
+      "nextAction": "Push a branch with the workflow and confirm the run is green; then push a deliberate failing test on a throwaway branch and confirm the run turns red."
+    },
+    "PR54.6": {
+      "priority": "Medium",
+      "owner": "Build maintainer",
+      "scope": "Node",
+      "nextAction": "Status (partial): tests/typecheck.mjs ratchets tsc (checkJs on utils/) against tests/typecheck-baseline.json (down from 84 to 1 error in utils/project-merge.js; fails only on rises; vendor declarations in tests/typecheck-vendor.d.ts). Next: fix the last utils/ error until the baseline is zero, then extend to export/ and editor/ with their own counts."
+    },
+    "PR54.8": {
+      "priority": "Low",
+      "owner": "Build maintainer",
+      "scope": "Node",
+      "nextAction": "Decide the exclusion mechanism for the chosen host (`_headers` cannot hide files); then add a Node test of the served tree."
+    },
+    "PR54.9": {
+      "priority": "Medium",
+      "owner": "Build maintainer",
+      "scope": "Node",
+      "nextAction": "Status (partial): generic next actions removed from all partialItems; 47 items still use the default owner Project maintainer, to be assigned when those tasks are worked."
+    },
+    "PR55.1": {
+      "priority": "High",
+      "owner": "Runtime engineer",
+      "scope": "browser",
+      "nextAction": "Verify the revised report-only policy on a header-capable host in the editor, blob preview, scripted entity, narrative and modular export; include the exact editor import-map hash. Check CSP inheritance and negative controls before PR54.4 enforcement."
+    },
+    "PR55.2": {
+      "priority": "High",
+      "owner": "Deployment maintainer",
+      "scope": "device",
+      "nextAction": "Move tests/, docs/, Tasks.md, Review.md and .github/ out of the served root, or add host-level exclusion rules; write the served-tree Node test; confirm CI runs from the new location."
+    },
+    "PR55.9": {
+      "priority": "Low",
+      "owner": "Project maintainer",
+      "scope": "Node",
+      "nextAction": "Generate the Tasks.md header ledger block from tests/task-ledger.mjs and move older checkpoint paragraphs into docs/history.md."
+    },
+    "PR56.1": {
+      "priority": "High",
+      "owner": "Editor maintainer",
+      "scope": "Node",
+      "nextAction": "Remaining: add parallax, collision and hud layer fixtures once the schema defines those layer types (R20-02), and mount HudLayoutDesigner with a DOM stub (R20-03). Verify both fixtures against the pre-fix code."
+    },
+    "PR58.2": {
+      "priority": "High",
+      "owner": "Editor maintainer",
+      "scope": "Node",
+      "nextAction": "Write one schema-driven repair per field and have normalizeDocument and normalizeLayer call it; add agreement tests."
+    },
+    "PR59.2": {
+      "priority": "Medium",
+      "owner": "Build maintainer",
+      "scope": "browser",
+      "nextAction": "Done in Node: blob: removed from script-src and pinned by tests/security-headers.mjs. Browser run mounted the sandboxed preview with no CSP violations, but the preview host serves no CSP header, so enforcement is unverified. Still open: a CSP report run on the published site."
+    },
+    "PR61.3": {
+      "priority": "Medium",
+      "owner": "Runtime maintainer",
+      "scope": "native",
+      "nextAction": "Port invisible_warp with targetLevelId to Lua with a PR61.6 fixture, and the level exit path (switchLevel, overworld, cutscenes) once the Lua level loader exists. Done (Node and lupa): locked and small door gating, paired doors, invisible_paired_warp, bonus_door and sign_exit triggers, kenney16 flag hitbox and ready exit, tile goal lookup, and the paired-door camera snap. Not done: handheld and Kenney16 crouch in the crouch guard, and the Lua door branch's first-goalpost-only rule."
+    },
+    "PR61.6": {
+      "priority": "Medium",
+      "owner": "QA maintainer",
+      "scope": "native",
+      "nextAction": "Add a Rust runner for tests/state-fixtures/ and a headless LÖVE run of the Lua side (tests/state-fixtures.py runs it under lupa only). Then add the bonus-door, sign-exit and level-switch fixtures (PR61.3) and the enemy, lever and bomb fixtures (PR61.4, PR61.5)."
+    },
+    "PR61.7": {
+      "priority": "Medium",
+      "owner": "Runtime maintainer",
+      "scope": "native",
+      "nextAction": "Native shared simulation and both generated binaries verified: 24 scenarios / 1,154 frames. Implement checkpoint respawn, exit application/level flow, physical items and remaining spring interactions/presentation; extend native fixtures. Keep completed v1631 Lua PR61.4 and PR61.5 intact."
+    },
+    "PR62.4": {
+      "priority": "Medium",
+      "owner": "Runtime maintainer",
+      "scope": "native",
+      "nextAction": "Export obstacle props (done). Once PR61.7 adds an entity update loop to the Rust runtime, port the lava fireball jump loop with jumpDistance from map.json, and build natively with cargo to verify it."
+    }
+  }
+}

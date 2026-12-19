@@ -1,0 +1,68 @@
+{
+  "id": "paired-door-action",
+  "description": "Standing on paired door A with the action key held enters paired door B at x 25 and moves the player there. The action key still held does not send the player back: the entry debounce holds while the player stays on door B.",
+  "map": {
+    "tileSize": 16,
+    "tiles": [
+      "........................................",
+      "........................................",
+      "........................................",
+      "........................................",
+      "........................................",
+      "........................................",
+      "........................................",
+      "########################################"
+    ]
+  },
+  "entities": [
+    {
+      "id": "spawn",
+      "type": "spawnpoint",
+      "subtype": "player",
+      "x": 5,
+      "y": 6,
+      "props": {}
+    },
+    {
+      "id": "door_a",
+      "type": "goalpost",
+      "subtype": "paired_door",
+      "x": 5,
+      "y": 6,
+      "props": {
+        "pairId": "door_b"
+      }
+    },
+    {
+      "id": "door_b",
+      "type": "goalpost",
+      "subtype": "paired_door",
+      "x": 25,
+      "y": 6,
+      "props": {
+        "pairId": "door_a"
+      }
+    }
+  ],
+  "inputs": [
+    {
+      "frames": 60,
+      "hold": [
+        "action"
+      ]
+    }
+  ],
+  "expect": [
+    {
+      "frame": 1,
+      "x": 400,
+      "y": 96,
+      "camX": 160,
+      "camY": -39
+    },
+    {
+      "frame": 60,
+      "x": 400
+    }
+  ]
+}

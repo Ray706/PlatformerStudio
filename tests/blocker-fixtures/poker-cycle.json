@@ -1,0 +1,52 @@
+{
+  "id": "poker-cycle",
+  "note": "kenney16_hill_poker and kenney16_red_hot_poker on a flat floor, both rise and sink on the 3.6 s cycle (engine-enemies.js.tpl updateSegmentedEnemy, poker branch). Player is pinned far to the left, so no contact. Expected heights come from the JS cycle formula, not from output.",
+  "frames": 330,
+  "map": {
+    "tileSize": 32,
+    "tiles": [
+      "........................",
+      "........................",
+      "........................",
+      "........................",
+      "........................",
+      "########################",
+      "########################"
+    ]
+  },
+  "entities": [
+    {
+      "type": "enemy",
+      "subtype": "kenney16_hill_poker",
+      "x": 4,
+      "y": 4,
+      "props": {
+        "segments": 2
+      }
+    },
+    {
+      "type": "enemy",
+      "subtype": "kenney16_red_hot_poker",
+      "x": 12,
+      "y": 4,
+      "props": {
+        "segments": 2
+      }
+    }
+  ],
+  "player": {
+    "x": 8,
+    "y": 128,
+    "w": 28,
+    "h": 28
+  },
+  "expect": {
+    "cycle": 3.6,
+    "full": 96,
+    "rise": [
+      1,
+      1.4
+    ],
+    "hold": 3.2
+  }
+}

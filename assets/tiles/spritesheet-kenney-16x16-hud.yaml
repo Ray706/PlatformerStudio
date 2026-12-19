@@ -1,0 +1,56 @@
+sprites:
+  - name: "hud-x"
+    width: 8
+    height: 8
+    x: 0
+    y: 0
+  - name: "hud-0"
+    width: 8
+    height: 8
+    x: 8
+    y: 0
+  - name: "hud-1"
+    width: 8
+    height: 8
+    x: 16
+    y: 0
+  - name: "hud-2"
+    width: 8
+    height: 8
+    x: 24
+    y: 0
+  - name: "hud-3"
+    width: 8
+    height: 8
+    x: 32
+    y: 0
+  - name: "hud-4"
+    width: 8
+    height: 8
+    x: 40
+    y: 0
+  - name: "hud-5"
+    width: 8
+    height: 8
+    x: 48
+    y: 0
+  - name: "hud-6"
+    width: 8
+    height: 8
+    x: 56
+    y: 0
+  - name: "hud-7"
+    width: 8
+    height: 8
+    x: 64
+    y: 0
+  - name: "hud-8"
+    width: 8
+    height: 8
+    x: 72
+    y: 0
+  - name: "hud-9"
+    width: 8
+    height: 8
+    x: 80
+    y: 0

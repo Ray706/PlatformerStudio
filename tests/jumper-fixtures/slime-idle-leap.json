@@ -1,0 +1,43 @@
+{
+  "id": "slime-idle-leap",
+  "note": "slime_block on a flat floor, starts airborne like every enemy in engine-level.js.tpl (grounded false, state idle). Lands on frame 1 (state becomes jump), frame 2 seeds _idleTimer = slimeRoll * 2.0 = 1.0 s, 60 decrements bring it to 0 on frame 61, leap on frame 62 with vy = -6.5 * 32 = -208 then one frame of gravity (-194.67). Player pinned far left, so no contact.",
+  "frames": 180,
+  "slimeRoll": 0.5,
+  "map": {
+    "tileSize": 32,
+    "tiles": [
+      "........................",
+      "........................",
+      "........................",
+      "........................",
+      "........................",
+      "########################",
+      "########################"
+    ]
+  },
+  "entities": [
+    {
+      "type": "enemy",
+      "subtype": "slime_block",
+      "x": 6,
+      "y": 4,
+      "props": {
+        "pattern": "jump",
+        "speed": 1,
+        "direction": 1
+      }
+    }
+  ],
+  "player": {
+    "x": 8,
+    "y": 128,
+    "w": 28,
+    "h": 28
+  },
+  "expect": {
+    "landFrame": 1,
+    "leapFrame": 62,
+    "idleSeconds": 1,
+    "leapVy": -208
+  }
+}

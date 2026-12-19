@@ -1,0 +1,1192 @@
+title: Kenney Pixel Platformer 16 - Blue16
+author: Raymond Curtis Dukes, Kenney.nl
+copyright: CC0
+license: CC0
+sprite_width: 16
+sprite_height: 16
+frames:
+  - name: Blue16-Green-Grass-Dirt-Block
+    x: 0
+    y: 0
+  - name: Blue16-Green-Grass-Dirt-Left
+    x: 16
+    y: 0
+  - name: Blue16-Green-Grass-Dirt-Middle
+    x: 32
+    y: 0
+  - name: Blue16-Green-Grass-Dirt-Right
+    x: 48
+    y: 0
+  - name: Blue16-Green-Grass-Dirt-Center
+    x: 64
+    y: 0
+  - name: Blue16-Green-Grass-DirtCenter-2
+    x: 80
+    y: 0
+  - name: Blue16-Brick-Block
+    x: 96
+    y: 0
+  - name: Blue16-Particle-Brown-Brick
+    x: 112
+    y: 0
+  - name: Blue16-Particle-Brown-Brick-2
+    x: 128
+    y: 0
+  - name: Blue16-Yellow-Block
+    x: 144
+    y: 0
+  - name: Blue16-Yellow-Exclam-Block
+    x: 160
+    y: 0
+  - name: Blue16-Yellow-Coin-Block
+    x: 176
+    y: 0
+  - name: Blue16-Mushroom-Platform-Middle
+    x: 192
+    y: 0
+  - name: Blue16-Mushroom-Platform-Off-Center
+    x: 208
+    y: 0
+  - name: Blue16-Mushroom-Platform-Left
+    x: 224
+    y: 0
+  - name: Blue16-Mushroom-Platform-Right
+    x: 240
+    y: 0
+  - name: Blue16-Tree-Leaves-Green-Block
+    x: 256
+    y: 0
+  - name: Blue16-Tree-Leaves-Green-Top-Left
+    x: 272
+    y: 0
+  - name: Blue16-Tree-Green-Leaves-Top-Middle
+    x: 288
+    y: 0
+  - name: Blue16-Tree-Green-Leaves-Top-Right
+    x: 304
+    y: 0
+  - name: Blue16-Green-Grass-Dirt-Vert-Top
+    x: 0
+    y: 16
+  - name: Blue16-Green-Grass-Dirt-Top-Left
+    x: 16
+    y: 16
+  - name: Blue16-Green-Grass-Dirt-Top-Middle
+    x: 32
+    y: 16
+  - name: Blue16-Green-Grass-Dirt-Top-Right
+    x: 48
+    y: 16
+  - name: Blue16-Green-Grass-Dirt-Middle-Center
+    x: 64
+    y: 16
+  - name: Blue16-Green-Grass-Dirt-Middle-Center-2
+    x: 80
+    y: 16
+  - name: Blue16-Crate
+    x: 96
+    y: 16
+  - name: Blue16-Key
+    x: 112
+    y: 16
+  - name: Blue16-Lock-Block
+    x: 128
+    y: 16
+  - name: Blue16-Spent-Block
+    x: 144
+    y: 16
+  - name: Blue16-Spent-Exclam-Block
+    x: 160
+    y: 16
+  - name: Blue16-Spent-Coin-Block
+    x: 176
+    y: 16
+  - name: Blue16-Mushroom-Stalk
+    x: 192
+    y: 16
+  - name: Blue16-Water-Frame-1
+    x: 208
+    y: 16
+  - name: Blue16-Water-Vert-Top-Frame-1
+    x: 224
+    y: 16
+  - name: Blue16-Water-Vert-Top-Frame-2
+    x: 240
+    y: 16
+  - name: Blue16-Tree-Green-Leaves-Vert-Top
+    x: 256
+    y: 16
+  - name: Blue16-Tree-Green-Leaves-Middle-Left
+    x: 272
+    y: 16
+  - name: Blue16-Tree-Green-Leaves-Middle-Center
+    x: 288
+    y: 16
+  - name: Blue16-Tree-Green-Leaves-Middle-Right
+    x: 304
+    y: 16
+  - name: Blue16-Yellow-Grass-Dirt-Block
+    x: 0
+    y: 32
+  - name: Blue16-Yellow-Grass-Dirt-Left
+    x: 16
+    y: 32
+  - name: Blue16-Yellow-Grass-Dirt-Middle
+    x: 32
+    y: 32
+  - name: Blue16-Yellow-Grass-Dirt-Right
+    x: 48
+    y: 32
+  - name: Blue16-Heart
+    x: 64
+    y: 32
+  - name: Blue16-UI-Half-Heart
+    x: 80
+    y: 32
+  - name: Blue16-UI-Empty-Heart
+    x: 96
+    y: 32
+  - name: Blue16-Chissled-Dirt-Block
+    x: 112
+    y: 32
+  - name: Blue16-Chissled-Dirt-Left
+    x: 128
+    y: 32
+  - name: Blue16-Chissled-Dirt-Middle
+    x: 144
+    y: 32
+  - name: Blue16-Chissled-Dirt-Right
+    x: 160
+    y: 32
+  - name: Blue16-Ladder-Top
+    x: 176
+    y: 32
+  - name: Blue16-Mushroom-Stalk-2
+    x: 192
+    y: 32
+  - name: Blue16-Water-Frame-2
+    x: 208
+    y: 32
+  - name: Blue16-Water-Vert-Middle
+    x: 224
+    y: 32
+  - name: Blue16-Water-Vert-Middle
+    x: 240
+    y: 32
+  - name: Blue16-Tree-Green-Leaves-Vert-Middle
+    x: 256
+    y: 32
+  - name: Blue16-Tree-Green-Leaves-Bottom-Left
+    x: 272
+    y: 32
+  - name: Blue16-Tree-Green-Leaves-Bottom-Middle
+    x: 288
+    y: 32
+  - name: Blue16-Tree-Green-Leaves-Bottom-Right
+    x: 304
+    y: 32
+  - name: Blue16-Yellow-Grass-Dirt-Vert-Top
+    x: 0
+    y: 48
+  - name: Blue16-Yellow-Grass-Dirt-Top-Left
+    x: 16
+    y: 48
+  - name: Blue16-Yellow-Grass-Dirt-Top-Middle
+    x: 32
+    y: 48
+  - name: Blue16-Yellow-Grass-Dirt-Top-Right
+    x: 48
+    y: 48
+  - name: Blue16-Level-Left
+    x: 64
+    y: 48
+  - name: Blue16-Lever-Middle
+    x: 80
+    y: 48
+  - name: Blue16-lever-Right
+    x: 96
+    y: 48
+  - name: Blue16-Gem
+    x: 112
+    y: 48
+  - name: Blue16-Spikes
+    x: 128
+    y: 48
+  - name: Blue16-Ladder-Middle
+    x: 144
+    y: 48
+  - name: Blue16-Mushroom-Stalk-Bottom
+    x: 160
+    y: 48
+  - name: Blue16-Water-Center
+    x: 176
+    y: 48
+  - name: Blue16-Water-Vert-Bottom-Frame-1
+    x: 192
+    y: 48
+  - name: Blue16-Water-Vert-Bottom-Frame-2
+    x: 208
+    y: 48
+  - name: Blue16-Tree-Green-Leaves-Vert-Bottom
+    x: 224
+    y: 48
+  - name: Blue16-Tree-Green-Leaves-Left
+    x: 240
+    y: 48
+  - name: Blue16-Tree-Green-Leaves-Middle
+    x: 256
+    y: 48
+  - name: Blue16-Tree-Green-Leaves-Right
+    x: 272
+    y: 48
+  - name: Blue16-Snow-Dirt-Block
+    x: 288
+    y: 48
+  - name: Blue16-Snow-Dirt-Left
+    x: 304
+    y: 48
+  - name: Blue16-Snow-Dirt-Middle
+    x: 0
+    y: 64
+  - name: Blue16-Snow-Dirt-Right
+    x: 16
+    y: 64
+  - name: Blue16-Sign-Left
+    x: 32
+    y: 64
+  - name: Blue16-Sign-Right
+    x: 48
+    y: 64
+  - name: Blue16-Sign
+    x: 64
+    y: 64
+  - name: Blue16-Sign-Arrow-Left
+    x: 80
+    y: 64
+  - name: Blue16-Sign-Arrow-Right
+    x: 96
+    y: 64
+  - name: Blue16-Loop-Top
+    x: 112
+    y: 64
+  - name: Blue16-Rope-Top
+    x: 128
+    y: 64
+  - name: Blue16-Rope-Vert-Middle
+    x: 144
+    y: 64
+  - name: Blue16-Rope-Left
+    x: 160
+    y: 64
+  - name: Blue16-Rope-Horiz-Middle
+    x: 176
+    y: 64
+  - name: Blue16-Rope-Right
+    x: 192
+    y: 64
+  - name: Blue16-Blue-Pipe-Elbow-Top-Left
+    x: 208
+    y: 64
+  - name: Blue16-Blue-Pipe-Elbow|Top-Right
+    x: 224
+    y: 64
+  - name: Blue16-Blue-Pipe-Up
+    x: 240
+    y: 64
+  - name: Blue16-Tree-Trunk-Green
+    x: 256
+    y: 64
+  - name: Blue16-Tree-Branching-Green
+    x: 272
+    y: 64
+  - name: Blue16-Tree-Twig-Green-Left
+    x: 288
+    y: 64
+  - name: Blue16-Tree-Branch-Green
+    x: 304
+    y: 64
+  - name: Blue16-Snow-Dirt-Vert-Top
+    x: 0
+    y: 80
+  - name: Blue16-Snow-Dirt-Top-Left
+    x: 16
+    y: 80
+  - name: Blue16-Snow-Dirt-Middle
+    x: 32
+    y: 80
+  - name: Blue16-Snow-Dirt-Right
+    x: 48
+    y: 80
+  - name: Blue16-Snow-Dirt-Center
+    x: 64
+    y: 80
+  - name: Blue16-Fence-Tall
+    x: 80
+    y: 80
+  - name: Blue16-Fence-Short
+    x: 96
+    y: 80
+  - name: Blue16-Spring-Ready
+    x: 112
+    y: 80
+  - name: Blue16-Spring-Sprung
+    x: 128
+    y: 80
+  - name: Blue16-Rope-Bottom
+    x: 144
+    y: 80
+  - name: Blue16-Brown-Top
+    x: 160
+    y: 80
+  - name: Blue16-Flag-Frame-1
+    x: 176
+    y: 80
+  - name: Blue16-Flag-Frame-2
+    x: 192
+    y: 80
+  - name: Blue16-Pipe-Blue-Elbow-Bottom-Left
+    x: 208
+    y: 80
+  - name: Blue16-Pipe-Blue-Elbow-Bottom-Right
+    x: 224
+    y: 80
+  - name: Blue16-Blue-Pipe-Connector-Vertical
+    x: 240
+    y: 80
+  - name: Blue16-Tree-Trunk-Knobs
+    x: 256
+    y: 80
+  - name: Blue16-Tree-Trunk-T
+    x: 272
+    y: 80
+  - name: Blue16-Tree-Twig-Left
+    x: 288
+    y: 80
+  - name: Blue16-Tree-Branch
+    x: 304
+    y: 80
+  - name: Blue16-Dirt-Vertical-Middle
+    x: 0
+    y: 96
+  - name: Blue16-Dirt-Middle-Left
+    x: 16
+    y: 96
+  - name: Blue16-Dirt-Middle-Center
+    x: 32
+    y: 96
+  - name: Blue16-Dirt-Right
+    x: 48
+    y: 96
+  - name: Blue16-Grass
+    x: 64
+    y: 96
+  - name: Blue16-Grass-2
+    x: 80
+    y: 96
+  - name: Blue16-Small-Fir-Tree
+    x: 96
+    y: 96
+  - name: Blue16-Cactus
+    x: 112
+    y: 96
+  - name: Blue16-Small-Mushroom
+    x: 128
+    y: 96
+  - name: Blue16-Taller-Mushroom
+    x: 144
+    y: 96
+  - name: Blue16-Door-1
+    x: 160
+    y: 96
+  - name: Blue16-Metal-Left
+    x: 176
+    y: 96
+  - name: Blue16-Blue-Pipe-Left
+    x: 192
+    y: 96
+  - name: Blue16-Blue-Pipe-Connector-Horizontal
+    x: 208
+    y: 96
+  - name: Blue16-Blue-Pipe-Right
+    x: 224
+    y: 96
+  - name: Blue16-Blue-Pipe-Down
+    x: 240
+    y: 96
+  - name: Blue16-Tree-Trunk-Left-Branching
+    x: 256
+    y: 96
+  - name: Blue16-Tree-Trunk-with-Roots
+    x: 272
+    y: 96
+  - name: Blue16-Tree-Trunk-Right-Branching
+    x: 288
+    y: 96
+  - name: Blue16-Tree-Twig-Right
+    x: 304
+    y: 96
+  - name: Blue16-Dirt-Vertical-Bottom
+    x: 0
+    y: 112
+  - name: Blue16-Dirt-Bottom-Left
+    x: 16
+    y: 112
+  - name: Blue16-Dirt-Bottom-Middle
+    x: 32
+    y: 112
+  - name: Blue16-Dirt-Bottom-Right
+    x: 48
+    y: 112
+  - name: Blue16-Grass-Frosty
+    x: 64
+    y: 112
+  - name: Blue16-Snow-man
+    x: 80
+    y: 112
+  - name: Blue16-Platform-Bridge
+    x: 96
+    y: 112
+  - name: Blue16-Platform
+    x: 112
+    y: 112
+  - name: Blue16-Switch-Up
+    x: 128
+    y: 112
+  - name: Blue16-Switch-Down
+    x: 144
+    y: 112
+  - name: Blue16-Door-2
+    x: 160
+    y: 112
+  - name: Blue16-Coin-Frame-1
+    x: 176
+    y: 112
+  - name: Blue16-Coin-Frame-2
+    x: 192
+    y: 112
+  - name: Blue16-Snow-1
+    x: 208
+    y: 112
+  - name: Blue16-Snow-2
+    x: 224
+    y: 112
+  - name: Blue16-Snow-3
+    x: 240
+    y: 112
+  - name: Blue16-Snow-4
+    x: 256
+    y: 112
+  - name: Blue16-Char-Dot
+    x: 272
+    y: 112
+  - name: Blue16-Char-X
+    x: 288
+    y: 112
+  - name: Blue16-Char-Percent
+    x: 304
+    y: 112
+  - name: Blue16-Char-Zero
+    x: 0
+    y: 128
+  - name: Blue16-Char-1
+    x: 16
+    y: 128
+  - name: Blue16-Char-2
+    x: 32
+    y: 128
+  - name: Blue16-Char-3
+    x: 48
+    y: 128
+  - name: Blue16-Char-4
+    x: 64
+    y: 128
+  - name: Blue16-Char-5
+    x: 80
+    y: 128
+  - name: Blue16-Char-6
+    x: 96
+    y: 128
+  - name: Blue16-Char-7
+    x: 112
+    y: 128
+  - name: Blue16-Char-8
+    x: 128
+    y: 128
+  - name: Blue16-Char-9
+    x: 144
+    y: 128
+  - name: Blue16-Char-Big-Zero
+    x: 160
+    y: 128
+  - name: Blue16-Char-Big-1
+    x: 176
+    y: 128
+  - name: Blue16-Char-Big-2
+    x: 192
+    y: 128
+  - name: Blue16-Char-Big-3
+    x: 208
+    y: 128
+  - name: Blue16-Char-Big-4
+    x: 224
+    y: 128
+  - name: Blue16-Char-Big-5
+    x: 240
+    y: 128
+  - name: Blue16-Char-Big-6
+    x: 256
+    y: 128
+  - name: Blue16-Char-Big-7
+    x: 272
+    y: 128
+  - name: Blue16-Char-Big-8
+    x: 288
+    y: 128
+  - name: Blue16-Char-Big-9
+    x: 304
+    y: 128
+  - name: Blue16-Cobble-Dirt-Block
+    x: 0
+    y: 144
+  - name: Blue16-Cobble-Dirt-Left
+    x: 16
+    y: 144
+  - name: Blue16-Cobble-Dirt-Middle
+    x: 32
+    y: 144
+  - name: Blue16-Cobble-Dirt-Right
+    x: 48
+    y: 144
+  - name: Blue16-Gurter-Left
+    x: 64
+    y: 144
+  - name: Blue16-Gurter-Middle
+    x: 80
+    y: 144
+  - name: Blue16-Gurter-Right
+    x: 96
+    y: 144
+  - name: Blue16-Rope-Vert
+    x: 112
+    y: 144
+  - name: Blue16-Chain-Vert
+    x: 128
+    y: 144
+  - name: Blue16-Industrial-Decoration-1
+    x: 144
+    y: 144
+  - name: Blue16-Industrial-Decoration-2
+    x: 160
+    y: 144
+  - name: Blue16-Ladder-Metal-Top
+    x: 176
+    y: 144
+  - name: Blue16-Sign-Top
+    x: 192
+    y: 144
+  - name: Blue16-Green-Sludge-Frame-1
+    x: 208
+    y: 144
+  - name: Blue16-Green-Sludge-Vertical-Top-Frame-1
+    x: 224
+    y: 144
+  - name: Blue16-Green-Sludge-Vertcal-Top-Frame-2
+    x: 240
+    y: 144
+  - name: Blue16-Cobble-Dirt-Vertical-Top
+    x: 256
+    y: 144
+  - name: Blue16-Cobble-Dirt-Top-Left
+    x: 272
+    y: 144
+  - name: Blue16-Cobble-Dirt-Top-Middle
+    x: 288
+    y: 144
+  - name: Blue16-Cobble-Dirt-Top-Right
+    x: 304
+    y: 144
+  - name: Blue16-Gurter-Rusty-Left
+    x: 0
+    y: 160
+  - name: Blue16-Gurter-Rusty-Middle
+    x: 16
+    y: 160
+  - name: Blue16-Gurter-Rusty-Right
+    x: 32
+    y: 160
+  - name: Blue16-Rope-Vert-Middle
+    x: 48
+    y: 160
+  - name: Blue16-Chain-Vert-Middle
+    x: 64
+    y: 160
+  - name: Blue16-Metal-Warning
+    x: 80
+    y: 160
+  - name: Blue16-Sign-Top-Knob
+    x: 96
+    y: 160
+  - name: Blue16-Industrial-1
+    x: 112
+    y: 160
+  - name: Blue16-Door-Industrial
+    x: 128
+    y: 160
+  - name: Blue16-Green-Sludge-Frame-2
+    x: 144
+    y: 160
+  - name: Blue16-Green-Sludge-Vertical-Frame-1
+    x: 160
+    y: 160
+  - name: Blue16-Green-Sludge-Vertical-Frame-2
+    x: 176
+    y: 160
+  - name: Blue16-Dirt-Vertical-Middle
+    x: 192
+    y: 160
+  - name: Blue16-Dirt-Middle-Left
+    x: 208
+    y: 160
+  - name: Blue16-Dirt-Middle-Center
+    x: 224
+    y: 160
+  - name: Blue16-Dirt-Middle-Right
+    x: 240
+    y: 160
+  - name: Blue16-Industrial-2
+    x: 256
+    y: 160
+  - name: Blue16-Industrial-3
+    x: 272
+    y: 160
+  - name: Blue16-Gurter-Attachment
+    x: 288
+    y: 160
+  - name: Blue16-Rope-Hook-1
+    x: 304
+    y: 160
+  - name: Blue16-Chain-Hook-1
+    x: 0
+    y: 176
+  - name: Blue16-Barrier-Sign
+    x: 16
+    y: 176
+  - name: Blue16-Warning-Sign
+    x: 32
+    y: 176
+  - name: Blue16-Ladder-Metal-Middle
+    x: 48
+    y: 176
+  - name: Blue16-Door-Industrial-Open
+    x: 64
+    y: 176
+  - name: Blue16-Green-Sludge-Center
+    x: 80
+    y: 176
+  - name: Blue16-Green-Sludge-Vert-Bottom-Frame-1
+    x: 96
+    y: 176
+  - name: Blue16-Green-Sludge-Vert-Bottom-Frame-2
+    x: 112
+    y: 176
+  - name: Blue16-Dirt-Vert-Bottom
+    x: 128
+    y: 176
+  - name: Blue16-Dirt-Bottom-Left
+    x: 144
+    y: 176
+  - name: Blue16-Dirt-Bottom-Middle
+    x: 160
+    y: 176
+  - name: Blue16-Dirt-Bottom-Right
+    x: 176
+    y: 176
+  - name: Blue16-Industrial-Attachment-1
+    x: 192
+    y: 176
+  - name: Blue16-Industrial-Attachment-2
+    x: 208
+    y: 176
+  - name: Blue16-Industrial-Attachment-3
+    x: 224
+    y: 176
+  - name: Blue16-Rope-Vert-Bottom
+    x: 240
+    y: 176
+  - name: Blue16-Chain-Vert-Bottom
+    x: 256
+    y: 176
+  - name: Blue16-Warning
+    x: 272
+    y: 176
+  - name: Blue16-Pole
+    x: 288
+    y: 176
+  - name: Blue16-Grey-Pipe-Up
+    x: 304
+    y: 176
+  - name: Blue16-Toolbox
+    x: 0
+    y: 192
+  - name: Blue16-Toolbox-2
+    x: 16
+    y: 192
+  - name: Blue16-Warning-Block
+    x: 32
+    y: 192
+  - name: Blue16-Warning-Block-2
+    x: 48
+    y: 192
+  - name: Blue16-Light-Red
+    x: 64
+    y: 192
+  - name: Blue16-Light-Blue
+    x: 80
+    y: 192
+  - name: Blue16-Cobble-Dirt-Diag-1
+    x: 96
+    y: 192
+  - name: Blue16-Cobble-Dirt-Diag-2
+    x: 112
+    y: 192
+  - name: Blue16-Attachment-Bottom
+    x: 128
+    y: 192
+  - name: Blue16-Attachment-Bottom-2
+    x: 144
+    y: 192
+  - name: Blue16-Attachment-Bottom-3
+    x: 160
+    y: 192
+  - name: Blue16-Chain-Hook-2
+    x: 176
+    y: 192
+  - name: Blue16-Chain-Bottom
+    x: 192
+    y: 192
+  - name: Blue16-Sludge-Sign
+    x: 208
+    y: 192
+  - name: Blue16-Sign-Bottom
+    x: 224
+    y: 192
+  - name: Blue16-Grey-Pipe-Vert-Middle
+    x: 240
+    y: 192
+  - name: Blue16-Grey-Pipe-Elbow-Top-Left
+    x: 256
+    y: 192
+  - name: Blue16-Grey-Pipe-Elbow-Top-Right
+    x: 272
+    y: 192
+  - name: Blue16-Grey-Pipe-Bottom-Green-Sludge-Frame-1
+    x: 288
+    y: 192
+  - name: Blue16-Grey-Pipe-Bottom-Green-Sludge-Frame-2
+    x: 304
+    y: 192
+  - name: Blue16-industrial-prop
+    x: 0
+    y: 208
+  - name: Blue16-Industrial-Prop-2
+    x: 16
+    y: 208
+  - name: Blue16-Industrial-Prop-3
+    x: 32
+    y: 208
+  - name: Blue16-Wheel-1
+    x: 48
+    y: 208
+  - name: Blue16-Conveyor-1-Left
+    x: 64
+    y: 208
+  - name: Blue16-Conveyor-1-Middle
+    x: 80
+    y: 208
+  - name: Blue16-Conveyor-1-Right
+    x: 96
+    y: 208
+  - name: Blue16-Conveyor-2-Left
+    x: 112
+    y: 208
+  - name: Blue16-Conveyor-2-Middle-1
+    x: 128
+    y: 208
+  - name: Blue16-Conveyor-2-Middle-2
+    x: 144
+    y: 208
+  - name: Blue16-Conveyor-2-Right
+    x: 160
+    y: 208
+  - name: Blue16-Grey-Pipe-Vert-Connector
+    x: 176
+    y: 208
+  - name: Blue16-Grey-Pipe-Elbow-Bottom-Left
+    x: 192
+    y: 208
+  - name: Blue16-Grey-Pipe-Elbow-Bottom-Right
+    x: 208
+    y: 208
+  - name: Blue16-Green-Sludge-Foam-Frame-1
+    x: 224
+    y: 208
+  - name: Blue16-Green-Sludge-Foam-Frame-2
+    x: 240
+    y: 208
+  - name: Blue16-Industrial-Prop-4
+    x: 256
+    y: 208
+  - name: Blue16-Industrial-Prop-5
+    x: 272
+    y: 208
+  - name: Blue16-Industrial-Prop-6
+    x: 288
+    y: 208
+  - name: Blue16-Wheel-2
+    x: 304
+    y: 208
+  - name: Blue16-Conveyor-3-Left
+    x: 0
+    y: 224
+  - name: Blue16-Conveyor-3-Middle
+    x: 16
+    y: 224
+  - name: Blue16-Conveyor-3-Right
+    x: 32
+    y: 224
+  - name: Blue16-Conveyor-4-Left
+    x: 48
+    y: 224
+  - name: Blue16-Conveyor-5-Middle-1
+    x: 64
+    y: 224
+  - name: Blue16-Conveyor-5-Middle-2
+    x: 80
+    y: 224
+  - name: Blue16-Conveyor-5-Right
+    x: 96
+    y: 224
+  - name: Blue16-Grey-Pipe-Down
+    x: 112
+    y: 224
+  - name: Blue16-Grey-Pipe-Left
+    x: 128
+    y: 224
+  - name: Blue16-Grey-Pipe-Horizontal-Middle
+    x: 144
+    y: 224
+  - name: Blue16-Grey-Pipe-Horizontal-Connector
+    x: 160
+    y: 224
+  - name: Blue16-Grey-Pipe-Right
+    x: 176
+    y: 224
+  - name: Blue16-Orange-Grass-Dirt-Block
+    x: 192
+    y: 224
+  - name: Blue16-Orange-Grass-Dirt-Left
+    x: 208
+    y: 224
+  - name: Blue16-Orange-Grass-Dirt-Middle
+    x: 224
+    y: 224
+  - name: Blue16-Orange-Grass-Dirt-Right
+    x: 240
+    y: 224
+  - name: Blue16-Pumpkin-1
+    x: 256
+    y: 224
+  - name: Blue16-Bale-1
+    x: 272
+    y: 224
+  - name: Blue16-Bale-Left
+    x: 288
+    y: 224
+  - name: Blue16-Bale-Right
+    x: 304
+    y: 224
+  - name: Blue16-Hay-Roll
+    x: 0
+    y: 240
+  - name: Blue16-Hay-Bale
+    x: 16
+    y: 240
+  - name: Blue16-Hay
+    x: 32
+    y: 240
+  - name: Blue16-Tree-Leaves-Block-Orange
+    x: 48
+    y: 240
+  - name: Blue16-Tree-Leaves-Top-Left-Orange
+    x: 64
+    y: 240
+  - name: Blue16-Tree-Leaves-Top-Middle-Orange
+    x: 80
+    y: 240
+  - name: Blue16-Tree-Leaves-Top-Right-Orange
+    x: 96
+    y: 240
+  - name: Blue16-Orange-Grass-Dirt-Vert-Top
+    x: 112
+    y: 240
+  - name: Blue16-Orange-Grass-Dirt-Top-Left
+    x: 128
+    y: 240
+  - name: Blue16-Orange-Grass-Dirt-Top-Middle
+    x: 144
+    y: 240
+  - name: Blue16-Orange-Grass-Dirt-Top-Right
+    x: 160
+    y: 240
+  - name: Blue16-Sunflower-Top
+    x: 176
+    y: 240
+  - name: Blue16-Tool-Handle
+    x: 192
+    y: 240
+  - name: Blue16-Greenhouse-1
+    x: 208
+    y: 240
+  - name: Blue16-Greenhouse-2
+    x: 224
+    y: 240
+  - name: Blue16-Fall-1
+    x: 240
+    y: 240
+  - name: Blue16-Fall-2
+    x: 256
+    y: 240
+  - name: Blue16-Watering-Can
+    x: 272
+    y: 240
+  - name: Blue16-Bucket-Pale
+    x: 288
+    y: 240
+  - name: Blue16-Tree-Leaves-Orange-Vert-Top
+    x: 304
+    y: 240
+  - name: Blue16-Tree-Leaves-Orange-Middle-Left
+    x: 0
+    y: 256
+  - name: Blue16-Tree-Leaves-Orange-Middle-Center
+    x: 16
+    y: 256
+  - name: Blue16-Tree-Leaves-Orange-Middle-Right
+    x: 32
+    y: 256
+  - name: Blue16-Sunflower-Stalk
+    x: 48
+    y: 256
+  - name: Blue16-Base
+    x: 64
+    y: 256
+  - name: Blue16-Fence-1
+    x: 80
+    y: 256
+  - name: Blue16-Fence-Left
+    x: 96
+    y: 256
+  - name: Blue16-Fence-Middle
+    x: 112
+    y: 256
+  - name: Blue16-Fence-Right
+    x: 128
+    y: 256
+  - name: Blue16-Turnip-Big
+    x: 144
+    y: 256
+  - name: Blue16-Turnip-Small
+    x: 160
+    y: 256
+  - name: Blue16-Tree-Leaves-Orange-Vert-Middle
+    x: 176
+    y: 256
+  - name: Blue16-Tree-Leaves-Orange-Bottom-Left
+    x: 192
+    y: 256
+  - name: Blue16-Tree-Leaves-Orange-Bottom-Middle
+    x: 208
+    y: 256
+  - name: Blue16-Tree-Leaves-Orange-Bottom-Right
+    x: 224
+    y: 256
+  - name: Blue16-Greenhouse-3
+    x: 240
+    y: 256
+  - name: Blue16-Greenhouse-4
+    x: 256
+    y: 256
+  - name: Blue16-Pumpkins-Unripe
+    x: 272
+    y: 256
+  - name: Blue16-Pumpkin-Ripe
+    x: 288
+    y: 256
+  - name: Blue16-Carrot-Big
+    x: 304
+    y: 256
+  - name: Blue16-Tomato-Ripe
+    x: 0
+    y: 272
+  - name: Blue16-Grain-Ripe
+    x: 16
+    y: 272
+  - name: Blue16-Corn-Ripe
+    x: 32
+    y: 272
+  - name: Blue16-Tree-Leaves-Orange-Vert-Bottom
+    x: 48
+    y: 272
+  - name: Blue16-Tree-Leaves-Orange-Left
+    x: 64
+    y: 272
+  - name: Blue16-Tree-Leaves-Orange-Middle
+    x: 80
+    y: 272
+  - name: Blue16-Tree-Leaves-Orange-Right
+    x: 96
+    y: 272
+  - name: Blue16-Greenhouse-5
+    x: 112
+    y: 272
+  - name: Blue16-Greenhouse-6
+    x: 128
+    y: 272
+  - name: Blue16-Greenhouse-7
+    x: 144
+    y: 272
+  - name: Blue16-Greenhouse-8
+    x: 160
+    y: 272
+  - name: Blue16-Greenhouse-9
+    x: 176
+    y: 272
+  - name: Blue16-Greenhouse-10
+    x: 192
+    y: 272
+  - name: Blue16-Greenhouse-11
+    x: 208
+    y: 272
+  - name: Blue16-Greenhouse-12
+    x: 224
+    y: 272
+  - name: Blue16-Carrot-Small
+    x: 240
+    y: 272
+  - name: Blue16-Tomato-Unripe
+    x: 256
+    y: 272
+  - name: Blue16-Grain-Almost-Ripe
+    x: 272
+    y: 272
+  - name: Blue16-Corn-Unripe
+    x: 288
+    y: 272
+  - name: Blue16-Tree-Trunk-Orange
+    x: 304
+    y: 272
+  - name: Blue16-Tree-Branching-Orange
+    x: 0
+    y: 288
+  - name: Blue16-Tree-Twig-Orange-Left
+    x: 16
+    y: 288
+  - name: Blue16-Tree-Branch-Orange
+    x: 32
+    y: 288
+  - name: Blue16-Greenhouse-13
+    x: 48
+    y: 288
+  - name: Blue16-Greenhouse-14
+    x: 64
+    y: 288
+  - name: Blue16-Greenhouse-15
+    x: 80
+    y: 288
+  - name: Blue16-Greenhouse-16
+    x: 96
+    y: 288
+  - name: Blue16-Greenhouse-17
+    x: 112
+    y: 288
+  - name: Blue16-Greenhouse-18
+    x: 128
+    y: 288
+  - name: Blue16-Greenhouse-19
+    x: 144
+    y: 288
+  - name: Blue16-Greenhouse-20
+    x: 160
+    y: 288
+  - name: Blue16-Veggie-Top
+    x: 176
+    y: 288
+  - name: Blue16-Tomato-Sprout
+    x: 192
+    y: 288
+  - name: Blue16-Grain-Sprout
+    x: 208
+    y: 288
+  - name: Blue16-Corn-Sapling
+    x: 224
+    y: 288
+  - name: Blue16-Tree-Trunk-Knobby-Fall
+    x: 240
+    y: 288
+  - name: Blue16-Tree-Trunk-T-Fall
+    x: 256
+    y: 288
+  - name: Blue16-Tree-Twig-Left-Fall
+    x: 272
+    y: 288
+  - name: Blue16-Tree-Branch-Fall
+    x: 288
+    y: 288
+  - name: Blue16-Greenhouse-21
+    x: 304
+    y: 288
+  - name: Blue16-Greenhouse-22
+    x: 0
+    y: 304
+  - name: Blue16-Greenhouse-23
+    x: 16
+    y: 304
+  - name: Blue16-Greenhouse-24
+    x: 32
+    y: 304
+  - name: Blue16-Greenhouse-25
+    x: 48
+    y: 304
+  - name: Blue16-Greenhouse-26
+    x: 64
+    y: 304
+  - name: Blue16-Greenhouse-27
+    x: 80
+    y: 304
+  - name: Blue16-Greenhouse-28
+    x: 96
+    y: 304
+  - name: Blue16-Veggie-Dead
+    x: 112
+    y: 304
+  - name: Blue16-Tomato-Dead
+    x: 128
+    y: 304
+  - name: Blue16-Grain-Dead
+    x: 144
+    y: 304
+  - name: Blue16-Corn-Dead
+    x: 160
+    y: 304
+  - name: Blue16-Tree-Trunk-Left-Branching-Fall
+    x: 176
+    y: 304
+  - name: Blue16-Tree-Trunk-with-Roots-Fall
+    x: 192
+    y: 304
+  - name: Blue16-Tree-Trunk-Branching-Right-Fall
+    x: 208
+    y: 304
+  - name: Blue16-Tree-Twig-Right-Fall
+    x: 224
+    y: 304

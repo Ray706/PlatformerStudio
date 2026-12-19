@@ -1,0 +1,167 @@
+{
+  "node": "v22.23.4",
+  "platform": "linux",
+  "note": "Isolated processes; GC before/after; heapUsed plus arrayBuffers delta. 7 layers, 512 occupied cells per layer except explicitly empty layouts. Raw layout JSON size, not .psproj size. Not browser/device memory.",
+  "results": [
+    {
+      "width": 1024,
+      "height": 40,
+      "layers": 7,
+      "layout": "nested",
+      "heapBytes": 2380264,
+      "arrayBufferBytes": 0,
+      "jsonBytes": 1441343,
+      "allocationMs": 16.34
+    },
+    {
+      "width": 1024,
+      "height": 40,
+      "layers": 7,
+      "layout": "int32",
+      "heapBytes": 70672,
+      "arrayBufferBytes": 1146880,
+      "jsonBytes": 573455,
+      "allocationMs": 0.89
+    },
+    {
+      "width": 1024,
+      "height": 40,
+      "layers": 7,
+      "layout": "uint16",
+      "heapBytes": 70672,
+      "arrayBufferBytes": 573440,
+      "jsonBytes": 573455,
+      "allocationMs": 0.52
+    },
+    {
+      "width": 1024,
+      "height": 40,
+      "layers": 7,
+      "layout": "mask8",
+      "heapBytes": 70672,
+      "arrayBufferBytes": 286720,
+      "jsonBytes": 573455,
+      "allocationMs": 0.36
+    },
+    {
+      "width": 1024,
+      "height": 40,
+      "layers": 7,
+      "layout": "sparse",
+      "heapBytes": 170808,
+      "arrayBufferBytes": 0,
+      "jsonBytes": 45837,
+      "allocationMs": 1.12
+    },
+    {
+      "width": 1024,
+      "height": 40,
+      "layers": 7,
+      "layout": "chunks",
+      "heapBytes": 123544,
+      "arrayBufferBytes": 229376,
+      "jsonBytes": 117097,
+      "allocationMs": 1.38
+    },
+    {
+      "width": 1024,
+      "height": 40,
+      "layers": 7,
+      "layout": "shared-empty",
+      "heapBytes": 69568,
+      "arrayBufferBytes": 163840,
+      "jsonBytes": 573455,
+      "allocationMs": 0.19
+    },
+    {
+      "width": 1024,
+      "height": 40,
+      "layers": 7,
+      "layout": "lazy-empty",
+      "heapBytes": 69384,
+      "arrayBufferBytes": 0,
+      "jsonBytes": 36,
+      "allocationMs": 0.09
+    },
+    {
+      "width": 2048,
+      "height": 256,
+      "layers": 7,
+      "layout": "nested",
+      "heapBytes": 29531080,
+      "arrayBufferBytes": 0,
+      "jsonBytes": 18360847,
+      "allocationMs": 189.64
+    },
+    {
+      "width": 2048,
+      "height": 256,
+      "layers": 7,
+      "layout": "int32",
+      "heapBytes": 70672,
+      "arrayBufferBytes": 14680064,
+      "jsonBytes": 7340047,
+      "allocationMs": 2.61
+    },
+    {
+      "width": 2048,
+      "height": 256,
+      "layers": 7,
+      "layout": "uint16",
+      "heapBytes": 70672,
+      "arrayBufferBytes": 7340032,
+      "jsonBytes": 7340047,
+      "allocationMs": 0.29
+    },
+    {
+      "width": 2048,
+      "height": 256,
+      "layers": 7,
+      "layout": "mask8",
+      "heapBytes": 70672,
+      "arrayBufferBytes": 3670016,
+      "jsonBytes": 7340047,
+      "allocationMs": 0.25
+    },
+    {
+      "width": 2048,
+      "height": 256,
+      "layers": 7,
+      "layout": "sparse",
+      "heapBytes": 170808,
+      "arrayBufferBytes": 0,
+      "jsonBytes": 45837,
+      "allocationMs": 1.13
+    },
+    {
+      "width": 2048,
+      "height": 256,
+      "layers": 7,
+      "layout": "chunks",
+      "heapBytes": 123544,
+      "arrayBufferBytes": 229376,
+      "jsonBytes": 117097,
+      "allocationMs": 1.42
+    },
+    {
+      "width": 2048,
+      "height": 256,
+      "layers": 7,
+      "layout": "shared-empty",
+      "heapBytes": 69568,
+      "arrayBufferBytes": 2097152,
+      "jsonBytes": 7340047,
+      "allocationMs": 0.11
+    },
+    {
+      "width": 2048,
+      "height": 256,
+      "layers": 7,
+      "layout": "lazy-empty",
+      "heapBytes": 69384,
+      "arrayBufferBytes": 0,
+      "jsonBytes": 36,
+      "allocationMs": 0.08
+    }
+  ]
+}

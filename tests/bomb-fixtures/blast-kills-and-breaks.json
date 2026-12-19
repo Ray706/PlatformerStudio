@@ -1,0 +1,76 @@
+{
+  "id": "bomb-blast-kills-and-breaks",
+  "note": "A bomb fuses 3 s then blasts: kills an enemy in the 3-tile box, spares mouse and out-of-range enemies, breaks grey bricks in the 2-tile box, and spares a spike hazard. Enemies stand on a floor so they stay in place until the blast.",
+  "map": {
+    "tileSize": 32,
+    "tiles": [
+      "..........",
+      "..........",
+      "..........",
+      "..........",
+      "..........",
+      "..........",
+      "..........",
+      "##########"
+    ]
+  },
+  "player": {
+    "x": 1,
+    "y": 6,
+    "vx": 0,
+    "vy": 0,
+    "invincible": 0
+  },
+  "bombs": [
+    {
+      "x": 5,
+      "y": 6,
+      "timer": 3
+    }
+  ],
+  "entities": [
+    {
+      "type": "enemy",
+      "subtype": "slime",
+      "x": 6,
+      "y": 6,
+      "props": {}
+    },
+    {
+      "type": "enemy",
+      "subtype": "mouse",
+      "x": 4,
+      "y": 6,
+      "props": {}
+    },
+    {
+      "type": "enemy",
+      "subtype": "slime",
+      "x": 0,
+      "y": 0,
+      "props": {}
+    },
+    {
+      "type": "enemy",
+      "subtype": "falling_spikes",
+      "x": 5,
+      "y": 5,
+      "props": {}
+    },
+    {
+      "type": "obstacle",
+      "subtype": "grey_brick_block",
+      "x": 4,
+      "y": 5,
+      "props": {}
+    },
+    {
+      "type": "obstacle",
+      "subtype": "grey_brick_block",
+      "x": 9,
+      "y": 0,
+      "props": {}
+    }
+  ],
+  "frames": 200
+}

@@ -1,0 +1,57 @@
+behaviors:
+  goomba:
+    type: "walk"
+    movement: "patrol"
+    speed: 0.375
+    inertia: 0.1
+    resistance: 0.2
+    ledgeDetection: true
+    logic: "Turn on wall collision or ledge detection"
+  koopa:
+    type: "walk"
+    movement: "patrol"
+    speed: 0.25
+    hp: 2
+    shellSpeed: 400
+    inertia: 0.05
+    resistance: 0.1
+    logic: "On stomp, transition to 'shell' state; shell moves fast on kick"
+  piranha:
+    type: "static"
+    movement: "ambush"
+    speed: 0
+    attackRange: 64
+    logic: "Periodically emerge from tile; retreat if player is close"
+  fly:
+    type: "sinewave"
+    movement: "fly"
+    speed: 0.5
+    inertia: 0.3
+    resistance: 0.05
+    amplitude: 30
+    logic: "Oscillate Y position while moving horizontally"
+  blynken:
+    type: "heavy_drop"
+    movement: "drop"
+    speed: 1.25
+    triggerRange: 128
+    resistance: 0.0
+    logic: "Wait for player in range; drop quickly; rise slowly"
+  clyde:
+    type: "track"
+    movement: "fixed"
+    speed: 0.75
+    logic: "Follow defined path or remain stationary as obstacle; animated while still"
+  fish:
+    type: "swim"
+    movement: "patrol"
+    speed: 0.3
+    inertia: 0.4
+    resistance: 0.3
+  chaser:
+    type: "walk"
+    movement: "chase"
+    speed: 0.625
+    chaseRange: 256
+    inertia: 0.2
+    resistance: 0.1

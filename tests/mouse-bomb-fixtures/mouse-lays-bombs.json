@@ -1,0 +1,38 @@
+{
+  "id": "mouse-bomb-lay-and-walk",
+  "note": "A bomb-laying mouse walks a floor, laying a bomb every 3 s at its feet (props.bombDelay fuse). The fuse is long so the bombs stay put and their count and positions can be compared frame by frame.",
+  "map": {
+    "tileSize": 32,
+    "tiles": [
+      "....................",
+      "....................",
+      "....................",
+      "....................",
+      "....................",
+      "....................",
+      "....................",
+      "####################"
+    ]
+  },
+  "characterConfigs": {},
+  "entities": [
+    {
+      "type": "spawnpoint",
+      "subtype": "player",
+      "x": 18,
+      "y": 5,
+      "props": {}
+    },
+    {
+      "type": "enemy",
+      "subtype": "mouse",
+      "x": 6,
+      "y": 6,
+      "props": {
+        "laysBomb": true,
+        "bombDelay": 100
+      }
+    }
+  ],
+  "frames": 400
+}

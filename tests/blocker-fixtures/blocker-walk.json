@@ -1,0 +1,49 @@
+{
+  "id": "blocker-walk",
+  "note": "kenney16_blocker on a flat floor: walks right toward a stand-off two tiles left of the goal flag, then stops. Player is pinned far to the left, so no contact. Walk only: the stun and hit rules are covered by tests/blocker-stun-parity.py, and the three-hit defeat is unreachable without a star power-up (PR61.4 blocker slice).",
+  "frames": 600,
+  "map": {
+    "tileSize": 32,
+    "tiles": [
+      "........................",
+      "........................",
+      "........................",
+      "........................",
+      "........................",
+      "########################",
+      "########################"
+    ]
+  },
+  "entities": [
+    {
+      "type": "enemy",
+      "subtype": "kenney16_blocker",
+      "x": 12,
+      "y": 4,
+      "props": {
+        "speed": 0.35
+      }
+    },
+    {
+      "type": "goalpost",
+      "subtype": "goal_flag",
+      "x": 20,
+      "y": 4,
+      "props": {}
+    }
+  ],
+  "player": {
+    "x": 64,
+    "y": 128,
+    "w": 28,
+    "h": 32
+  },
+  "expect": {
+    "note": "Analytic. x0 = 12*32 = 384. The explicit move is vx*dt (vx = 0.35*60 = 21 px/s), and resolveCollisions -> PhysicsCore.update integrates ent.x += vx*dt again (physics-core.js.tpl line 44), so each frame moves 2*21/60 = 0.7 px (effective 42 px/s, twice the authored speed; see the Tasks.md PR61.4 status). Updates 1..272 move (x < 574 before the update). x after 272 updates = 384 + 0.7*272 = 574.4, then |592 - (574.4+16)| = 1.6 <= 2, so it stops and holds. y = 64 (base on the floor at y=160). direction = 1.",
+    "frame60X": 426,
+    "finalX": 574.4,
+    "stopFrame": 272,
+    "y": 64,
+    "direction": 1
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "templates": [
+    {
+      "id": "starter",
+      "name": "Starter Platform",
+      "description": "A compact platforming level with a spawn point and goal.",
+      "file": "./templates/starter.psproj"
+    },
+    {
+      "id": "wide-platform",
+      "name": "Wide Platform",
+      "description": "A wider level for long jumps and scrolling.",
+      "file": "./templates/wide-platform.psproj"
+    },
+    {
+      "id": "empty-sandbox",
+      "name": "Empty Sandbox",
+      "description": "A clean workspace with useful editor layers.",
+      "file": "./templates/empty-sandbox.psproj"
+    }
+  ]
+}

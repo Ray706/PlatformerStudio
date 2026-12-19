@@ -1,0 +1,90 @@
+{
+  "evidenceType": "Observed browser execution and visual inspection, recorded from the completed rendered check; not a new run in this documentation follow-up.",
+  "fixture": "tests/fixtures/phase51-proof.html",
+  "tool": "websim_screenshot",
+  "viewport": {
+    "width": 1536,
+    "height": 850,
+    "wait_ms": 3500
+  },
+  "observedResult": {
+    "ok": true,
+    "formats": 3,
+    "indexedDB": true,
+    "invalidDecodersRejected": 2,
+    "wrapperPixelComparisons": 12,
+    "bundledNativeLoads": 7
+  },
+  "formats": [
+    {
+      "format": "ttf",
+      "fixture": "assets/fonts/vt323-VT323-Regular.ttf"
+    },
+    {
+      "format": "otf",
+      "fixture": "tests/fixtures/phase51-fonts/SourceCodePro-Regular.otf",
+      "outlines": "genuine CFF"
+    },
+    {
+      "format": "png",
+      "fixture": "tests/fixtures/phase51-fonts/interface-glyphs.png",
+      "glyphs": "◤◥",
+      "note": "Two-glyph icon font cropped from existing licensed interface art; not a Latin alphabet fixture."
+    }
+  ],
+  "persistence": {
+    "database": "phase51-font-proof",
+    "steps": [
+      "Production createSceneFont on real File bytes",
+      "JSON serialization",
+      "IndexedDB write",
+      "Database close and reopen",
+      "IndexedDB read and byte/metadata equality",
+      "Font cache clear",
+      "Fresh native FontFace/Image decode"
+    ],
+    "databaseDeleted": true,
+    "productionProjectStorageExercised": false
+  },
+  "pixelChecks": {
+    "styles": [
+      "orange-1",
+      "orange-2",
+      "orange-3"
+    ],
+    "logicalSizes": [
+      [
+        32,
+        32
+      ],
+      [
+        240,
+        48
+      ],
+      [
+        48,
+        160
+      ],
+      [
+        109,
+        61
+      ]
+    ],
+    "comparison": "Every native RGBA pixel equals every corresponding pixel in its 4×4 block at 4×; wrappers only, not vector-font pixel identity."
+  },
+  "expectedConsoleWarnings": [
+    "Failed to decode downloaded font: intentionally truncated OTF data URI",
+    "OTS parsing error: error reading table directory search header"
+  ],
+  "unexpectedConsoleErrors": 0,
+  "failedNetworkRequests": 0,
+  "visualInspection": "TTF and CFF text readable; PNG icon glyphs present; displayed Orange wrapper samples have intact native corners and no visible seams.",
+  "notEstablished": [
+    "Full Fonts palette file-picker walkthrough",
+    "Full editor project save/reload for each imported format",
+    "Cross-browser/mobile/assistive-technology acceptance",
+    "Packed-atlas/downloaded offline ZIP equivalence",
+    "Vector-font pixel identity or complete Unicode shaping"
+  ],
+  "sourceAndLicense": "tests/fixtures/phase51-fonts/SOURCES.md"
+}

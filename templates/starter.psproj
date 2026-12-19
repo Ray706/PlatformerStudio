@@ -1,0 +1,103 @@
+{
+  "version": 3,
+  "project": {
+    "name": "Starter Platform",
+    "activeLevelId": "template-starter-level",
+    "levels": [
+      {
+        "id": "template-starter-level",
+        "name": "Starter",
+        "width": 12,
+        "height": 8,
+        "tileSize": 32,
+        "bgColor": "#18324a",
+        "layers": [
+          {
+            "id": "template-starter-background",
+            "name": "Background",
+            "visible": true,
+            "type": "tile",
+            "solid": false,
+            "scrollSpeedX": 0.5,
+            "scrollSpeedY": 1,
+            "data": [
+              [null,null,null,null,null,null,null,null,null,null,null,null],
+              [null,null,null,null,null,null,null,null,null,null,null,null],
+              [null,null,null,null,null,null,null,null,null,null,null,null],
+              [null,null,null,null,null,null,null,null,null,null,null,null],
+              [null,null,null,null,null,null,null,null,null,null,null,null],
+              [null,null,null,null,null,null,null,null,null,null,null,null],
+              [null,null,null,null,null,null,null,null,null,null,null,null],
+              [null,null,null,null,null,null,null,null,null,null,null,null]
+            ]
+          },
+          {
+            "id": "template-starter-foreground",
+            "name": "Foreground",
+            "visible": true,
+            "type": "tile",
+            "solid": true,
+            "scrollSpeedX": 1,
+            "scrollSpeedY": 1,
+            "data": [
+              [null,null,null,null,null,null,null,null,null,null,null,null],
+              [null,null,null,null,null,null,null,null,null,null,null,null],
+              [null,null,null,null,null,null,null,null,null,null,null,null],
+              [null,null,null,null,null,null,null,null,null,null,null,null],
+              [null,null,null,null,null,null,null,null,null,null,null,null],
+              [null,null,null,null,null,null,null,null,null,null,null,null],
+              [null,null,null,null,null,null,null,null,null,null,null,null],
+              ["brick_brown","brick_brown","brick_brown","brick_brown","brick_brown","brick_brown","brick_brown","brick_brown","brick_brown","brick_brown","brick_brown","brick_brown"]
+            ]
+          },
+          {
+            "id": "template-starter-entities",
+            "name": "Entities",
+            "visible": true,
+            "type": "entities",
+            "solid": false,
+            "data": [
+              [null,null,null,null,null,null,null,null,null,null,null,null],
+              [null,null,null,null,null,null,null,null,null,null,null,null],
+              [null,null,null,null,null,null,null,null,null,null,null,null],
+              [null,null,null,null,null,null,null,null,null,null,null,null],
+              [null,null,null,null,null,null,null,null,null,null,null,null],
+              [null,null,null,null,null,null,null,null,null,null,null,null],
+              [null,null,null,null,null,null,null,null,null,null,null,null],
+              [null,null,null,null,null,null,null,null,null,null,null,null]
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "id": "template-starter-spawn",
+            "type": "spawnpoint",
+            "subtype": "player",
+            "x": 1,
+            "y": 6,
+            "props": {}
+          },
+          {
+            "id": "template-starter-goal",
+            "type": "goalpost",
+            "subtype": "flag",
+            "x": 10,
+            "y": 6,
+            "props": {}
+          }
+        ],
+        "narrativeNodes": [],
+        "variables": {}
+      }
+    ]
+  },
+  "sprites": [],
+  "sounds": [],
+  "midiFiles": [],
+  "tileFlags": {},
+  "tileAnimations": {},
+  "tileAnimSpeed": {},
+  "entityAnimations": {},
+  "terrainSets": [],
+  "prefabs": []
+}

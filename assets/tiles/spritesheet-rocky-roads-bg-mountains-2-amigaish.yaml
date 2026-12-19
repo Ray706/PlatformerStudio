@@ -1,0 +1,9 @@
+title: Rocky Roads BG Mountains 2 Amigaish
+sprite_width: 256
+sprite_height: 128
+frames:
+  - name: Rocky-Roads-BG-Mountains-2-Amigaish
+    x: 0
+    y: 0
+    width: 256
+    height: 128

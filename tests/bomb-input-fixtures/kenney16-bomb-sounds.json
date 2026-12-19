@@ -1,0 +1,56 @@
+{
+  "id": "bomb-input-kenney16-bomb",
+  "note": "A Kenney16 bomb item on the spawn tile is picked up on frame 1 (kenney16 bomb count 1, sounds from its props). Holding action + down places a bomb that consumes the kenney16 bomb and plays the set sound; the 3 s fuse then plays the explode sound.",
+  "map": {
+    "tileSize": 32,
+    "tiles": [
+      "....................",
+      "....................",
+      "....................",
+      "....................",
+      "....................",
+      "....................",
+      "....................",
+      "####################"
+    ]
+  },
+  "characterConfigs": {},
+  "entities": [
+    {
+      "type": "spawnpoint",
+      "subtype": "player",
+      "x": 8,
+      "y": 6,
+      "props": {}
+    },
+    {
+      "type": "item",
+      "subtype": "bomb",
+      "x": 8,
+      "y": 6,
+      "props": {
+        "kenney16SpriteSet": "bomb",
+        "bombSetSoundId": "bomb-set",
+        "bombExplodeSoundId": "bomb-boom"
+      }
+    }
+  ],
+  "bombs": [],
+  "inputs": [
+    {
+      "frames": 5,
+      "hold": []
+    },
+    {
+      "frames": 40,
+      "hold": [
+        "action",
+        "down"
+      ]
+    },
+    {
+      "frames": 200,
+      "hold": []
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+title: Rocky Roads Fireball Amigaish Anim
+author: Essssam & Raymond Dukes
+copyright: CC0
+license: CC0
+sprite_width: 14
+sprite_height: 10
+frames:
+  - name: Rocky-Roads-Fireball-Amigaish-Frame-1
+    x: 0
+    y: 0
+  - name: Rocky-Roads-Fireball-Amigaish-Frame-2
+    x: 14
+    y: 0
+  - name: Rocky-Roads-Fireball-Amigaish-Frame-3
+    x: 28
+    y: 0
+  - name: Rocky-Roads-Fireball-Amigaish-Frame-4
+    x: 42
+    y: 0

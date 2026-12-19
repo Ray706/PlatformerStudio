@@ -1,0 +1,96 @@
+'@imagePath': spritesheet-tiles-default.png
+SubTexture:
+  - '@name': door_closed
+    '@x': '325'
+    '@y': '130'
+    '@width': '64'
+    '@height': '64'
+  - '@name': door_closed_top
+    '@x': '390'
+    '@y': '130'
+    '@width': '64'
+    '@height': '64'
+  - '@name': door_open
+    '@x': '455'
+    '@y': '130'
+    '@width': '64'
+    '@height': '64'
+  - '@name': door_open_top
+    '@x': '520'
+    '@y': '130'
+    '@width': '64'
+    '@height': '64'
+  - '@name': flag_blue_a
+    '@state': idle
+    '@frame': '1'
+    '@parent': flag_blue
+    '@x': '780'
+    '@y': '130'
+    '@width': '64'
+    '@height': '64'
+  - '@name': flag_blue_b
+    '@state': idle
+    '@frame': '2'
+    '@parent': flag_blue
+    '@x': '845'
+    '@y': '130'
+    '@width': '64'
+    '@height': '64'
+  - '@name': flag_green_a
+    '@state': idle
+    '@frame': '1'
+    '@parent': flag_green
+    '@x': '910'
+    '@y': '130'
+    '@width': '64'
+    '@height': '64'
+  - '@name': flag_green_b
+    '@state': idle
+    '@frame': '2'
+    '@parent': flag_green
+    '@x': '975'
+    '@y': '130'
+    '@width': '64'
+    '@height': '64'
+  - '@name': flag_off
+    '@x': '1040'
+    '@y': '130'
+    '@width': '64'
+    '@height': '64'
+  - '@name': flag_red_a
+    '@state': idle
+    '@frame': '1'
+    '@parent': flag_red
+    '@x': '1105'
+    '@y': '130'
+    '@width': '64'
+    '@height': '64'
+  - '@name': flag_red_b
+    '@state': idle
+    '@frame': '2'
+    '@parent': flag_red
+    '@x': '0'
+    '@y': '195'
+    '@width': '64'
+    '@height': '64'
+  - '@name': flag_yellow_a
+    '@state': idle
+    '@frame': '1'
+    '@parent': flag_yellow
+    '@x': '65'
+    '@y': '195'
+    '@width': '64'
+    '@height': '64'
+  - '@name': flag_yellow_b
+    '@state': idle
+    '@frame': '2'
+    '@parent': flag_yellow
+    '@x': '130'
+    '@y': '195'
+    '@width': '64'
+    '@height': '64'
+  - '@name': sign_exit
+    '@x': '910'
+    '@y': '390'
+    '@width': '64'
+    '@height': '64'

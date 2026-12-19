@@ -1,0 +1,27 @@
+title: Rocky Roads HUD Heart
+author: Essssam & Raymond Dukes
+copyright: CC0
+license: CC0
+sprite_width: 16
+sprite_height: 16
+frames:
+  - name: Rocky-Roads-HUD-Heart-Label
+    x: 0
+    y: 0
+    width: 16
+    height: 16
+  - name: Rocky-Roads-HUD-Heart-Full
+    x: 16
+    y: 0
+    width: 16
+    height: 16
+  - name: Rocky-Roads-HUD-Heart-Half
+    x: 32
+    y: 0
+    width: 16
+    height: 16
+  - name: Rocky-Roads-HUD-Heart-Empty
+    x: 48
+    y: 0
+    width: 16
+    height: 16

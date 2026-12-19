@@ -1,0 +1,33 @@
+{
+  "id": "bomb-blast-spares-invincible-player",
+  "note": "An invincible player inside the blast box survives the blast.",
+  "map": {
+    "tileSize": 32,
+    "tiles": [
+      "..........",
+      "..........",
+      "..........",
+      "..........",
+      "..........",
+      "..........",
+      "..........",
+      "##########"
+    ]
+  },
+  "player": {
+    "x": 4,
+    "y": 6,
+    "vx": 0,
+    "vy": 0,
+    "invincible": 5
+  },
+  "bombs": [
+    {
+      "x": 5,
+      "y": 6,
+      "timer": 3
+    }
+  ],
+  "entities": [],
+  "frames": 200
+}

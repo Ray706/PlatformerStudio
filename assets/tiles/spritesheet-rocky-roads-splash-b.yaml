@@ -1,0 +1,79 @@
+title: Rocky Roads Splash Amigaish B
+author: Essssam & Raymond Dukes
+copyright: CC0
+license: CC0
+sprite_width: 48
+sprite_height: 16
+frames:
+  - name: Rocky-Roads-Splash-Amigaish-B-Frame-1
+    x: 0
+    y: 0
+    width: 48
+    height: 16
+    fxAnimationId: rocky-roads.splash-b
+    fxFrame: 1
+    fxSpeed: 10
+    fxLoop: false
+    fxMode: overlay
+    fxAnchor: center
+    fxSourceTileSize: 48
+  - name: Rocky-Roads-Splash-Amigaish-B-Frame-2
+    x: 48
+    y: 0
+    width: 48
+    height: 16
+    fxAnimationId: rocky-roads.splash-b
+    fxFrame: 2
+    fxSpeed: 10
+    fxLoop: false
+    fxMode: overlay
+    fxAnchor: center
+    fxSourceTileSize: 48
+  - name: Rocky-Roads-Splash-Amigaish-B-Frame-3
+    x: 96
+    y: 0
+    width: 48
+    height: 16
+    fxAnimationId: rocky-roads.splash-b
+    fxFrame: 3
+    fxSpeed: 10
+    fxLoop: false
+    fxMode: overlay
+    fxAnchor: center
+    fxSourceTileSize: 48
+  - name: Rocky-Roads-Splash-Amigaish-B-Frame-4
+    x: 144
+    y: 0
+    width: 48
+    height: 16
+    fxAnimationId: rocky-roads.splash-b
+    fxFrame: 4
+    fxSpeed: 10
+    fxLoop: false
+    fxMode: overlay
+    fxAnchor: center
+    fxSourceTileSize: 48
+  - name: Rocky-Roads-Splash-Amigaish-B-Frame-5
+    x: 192
+    y: 0
+    width: 48
+    height: 16
+    fxAnimationId: rocky-roads.splash-b
+    fxFrame: 5
+    fxSpeed: 10
+    fxLoop: false
+    fxMode: overlay
+    fxAnchor: center
+    fxSourceTileSize: 48
+  - name: Rocky-Roads-Splash-Amigaish-B-Frame-6
+    x: 240
+    y: 0
+    width: 48
+    height: 16
+    fxAnimationId: rocky-roads.splash-b
+    fxFrame: 6
+    fxSpeed: 10
+    fxLoop: false
+    fxMode: overlay
+    fxAnchor: center
+    fxSourceTileSize: 48

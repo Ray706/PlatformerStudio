@@ -1,0 +1,321 @@
+sprites:
+  - name: "BrownBrickBlock"
+    width: 64
+    height: 64
+    x: 0
+    y: 0
+  - name: "GrassDecoration"
+    width: 64
+    height: 64
+    x: 0
+    y: 64
+  - name: "GreyBlock"
+    width: 64
+    height: 64
+    x: 0
+    y: 128
+  - name: "LadderTop"
+    width: 64
+    height: 64
+    x: 0
+    y: 192
+  - name: "SnowGrey"
+    width: 64
+    height: 64
+    x: 0
+    y: 256
+  - name: "Cog"
+    width: 64
+    height: 64
+    x: 0
+    y: 320
+  - name: "GreyBrickBlock"
+    width: 64
+    height: 64
+    x: 0
+    y: 384
+  - name: "LadderMiddle"
+    width: 64
+    height: 64
+    x: 0
+    y: 448
+  - name: "GreenEmptyBlockCircle"
+    width: 64
+    height: 64
+    x: 0
+    y: 512
+  - name: "Spikes"
+    width: 64
+    height: 64
+    x: 0
+    y: 576
+  - name: "BeigeGreyZig"
+    width: 64
+    height: 64
+    x: 0
+    y: 640
+  - name: "GrassyGreyZig"
+    width: 64
+    height: 64
+    x: 0
+    y: 704
+  - name: "WhiteEmptyBlock"
+    width: 64
+    height: 64
+    x: 0
+    y: 768
+  - name: "BrownEmptyBlock"
+    width: 64
+    height: 64
+    x: 0
+    y: 832
+  - name: "BridgeLogs"
+    width: 64
+    height: 64
+    x: 0
+    y: 896
+  - name: "BrownBlock"
+    width: 64
+    height: 64
+    x: 0
+    y: 960
+  - name: "BlueDoorTop"
+    width: 64
+    height: 64
+    x: 0
+    y: 1024
+  - name: "BrownBlock2"
+    width: 64
+    height: 64
+    x: 0
+    y: 1088
+  - name: "YellowDoorTop"
+    width: 64
+    height: 64
+    x: 0
+    y: 1152
+  - name: "BlueSwitchUp"
+    width: 64
+    height: 64
+    x: 0
+    y: 1216
+  - name: "GreenDoorTop"
+    width: 64
+    height: 64
+    x: 0
+    y: 1280
+  - name: "BlueSwitchDown"
+    width: 64
+    height: 64
+    x: 0
+    y: 1344
+  - name: "OpenDoorTop"
+    width: 64
+    height: 64
+    x: 0
+    y: 1408
+  - name: "YellowSwitchUp"
+    width: 64
+    height: 64
+    x: 0
+    y: 1472
+  - name: "YellowSwitchDown"
+    width: 64
+    height: 64
+    x: 0
+    y: 1536
+  - name: "RedDoorTop"
+    width: 64
+    height: 64
+    x: 0
+    y: 1600
+  - name: "sprite_26"
+    width: 64
+    height: 64
+    x: 0
+    y: 1664
+  - name: "GreenDoorBottom"
+    width: 64
+    height: 64
+    x: 0
+    y: 1728
+  - name: "BlueDoorBottom"
+    width: 64
+    height: 64
+    x: 0
+    y: 1792
+  - name: "GreenSwitchUp"
+    width: 64
+    height: 64
+    x: 0
+    y: 1856
+  - name: "OpenDoorBottom"
+    width: 64
+    height: 64
+    x: 0
+    y: 1920
+  - name: "RedDoorBottom"
+    width: 64
+    height: 64
+    x: 0
+    y: 1984
+  - name: "YellowBlock"
+    width: 64
+    height: 64
+    x: 0
+    y: 2048
+  - name: "RedSwitchBottom"
+    width: 64
+    height: 64
+    x: 0
+    y: 2112
+  - name: "RedSwitchUp"
+    width: 64
+    height: 64
+    x: 0
+    y: 2176
+  - name: "Dirt"
+    width: 64
+    height: 64
+    x: 0
+    y: 2240
+  - name: "SnowyDirt"
+    width: 64
+    height: 64
+    x: 0
+    y: 2304
+  - name: "SandyDirt"
+    width: 64
+    height: 64
+    x: 0
+    y: 2368
+  - name: "sprite_38"
+    width: 64
+    height: 64
+    x: 0
+    y: 2432
+  - name: "LavaTop"
+    width: 64
+    height: 64
+    x: 0
+    y: 2496
+  - name: "GrassyDirt"
+    width: 64
+    height: 64
+    x: 0
+    y: 2560
+  - name: "BlueEmptyBlock"
+    width: 64
+    height: 64
+    x: 0
+    y: 2624
+  - name: "YellowEnergy"
+    width: 64
+    height: 64
+    x: 0
+    y: 2688
+  - name: "Blue"
+    width: 64
+    height: 64
+    x: 0
+    y: 2752
+  - name: "WaterTop"
+    width: 64
+    height: 64
+    x: 0
+    y: 2816
+  - name: "GrassyGrey"
+    width: 64
+    height: 64
+    x: 0
+    y: 2880
+  - name: "YellowEmptyBlock"
+    width: 64
+    height: 64
+    x: 0
+    y: 2944
+  - name: "SandyGrey"
+    width: 64
+    height: 64
+    x: 0
+    y: 3008
+  - name: "SnowyGrey"
+    width: 64
+    height: 64
+    x: 0
+    y: 3072
+  - name: "LavaBottom"
+    width: 64
+    height: 64
+    x: 0
+    y: 3136
+  - name: "BlueEnergy"
+    width: 64
+    height: 64
+    x: 0
+    y: 3200
+  - name: "Green"
+    width: 64
+    height: 64
+    x: 0
+    y: 3264
+  - name: "Red"
+    width: 64
+    height: 64
+    x: 0
+    y: 3328
+  - name: "WaterBottom"
+    width: 64
+    height: 64
+    x: 0
+    y: 3392
+  - name: "Grey"
+    width: 64
+    height: 64
+    x: 0
+    y: 3456
+  - name: "GreenEmptyBlock"
+    width: 64
+    height: 64
+    x: 0
+    y: 3520
+  - name: "RedEmptyBlock"
+    width: 64
+    height: 64
+    x: 0
+    y: 3584
+  - name: "GreenEnergy"
+    width: 64
+    height: 64
+    x: 0
+    y: 3648
+  - name: "RedEnergy"
+    width: 64
+    height: 64
+    x: 0
+    y: 3712
+  - name: "SnowyBrownZig"
+    width: 64
+    height: 64
+    x: 0
+    y: 3776
+  - name: "GrassyBrownZig"
+    width: 64
+    height: 64
+    x: 0
+    y: 3840
+  - name: "YellowBlockMarked"
+    width: 64
+    height: 64
+    x: 0
+    y: 3904
+  - name: "SandyBrownWavey"
+    width: 64
+    height: 64
+    x: 0
+    y: 3968
+  - name: "RedNoBlock"
+    width: 64
+    height: 64
+    x: 0
+    y: 4032

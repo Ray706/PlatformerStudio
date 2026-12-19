@@ -1,0 +1,163 @@
+sprites:
+  - name: "Stomper_Terrain_1_1"
+    width: 16
+    height: 16
+    x: 0
+    y: 0
+  - name: "Stomper_Terrain_1_4"
+    width: 16
+    height: 16
+    x: 54
+    y: 0
+  - name: "Stomper_Terrain_1_5"
+    width: 16
+    height: 16
+    x: 72
+    y: 0
+  - name: "Stomper_Terrain_1_6"
+    width: 16
+    height: 16
+    x: 90
+    y: 0
+  - name: "Stomper_Terrain_1_7"
+    width: 16
+    height: 16
+    x: 108
+    y: 0
+  - name: "Stomper_Terrain_1_8"
+    width: 16
+    height: 16
+    x: 126
+    y: 0
+  - name: "Stomper_Terrain_2_1"
+    width: 16
+    height: 16
+    x: 144
+    y: 0
+  - name: "Stomper_Terrain_2_2"
+    width: 16
+    height: 16
+    x: 162
+    y: 0
+  - name: "Stomper_Terrain_2_4"
+    width: 16
+    height: 16
+    x: 198
+    y: 0
+  - name: "Stomper_Terrain_2_5"
+    width: 16
+    height: 16
+    x: 216
+    y: 0
+  - name: "Stomper_Terrain_2_6"
+    width: 16
+    height: 16
+    x: 234
+    y: 0
+  - name: "Stomper_Terrain_2_8"
+    width: 16
+    height: 16
+    x: 270
+    y: 0
+  - name: "Stomper_Terrain_3_1"
+    width: 16
+    height: 16
+    x: 288
+    y: 0
+  - name: "Stomper_Terrain_3_2"
+    width: 16
+    height: 16
+    x: 306
+    y: 0
+  - name: "Stomper_Terrain_3_3"
+    width: 16
+    height: 16
+    x: 324
+    y: 0
+  - name: "Stomper_Terrain_3_4"
+    width: 16
+    height: 16
+    x: 342
+    y: 0
+  - name: "Stomper_Terrain_3_5"
+    width: 16
+    height: 16
+    x: 360
+    y: 0
+  - name: "Stomper_Terrain_3_6"
+    width: 16
+    height: 16
+    x: 378
+    y: 0
+  - name: "Stomper_Terrain_3_8"
+    width: 16
+    height: 16
+    x: 414
+    y: 0
+  - name: "Stomper_Terrain_4_1"
+    width: 16
+    height: 16
+    x: 432
+    y: 0
+  - name: "Stomper_Terrain_4_2"
+    width: 16
+    height: 16
+    x: 450
+    y: 0
+  - name: "Stomper_Terrain_4_3"
+    width: 16
+    height: 16
+    x: 468
+    y: 0
+  - name: "Stomper_Terrain_4_4"
+    width: 16
+    height: 16
+    x: 486
+    y: 0
+  - name: "Stomper_Terrain_4_5"
+    width: 16
+    height: 16
+    x: 0
+    y: 18
+  - name: "Stomper_Terrain_4_6"
+    width: 16
+    height: 16
+    x: 18
+    y: 18
+  - name: "Stomper_Terrain_4_7"
+    width: 16
+    height: 16
+    x: 36
+    y: 18
+  - name: "Stomper_Terrain_4_8"
+    width: 16
+    height: 16
+    x: 54
+    y: 18
+  - name: "Stomper_Terrain_slime-block"
+    width: 16
+    height: 16
+    x: 72
+    y: 18
+  - name: "Stomper_Terrain_spike-block"
+    width: 16
+    height: 16
+    x: 90
+    y: 18
+  - name: "Stomper_Terrain_spikes"
+    width: 32
+    height: 16
+    x: 108
+    y: 18
+  - name: "Stomper_Terrain_spikes_in"
+    parent: Stomper_Terrain_spikes
+    width: 16
+    height: 16
+    x: 108
+    y: 18
+  - name: "Stomper_Terrain_spikes_out"
+    parent: Stomper_Terrain_spikes
+    width: 16
+    height: 16
+    x: 124
+    y: 18

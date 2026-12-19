@@ -1,0 +1,55 @@
+title: Rocky Roads Bubble Particle Anim
+author: Essssam & Raymond Dukes
+copyright: CC0
+license: CC0
+sprite_width: 5
+sprite_height: 5
+frames:
+  - name: Rocky-Roads-Bubble-Particle-Anim-Frame-1
+    x: 0
+    y: 0
+    width: 5
+    height: 5
+    fxAnimationId: rocky-roads.bubble
+    fxFrame: 1
+    fxSpeed: 10
+    fxLoop: true
+    fxMode: overlay
+    fxAnchor: center
+    fxSourceTileSize: 5
+  - name: Rocky-Roads-Bubble-Particle-Anim-Frame-2
+    x: 5
+    y: 0
+    width: 5
+    height: 5
+    fxAnimationId: rocky-roads.bubble
+    fxFrame: 2
+    fxSpeed: 10
+    fxLoop: true
+    fxMode: overlay
+    fxAnchor: center
+    fxSourceTileSize: 5
+  - name: Rocky-Roads-Bubble-Particle-Anim-Frame-3
+    x: 10
+    y: 0
+    width: 5
+    height: 5
+    fxAnimationId: rocky-roads.bubble
+    fxFrame: 3
+    fxSpeed: 10
+    fxLoop: true
+    fxMode: overlay
+    fxAnchor: center
+    fxSourceTileSize: 5
+  - name: Rocky-Roads-Bubble-Particle-Anim-Frame-4
+    x: 15
+    y: 0
+    width: 5
+    height: 5
+    fxAnimationId: rocky-roads.bubble
+    fxFrame: 4
+    fxSpeed: 10
+    fxLoop: true
+    fxMode: overlay
+    fxAnchor: center
+    fxSourceTileSize: 5

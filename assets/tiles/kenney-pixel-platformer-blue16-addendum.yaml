@@ -1,0 +1,100 @@
+title: Kenney Pixel Platformer -Blue16
+author: Raymond Curtis Dukes
+copyright: CC0
+license: CC0
+sprite_width: 16
+sprite_height: 16
+frames:
+  - name: Blue16-Water-Color
+    x: 0
+    y: 0
+  - name: Blue16-Water-Frame-1
+    x: 16
+    y: 0
+  - name: Blue16-Water-Frame-2
+    x: 32
+    y: 0
+  - name: Blue16-Water-Frame-2
+    x: 48
+    y: 0
+  - name: Blue16-Water-Frame-3
+    x: 0
+    y: 16
+  - name: Blue16-Water-Frame-4
+    x: 16
+    y: 16
+  - name: Blue16-Water-Frame-5
+    x: 32
+    y: 16
+  - name: Blue16-Blue-Pipe-Elbow-Bottom-Left-Shiny
+    x: 48
+    y: 16
+  - name: Blue16-Pipe-Elbow-Top-Left-Shiny
+    x: 0
+    y: 32
+  - name: Blue16-Blue-Pipe-Elbow-Bottom-Right-Shiny
+    x: 16
+    y: 32
+  - name: Blue16-Blue-Pipe-Elbow-Top-Right-Shiny
+    x: 32
+    y: 32
+  - name: Blue16-Blue-Pipe-Vertical-Middle-Shiny
+    x: 48
+    y: 32
+  - name: Blue16-Blue-Pipe-Left-Shiny
+    x: 0
+    y: 48
+  - name: Blue16-Blue-Pipe-Horizontal-Middle-Shiny
+    x: 16
+    y: 48
+  - name: Blue16-Blue-Pipe-Horizontal-Middle-2-Shiny
+    x: 32
+    y: 48
+  - name: Blue16-Blue-Pipe-Right-Shiny
+    x: 48
+    y: 48
+  - name: Blue16-Blue-Pipe-Vertical-Bottom-Shiny
+    x: 0
+    y: 64
+  - name: Blue16-Blue-Pipe-Vertical-Top-Shiny
+    x: 16
+    y: 64
+  - name: Blue16-Blue-Pipe-Horizontal-Middle-2
+    x: 32
+    y: 64
+  - name: Blue16-New-Gurter-Left
+    x: 48
+    y: 64
+  - name: Blue16-New-Gurter-Middle
+    x: 0
+    y: 80
+  - name: Blue16-New-Gurter-Right
+    x: 16
+    y: 80
+  - name: Blue16-Toxic-Frame-1
+    x: 32
+    y: 80
+  - name: Blue16-Toxic-Frame-2
+    x: 48
+    y: 80
+  - name: Blue16-Toxic-Frame-3
+    x: 0
+    y: 96
+  - name: Blue16-Toxic-Frame-4
+    x: 16
+    y: 96
+  - name: Blue16-Toxic-Frame-5
+    x: 32
+    y: 96
+  - name: Blue16-Toxic-Frame-6
+    x: 48
+    y: 96
+  - name: Blue16-Toxic-Frame-7
+    x: 0
+    y: 112
+  - name: Blue16-Toxic-Frame-8
+    x: 16
+    y: 112
+  - name: Blue16-Toxic-Color
+    x: 32
+    y: 112

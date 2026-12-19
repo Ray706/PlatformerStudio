@@ -1,0 +1,78 @@
+{
+  "id": "turn-around-zone",
+  "description": "An enemy walking left reverses once when it first overlaps an Enemy Turn-Around zone, and does not reverse again while it stays on the zone.",
+  "map": {
+    "tileSize": 16,
+    "tiles": [
+      "........................................",
+      "........................................",
+      "........................................",
+      "........................................",
+      "........................................",
+      "........................................",
+      "........................................",
+      "########################################"
+    ]
+  },
+  "entities": [
+    {
+      "id": "spawn",
+      "type": "spawnpoint",
+      "subtype": "player",
+      "x": 2,
+      "y": 6,
+      "props": {}
+    },
+    {
+      "id": "walker",
+      "type": "enemy",
+      "subtype": "slime",
+      "x": 20,
+      "y": 6,
+      "props": {
+        "direction": -1
+      }
+    },
+    {
+      "id": "turn_a",
+      "type": "logic",
+      "subtype": "turn_around",
+      "x": 9,
+      "y": 6,
+      "props": {}
+    }
+  ],
+  "inputs": [
+    {
+      "frames": 240
+    }
+  ],
+  "expect": [
+    {
+      "frame": 161,
+      "enemies": {
+        "walker": {
+          "x": 159,
+          "direction": -1
+        }
+      }
+    },
+    {
+      "frame": 162,
+      "enemies": {
+        "walker": {
+          "x": 160,
+          "direction": 1
+        }
+      }
+    },
+    {
+      "frame": 240,
+      "enemies": {
+        "walker": {
+          "direction": 1
+        }
+      }
+    }
+  ]
+}

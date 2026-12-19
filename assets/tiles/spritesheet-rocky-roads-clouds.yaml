@@ -1,0 +1,43 @@
+title: Rocky Roads Clouds
+author: Essssam & Raymond Dukes
+copyright: CC0
+license: CC0
+sprite_width: 64
+sprite_height: 16
+frames:
+  - name: Rocky-Roads-Clouds-Frame-1
+    x: 0
+    y: 0
+    width: 64
+    height: 16
+    fxAnimationId: rocky-roads.clouds
+    fxFrame: 1
+    fxSpeed: 10
+    fxLoop: true
+    fxMode: overlay
+    fxAnchor: center
+    fxSourceTileSize: 64
+  - name: Rocky-Roads-Clouds-Frame-2
+    x: 64
+    y: 0
+    width: 64
+    height: 16
+    fxAnimationId: rocky-roads.clouds
+    fxFrame: 2
+    fxSpeed: 10
+    fxLoop: true
+    fxMode: overlay
+    fxAnchor: center
+    fxSourceTileSize: 64
+  - name: Rocky-Roads-Clouds-Frame-3
+    x: 128
+    y: 0
+    width: 64
+    height: 16
+    fxAnimationId: rocky-roads.clouds
+    fxFrame: 3
+    fxSpeed: 10
+    fxLoop: true
+    fxMode: overlay
+    fxAnchor: center
+    fxSourceTileSize: 64

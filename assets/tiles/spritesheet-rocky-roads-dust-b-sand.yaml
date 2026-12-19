@@ -1,0 +1,103 @@
+title: Rocky Roads Dust Amigaish Sand
+author: Essssam & Raymond Dukes
+copyright: CC0
+license: CC0
+sprite_width: 16
+sprite_height: 16
+frames:
+  - name: Rocky-Roads-Sand-Dust-Amigaish-Frame-1
+    x: 0
+    y: 0
+    width: 16
+    height: 16
+    fxAnimationId: rocky-roads.dust-b-sand
+    fxFrame: 1
+    fxSpeed: 10
+    fxLoop: false
+    fxMode: overlay
+    fxAnchor: center
+    fxSourceTileSize: 16
+  - name: Rocky-Roads-Sand-Dust-Amigaish-Frame-2
+    x: 16
+    y: 0
+    width: 16
+    height: 16
+    fxAnimationId: rocky-roads.dust-b-sand
+    fxFrame: 2
+    fxSpeed: 10
+    fxLoop: false
+    fxMode: overlay
+    fxAnchor: center
+    fxSourceTileSize: 16
+  - name: Rocky-Roads-Sand-Dust-Amigaish-Frame-3
+    x: 32
+    y: 0
+    width: 16
+    height: 16
+    fxAnimationId: rocky-roads.dust-b-sand
+    fxFrame: 3
+    fxSpeed: 10
+    fxLoop: false
+    fxMode: overlay
+    fxAnchor: center
+    fxSourceTileSize: 16
+  - name: Rocky-Roads-Sand-Dust-Amigaish-Frame-4
+    x: 48
+    y: 0
+    width: 16
+    height: 16
+    fxAnimationId: rocky-roads.dust-b-sand
+    fxFrame: 4
+    fxSpeed: 10
+    fxLoop: false
+    fxMode: overlay
+    fxAnchor: center
+    fxSourceTileSize: 16
+  - name: Rocky-Roads-Sand-Dust-Amigaish-Frame-5
+    x: 64
+    y: 0
+    width: 16
+    height: 16
+    fxAnimationId: rocky-roads.dust-b-sand
+    fxFrame: 5
+    fxSpeed: 10
+    fxLoop: false
+    fxMode: overlay
+    fxAnchor: center
+    fxSourceTileSize: 16
+  - name: Rocky-Roads-Sand-Dust-Amigaish-Frame-6
+    x: 80
+    y: 0
+    width: 16
+    height: 16
+    fxAnimationId: rocky-roads.dust-b-sand
+    fxFrame: 6
+    fxSpeed: 10
+    fxLoop: false
+    fxMode: overlay
+    fxAnchor: center
+    fxSourceTileSize: 16
+  - name: Rocky-Roads-Sand-Dust-Amigaish-Frame-7
+    x: 96
+    y: 0
+    width: 16
+    height: 16
+    fxAnimationId: rocky-roads.dust-b-sand
+    fxFrame: 7
+    fxSpeed: 10
+    fxLoop: false
+    fxMode: overlay
+    fxAnchor: center
+    fxSourceTileSize: 16
+  - name: Rocky-Roads-Sand-Dust-Amigaish-Frame-8
+    x: 112
+    y: 0
+    width: 16
+    height: 16
+    fxAnimationId: rocky-roads.dust-b-sand
+    fxFrame: 8
+    fxSpeed: 10
+    fxLoop: false
+    fxMode: overlay
+    fxAnchor: center
+    fxSourceTileSize: 16

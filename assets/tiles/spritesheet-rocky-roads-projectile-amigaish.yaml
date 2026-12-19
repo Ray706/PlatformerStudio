@@ -1,0 +1,9 @@
+title: Rocky Roads Projectile Amigaish
+sprite_width: 14
+sprite_height: 10
+frames:
+  - name: Rocky-Roads-Projectile-Amigaish
+    x: 0
+    y: 0
+    width: 14
+    height: 10
