@@ -1,6 +1,6 @@
 # PlatformerStudio
 
-PlatformerStudio is a browser-based platformer game creation and level editor by Raymond Curtis Dukes. It is a work in progress; the latest source represented here is **WebSim v1668**.
+PlatformerStudio is a browser-based platformer game creation and level editor by Raymond Curtis Dukes. It is a work in progress; the latest source represented here is the same as project code **v1669** from WebSim.
 
 - [Open PlatformerStudio](https://platformerstudio.on.websim.com)
 - [Support development on Patreon](https://www.patreon.com/cw/RaymondDukes)
