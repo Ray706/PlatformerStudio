@@ -9,6 +9,27 @@
 
 const HTML_FIXTURES = [
   {
+    id: 'kenney-player-idle-controller',
+    feature: 'Kenney player five-second idle pauses',
+    sources: ['engine'],
+    tokens: ['updateKenneyPlayerIdle(player, dt)', 'player._kenneyIdleTime +=',
+      'const pauseDuration = 5;', 'const cycleDuration = pauseDuration + burstDuration;',
+      'player._kenneyIdleFrame = turns > 0 && phase < 0.12 ? 1 : 2;',
+      'this.updateKenneyPlayerIdle(p, dt);']
+  },
+  {
+    id: 'kenney-player-idle-renderer',
+    feature: 'simulation-selected Kenney idle frames',
+    sources: ['renderer'],
+    tokens: ['Player poses are already selected by', 'idle-right-[12]', 'return tileId;']
+  },
+  {
+    id: 'physics-slopes-circles',
+    feature: 'slopes and circles',
+    sources: ['physics'],
+    tokens: ['slope_up', "shape === 'circle'", 'obbOverlap']
+  },
+  {
     id: 'switch-blocks',
     feature: 'switch blocks',
     sources: ['engine', 'renderer'],
@@ -21,6 +42,12 @@ const HTML_FIXTURES = [
     tokens: ['yellow_block_ladder', 'this.bombs', 'ladder_middle']
   },
   {
+    id: 'parallax-animations',
+    feature: 'parallax and animations',
+    sources: ['renderer'],
+    tokens: ['scrollSpeedX', '_tileAnimations', 'infiniteTiling']
+  },
+  {
     id: 'wrap-portals',
     feature: 'wrap portals',
     sources: ['engine', 'renderer'],
@@ -31,6 +58,24 @@ const HTML_FIXTURES = [
     feature: 'overworld transitions',
     sources: ['engine', 'renderer'],
     tokens: ['overworldState', 'renderOverworld', 'overworldTransition', 'resolveOverworldProgress', 'refreshOverworldProgress']
+  },
+  {
+    id: 'narrative-timers',
+    feature: 'narrative timers',
+    sources: ['narrative'],
+    tokens: ["node.type === 'timer'", 'setTimeout']
+  },
+  {
+    id: 'stomper-collectibles',
+    feature: 'Stomper gem physics and HUD totals',
+    sources: ['engine'],
+    tokens: ['item.isPhysicsDrop === true', 'levelGemTotal', 'gemsCollected', 'stomper_gem']
+  },
+  {
+    id: 'stomper-animations-and-fx',
+    feature: 'entity animation and generic FX playback',
+    sources: ['engine', 'renderer'],
+    tokens: ['Stomper_Object_gems_gem', 'getEntityFxBinding', 'spawnEntityFx', 'updateEntityFx', 'drawFxInstances']
   },
   {
     id: 'stomper-obstacles',
