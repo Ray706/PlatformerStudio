@@ -69,7 +69,7 @@ const rrDefs = ENTITY_DEFS.filter(def => typeof def.subtype === 'string' && def.
 
 // 2. Birds: eight colours, distinct palette speeds, Bird-Amigaish-<Colour> default tiles.
 {
-  const birds = rrDefs.filter(def => def.subtype.startsWith('rr_bird_'));
+  const birds = rrDefs.filter(def => !def.artRotation && def.subtype.startsWith('rr_bird_'));
   assert.equal(birds.length, 8, 'eight bird palette entries');
   const speeds = new Set(birds.map(def => def.defaultProps.speed));
   assert.equal(speeds.size, 8, 'each colour has its own speed');
@@ -476,7 +476,7 @@ const rrDefs = ENTITY_DEFS.filter(def => typeof def.subtype === 'string' && def.
     assert(names.includes(def.defaultProps.deathTileId), def.subtype + ' death tile is in its sheet');
     assert(assetsSource.includes("'assets/tiles/spritesheet-rocky-roads-spike-sherpa-slime-" + sheetFiles[i] + ".png'"), sheetFiles[i] + ' is registered in utils/assets.js');
   }
-  assert(assetsSource.includes('|Spike-Sherpa-Slime(?:-2|-B)?)-(Walk|Death)-Frame-(\\d+)$/'), 'Sherpa frames tag as slime walk and death');
+  assert(assetsSource.includes("Spike-Sherpa-Slime(?:-2|-B|-Sandy|-Yellow)?)-(Walk|Death)-Frame-(\\d+)"), 'Sherpa frames tag as slime walk and death');
 
   const sherpaEngineSource = (await read('export/templates/engine-rules.js.tpl')) + '\n' + (await read('export/templates/engine-input.js.tpl')) + '\n' + (await read('export/templates/engine-director.js.tpl')) + '\n' + (await read('export/templates/engine-overworld.js.tpl')) + '\n' + (await read('export/templates/engine-pixel-frog-obstacles.js.tpl')) + '\n' + (await read('export/templates/engine-enemies.js.tpl')) + '\n' + (await read('export/templates/engine-collisions.js.tpl')) + '\n' + (await read('export/templates/engine-stomper.js.tpl')) + '\n' + (await read('export/templates/engine-interactions.js.tpl')) + '\n' + (await read('export/templates/engine-player.js.tpl')) + '\n' + (await read('export/templates/engine-level.js.tpl')) + '\n' + (await read('export/templates/engine-world-objects.js.tpl')) + '\n' + (await read('export/templates/engine.js.tpl'));
   const helperStart = sherpaEngineSource.indexOf('function isSpikeSherpaSlime(entity)');

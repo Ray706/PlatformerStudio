@@ -10,19 +10,19 @@
       "split": "PR58.6"
     },
     "editor/rendering-worker.js": {
-      "ceiling": 2086,
+      "ceiling": 2030,
       "baseline": 2086,
       "owner": "Editor maintainer",
       "split": null
     },
     "editor/properties-panel.js": {
-      "ceiling": 1997,
+      "ceiling": 1957,
       "baseline": 1997,
       "owner": "Editor maintainer",
       "split": null
     },
     "editor/canvas-editor.js": {
-      "ceiling": 1537,
+      "ceiling": 1446,
       "baseline": 1537,
       "owner": "Editor maintainer",
       "split": null

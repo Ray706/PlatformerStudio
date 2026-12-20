@@ -39,7 +39,7 @@ const expected = {
   k11_water: ['Kenney Platformer 1.1', 'water_top'], k11_water_b: ['Kenney Platformer 1.1', 'water_top_low'],
   k11_lava: ['Kenney Platformer 1.1', 'lava_top'], k11_lava_b: ['Kenney Platformer 1.1', 'lava_top_low']
 };
-const liquidDefs = ENTITY_DEFS.filter(def => Object.hasOwn(expected, def.subtype));
+const liquidDefs = ENTITY_DEFS.filter(def => !def.artRotation && Object.hasOwn(expected, def.subtype));
 assert.equal(liquidDefs.length, Object.keys(expected).length, 'every liquid palette entry is listed');
 for (const [subtype, [source, top]] of Object.entries(expected)) {
   const def = liquidDefs.find(d => d.subtype === subtype);

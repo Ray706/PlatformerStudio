@@ -43,10 +43,19 @@ function love.load()
     end
     local conv = nil
     for _, e in ipairs(Entities.getEntities()) do if e.subtype == 'conveyor' then conv = e; break end end
-    print(string.format('ROW|%d|%.9g|%.9g|%.9g|%d|%d|%.9g|%.9g|%s|%s|%.9g|%.9g|%.9g|%s|%s', i, pl.x, pl.y, pl.vy or 0,
+    local enemies = {}
+    local spawnedN = 0
+    for _, e in ipairs(Entities.getEntities()) do
+      if e.type == 'enemy' then
+        local key = tostring(e.id)
+        if string.sub(key, 1, 8) == 'spawned_' then key = 'spawned#' .. spawnedN; spawnedN = spawnedN + 1 end
+        enemies[#enemies + 1] = key .. '=' .. tostring(e.x) .. ':' .. tostring(e.direction or 1)
+      end
+    end
+    print(string.format('ROW|%d|%.9g|%.9g|%.9g|%d|%d|%.9g|%.9g|%s|%s|%.9g|%.9g|%.9g|%s|%s|%s', i, pl.x, pl.y, pl.vy or 0,
       pl.grounded and 1 or 0, Entities.levelExit ~= nil and 1 or 0, CAM.x, CAM.y, table.concat(doors, ';'),
       Entities.pendingLevelId or '', Entities.levelRotation or 0, Entities.gravityDirection.x, Entities.gravityDirection.y,
-      conv and Entities.conveyorDirectionName(conv) or '', conv and conv.tileId or ''))
+      conv and Entities.conveyorDirectionName(conv) or '', conv and conv.tileId or '', table.concat(enemies, ';')))
   end
   love.event.quit(0)
 end
@@ -69,13 +78,19 @@ function parseRows(stdout) {
   const rows = [];
   for (const line of stdout.split('\n')) {
     if (!line.startsWith('ROW|')) continue;
-    const [, i, x, y, vy, grounded, exit, camX, camY, doors, level, levelRotation, gravityX, gravityY, conveyorDirection, conveyorTileId] = line.split('|');
+    const [, i, x, y, vy, grounded, exit, camX, camY, doors, level, levelRotation, gravityX, gravityY, conveyorDirection, conveyorTileId, enemies] = line.split('|');
     const doorMap = {};
     for (const part of (doors || '').split(';').filter(Boolean)) {
       const [id, v] = part.split('=');
       doorMap[id] = v === '1';
     }
-    rows[Number(i) - 1] = { x: +x, y: +y, vy: +vy, grounded: grounded === '1', exit: exit === '1', camX: +camX, camY: +camY, doors: doorMap, level, levelRotation: +levelRotation, gravityX: +gravityX, gravityY: +gravityY, conveyorDirection, conveyorTileId };
+    const enemyMap = {};
+    for (const part of (enemies || '').split(';').filter(Boolean)) {
+      const [id, state] = part.split('=');
+      const [enemyX, direction] = (state || '').split(':');
+      enemyMap[id] = { x: +enemyX, direction: +direction };
+    }
+    rows[Number(i) - 1] = { x: +x, y: +y, vy: +vy, grounded: grounded === '1', exit: exit === '1', camX: +camX, camY: +camY, doors: doorMap, enemies: enemyMap, level, levelRotation: +levelRotation, gravityX: +gravityX, gravityY: +gravityY, conveyorDirection, conveyorTileId };
   }
   return rows;
 }

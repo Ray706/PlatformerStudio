@@ -11,7 +11,7 @@ const [physics, narrative, renderer, rrHazards, pfHazards, pfPlatforms, pfSurfac
 ].map(read));
 const rendererHud = await read('renderer-hud.js.tpl');
 const engine = [rrHazards, pfHazards, pfPlatforms, pfSurfaces, pfTraps, pfSaws, pfFruit, pfBoxes, pfHeads, engineRules, recording, engineInput, engineDirector, engineOverworld, enginePixelFrogObstacles, engineEnemies, engineCollisions, engineStomper, engineInteractions, enginePlayer, engineLevel, engineWorldObjects, engineSource].join('\n');
-const result = validateRuntimeFixtures({ format: 'html', sources: { physics, narrative, renderer: renderer + '\n' + rendererHud, engine }, fxAnimations: {}, entityAnimations: {}, sprites: [] });
+const result = validateRuntimeFixtures({ format: 'html', sources: { physics, narrative, renderer: renderer + '\n' + rendererHud, engine } });
 // Only the source contracts (ids without ':') are checked here; per-asset fixtures need the project's real animation data.
 const sourceIssues = (result.errors ?? []).filter(issue => !issue.fixture.includes(':'));
 assert.deepEqual(sourceIssues, [], JSON.stringify(sourceIssues, null, 2));

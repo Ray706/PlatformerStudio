@@ -649,6 +649,8 @@ local PF_SAW_HIT_TILES = 0.95
 local PF_SAW_LINK_TILES = 0.5
 local PF_SAW_FPS = 12
 
+-- Rocky Roads saws share the timing and contact contract with the HTML hazard:
+-- straight saws ping-pong on their authored axis, loop saws lap a closed rectangle.
 local function pfSawNumber(value, fallback, minV, maxV)
   local n = tonumber(value)
   if value == nil or value == '' or n == nil then return fallback end

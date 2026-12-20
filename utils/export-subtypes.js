@@ -12,6 +12,7 @@
  */
 
 import { rustSubtypeMessage, rustSubtypeSupport } from './rust-export-support.js';
+import { enemySpawnSeedTile } from '../export/spawner-seeds.js';
 
 export const LUA_UNSUPPORTED_SUBTYPES = Object.freeze([
   'bonus_door', 'invisible_paired_warp',
@@ -48,7 +49,7 @@ const LUA_PARTIAL_REASONS = Object.freeze({
   stomper_flyer: 'Star contact rules are implemented; dedicated movement parity is not established.',
   slime_fire: 'Interaction and hazard rules are implemented; dedicated movement is not.',
   pf_fan: 'Lift and push match the HTML engine; the wind puffs are not drawn.',
-  enemy_spawner: 'Spawns walking enemies with the HTML seed tile; the rest of the spawner (PR66.1b) is not ported.'
+  enemy_spawner: 'Spawns walking enemies with the HTML seed tile; unresolved enemy types and named export warnings need review.'
 });
 
 // One diagnostic per subtype per level, used by preflight AND the packaged report.
@@ -62,6 +63,20 @@ export function collectExportSubtypeIssues(/** @type {any} */ mapData, /** @type
       const subtype = entity?.subtype;
       if (typeof subtype !== 'string' || !subtype || seen.has(subtype)) continue;
       seen.add(subtype);
+      const unresolvedEnemyType = entity.props?.unresolvedEnemyType ||
+        (subtype === 'enemy_spawner' && entity.props?.enemyType &&
+          !entity.props?.seedTileId &&
+          !enemySpawnSeedTile(entity.props.enemyType, mapData.entityAnimations || level.entityAnimations || {}) ? entity.props.enemyType : null);
+      if (format === 'lua' && unresolvedEnemyType) {
+        issues.push({
+          severity: 'warning',
+          code: 'lua-spawner-enemy-type-unresolved',
+          subtype,
+          levelId: level.id,
+          support: 'partial',
+          message: 'Enemy spawner enemyType "' + String(unresolvedEnemyType) + '" has no resolved export animation seed; Lua will create the enemy without a seed tile.'
+        });
+      }
       if (format === 'lua' && !luaUnsupportedSubtype(subtype)) continue;
       const partial = format === 'lua' ? LUA_PARTIAL_SUBTYPES.includes(subtype) : rustSubtypeSupport(subtype) === 'partial';
       const message = format !== 'lua'

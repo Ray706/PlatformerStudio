@@ -343,6 +343,270 @@
       "owner": "Runtime maintainer",
       "scope": "Node",
       "nextAction": "Close each numbered gap in the PR61.8 inventory with its named task or a doc entry; Lua items need a lupa fixture or headless LOVE run, and Rust items need a native build or an explicit unverified status."
+    },
+    "PR64.6": {
+      "priority": "Medium",
+      "owner": "Project maintainer",
+      "scope": "browser",
+      "nextAction": "Implement and verify PR64.6 from its Tasks.md acceptance criteria."
+    },
+    "RR65.1": {
+      "priority": "Medium",
+      "owner": "Project maintainer",
+      "scope": "browser",
+      "nextAction": "Implement and verify RR65.1 from its Tasks.md acceptance criteria."
+    },
+    "RR65.2": {
+      "priority": "Medium",
+      "owner": "Project maintainer",
+      "scope": "browser",
+      "nextAction": "Implement and verify RR65.2 from its Tasks.md acceptance criteria."
+    },
+    "RR65.3": {
+      "priority": "Medium",
+      "owner": "Project maintainer",
+      "scope": "native",
+      "nextAction": "Implement and verify RR65.3 from its Tasks.md acceptance criteria."
+    },
+    "RR65.4": {
+      "priority": "Medium",
+      "owner": "Project maintainer",
+      "scope": "browser",
+      "nextAction": "Implement and verify RR65.4 from its Tasks.md acceptance criteria."
+    },
+    "RR65.5": {
+      "priority": "Medium",
+      "owner": "Project maintainer",
+      "scope": "browser",
+      "nextAction": "Implement and verify RR65.5 from its Tasks.md acceptance criteria."
+    },
+    "RR65.6": {
+      "priority": "Medium",
+      "owner": "Project maintainer",
+      "scope": "browser",
+      "nextAction": "Implement and verify RR65.6 from its Tasks.md acceptance criteria."
+    },
+    "RR65.7": {
+      "priority": "Medium",
+      "owner": "Project maintainer",
+      "scope": "browser",
+      "nextAction": "Implement and verify RR65.7 from its Tasks.md acceptance criteria."
+    },
+    "RR65.8": {
+      "priority": "Medium",
+      "owner": "Project maintainer",
+      "scope": "Node",
+      "nextAction": "Implement and verify RR65.8 from its Tasks.md acceptance criteria."
+    },
+    "RR65.9": {
+      "priority": "Medium",
+      "owner": "Project maintainer",
+      "scope": "browser",
+      "nextAction": "Implement and verify RR65.9 from its Tasks.md acceptance criteria."
+    },
+    "RR65.10": {
+      "priority": "Medium",
+      "owner": "Project maintainer",
+      "scope": "browser",
+      "nextAction": "Implement and verify RR65.10 from its Tasks.md acceptance criteria."
+    },
+    "RR65.11": {
+      "priority": "Medium",
+      "owner": "Project maintainer",
+      "scope": "browser",
+      "nextAction": "Implement and verify RR65.11 from its Tasks.md acceptance criteria."
+    },
+    "PR66.1b": {
+      "priority": "Medium",
+      "owner": "Project maintainer",
+      "scope": "native",
+      "nextAction": "Implement and verify PR66.1b from its Tasks.md acceptance criteria."
+    },
+    "PR66.2": {
+      "priority": "Medium",
+      "owner": "Project maintainer",
+      "scope": "native",
+      "nextAction": "Implement and verify PR66.2 from its Tasks.md acceptance criteria."
+    },
+    "PR66.3": {
+      "priority": "Medium",
+      "owner": "Project maintainer",
+      "scope": "native",
+      "nextAction": "Implement and verify PR66.3 from its Tasks.md acceptance criteria."
+    },
+    "PR66.4": {
+      "priority": "Medium",
+      "owner": "Project maintainer",
+      "scope": "native",
+      "nextAction": "Implement and verify PR66.4 from its Tasks.md acceptance criteria."
+    },
+    "PR66.6": {
+      "priority": "Medium",
+      "owner": "Project maintainer",
+      "scope": "native",
+      "nextAction": "Implement and verify PR66.6 from its Tasks.md acceptance criteria."
+    },
+    "PR66.7": {
+      "priority": "Medium",
+      "owner": "Project maintainer",
+      "scope": "native",
+      "nextAction": "Implement and verify PR66.7 from its Tasks.md acceptance criteria."
+    },
+    "PR66.8": {
+      "priority": "Medium",
+      "owner": "Project maintainer",
+      "scope": "native",
+      "nextAction": "Implement and verify PR66.8 from its Tasks.md acceptance criteria."
+    },
+    "PR66.9": {
+      "priority": "Medium",
+      "owner": "Project maintainer",
+      "scope": "native",
+      "nextAction": "Implement and verify PR66.9 from its Tasks.md acceptance criteria."
+    },
+    "PR66.10": {
+      "priority": "Medium",
+      "owner": "Project maintainer",
+      "scope": "native",
+      "nextAction": "Implement and verify PR66.10 from its Tasks.md acceptance criteria."
+    },
+    "PR66.11": {
+      "priority": "Medium",
+      "owner": "Project maintainer",
+      "scope": "native",
+      "nextAction": "Implement and verify PR66.11 from its Tasks.md acceptance criteria."
+    },
+    "PR66.12": {
+      "priority": "Medium",
+      "owner": "Project maintainer",
+      "scope": "native",
+      "nextAction": "Implement and verify PR66.12 from its Tasks.md acceptance criteria."
+    },
+    "PR66.14": {
+      "priority": "Medium",
+      "owner": "Project maintainer",
+      "scope": "native",
+      "nextAction": "Implement and verify PR66.14 from its Tasks.md acceptance criteria."
+    },
+    "PR66.15": {
+      "priority": "Medium",
+      "owner": "Project maintainer",
+      "scope": "native",
+      "nextAction": "Implement and verify PR66.15 from its Tasks.md acceptance criteria."
+    },
+    "PR66.16": {
+      "priority": "Medium",
+      "owner": "Project maintainer",
+      "scope": "native",
+      "nextAction": "Implement and verify PR66.16 from its Tasks.md acceptance criteria."
+    },
+    "PR66.17": {
+      "priority": "Medium",
+      "owner": "Project maintainer",
+      "scope": "native",
+      "nextAction": "Implement and verify PR66.17 from its Tasks.md acceptance criteria."
+    },
+    "PR66.18": {
+      "priority": "Medium",
+      "owner": "Project maintainer",
+      "scope": "native",
+      "nextAction": "Implement and verify PR66.18 from its Tasks.md acceptance criteria."
+    },
+    "PR66.19": {
+      "priority": "Medium",
+      "owner": "Project maintainer",
+      "scope": "native",
+      "nextAction": "Implement and verify PR66.19 from its Tasks.md acceptance criteria."
+    },
+    "PR66.20": {
+      "priority": "Medium",
+      "owner": "Project maintainer",
+      "scope": "native",
+      "nextAction": "Implement and verify PR66.20 from its Tasks.md acceptance criteria."
+    },
+    "PR66.21": {
+      "priority": "Medium",
+      "owner": "Project maintainer",
+      "scope": "native",
+      "nextAction": "Implement and verify PR66.21 from its Tasks.md acceptance criteria."
+    },
+    "PR66.22": {
+      "priority": "Medium",
+      "owner": "Project maintainer",
+      "scope": "native",
+      "nextAction": "Implement and verify PR66.22 from its Tasks.md acceptance criteria."
+    },
+    "PR66.23": {
+      "priority": "Medium",
+      "owner": "Project maintainer",
+      "scope": "native",
+      "nextAction": "Implement and verify PR66.23 from its Tasks.md acceptance criteria."
+    },
+    "PR66.24": {
+      "priority": "Medium",
+      "owner": "Project maintainer",
+      "scope": "native",
+      "nextAction": "Implement and verify PR66.24 from its Tasks.md acceptance criteria."
+    },
+    "PR66.25": {
+      "priority": "Medium",
+      "owner": "Project maintainer",
+      "scope": "native",
+      "nextAction": "Implement and verify PR66.25 from its Tasks.md acceptance criteria."
+    },
+    "PR66.26": {
+      "priority": "Medium",
+      "owner": "Project maintainer",
+      "scope": "native",
+      "nextAction": "Implement and verify PR66.26 from its Tasks.md acceptance criteria."
+    },
+    "PR66.27": {
+      "priority": "Medium",
+      "owner": "Project maintainer",
+      "scope": "native",
+      "nextAction": "Implement and verify PR66.27 from its Tasks.md acceptance criteria."
+    },
+    "PR66.28": {
+      "priority": "Medium",
+      "owner": "Project maintainer",
+      "scope": "native",
+      "nextAction": "Implement and verify PR66.28 from its Tasks.md acceptance criteria."
+    },
+    "PR66.29": {
+      "priority": "Medium",
+      "owner": "Project maintainer",
+      "scope": "native",
+      "nextAction": "Implement and verify PR66.29 from its Tasks.md acceptance criteria."
+    },
+    "PR66.30": {
+      "priority": "Medium",
+      "owner": "Project maintainer",
+      "scope": "native",
+      "nextAction": "Implement and verify PR66.30 from its Tasks.md acceptance criteria."
+    },
+    "PR66.31": {
+      "priority": "Medium",
+      "owner": "Project maintainer",
+      "scope": "native",
+      "nextAction": "Implement and verify PR66.31 from its Tasks.md acceptance criteria."
+    },
+    "PR66.32": {
+      "priority": "Medium",
+      "owner": "Project maintainer",
+      "scope": "native",
+      "nextAction": "Implement and verify PR66.32 from its Tasks.md acceptance criteria."
+    },
+    "PR66.33": {
+      "priority": "Medium",
+      "owner": "Project maintainer",
+      "scope": "native",
+      "nextAction": "Implement and verify PR66.33 from its Tasks.md acceptance criteria."
+    },
+    "PR66.34": {
+      "priority": "Medium",
+      "owner": "Project maintainer",
+      "scope": "native",
+      "nextAction": "Implement and verify PR66.34 from its Tasks.md acceptance criteria."
     }
   },
   "partialItems": {
@@ -1030,6 +1294,12 @@
       "owner": "Runtime maintainer",
       "scope": "native",
       "nextAction": "Export obstacle props (done). Once PR61.7 adds an entity update loop to the Rust runtime, port the lava fireball jump loop with jumpDistance from map.json, and build natively with cargo to verify it."
+    },
+    "PR66.5": {
+      "priority": "Medium",
+      "owner": "Project maintainer",
+      "scope": "native",
+      "nextAction": "Implement and verify PR66.5 from its Tasks.md acceptance criteria."
     }
   }
 }

@@ -1,7 +1,6 @@
 import { state } from './state.js';
 import { events } from '../utils/events.js';
 import { html, render, useState, useEffect, useRef, useMemo } from '../utils/vdom.js';
-
 const SCRIBBLE_DECORATION_TILE_IDS = [
   'Scribble_Tree',
   'Scribble_TreeATop',
@@ -40,7 +39,6 @@ const KENNEY_DECORATION_TILE_IDS = [
   'yellow-mushroom-large', 'yellow-mushroom-medium', 'yellow-mushroom-small',
   'yellow-shrub-1', 'yellow-shrub-2', 'yellow-shrub-3a', 'yellow-shrub-3b'
 ];
-
 const makeDecorationDef = (tileId, source) => ({
   type: 'decoration',
   subtype: tileId,
@@ -50,14 +48,12 @@ const makeDecorationDef = (tileId, source) => ({
   defaultTileId: tileId,
   decorationSource: source
 });
-
 const KENNEY_16X16_ENEMY_PRESETS = {
   fly: { icon: '\u{1FAB0}', hp: 1, speed: 0.625, pattern: 'fly', score: 200 },
   fish: { icon: '\u{1F41F}', hp: 1, speed: 0.375, pattern: 'patrol', score: 150, requiresWater: true },
   snail: { icon: '\u{1F40C}', hp: 2, speed: 0.2, pattern: 'walk', score: 300 },
   slime: { icon: '\u{1F4A7}', hp: 1, speed: 0.375, pattern: 'walk', score: 100 }
 };
-
 const makeKenney16Enemy = (kind, color, orientation = null) => {
   const preset = KENNEY_16X16_ENEMY_PRESETS[kind];
   const animationPrefix = `kenney16_${kind}_${color}`;
@@ -82,7 +78,6 @@ const makeKenney16Enemy = (kind, color, orientation = null) => {
     }
   };
 };
-
 // Tile liquid blocks: the top row uses the first tile (animated frames cycle), rows below use the centre tile. Lava and Green Sludge hurt; the rest are passive.
 const makeKenney16Liquid = (subtype, label, icon, topTileId, source = 'Kenney 16x16') => ({
   type: 'obstacle', subtype, label, icon, source,
@@ -107,7 +102,6 @@ const K11_LIQUIDS = [
   makeKenney16Liquid('k11_lava', 'Lava A (Platformer 1.1)', '\u{1F30B}', 'lava_top', 'Kenney Platformer 1.1'),
   makeKenney16Liquid('k11_lava_b', 'Lava B (Platformer 1.1)', '\u{1F30B}', 'lava_top_low', 'Kenney Platformer 1.1')
 ];
-
 const KENNEY_16X16_ENEMIES = [
   ...['blue', 'dark', 'red', 'yellow'].map(color => makeKenney16Enemy('fly', color)),
   ...['green', 'silver'].map(color => makeKenney16Enemy('fish', color)),
@@ -122,7 +116,6 @@ const KENNEY_16X16_ENEMIES = [
     makeKenney16Enemy('slime', color, 'ceiling')
   ])
 ];
-
 const KENNEY_16X16_PLAYERS = ['blue', 'green', 'pink', 'yellow', 'beige'].map(color => {
   const prefix = `kenney16_player_${color}`;
   const topTileId = color === 'yellow' || color === 'beige'
@@ -138,11 +131,9 @@ const KENNEY_16X16_PLAYERS = ['blue', 'green', 'pink', 'yellow', 'beige'].map(co
     defaultProps: { name: `${color[0].toUpperCase()}${color.slice(1)} Player`, animationPrefix: prefix, kenney16PlayerTopTileId: topTileId }
   };
 });
-
 const makeKenney16Def = (type, subtype, label, icon, defaultTileId, defaultProps = {}, extra = {}) => ({
   type, subtype, label, icon, defaultProps, defaultTileId, source: 'Kenney 16x16', ...extra
 });
-
 const KENNEY_16X16_SEGMENTED_ENEMIES = [
   makeKenney16Def('enemy', 'kenney16_blocker', 'Blocker', '\u{1F9F1}', 'blocker-happy', {
     hp: 1, speed: 0.0875, pattern: 'track', segments: 2, score: 0, drop: '',
@@ -160,7 +151,6 @@ const KENNEY_16X16_SEGMENTED_ENEMIES = [
     faceTileIds: { noface: 'poker-top-noface', aghast: 'poker-top-aghast', happy: 'poker-top-happy', joy: 'poker-top-joy', stunned: 'poker-top-stunned', hurt: 'poker-top-hurt' }
   })
 ];
-
 const KENNEY_16X16_ITEMS = [
   ...[
     ['coin_bronze', 'Copper Coin', 'coin-copper', 10],
@@ -178,7 +168,6 @@ const KENNEY_16X16_ITEMS = [
     { key_color: color }
   ))
 ];
-
 const kenneyPixelPlatformerTileId = name => `kenney-pixel-platformer-16:${name}`;
 const makeKenneyPixelPlatformerDecoration = (subtype, label, tileName, composition = null) => ({
   type: 'decoration',
@@ -197,7 +186,6 @@ const makeKenneyPixelPlatformerDecoration = (subtype, label, tileName, compositi
   source: 'Kenney Pixel Platformer',
   gameModes: ['top-down']
 });
-
 // Rocky Roads slimes: left-facing walkers with the same walk speed as the
 // Kenney slimes. Walk frames 3-4 double as idle in the animation registry,
 // and the death sequence uses its last frame as the static death sprite.
@@ -218,7 +206,6 @@ const makeRockyRoadsSlime = (color, isB = false) => {
     }
   };
 };
-
 // Spike Sherpa slimes walk like the other Rocky Roads slimes. Landing on their
 // top hurts the player instead of defeating them (see engine isSpikeSherpaSlime).
 const makeRockyRoadsSpikeSherpa = (variant = '') => {
@@ -240,7 +227,6 @@ const makeRockyRoadsSpikeSherpa = (variant = '') => {
     }
   };
 };
-
 // Wall and upside-down variants of a Rocky Roads slime: the same walker turned,
 // as the Kenney wall and upside-down slimes are (makeKenney16Enemy).
 const ROCKY_ROADS_SLIME_ORIENTATIONS = {
@@ -272,7 +258,6 @@ const ROCKY_ROADS_ENEMIES = ROCKY_ROADS_ENEMY_BASES.flatMap((def) => [
   def,
   ...['wall', 'ceiling'].map((orientation) => withRockyRoadsOrientation(def, orientation))
 ]);
-
 // Rocky Roads hazards: indestructible. Each subtype is handled by
 // export/templates/rocky-roads-hazards.js.tpl. Birds have a distinct default speed per colour.
 const makeRockyRoadsHazard = ({ subtype, label, base, animationPrefix, icon, props = {} }) => ({
@@ -312,7 +297,6 @@ const ROCKY_ROADS_HAZARDS = [
   })),
   ...ROCKY_ROADS_BIRDS
 ];
-
 // Rocky Roads coins, valued like the existing Gold Coin (100) and Silver Coin (50).
 const ROCKY_ROADS_COINS = [
   { subtype: 'rr_gold_coin', label: 'Rocky Roads Gold Coin', base: 'Gold-Coin-Amigaish', score: 100 },
@@ -329,7 +313,6 @@ const ROCKY_ROADS_COINS = [
   },
   defaultTileId: `Rocky-Roads-${base}-Frame-1`, source: 'Rocky Roads'
 }));
-
 // Rocky Roads health hearts: collectibles that heal 1 HP, animated like the coins.
 const ROCKY_ROADS_HEARTS = [
   { subtype: 'rr_heart', label: 'Rocky Roads Heart', base: 'Heart-Amigaish' },
@@ -342,7 +325,6 @@ const ROCKY_ROADS_HEARTS = [
   },
   defaultTileId: `Rocky-Roads-${base}-Frame-1`, source: 'Rocky Roads'
 }));
-
 const KENNEY_PIXEL_PLATFORMER_DECORATIONS = [
   ...[
     ['grass', 'Grass', 'Grass'],
@@ -407,7 +389,6 @@ const KENNEY_PIXEL_PLATFORMER_DECORATIONS = [
     ['Sign-Top-Knob', 0, -3], ['Warning-Sign', 0, -2], ['Warning', 0, -1], ['Pole', 0, 0]
   ])
 ];
-
 const makeKenneyPixelPlatformerObstacle = (subtype, label, tileName, props = {}, parts = null) => ({
   type: 'obstacle',
   subtype,
@@ -426,7 +407,6 @@ const makeKenneyPixelPlatformerObstacle = (subtype, label, tileName, props = {},
   source: 'Kenney Pixel Platformer',
   gameModes: ['platformer', 'top-down']
 });
-
 const KENNEY_PIXEL_PLATFORMER_OBSTACLES = [
   makeKenneyPixelPlatformerObstacle('spring', 'Spring', 'Spring-Ready', {
     force: 750, state: 'ready', kenneyPixelPlatformerSpring: true,
@@ -537,7 +517,6 @@ const KENNEY_PIXEL_PLATFORMER_OBSTACLES = [
     }
   ))
 ];
-
 const KENNEY_PIXEL_PLATFORMER_ENTITIES = [
   { type: 'item', subtype: 'coin_gold', label: 'Gold Coin (Pixel Platformer)', icon: '\u{1FA99}', defaultProps: { score: 100, fxBindings: { collect: '__none__' }, kenneyPixelPlatformer: true, animationPrefix: 'kenneyPixelPlatformerCoin' }, defaultTileId: 'kenney-pixel-platformer-16:Coin-Frame-1', source: 'Kenney Pixel Platformer', gameModes: ['platformer', 'top-down'] },
   { type: 'item', subtype: 'heart', label: 'Heart (Pixel Platformer)', icon: '\u2764\uFE0F', defaultProps: { effect: 'heal', hp: 1, kenneyPixelPlatformer: true }, defaultTileId: 'kenney-pixel-platformer-16:Heart', source: 'Kenney Pixel Platformer', gameModes: ['platformer', 'top-down'] },
@@ -548,7 +527,6 @@ const KENNEY_PIXEL_PLATFORMER_ENTITIES = [
   { type: 'decoration', subtype: 'kpp_tree_trunk', label: 'Tree Trunk (Pixel Platformer)', icon: '\u{1F333}', defaultProps: { kenneyPixelPlatformer: true }, defaultTileId: 'kenney-pixel-platformer-16:Tree-Trunk-Green', source: 'Kenney Pixel Platformer', gameModes: ['top-down'] },
   ...KENNEY_PIXEL_PLATFORMER_DECORATIONS
 ];
-
 const KENNEY_16X16_BRICKS = [
   ...[
     ['grey-brick-block', 'Grey Brick Block', 'grey_brick_block'],
@@ -647,7 +625,6 @@ const KENNEY_16X16_BRICKS = [
     { jumpForce: -600, speed: 100, score: 200, animationPrefix: 'kenney16_fireball_' + color, kenney16FireballColor: color }
   ))
 ];
-
 const KENNEY_16X16_SPECIAL_OBSTACLES = [
   makeKenney16Def('obstacle', 'yellow_block_ladder', 'Yellow Ladder Block (16x16)', '\u{1FA9C}', 'yellow-block', {
     ladderHeight: 5, contents: 'ladder', kenney16SpriteSet: 'block', kenneyPixelPlatformerIndestructible: true,
@@ -688,12 +665,10 @@ const KENNEY_16X16_SPECIAL_OBSTACLES = [
     orbitSpeed: 2, score: 200, kenney16OrbitFireballColor: 'red'
   })
 ];
-
 const makeKenney16CombinedDoor = (name, keyColor, topBase, bottomTileId, topSuffix = '') => ['short', 'tall'].map(height => makeKenney16Def(
   'goalpost', 'locked_door', height[0].toUpperCase() + height.slice(1) + ' ' + name, '\u{1F512}', bottomTileId,
   { nextMapId: '', locked: true, keyColor, kenney16DoorTopTileId: topBase + '-' + height + '-top' + topSuffix }
 ));
-
 const KENNEY_16X16_COMBINED_DOORS = [
   ...makeKenney16CombinedDoor('Blue Door', 'blue', 'blue-door', 'blue-door-bottom'),
   ...makeKenney16CombinedDoor('Blue Arched Door', 'blue', 'blue-door-arched', 'blue-door-arched-bottom'),
@@ -704,7 +679,6 @@ const KENNEY_16X16_COMBINED_DOORS = [
   ...makeKenney16CombinedDoor('Locked Door', 'blue', 'door-locked', 'door-locked-bottom'),
   ...makeKenney16CombinedDoor('Locked Castle Door', 'blue', 'door-locked', 'door-locked-bottom-castle', '-castle')
 ];
-
 const KENNEY_16X16_GOALS = [
   ...['blue', 'green', 'red', 'yellow'].map(color => makeKenney16Def(
     'goalpost', 'goal_flag', color[0].toUpperCase() + color.slice(1) + ' Goal Flag', '\u{1F6A9}', color + '-flag-droop',
@@ -720,7 +694,6 @@ const KENNEY_16X16_GOALS = [
     { nextMapId: '', condition: 'none', kenney16DoorTopTileId: 'door-unlocked-' + height + '-top' + suffix }
   ))),
 ];
-
 /**
  * One palette entry. `defaultProps` is open because each family carries its own prop keys;
  * the fields below are the ones the editor, the exporter and the palette read.
@@ -750,7 +723,6 @@ export const ENTITY_DEFS = [
   { type: 'spawnpoint', subtype: 'player_yellow', label: 'Yellow player (Ooli)', icon: '\u{1F680}', defaultProps: { name: 'Ooli' }, defaultTileId: 'character_yellow_front', source: 'Kenney Platformer 1.1' },
   { type: 'spawnpoint', subtype: 'player_handheld', label: 'Handheld player', icon: '\u{1F4F1}', defaultProps: { name: 'Handheld Player' }, defaultTileId: 'HandheldPlayer_Idle', source: 'Simplified Platformer' },
   { type: 'spawnpoint', subtype: 'player_stomper', label: 'Stomper Player', icon: '\u{1F3C3}', defaultProps: { name: 'Stomper' }, defaultTileId: 'Stomper_Player_run1', source: 'Stomper' },
-  
   // Basic Walkers
   { type: 'enemy', subtype: 'clyde', label: 'Clyde', icon: '\u{1F47B}', defaultProps: { hp: 1, speed: 0.75, pattern: 'track', score: 200, stationary: false, direction: -1, drop: '' }, defaultTileId: 'clyde_a' },
   { type: 'enemy', subtype: 'slime_normal', label: 'Slime', icon: '\u{1F4A7}', defaultProps: { hp: 1, speed: 0.375, pattern: 'walk', score: 100, direction: -1, drop: '' }, defaultTileId: 'slime_normal_walk_a' },
@@ -761,22 +733,18 @@ export const ENTITY_DEFS = [
   { type: 'enemy', subtype: 'frog', label: 'Frog', icon: '\u{1F438}', defaultProps: { hp: 1, speed: 0.45, pattern: 'jump', score: 200, direction: -1, drop: '' }, defaultTileId: 'frog_idle' },
   { type: 'enemy', subtype: 'worm_normal', label: 'Worm', icon: '\u{1F41B}', defaultProps: { hp: 1, speed: 0.25, pattern: 'walk', score: 100, direction: -1, drop: '' }, defaultTileId: 'worm_normal_move_a' },
   { type: 'enemy', subtype: 'worm_ring', label: 'Worm (Ring)', icon: '\u{1F48D}', defaultProps: { hp: 1, speed: 0.25, pattern: 'walk', score: 150, direction: -1, drop: '' }, defaultTileId: 'worm_ring_move_a' },
-
   // Flying-type
   { type: 'enemy', subtype: 'bee', label: 'Bee', icon: '\u{1F41D}', defaultProps: { hp: 1, speed: 0.5, pattern: 'fly', score: 200, direction: -1, drop: '' }, defaultTileId: 'bee_a' },
   { type: 'enemy', subtype: 'fly', label: 'Fly', icon: '\u{1FAB0}', defaultProps: { hp: 1, speed: 0.625, pattern: 'fly', score: 200, direction: -1, drop: '' }, defaultTileId: 'fly_a' },
   { type: 'enemy', subtype: 'stomper_walker', label: 'Stomper Walker', icon: '\u{1F47E}', defaultProps: { hp: 1, speed: 1.5, pattern: 'walk', score: 100, direction: -1, drop: '' }, defaultTileId: 'Stomper_Walking_walk1' },
   { type: 'enemy', subtype: 'stomper_flyer', label: 'Stomper Flyer', icon: '\u{1F47E}', defaultProps: { hp: 1, speed: 2, pattern: 'fly', score: 200, direction: -1, drop: '' }, defaultTileId: 'Stomper_Flying_flying1' },
-
   // Aquatic
   { type: 'enemy', subtype: 'fish_blue', label: 'Blue Fish', icon: '\u{1F41F}', defaultProps: { hp: 1, speed: 0.25, pattern: 'patrol', score: 100, drop: '' }, defaultTileId: 'fish_blue_swim_a' },
   { type: 'enemy', subtype: 'fish_yellow', label: 'Yellow Fish', icon: '\u{1F420}', defaultProps: { hp: 1, speed: 0.5, pattern: 'patrol', score: 150, drop: '' }, defaultTileId: 'fish_yellow_swim_a' },
   { type: 'enemy', subtype: 'fish_purple', label: 'Purple Fish', icon: '\u{1F421}', defaultProps: { hp: 1, pattern: 'attack', score: 200, drop: '' }, defaultTileId: 'fish_purple_up' },
-
   // Spiny-type (Hurt when jumping on)
   { type: 'enemy', subtype: 'slime_spike', label: 'Slime Spike', icon: '\u{1F335}', defaultProps: { hp: 1, speed: 0.375, pattern: 'walk', score: 200, direction: -1, drop: '' }, defaultTileId: 'slime_spike_walk_a' },
   { type: 'enemy', subtype: 'slime_fire', label: 'Fire Slime', icon: '\u{1F525}', defaultProps: { hp: 1, speed: 0.45, pattern: 'walk', score: 250, direction: -1, drop: '' }, defaultTileId: 'slime_fire_walk_a' },
-
   // Koopa-type (Shells)
   { type: 'enemy', subtype: 'snail', label: 'Snail', icon: '\u{1F40C}', defaultProps: { hp: 2, speed: 0.2, pattern: 'walk', score: 300, direction: -1, drop: '' }, defaultTileId: 'snail_walk_a' },
   { type: 'enemy', subtype: 'snail_wall', label: 'Wall Snail', icon: '\u{1F40C}', rotation: 90, defaultProps: { hp: 2, speed: 0.2, pattern: 'wall_vertical', score: 400, direction: 1, drop: '' }, defaultTileId: 'snail_walk_a' },
@@ -787,20 +755,16 @@ export const ENTITY_DEFS = [
   ...KENNEY_16X16_ENEMIES,
   ...ROCKY_ROADS_ENEMIES,
   ...KENNEY_16X16_SEGMENTED_ENEMIES,
-
   // Piranha-type (Stationary/Plant)
   { type: 'enemy', subtype: 'barnacle', label: 'Barnacle', icon: '\u{1F9B7}', defaultProps: { hp: 1, pattern: 'static', score: 200, drop: '' }, defaultTileId: 'barnacle_attack_a' },
-
   // Thwimp-type
   { type: 'enemy', subtype: 'slime_block', label: 'Slime Block', icon: '\u{1F9CA}', defaultProps: { hp: 1, speed: 0.5, pattern: 'jump', score: 300, direction: -1, drop: '' }, defaultTileId: 'slime_block_walk_a' },
-
   // Items - Coins
   ...KENNEY_16X16_ITEMS,
   ...KENNEY_PIXEL_PLATFORMER_ENTITIES,
   { type: 'item', subtype: 'coin_gold', label: 'Gold Coin', icon: '\u{1FA99}', defaultProps: { score: 100 }, defaultTileId: 'coin_gold' },
   { type: 'item', subtype: 'coin_silver', label: 'Silver Coin', icon: '\u{1FA99}', defaultProps: { score: 50 }, defaultTileId: 'coin_silver' },
   { type: 'item', subtype: 'coin_bronze', label: 'Bronze Coin', icon: '\u{1FA99}', defaultProps: { score: 10 }, defaultTileId: 'coin_bronze' },
-  
   // Items - Gems (Dragon Coins / Special)
   { type: 'item', subtype: 'gem_blue', label: 'Blue Gem', icon: '\u{1F48E}', defaultProps: { score: 500, collect_set: true }, defaultTileId: 'gem_blue' },
   { type: 'item', subtype: 'gem_green', label: 'Green Gem', icon: '\u{1F48E}', defaultProps: { score: 500, collect_set: true }, defaultTileId: 'gem_green' },
@@ -808,11 +772,9 @@ export const ENTITY_DEFS = [
   { type: 'item', subtype: 'gem_yellow', label: 'Yellow Gem', icon: '\u{1F48E}', defaultProps: { score: 500, collect_set: true }, defaultTileId: 'gem_yellow' },
   { type: 'item', subtype: 'stomper_gem', label: 'Stomper Gem', icon: '\u{1F48E}', defaultProps: { score: 200 }, defaultTileId: 'Stomper_Object_gems_gem1', source: 'Stomper' },
   { type: 'item', subtype: 'stomper_sapphire', label: 'Stomper Sapphire', icon: '\u{1F48E}', defaultProps: { score: 500 }, defaultTileId: 'Stomper_Object_star_zaphire1', source: 'Stomper' },
-  
   ...ROCKY_ROADS_COINS,
   ...ROCKY_ROADS_HEARTS,
   ...ROCKY_ROADS_HAZARDS,
-
   // Items - Powerups
   { type: 'item', subtype: 'heart', label: 'Heart (+HP)', icon: '\u2764\uFE0F', defaultProps: { effect: 'heal', hp: 1 }, defaultTileId: 'heart' },
   { type: 'item', subtype: 'rr_banana', label: 'Rocky Roads Banana', icon: '\u{1F34C}', defaultProps: { effect: 'heal', hp: 2 }, defaultTileId: 'Rocky-Roads-Banana-Amigaish', source: 'Rocky Roads' },
@@ -822,25 +784,21 @@ export const ENTITY_DEFS = [
   { type: 'item', subtype: 'rr_apple_b', label: 'Rocky Roads Apple B', icon: '\u{1F34E}', defaultProps: { effect: 'heal', hp: 1 }, defaultTileId: 'Rocky-Roads-Apple-Amigaish-B', source: 'Rocky Roads' },
   { type: 'item', subtype: 'star', label: 'Star (Invinc)', icon: '\u2B50', defaultProps: { effect: 'invincible', duration: 10 }, defaultTileId: 'star' },
   { type: 'item', subtype: 'bomb', label: 'Bomb', icon: '\u{1F4A3}', defaultProps: { effect: 'explode' }, defaultTileId: 'bomb' },
-  
   // Items - Keys
   { type: 'item', subtype: 'key_blue', label: 'Blue Key', icon: '\u{1F511}', defaultProps: { key_color: 'blue' }, defaultTileId: 'key_blue' },
   { type: 'item', subtype: 'key_green', label: 'Green Key', icon: '\u{1F511}', defaultProps: { key_color: 'green' }, defaultTileId: 'key_green' },
   { type: 'item', subtype: 'key_red', label: 'Red Key', icon: '\u{1F511}', defaultProps: { key_color: 'red' }, defaultTileId: 'key_red' },
   { type: 'item', subtype: 'key_yellow', label: 'Yellow Key', icon: '\u{1F511}', defaultProps: { key_color: 'yellow' }, defaultTileId: 'key_yellow' },
-
   // Items - Legacy/Misc
   { type: 'item', subtype: 'mushroom', label: 'Mushroom', icon: '\u{1F344}', defaultProps: { score: 1000, effect: 'grow' }, defaultTileId: 'generic-platformer:Mushroom-Small' },
   { type: 'item', subtype: 'fire_flower', label: 'Fire Flower', icon: '\u{1F338}', defaultProps: { score: 1000, effect: 'fire' }, defaultTileId: 'generic-platformer:Flower' },
   { type: 'item', subtype: '1up', label: '1-Up', icon: '\u{1F49A}', defaultProps: { score: 0, effect: 'extra_life' }, defaultTileId: 'green-mushroom-small' },
-
   // NPCs
   { type: 'npc', subtype: 'friendly', label: 'NPC (Friendly)', icon: '\u{1F4AC}', defaultProps: { name: 'NPC', dialogue: 'Hello!' } },
   { type: 'npc', subtype: 'shopkeeper', label: 'Shopkeeper', icon: '\u{1F6D2}', defaultProps: { name: 'Shop', dialogue: 'Welcome to my shop!' } },
   { type: 'npc', subtype: 'rr_cloud_move_1', label: 'Rocky Roads Cloud 1 (Movement NPC)', icon: '\u2601\uFE0F', defaultTileId: 'Rocky-Roads-Clouds-Frame-1', movementNpc: true, defaultProps: { movement: true, direction: 'right', speed: 1 } },
   { type: 'npc', subtype: 'rr_cloud_move_2', label: 'Rocky Roads Cloud 2 (Movement NPC)', icon: '\u2601\uFE0F', defaultTileId: 'Rocky-Roads-Clouds-Frame-2', movementNpc: true, defaultProps: { movement: true, direction: 'right', speed: 1 } },
   { type: 'npc', subtype: 'rr_cloud_move_3', label: 'Rocky Roads Cloud 3 (Movement NPC)', icon: '\u2601\uFE0F', defaultTileId: 'Rocky-Roads-Clouds-Frame-3', movementNpc: true, defaultProps: { movement: true, direction: 'right', speed: 1 } },
-
   // Goalposts
   ...KENNEY_16X16_GOALS,
   ...['Door-1', 'Door-2', 'Door-Industrial', 'Door-Industrial-Open'].map(name => ({
@@ -861,7 +819,6 @@ export const ENTITY_DEFS = [
   { type: 'goalpost', subtype: 'paired_door', label: 'Paired Door', icon: '\u{1F6AA}', defaultProps: { pairId: '' }, defaultTileId: 'door_closed_top' },
   { type: 'goalpost', subtype: 'exit_sign', label: 'Exit Sign', icon: '\u{1FAA7}', defaultProps: { nextMapId: '', condition: 'none' }, defaultTileId: 'sign_exit' },
   { type: 'goalpost', subtype: 'stomper_door', label: 'Stomper Warp Door', icon: '\u{1F6AA}', defaultProps: { nextMapId: '', condition: 'none', requiredGems: 3 }, defaultTileId: 'Stomper_Object_door_door', source: 'Stomper' },
-
   // Visual-only terrain decorations. These are entities so they can use the
   // layer's placement modes without affecting the tile collision grid.
   { type: 'decoration', subtype: 'snow', label: 'Snow', icon: '\u2744\uFE0F', defaultProps: {}, defaultTileId: 'snow', decorationSource: 'Kenney Platformer 1.1' },
@@ -909,7 +866,6 @@ export const ENTITY_DEFS = [
   { type: 'decoration', subtype: 'rr_trunk', label: 'Rocky Roads Tree Trunk', icon: '\u{1FAB5}', defaultProps: {}, defaultTileId: 'Rocky-Roads-tree-trunk-Amigaish', decorationSource: 'Rocky Roads' },
   { type: 'decoration', subtype: 'rr_trunk_2', label: 'Rocky Roads Tree Trunk 2', icon: '\u{1FAB5}', defaultProps: {}, defaultTileId: 'Rocky-Roads-tree-trunk-Amigaish-2', decorationSource: 'Rocky Roads' },
   { type: 'decoration', subtype: 'rr_trunk_b', label: 'Rocky Roads Tree Trunk B', icon: '\u{1FAB5}', defaultProps: {}, defaultTileId: 'Rocky-Roads-tree-trunk-Amigaish-B', decorationSource: 'Rocky Roads' },
-
   // Logic & Utility
   { type: 'logic', subtype: 'water', label: 'Water', icon: '\u{1F4A7}', editorIcon: 'assets/editor-water.svg', defaultProps: {} },
   { type: 'logic', subtype: 'enemy_spawner', label: 'Enemy Spawner', icon: '\u2699\uFE0F', defaultProps: { enemyType: 'slime_normal', interval: 5.0, maxSpawn: 5 } },
@@ -919,7 +875,6 @@ export const ENTITY_DEFS = [
   { type: 'logic', subtype: 'player_wrap_h', label: 'Player Wrap H', icon: '\u2194\uFE0F', defaultProps: { pairId: '' } },
   { type: 'logic', subtype: 'player_wrap_v', label: 'Player Wrap V', icon: '\u2195\uFE0F', defaultProps: { pairId: '' } },
   { type: 'logic', subtype: 'turn_around', label: 'Enemy Turn-Around', icon: '\u{1F504}', defaultProps: { } },
-
   // Obstacles (Interactive/Non-collectible)
   ...KENNEY_16X16_BRICKS,
   ...KENNEY_16X16_SPECIAL_OBSTACLES,
@@ -1009,29 +964,22 @@ export const ENTITY_DEFS = [
     defaultProps: { triggerRange: 4, score: 500, dropDirection: direction }, defaultTileId: 'bricks_grey'
   })),
   { type: 'obstacle', subtype: 'track_saw', label: 'Track Saw', icon: '\u2699\uFE0F', defaultProps: { speed: 3.0, direction: 1 }, defaultTileId: 'saw_a' },
-
   // Grey Brick with Spike + Chain (4 rotations)
   { type: 'obstacle', subtype: 'falling_brick_spike', label: 'Grey Brick Spike (Down)', icon: '\u{1F4A2}', dropDirection: 'down', defaultProps: { triggerRange: 4, dropDirection: 'down', score: 500 }, defaultTileId: 'bricks_grey' },
   { type: 'obstacle', subtype: 'falling_brick_spike', label: 'Grey Brick Spike (Up)', icon: '\u{1F4A2}', dropDirection: 'up', defaultProps: { triggerRange: 4, dropDirection: 'up', score: 500 }, defaultTileId: 'bricks_grey' },
   { type: 'obstacle', subtype: 'falling_brick_spike', label: 'Grey Brick Spike (Left)', icon: '\u{1F4A2}', dropDirection: 'left', defaultProps: { triggerRange: 4, dropDirection: 'left', score: 500 }, defaultTileId: 'bricks_grey' },
   { type: 'obstacle', subtype: 'falling_brick_spike', label: 'Grey Brick Spike (Right)', icon: '\u{1F4A2}', dropDirection: 'right', defaultProps: { triggerRange: 4, dropDirection: 'right', score: 500 }, defaultTileId: 'bricks_grey' },
-
   // Fireball (jumps out of lava)
   { type: 'obstacle', subtype: 'lava_fireball', label: 'Lava Fireball', icon: '\u{1F525}', defaultProps: { jumpForce: -600, speed: 100, score: 200, jumpDistance: 3 }, defaultTileId: 'fireball' },
-
   // Grey Brick Block with circling fireball
   { type: 'obstacle', subtype: 'brick_fireball', label: 'Grey Brick + Fireball', icon: '\u{1F525}', defaultProps: { orbitSpeed: 2, score: 200 }, defaultTileId: 'bricks_grey' },
-
   // Ladder-inside-Yellow-Block
   { type: 'obstacle', subtype: 'yellow_block_ladder', label: 'Yellow Block (Ladder)', icon: '\u{1F9FB}', defaultProps: { ladderHeight: 5, contents: 'ladder' }, defaultTileId: 'block_yellow' },
-
   // Invisible Player Warp Entities
   { type: 'logic', subtype: 'invisible_warp', label: 'Invisible Player Warp', icon: '\u{1F3C3}', defaultProps: { targetLevelId: '' } },
   { type: 'logic', subtype: 'invisible_paired_warp', label: 'Invisible Paired Warp', icon: '\u{1F3C3}', defaultProps: { pairId: '' } },
-
   // Falling Grey Block
   { type: 'obstacle', subtype: 'falling_grey_block', label: 'Falling Grey Block', icon: '\u{1FAA8}', defaultProps: { triggerRange: 4, score: 0 }, defaultTileId: 'bricks_grey' },
-
   // Destroyable Blocks & Crates
   { type: 'obstacle', subtype: 'grey_brick_block', label: 'Grey Brick Block', icon: '\u{1F9F1}', defaultProps: { score: 0 }, defaultTileId: 'bricks_grey' },
   { type: 'obstacle', subtype: 'brown_brick_block', label: 'Brown Brick Block', icon: '\u{1F9F1}', defaultProps: { score: 0 }, defaultTileId: 'bricks_brown' },
@@ -1041,50 +989,41 @@ export const ENTITY_DEFS = [
   { type: 'obstacle', subtype: 'brown_planks_crate', label: 'Brown Planks Crate', icon: '\u{1F4E6}', defaultProps: { score: 0, contents: '' }, defaultTileId: 'block_planks' },
   { type: 'obstacle', subtype: 'brown_crate', label: 'Brown Crate', icon: '\u{1F4E6}', defaultProps: { score: 0, contents: '' }, defaultTileId: 'block_empty' },
   { type: 'obstacle', subtype: 'brown_warning_crate', label: 'Brown Warning Crate', icon: '\u{26A0}\uFE0F', defaultProps: { score: 0, enemyType: 'slime_normal' }, defaultTileId: 'block_empty_warning' },
-
   // Hill Bully
   { type: 'enemy', subtype: 'hill_bully', label: 'Hill Bully', icon: '\u{26F0}\uFE0F', defaultProps: { hp: 3, speed: 0.375, pattern: 'track', score: 500, direction: -1, drop: '' }, defaultTileId: 'hill_top' },
-
   { type: 'obstacle', subtype: 'lever', label: 'Lever', icon: '\u{1F579}\uFE0F', defaultProps: { position: 'middle', validPositions: ['middle','left','right'], targetFlag: '', behavior: 'rotate_level', targetConveyorId: '', conveyorTurnDirection: 'clockwise', rotationDegrees: 90, rotationDirection: 'clockwise' }, defaultTileId: 'lever' },
   { type: 'obstacle', subtype: 'switch', label: 'Blue Switch', icon: '\u{1F518}', defaultProps: { color: 'blue', pressed: false, targetFlag: '', persistent: false, behavior: 'switch_blocks', rotationDegrees: 90, rotationDirection: 'clockwise' }, defaultTileId: 'switch_blue' },
   { type: 'obstacle', subtype: 'switch', label: 'Green Switch', icon: '\u{1F518}', defaultProps: { color: 'green', pressed: false, targetFlag: '', persistent: false, behavior: 'switch_blocks', rotationDegrees: 90, rotationDirection: 'clockwise' }, defaultTileId: 'switch_green' },
   { type: 'obstacle', subtype: 'switch', label: 'Red Switch', icon: '\u{1F518}', defaultProps: { color: 'red', pressed: false, targetFlag: '', persistent: false, behavior: 'switch_blocks', rotationDegrees: 90, rotationDirection: 'clockwise' }, defaultTileId: 'switch_red' },
   { type: 'obstacle', subtype: 'switch', label: 'Yellow Switch', icon: '\u{1F518}', defaultProps: { color: 'yellow', pressed: false, targetFlag: '', persistent: false, behavior: 'switch_blocks', rotationDegrees: 90, rotationDirection: 'clockwise' }, defaultTileId: 'switch_yellow' },
-
   { type: 'obstacle', subtype: 'spring', label: 'Spring (Up)', icon: '\u2B06\uFE0F', defaultProps: { force: 750, state: 'ready' }, defaultTileId: 'spring' },
   { type: 'obstacle', subtype: 'spring', label: 'Spring (Right)', icon: '\u27A1\uFE0F', defaultProps: { force: 10000, state: 'ready' }, defaultTileId: 'spring_rot90' },
   { type: 'obstacle', subtype: 'spring', label: 'Spring (Down)', icon: '\u2B07\uFE0F', defaultProps: { force: 750, state: 'ready' }, defaultTileId: 'spring_rot180' },
   { type: 'obstacle', subtype: 'spring', label: 'Spring (Left)', icon: '\u2B05\uFE0F', defaultProps: { force: 10000, state: 'ready' }, defaultTileId: 'spring_rot270' },
-
   // Conveyor belts (4 rotations; unrotated = RIGHT; rot90=DOWN, rot180=LEFT, rot270=UP)
   { type: 'obstacle', subtype: 'conveyor', label: 'Conveyor (Right)', icon: '\u27A1\uFE0F', defaultProps: { speed: 80 }, defaultTileId: 'conveyor' },
   { type: 'obstacle', subtype: 'conveyor', label: 'Conveyor (Down)', icon: '\u2B07\uFE0F', defaultProps: { speed: 80 }, defaultTileId: 'conveyor_rot90' },
   { type: 'obstacle', subtype: 'conveyor', label: 'Conveyor (Left)', icon: '\u2B05\uFE0F', defaultProps: { speed: 80 }, defaultTileId: 'conveyor_rot180' },
   { type: 'obstacle', subtype: 'conveyor', label: 'Conveyor (Up)', icon: '\u2B06\uFE0F', defaultProps: { speed: 80 }, defaultTileId: 'conveyor_rot270' },
-
   // Custom Obstacles
   { type: 'obstacle', subtype: 'custom_lever', label: 'Custom Lever', icon: '\u{1F6E0}\uFE0F', defaultProps: { isCustom: true, position: 'middle', validPositions: ['middle','left','right'], behavior: 'rotate_level', targetConveyorId: '', conveyorTurnDirection: 'clockwise', rotationDegrees: 90, rotationDirection: 'clockwise' } },
   { type: 'obstacle', subtype: 'custom_switch', label: 'Custom Switch', icon: '\u{1F6E0}\uFE0F', defaultProps: { isCustom: true, color: 'custom', pressed: false, persistent: false, behavior: 'switch_blocks', rotationDegrees: 90, rotationDirection: 'clockwise' } },
-
   // R103: Switch-Toggle Blocks
   { type: 'obstacle', subtype: 'switch_block_red', label: 'Red Switch Block', icon: '\u{1F534}', defaultProps: { switchColor: 'red', solid: false }, defaultTileId: 'block_switch_red_dashed' },
   { type: 'obstacle', subtype: 'switch_block_yellow', label: 'Yellow Switch Block', icon: '\u{1F7E1}', defaultProps: { switchColor: 'yellow', solid: false }, defaultTileId: 'block_switch_yellow_dashed' },
   { type: 'obstacle', subtype: 'switch_block_blue', label: 'Blue Switch Block', icon: '\u{1F535}', defaultProps: { switchColor: 'blue', solid: false }, defaultTileId: 'block_switch_blue_dashed' },
   { type: 'obstacle', subtype: 'switch_block_green', label: 'Green Switch Block', icon: '\u{1F7E2}', defaultProps: { switchColor: 'green', solid: false }, defaultTileId: 'block_switch_green_dashed' },
-
   // Lock Blocks
   { type: 'obstacle', subtype: 'lock_block_yellow', label: 'Yellow Lock Block', icon: '\u{1F512}', defaultProps: { locked: true, keyColor: 'yellow' }, defaultTileId: 'lock_yellow' },
   { type: 'obstacle', subtype: 'lock_block_blue', label: 'Blue Lock Block', icon: '\u{1F512}', defaultProps: { locked: true, keyColor: 'blue' }, defaultTileId: 'lock_blue' },
   { type: 'obstacle', subtype: 'lock_block_green', label: 'Green Lock Block', icon: '\u{1F512}', defaultProps: { locked: true, keyColor: 'green' }, defaultTileId: 'lock_green' },
   { type: 'obstacle', subtype: 'lock_block_red', label: 'Red Lock Block', icon: '\u{1F512}', defaultProps: { locked: true, keyColor: 'red' }, defaultTileId: 'lock_red' },
-
   // R30.3/R36.5: Particle Emitters
   { type: 'particle', subtype: 'fire', label: 'Fire', icon: '\u{1F525}', defaultProps: { particleType: 'fire', emitRate: 30, lifetime: 0.8, speedMin: 20, speedMax: 60, angleMin: 250, angleMax: 290, gravity: -80, sizeStart: 0.6, sizeEnd: 0.1, colorStart: '#ff6600', colorEnd: '#ff000033', count: 50 } },
   { type: 'particle', subtype: 'smoke', label: 'Smoke', icon: '\u{1F4A8}', defaultProps: { particleType: 'smoke', emitRate: 10, lifetime: 2.0, speedMin: 10, speedMax: 30, angleMin: 240, angleMax: 300, gravity: -20, sizeStart: 0.3, sizeEnd: 0.8, colorStart: '#88888888', colorEnd: '#88888800', count: 30 } },
   { type: 'particle', subtype: 'sparkle', label: 'Sparkles', icon: '\u2728', defaultProps: { particleType: 'sparkle', emitRate: 20, lifetime: 1.0, speedMin: 30, speedMax: 80, angleMin: 0, angleMax: 360, gravity: 50, sizeStart: 0.2, sizeEnd: 0.0, colorStart: '#ffffff', colorEnd: '#ffff0088', count: 40 } },
   { type: 'particle', subtype: 'custom', label: 'Custom Emitter', icon: '\u{1F387}', defaultProps: { particleType: 'custom', emitRate: 15, lifetime: 1.5, speedMin: 15, speedMax: 45, angleMin: 0, angleMax: 360, gravity: 0, sizeStart: 0.4, sizeEnd: 0.0, colorStart: '#00aaff', colorEnd: '#00aaff00', count: 40 } },
 ];
-
 // Expose each retained terrain tile exactly once, keeping specialized entities above.
 const STOMPER_TERRAIN_ENTITY_TILES = ["Stomper_Terrain_1_1","Stomper_Terrain_1_4","Stomper_Terrain_1_5","Stomper_Terrain_1_6","Stomper_Terrain_1_7","Stomper_Terrain_1_8","Stomper_Terrain_2_1","Stomper_Terrain_2_2","Stomper_Terrain_2_4","Stomper_Terrain_2_5","Stomper_Terrain_2_6","Stomper_Terrain_2_8","Stomper_Terrain_3_1","Stomper_Terrain_3_2","Stomper_Terrain_3_3","Stomper_Terrain_3_4","Stomper_Terrain_3_5","Stomper_Terrain_3_6","Stomper_Terrain_3_8","Stomper_Terrain_4_1","Stomper_Terrain_4_2","Stomper_Terrain_4_3","Stomper_Terrain_4_4","Stomper_Terrain_4_5","Stomper_Terrain_4_6","Stomper_Terrain_4_7","Stomper_Terrain_4_8","Stomper_Terrain_slime-block","Stomper_Terrain_spike-block","Stomper_Terrain_spikes_out"];
 for (const tileId of STOMPER_TERRAIN_ENTITY_TILES) {
@@ -1097,7 +1036,6 @@ for (const tileId of STOMPER_TERRAIN_ENTITY_TILES) {
     defaultProps: { solid: !empty, score: 0 }
   });
 }
-
 // RR65.7: every obstacle without a directional variant gets 90, 180 and 270 degree art variants.
 // Variants keep the base subtype and differ only by artRotation, which only drawing code reads.
 // Physics and hurt boxes never read artRotation, so directional hazards keep the side they point to.
@@ -1109,7 +1047,6 @@ for (const def of ENTITY_DEFS.filter(def => ART_TURN_TYPES.includes(def.type) &&
     ENTITY_DEFS.push({ ...def, label: `${def.label} (${turn}\u00B0)`, artRotation: turn, defaultProps: { ...def.defaultProps } });
   }
 }
-
 export function entitySource(def, tileLookup = null) {
   const declaredSource = def.source || def.decorationSource;
   if (declaredSource) return declaredSource === 'Stomper Enemies' ? 'Stomper' : declaredSource;
@@ -1123,13 +1060,11 @@ export function entitySource(def, tileLookup = null) {
       ? 'Generic'
       : ['item', 'obstacle', 'goalpost'].includes(def.type) ? 'Kenney Platformer 1.1' : 'Other';
 }
-
 export function entityModes(def) {
   if (Array.isArray(def.gameModes)) return def.gameModes;
   if (['decoration', 'item', 'npc', 'spawnpoint'].includes(def.type)) return ['platformer', 'top-down'];
   return ['platformer'];
 }
-
 export function getEntityPreviewParts(def) {
   const props = def.defaultProps || {};
   if (props.kenneyPixelPlatformerParts?.length) return props.kenneyPixelPlatformerParts;
@@ -1148,17 +1083,14 @@ export function getEntityPreviewParts(def) {
   }
   return null;
 }
-
 function EntityCard({ def, isSelected, onClick, tileLookup }) {
   const canvasRef = useRef(null);
-
   useEffect(() => {
     const el = canvasRef.current;
     if (!el || !def.defaultTileId) return;
     const ctx = el.getContext('2d');
     ctx.imageSmoothingEnabled = false;
     ctx.clearRect(0, 0, 44, 44);
-    
     let found = false;
     const drawPreviewTile = (match, x, y, size, rotation = 0, flipY = false) => {
       const { sprite, tile } = match;
@@ -1268,7 +1200,6 @@ function EntityCard({ def, isSelected, onClick, tileLookup }) {
         found = true;
       }
     }
-    
     if (!found) {
       if (isSwitchBlockPreview) {
         const colors = { red: '#ff4444', yellow: '#ffdd00', blue: '#9fe6ff', green: '#44ff44' };
@@ -1288,7 +1219,6 @@ function EntityCard({ def, isSelected, onClick, tileLookup }) {
       }
     }
   }, [def, tileLookup]);
-
   return html`
     <div 
       class=${`entity-card ${isSelected ? 'selected' : ''}`}
@@ -1307,7 +1237,6 @@ function EntityCard({ def, isSelected, onClick, tileLookup }) {
     </div>
   `;
 }
-
 const PALETTE_TYPE_FILTERS = [
   ['spawnpoint', 'Player Spawn Points'], ['enemy', 'Enemies'], ['item', 'Collectibles'], ['decoration', 'Decorations'],
   ['goalpost', 'Goal Posts'], ['logic', 'Logic'], ['particle', 'Particle Emitters']
@@ -1320,7 +1249,6 @@ function paletteTurn(def) {
   const turn = Number(def.rotation) || PALETTE_SPIKE_TURN[def.defaultProps?.spikeDirection] || (fireball ? PALETTE_FIREBALL_TURN[fireball[1]] : 0) || Number(def.artRotation) || 0;
   return ((turn % 360) + 360) % 360;
 }
-
 export function EntitiesPanel({ context = 'platformer', onSelectEntity }) {
   const [search, setSearch] = useState('');
   const [selectedDefinition, setSelectedDefinition] = useState(state.selectedEntityDef || null);
@@ -1329,18 +1257,14 @@ export function EntitiesPanel({ context = 'platformer', onSelectEntity }) {
   const [rotationFilter, setRotationFilter] = useState('all');
   const [modeFilter, setModeFilter] = useState(() => context === 'overworld' ? 'top-down' : 'all');
   const [updateTrigger, setUpdateTrigger] = useState(0);
-
   useEffect(() => {
     // Rerender when sprites are loaded so previews appear
     const unsub = events.on('sprites-changed', () => setUpdateTrigger(t => t + 1));
     const unsubMap = events.on('map-changed', () => setUpdateTrigger(t => t + 1));
-    
     // Check if sprites are already loaded
     if (state.sprites.length > 0) setUpdateTrigger(t => t + 1);
-    
     return () => { unsub(); unsubMap(); };
   }, []);
-
   const tileLookup = useMemo(() => {
     const lookup = new Map();
     for (const sprite of state.sprites) {
@@ -1351,7 +1275,6 @@ export function EntitiesPanel({ context = 'platformer', onSelectEntity }) {
     }
     return lookup;
   }, [updateTrigger, state.sprites, state.sprites.length]);
-
   const sectionLabels = { spawnpoint: 'Spawn Points', enemy: 'Enemies', item: 'Collectibles', obstacle: 'Obstacles', npc: 'NPCs', goalpost: 'Goal Posts', decoration: 'Decorations', particle: 'Particle Emitters', logic: 'Logic' };
   const sourceOptions = [...new Set(ENTITY_DEFS.map(def => entitySource(def, tileLookup)))].sort((a, b) => a.localeCompare(b));
   const matchesFilters = def => {
@@ -1369,7 +1292,6 @@ export function EntitiesPanel({ context = 'platformer', onSelectEntity }) {
     if (!matchesFilters(def)) continue;
     (sections[def.type] ||= []).push(def);
   }
-
   const onSelect = def => {
     setSelectedDefinition(def);
     if (onSelectEntity) {
@@ -1381,7 +1303,6 @@ export function EntitiesPanel({ context = 'platformer', onSelectEntity }) {
     /** @type {NodeListOf<HTMLElement>} */ (document.querySelectorAll('.tool-btn')).forEach(button => button.classList.toggle('active', button.dataset.tool === 'draw'));
     events.emit('tool-changed', 'draw');
   };
-
   const renderCards = defs => defs.map(def => html`
     <${EntityCard}
       key=${def.label + def.subtype}
@@ -1391,7 +1312,6 @@ export function EntitiesPanel({ context = 'platformer', onSelectEntity }) {
       tileLookup=${tileLookup}
     />
   `);
-
   return html`
     <div style="max-width:900px">
       <h2 style="margin-bottom:8px;font-size:15px;">Entity Palette</h2>
@@ -1421,7 +1341,6 @@ export function EntitiesPanel({ context = 'platformer', onSelectEntity }) {
       <input type="text" placeholder="Search entities..." value=${search}
         onInput=${event => setSearch(event.target.value.toLowerCase())}
         style="width:100%;background:var(--surface2);border:1px solid var(--border);color:var(--text);padding:5px 10px;border-radius:4px;margin-bottom:12px;font-size:12px;" />
-
       ${Object.entries(sections).map(([type, defs]) => {
         if (['decoration', 'enemy', 'spawnpoint', 'obstacle', 'goalpost', 'item'].includes(type)) {
           const grouped = new Map();

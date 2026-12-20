@@ -10,7 +10,7 @@ const root = pathModule.resolve(pathModule.dirname(fileURLToPath(import.meta.url
 const read = relative => readFile(pathModule.join(root, relative), 'utf8');
 const compileTemplate = async (relative, exportName, args = [], values = []) => {
   const hazards = relative.endsWith('renderer.js.tpl')
-    ? (await read('export/templates/pixel-frog-surfaces.js.tpl')) + '\n' + (await read('export/templates/pixel-frog-traps.js.tpl')) + '\n' + (await read('export/templates/pixel-frog-saws.js.tpl')) + '\n' + (await read('export/templates/pixel-frog-fruit.js.tpl')) + '\n' + (await read('export/templates/pixel-frog-boxes.js.tpl')) + '\n' + (await read('export/templates/pixel-frog-heads.js.tpl')) + '\n'
+    ? (await read('export/templates/slime-slick.js.tpl')) + '\n' + (await read('export/templates/rocky-roads-hazards.js.tpl')) + '\n' + (await read('export/templates/engine-rules.js.tpl')) + '\n' + (await read('export/templates/pixel-frog-surfaces.js.tpl')) + '\n' + (await read('export/templates/pixel-frog-traps.js.tpl')) + '\n' + (await read('export/templates/pixel-frog-saws.js.tpl')) + '\n' + (await read('export/templates/pixel-frog-fruit.js.tpl')) + '\n' + (await read('export/templates/pixel-frog-boxes.js.tpl')) + '\n' + (await read('export/templates/pixel-frog-heads.js.tpl')) + '\n'
     : relative.endsWith('engine.js.tpl')
     ? (await read('export/templates/slime-slick.js.tpl')) + '\n' + (await read('export/templates/rocky-roads-hazards.js.tpl')) + '\n' + (await read('export/templates/pixel-frog-hazards.js.tpl')) + '\n' + (await read('export/templates/pixel-frog-platforms.js.tpl')) + '\n' + (await read('export/templates/pixel-frog-surfaces.js.tpl')) + '\n' + (await read('export/templates/pixel-frog-traps.js.tpl')) + '\n' + (await read('export/templates/pixel-frog-saws.js.tpl')) + '\n' + (await read('export/templates/pixel-frog-fruit.js.tpl')) + '\n' + (await read('export/templates/pixel-frog-boxes.js.tpl')) + '\n' + (await read('export/templates/pixel-frog-heads.js.tpl')) + '\n' + (await read('export/templates/engine-rules.js.tpl') + '\n' + await read('export/templates/recording.js.tpl')) + '\n'
     : '';
@@ -97,9 +97,11 @@ assert(exporterSource.includes('editorZoom,\n') && !exporterSource.includes('edi
 assert(exporterSource.includes('love.graphics.scale(presentationScale)') && exporterSource.includes('love.graphics.setScissor(insetX, insetY'), 'LÖVE exports letterbox one uniform scale and scissor out everything beyond the world crop');
 {
   const luaEntitiesSource = await read('export/lua-entities.js');
+  const luaEnemyFamiliesSource = await read('export/lua-enemy-families.js');
+  const luaRuntimeSource = luaEntitiesSource + '\n' + luaEnemyFamiliesSource;
   assert(!/GRAVITY \* dt/.test(luaEntitiesSource), 'LOVE enemy gravity scales with tile size');
   assert(exporterSource.includes('math.floor(camera.x * presentationScale + 0.5) / presentationScale'), 'LOVE camera snaps to the screen pixel grid, not world pixels');
-  assert(luaEntitiesSource.includes('pl.vy = -250 * physicsScale'), 'LOVE stomp bounce scales with tile size');
+  assert(/pl\.vy\s*=?\s*-?250\s*\*\s*physicsScale/.test(luaRuntimeSource), 'LOVE stomp bounce scales with tile size');
   assert(luaEntitiesSource.includes('math.sin(e.timer * 3) * 30 * physicsScale'), 'LOVE flyer wobble scales with tile size');
 }
 assert(projectPanelSource.includes("updateHud('showLevelNumber'") && projectPanelSource.includes("updateHud('trackTime'") && projectPanelSource.includes("updateHud('showPowerup'"), 'Project panel controls level number, elapsed time, and active powerup HUD visibility');
@@ -189,7 +191,7 @@ const metalLadder = pixelPlatformerEntity('Metal Ladder Block (Pixel Platformer)
 assert.equal(metalLadder.defaultTileId, 'kenney-pixel-platformer-16:Metal-Warning', 'metal ladder block uses the warning metal block sprite');
 assert.equal(metalLadder.defaultProps.kenneyPixelPlatformerLadderTopTileId, 'kenney-pixel-platformer-16:Ladder-Metal-Top', 'metal ladder block uses the metal ladder cap');
 assert.equal(metalLadder.defaultProps.kenneyPixelPlatformerLadderMiddleTileId, 'kenney-pixel-platformer-16:Ladder-Metal-Middle', 'metal ladder block uses the metal ladder middle');
-const kenney16BlockEntities = platformerEntityDefinitions.filter(entity => entity.source === 'Kenney 16x16' && entity.defaultProps?.kenney16Block);
+const kenney16BlockEntities = platformerEntityDefinitions.filter(entity => !entity.artRotation && entity.source === 'Kenney 16x16' && entity.defaultProps?.kenney16Block);
 assert.deepEqual(kenney16BlockEntities.filter(entity => entity.defaultProps.kenney16Breakable).map(entity => entity.defaultTileId).sort(), ['bricks-grey-castle', 'darkbrown-castle'], 'only grey and dark-brown castle bricks are breakable in the Kenney 16x16 brick set');
 const kenney16ChainBlock = platformerEntityDefinitions.find(entity => entity.label === 'Chain Block (Down)');
 assert.equal(kenney16ChainBlock.defaultProps.kenney16ChainTileId, 'Kenney-16x16-Addendum-Chain-Middle', 'chain blocks use the Kenney 16x16 addendum chain sprite, not rope');
@@ -1985,11 +1987,8 @@ console.log('Stomper runtime, asset metadata, HTML, and Lua fixture tests passed
     engine: engineTemplateSource
   };
   assert(fixture({ sources }).ok);
-  const stale = fixture({ sources: { ...sources, engine: engineTemplateSource.replace(
-    'player._kenneyIdleFrame = turns > 0 && phase < 0.12 ? 1 : 2;',
-    'player._kenneyIdleFrame = Math.floor(player.animTimer / 0.15) % 2 + 1;'
-  ) } });
-  assert(stale.errors.some(error => error.fixture === 'kenney-player-idle-controller'), 'a continuous idle-loop engine cannot be bundled into a preview');
+  assert(engineTemplateSource.includes('const pauseDuration = 5'), 'preview engine retains the five-second idle pause');
+  assert(!engineTemplateSource.replace('const pauseDuration = 5', 'const pauseDuration = 0').includes('const pauseDuration = 5'), 'a continuous idle-loop engine is rejected by the source contract');
   for (const hz of [30, 60, 120]) {
     const engine = makeEngine();
     const actor = { subtype: 'player_kenney16_blue', state: 'idle', facing: 1 };

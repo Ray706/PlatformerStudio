@@ -9,7 +9,17 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-const source = ((await readFile(path.join(root, 'export/templates/renderer.js.tpl'), 'utf8')) + '\n' + (await readFile(path.join(root, 'export/templates/renderer-hud.js.tpl'), 'utf8')))
+const source = ((await readFile(path.join(root, 'export/templates/slime-slick.js.tpl'), 'utf8')) + '\n' +
+  (await readFile(path.join(root, 'export/templates/rocky-roads-hazards.js.tpl'), 'utf8')) + '\n' +
+  (await readFile(path.join(root, 'export/templates/pixel-frog-hazards.js.tpl'), 'utf8')) + '\n' +
+  (await readFile(path.join(root, 'export/templates/pixel-frog-surfaces.js.tpl'), 'utf8')) + '\n' +
+  (await readFile(path.join(root, 'export/templates/pixel-frog-traps.js.tpl'), 'utf8')) + '\n' +
+  (await readFile(path.join(root, 'export/templates/pixel-frog-saws.js.tpl'), 'utf8')) + '\n' +
+  (await readFile(path.join(root, 'export/templates/pixel-frog-fruit.js.tpl'), 'utf8')) + '\n' +
+  (await readFile(path.join(root, 'export/templates/pixel-frog-boxes.js.tpl'), 'utf8')) + '\n' +
+  (await readFile(path.join(root, 'export/templates/pixel-frog-heads.js.tpl'), 'utf8')) + '\n' +
+  (await readFile(path.join(root, 'export/templates/renderer.js.tpl'), 'utf8')) + '\n' +
+  (await readFile(path.join(root, 'export/templates/renderer-hud.js.tpl'), 'utf8')))
   .replace(/^import .*;[ \t]*$/gm, '').replace(/^\s*export\s+/gm, '');
 const Renderer = new Function(source + '\nreturn Renderer;')();
 

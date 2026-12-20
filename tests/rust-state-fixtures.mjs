@@ -13,6 +13,7 @@ const cases = [];
 for (const name of ['player-default-config','player-walk-config','player-jump-config','goal-tile-under-plain-layer','bonus-door-exit','sign-exit-centre']) {
   cases.push(JSON.parse(await readFile(new URL('./state-fixtures/' + name + '.json', import.meta.url), 'utf8')));
 }
+cases.push(JSON.parse(await readFile(new URL('./state-fixtures/enemy-spawner-seed.json', import.meta.url), 'utf8')));
 for (const ts of [16,32,64]) {
   const make = (id, entities, inputs = [{frames:80}]) => ({ ...base, id, map: {...base.map,tileSize:ts},
     entities:[{id:'sp',type:'spawnpoint',subtype:'player',x:4,y:8,tileId:'player'},...entities], inputs, expect: [] });
@@ -41,7 +42,10 @@ const {files} = buildRustProjectFiles({name:'Parity',mapData:packageData(base)})
 assert(files['src/simulation.rs'].includes('w: ts*0.8, h: ts*0.9'), 'match actual Engine.spawnPlayer, not the level base record');
 assert(files['src/main.rs'].includes('Simulation::new(&map, &level)'), 'game and fixture share construction');
 assert(files['src/main.rs'].includes('* tile_size;'), 'draw authored entity coordinates in tile units');
-assert.equal(JSON.parse(buildRustProjectFiles({name:'P',mapData:packageData(cases[6])}).files['map.json']).project.levels[0].entities[1].props.score,275);
+{
+  const entities=JSON.parse(buildRustProjectFiles({name:'P',mapData:packageData(cases[7])}).files['map.json']).project.levels[0].entities;
+  assert.equal(entities.find(e=>e.id==='coin')?.props?.score,275);
+}
 if (process.env.RUN_RUST_FIXTURES !== '1') {
   console.log('rust-state-fixtures: source/data checks passed; native trace comparison skipped (set RUN_RUST_FIXTURES=1)');
 } else {
@@ -59,7 +63,7 @@ if (process.env.RUN_RUST_FIXTURES !== '1') {
     const expected=await runHtml(fx);
     assert.equal(actual.length,expected.length);
     for (let i=0;i<expected.length;i++) {
-      for (const key of ['x','y','vx','vy','grounded','score','coins','lives','health','inventory','flags','checkpoint','spawnX','spawnY','exit','level']) {
+      for (const key of ['x','y','vx','vy','grounded','score','coins','lives','health','inventory','flags','checkpoint','spawnX','spawnY','exit','level','enemies']) {
         const a=actual[i][key],b=expected[i][key];
         if (typeof b==='number') assert(Math.abs(a-b)<0.00001,fx.id+' frame '+(i+1)+' '+key+': '+a+' != '+b);
         else assert.deepEqual(a,b,fx.id+' frame '+(i+1)+' '+key);

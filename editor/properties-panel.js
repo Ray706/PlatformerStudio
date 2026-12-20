@@ -13,7 +13,6 @@ import { commitOnBlurNumber } from './commit-on-blur-number.js';
 import { getPrepackagedSfx } from '../utils/sfx-library.js';
 import { entitySoundSlots, hasEntitySoundSlots } from '../utils/entity-sound-slots.js';
 import { SLIME_SLICK_STYLES, DEFAULT_SLIME_SLICK_STYLE, isSlimeEnemySubtype, isSlimeTarSubtype, isSandpitSubtype } from '../utils/slime-slick.js';
-
 const doRender = () => { try { canvasRender(); } catch(e) { events.emit('map-changed'); } };
 const FX_BINDING_EVENTS = [
   ['walk', 'Walk Dust'],
@@ -24,8 +23,6 @@ const FX_BINDING_EVENTS = [
   ['collect', 'Collect'],
   ['break', 'Break']
 ];
-
-
 const HUD_LAYOUT_DEFAULTS = {
   health: { x: 0.13, y: 0.07 },
   lives: { x: 0.13, y: 0.16 },
@@ -36,7 +33,6 @@ const HUD_LAYOUT_DEFAULTS = {
   levelTime: { x: 0.5, y: 0.15 },
   powerup: { x: 0.5, y: 0.9 }
 };
-
 const HUD_LAYOUT_ITEMS = [
   { id: 'health', label: 'Health HUD', preview: '♥  ♥  ♥', enabled: hud => hud.showHearts !== false },
   { id: 'lives', label: 'Lives counter', preview: 'PLAYER  ×3', enabled: hud => hud.showLives !== false },
@@ -47,7 +43,6 @@ const HUD_LAYOUT_ITEMS = [
   { id: 'levelTime', label: 'Level time', preview: '00:00', enabled: hud => hud.trackTime === true },
   { id: 'powerup', label: 'Powerup HUD', preview: '★  STAR', enabled: hud => hud.showPowerup === true }
 ];
-
 function HudLayoutDesigner({ onClose }) {
   /** @type {Record<string, any>} */
   const hud = state.project.hudConfig || {};
@@ -57,7 +52,6 @@ function HudLayoutDesigner({ onClose }) {
   const [selectedId, setSelectedId] = useState('health');
   const screenRef = useRef(null);
   const dragRef = useRef(null);
-
   const startDrag = (event, id) => {
     const screen = screenRef.current;
     const rect = screen?.getBoundingClientRect();
@@ -73,7 +67,6 @@ function HudLayoutDesigner({ onClose }) {
     screen.setPointerCapture?.(event.pointerId);
     setSelectedId(id);
   };
-
   const moveDrag = event => {
     const drag = dragRef.current;
     const rect = screenRef.current?.getBoundingClientRect();
@@ -82,18 +75,15 @@ function HudLayoutDesigner({ onClose }) {
     const y = Math.max(0.08, Math.min(0.92, (event.clientY - rect.top - drag.offsetY) / rect.height));
     setPositions(current => ({ ...current, [drag.id]: { x, y } }));
   };
-
   const stopDrag = event => {
     if (dragRef.current?.pointerId !== event.pointerId) return;
     screenRef.current?.releasePointerCapture?.(event.pointerId);
     dragRef.current = null;
   };
-
   const saveLayout = () => {
     commit('HUD_CONFIG_UPDATE', { hudStyle: 'custom', hudLayoutPositions: positions });
     onClose();
   };
-
   return html`
     <div role='presentation' style='position:fixed;inset:0;z-index:10000;display:grid;place-items:center;padding:14px;background:rgba(4,8,15,.82);'>
       <section role='dialog' aria-modal='true' aria-labelledby='hud-layout-title' style='width:min(900px,calc(100vw - 28px));max-height:calc(100vh - 28px);overflow:auto;padding:16px;border:1px solid var(--border);border-radius:10px;background:var(--surface2);color:var(--text);box-shadow:0 20px 70px rgba(0,0,0,.55);'>
@@ -129,14 +119,12 @@ function HudLayoutDesigner({ onClose }) {
     </div>
   `;
 }
-
 export function PropertiesPanel() {
   const [selection, setSelection] = useState(null);
   const [hudDesignerOpen, setHudDesignerOpen] = useState(false);
   const [selectedTile, setSelectedTile] = useState(null);
   const [lockedTile, setLockedTile] = useState(null);
   const [updateTrigger, setUpdateTrigger] = useState(0);
-
   useEffect(() => {
     const unsubSelect = events.on('selection-changed', (obj) => {
       setSelection(obj);
@@ -150,9 +138,7 @@ export function PropertiesPanel() {
     const unsubMap = events.on('map-changed', () => setUpdateTrigger(t => t + 1));
     return () => { unsubSelect(); unsubTile(); unsubMap(); };
   }, []);
-
   let content = html`<em style="color:#aaa;font-size:12px;">Nothing selected.</em>`;
-
   if (selectedTile || lockedTile) {
     const subject = lockedTile || selectedTile;
     content = html`
@@ -174,7 +160,6 @@ export function PropertiesPanel() {
       content = html`<${EntityProperties} ent=${selection} />`;
     }
   }
-
   return html`
     <div style="flex:1; overflow-y:auto; padding:8px; min-height:0; -webkit-overflow-scrolling: touch;">
       <button type="button" class="small-btn" style="width:100%;margin-bottom:8px;" onClick=${() => setHudDesignerOpen(true)}>Design HUD Layout</button>
@@ -183,7 +168,6 @@ export function PropertiesPanel() {
     </div>
   `;
 }
-
 function PropRow({ label, children }) {
   return html`
     <div class="prop-row">
@@ -192,12 +176,10 @@ function PropRow({ label, children }) {
     </div>
   `;
 }
-
 async function exportTileAsPng(tile, sprite) {
   const sourceTile = tile?.tile;
   const sourceImage = sprite?._paletteImg || sprite?.img;
   if (!sourceTile || !sourceImage) return;
-
   try {
     const rotation = ((Number(sourceTile.rotation) || 0) % 360 + 360) % 360;
     const swapsDimensions = rotation === 90 || rotation === 270;
@@ -206,7 +188,6 @@ async function exportTileAsPng(tile, sprite) {
     canvas.height = swapsDimensions ? sourceTile.sw : sourceTile.sh;
     const ctx = canvas.getContext('2d');
     ctx.imageSmoothingEnabled = false;
-
     // A new canvas starts transparent. Draw only the selected source crop so
     // pixels outside the tile remain transparent in the exported PNG.
     if (rotation) {
@@ -232,7 +213,6 @@ async function exportTileAsPng(tile, sprite) {
         0, 0, sourceTile.sw, sourceTile.sh
       );
     }
-
     const safeName = String(tile.id || 'tile').replace(/[^a-z0-9_-]+/gi, '_');
     const link = document.createElement('a');
     link.href = canvas.toDataURL('image/png');
@@ -245,14 +225,12 @@ async function exportTileAsPng(tile, sprite) {
     await showAlert('Could not export this tile as a PNG.');
   }
 }
-
 function TileProperties({ tile, isLocked, onToggleLock }) {
   const [flags, setFlags] = useState(state.tileFlags[tile.id] || {});
   const [animFrames, setAnimFrames] = useState(state.tileAnimations[tile.id] || []);
   const [speed, setSpeed] = useState(state.tileAnimSpeed[tile.id] || 150);
   const [activeFrameIdx, setActiveFrameIdx] = useState(0);
   const [metadataCopyStatus, setMetadataCopyStatus] = useState('Copy');
-
   const commitConfig = () => {
     commit('TILE_CONFIG_UPDATE', {
       flags: state.tileFlags,
@@ -260,7 +238,6 @@ function TileProperties({ tile, isLocked, onToggleLock }) {
       speeds: state.tileAnimSpeed
     });
   };
-
   useEffect(() => {
     const interval = setInterval(() => {
       // Keep the editor from doing animation-driven component updates while
@@ -287,7 +264,6 @@ function TileProperties({ tile, isLocked, onToggleLock }) {
     }, 50);
     return () => clearInterval(interval);
   }, [animFrames, speed]);
-
   const allFlags = [
     { key: 'solid', label: 'Solid (blocks movement)', default: true },
     { key: 'deadly', label: 'Deadly (kills player)' },
@@ -298,7 +274,6 @@ function TileProperties({ tile, isLocked, onToggleLock }) {
     { key: 'breakable', label: 'Breakable' },
     { key: 'animated', label: 'Animated (use anim frames)' },
   ];
-
   const toggleFlag = (key, def) => {
     const newFlags = { ...flags, [key]: flags[key] !== undefined ? !flags[key] : !def };
     state.tileFlags[tile.id] = newFlags;
@@ -306,7 +281,6 @@ function TileProperties({ tile, isLocked, onToggleLock }) {
     commitConfig();
     doRender();
   };
-
   const setShape = (shape) => {
     const newFlags = { ...flags, shape };
     state.tileFlags[tile.id] = newFlags;
@@ -314,7 +288,6 @@ function TileProperties({ tile, isLocked, onToggleLock }) {
     commitConfig();
     doRender();
   };
-
   const setVerticalAlign = (verticalAlign) => {
     const newFlags = { ...flags, verticalAlign };
     state.tileFlags[tile.id] = newFlags;
@@ -322,7 +295,6 @@ function TileProperties({ tile, isLocked, onToggleLock }) {
     commitConfig();
     doRender();
   };
-
   const addAnimFrame = () => {
     const paletteTile = state.selectedTile;
     if (!paletteTile) return;
@@ -333,7 +305,6 @@ function TileProperties({ tile, isLocked, onToggleLock }) {
     commitConfig();
     doRender();
   };
-
   const removeAnimFrame = (idx) => {
     const newFrames = [...animFrames];
     newFrames.splice(idx, 1);
@@ -347,7 +318,6 @@ function TileProperties({ tile, isLocked, onToggleLock }) {
     commitConfig();
     doRender();
   };
-
   const moveAnimFrame = (idx, dir) => {
     const newFrames = [...animFrames];
     const target = idx + dir;
@@ -358,14 +328,12 @@ function TileProperties({ tile, isLocked, onToggleLock }) {
     commitConfig();
     doRender();
   };
-
   const updateSpeed = (val) => {
     const s = parseInt(val) || 150;
     state.tileAnimSpeed[tile.id] = s;
     setSpeed(s);
     commitConfig();
   };
-
   const sprite = state.sprites.find(s => s.id === tile.spriteId);
   const sourceTile = tile.tile;
   const exportTile = state.selectedTile || tile;
@@ -403,7 +371,6 @@ function TileProperties({ tile, isLocked, onToggleLock }) {
     }
     setMetadataCopyStatus(copied ? 'Copied' : 'Copy failed');
   };
-
   return html`
     <div>
       <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px;">
@@ -419,7 +386,6 @@ function TileProperties({ tile, isLocked, onToggleLock }) {
           ${isLocked ? '\u{1F512}' : '\u{1F513}'}
         </button>
       </div>
-      
       <div style="margin-bottom:12px; background:var(--surface3); border:1px solid var(--border); border-radius:4px; padding:6px; font-family:'Space Mono', monospace; font-size:10px; line-height:1.4;">
         <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:4px;font-family:'Noto Sans',sans-serif;">
           <div style="color:var(--text-dim);text-transform:uppercase;font-size:9px;">Sprite Metadata</div>
@@ -441,7 +407,6 @@ function TileProperties({ tile, isLocked, onToggleLock }) {
       >
         Export Tile PNG
       </button>
-      
       ${Number(sourceTile.sw) !== Number(sourceTile.sh) && html`
         <div style="margin:10px 0 12px;">
           <div style="font-weight:600;font-size:11px;color:#aaa;text-transform:uppercase;letter-spacing:.5px;margin-bottom:6px;">Tile Alignment</div>
@@ -468,7 +433,6 @@ function TileProperties({ tile, isLocked, onToggleLock }) {
           <label for=${`flag-${f.key}`} style="font-size:12px;">${f.label}</label>
         </div>
       `)}
-
       <div style="font-weight:600;font-size:11px;color:#aaa;text-transform:uppercase;letter-spacing:.5px;margin:10px 0 6px;">Collision Shape</div>
       <select 
         value=${flags.shape || 'box'} 
@@ -486,7 +450,6 @@ function TileProperties({ tile, isLocked, onToggleLock }) {
         <option value="half_box_vertical_right">Half-Box Vertical Right</option>
         <option value="circle">Circle / Rounded</option>
       </select>
-
       <div style="font-weight:600;font-size:11px;color:#aaa;text-transform:uppercase;letter-spacing:.5px;margin:10px 0 6px;">Animation Timeline</div>
       <div style="display:flex;align-items:center;gap:6px;margin-bottom:10px;font-size:12px;">
         <label style="color:#aaa;font-size:11px;">Speed (ms):</label>
@@ -498,7 +461,6 @@ function TileProperties({ tile, isLocked, onToggleLock }) {
           onInput=${e => updateSpeed(e.target.value)}
         />
       </div>
-
       <div style="display:flex; flex-direction:column; gap:4px; margin-bottom:12px; max-height:200px; overflow-y:auto; background:var(--surface3); padding:4px; border-radius:4px;">
         ${animFrames.length === 0 ? html`
           <div style="font-size:11px; color:#666; text-align:center; padding:10px;">No frames. Select tiles in palette and click Add.</div>
@@ -538,7 +500,6 @@ function TileProperties({ tile, isLocked, onToggleLock }) {
           `;
         })}
       </div>
-
       <button class="small-btn accent" style="width:100%;" onClick=${addAnimFrame}>
         + Add ${state.selectedTile?.id === tile.id ? 'Self' : 'Selected'} as Frame
       </button>
@@ -548,7 +509,6 @@ function TileProperties({ tile, isLocked, onToggleLock }) {
     </div>
   `;
 }
-
 function EntityProperties({ ent }) {
   const [, setThumbTick] = useState(0);
   useEffect(() => events.on('thumbs-changed', () => setThumbTick(n => n + 1)), []);
@@ -570,21 +530,17 @@ function EntityProperties({ ent }) {
     logic: ['enemy_spawner', 'npc_spawner', 'enemy_wrap_h', 'enemy_wrap_v', 'player_wrap_h', 'player_wrap_v']
   };
   const options = stypes[ent.type] || ['custom'];
-
   const updateEnt = (changes) => commit('ENTITY_UPDATE', { id: ent.id, changes });
-
   const deleteEnt = () => {
     commit('ENTITY_DELETE', ent.id);
     state.selectedObject = null;
     events.emit('selection-changed', null);
   };
-
   const assignTile = () => {
     if (state.selectedTile) {
       updateEnt({ tileId: state.selectedTile.id });
     }
   };
-
   const updateProp = (k, v) => updateEnt({ props: { ...ent.props, [k]: v } });
   // Writes several props in one commit; separate updateProp calls would each spread the same stale ent.props.
   const updateProps = (changes) => updateEnt({ props: { ...ent.props, ...changes } });
@@ -674,14 +630,12 @@ function EntityProperties({ ent }) {
       ${soundHint}
     `}
   `;
-
   const setFxOverride = (event, value) => {
     const nextBindings = { ...fxBindings };
     if (value === '__default__') delete nextBindings[event];
     else nextBindings[event] = value === '__none__' ? '__none__' : value;
     updateProp('fxBindings', nextBindings);
   };
-
   return html`
     <div>
       <div style="display:flex;align-items:center;gap:8px;font-weight:700;margin-bottom:8px;font-size:12px;">
@@ -708,7 +662,6 @@ function EntityProperties({ ent }) {
           </select>
         <//>
       `}
-
       <div style="margin:10px 0;padding:8px;background:var(--surface2);border-radius:5px;">
         <div style="font-weight:700;font-size:11px;margin-bottom:6px;">Optional FX</div>
         ${FX_BINDING_EVENTS.map(([event, label]) => {
@@ -729,7 +682,6 @@ function EntityProperties({ ent }) {
           <//>`;
         })}
       </div>
-
       ${ent.subtype === 'spring' ? html`
         <${PropRow} label="Initial State">
           <select value=${ent.props.state || 'ready'} onChange=${e => updateProp('state', e.target.value)}>
@@ -738,7 +690,6 @@ function EntityProperties({ ent }) {
           </select>
         <//>
       ` : null}
-
       ${ent.subtype === 'conveyor' ? html`
         <${PropRow} label="Direction">
           <select value=${ent.props.conveyorDirection || (ent.tileId?.includes('_rot90') ? 'down' : ent.tileId?.includes('_rot180') ? 'left' : ent.tileId?.includes('_rot270') ? 'up' : 'right')} onChange=${e => updateProp('conveyorDirection', e.target.value)}>
@@ -755,7 +706,6 @@ function EntityProperties({ ent }) {
           <input type="number" min="0" max="600" value=${ent.props.speed ?? 80} style="width:60px;" onInput=${e => updateProp('speed', parseInt(e.target.value))} />
         <//>
       ` : null}
-
       ${(ent.subtype === 'coin_block' || ent.subtype === 'heart_block' || ent.subtype === 'enemy_block' || ent.subtype === 'yellow_block' || ent.subtype?.startsWith('switch_block_') || ent.subtype?.startsWith('lock_block_')) ? html`
         ${(ent.subtype === 'coin_block' || ent.subtype === 'heart_block' || ent.subtype === 'enemy_block' || ent.subtype === 'yellow_block') && html`
           <${PropRow} label=${ent.subtype === 'coin_block' ? "Coins" : (ent.subtype === 'heart_block' ? "Hearts" : "Hits")}>
@@ -801,7 +751,6 @@ function EntityProperties({ ent }) {
           <//>
         `}
       ` : null}
-
       ${(ent.subtype === 'brown_plank_crate' || ent.subtype === 'brown_planks_crate' || ent.subtype === 'brown_crate') && html`
         <${PropRow} label="Contents (Powerup)">
           <select value=${ent.props.contents || ''} onChange=${e => updateProp('contents', e.target.value)}>
@@ -836,14 +785,12 @@ function EntityProperties({ ent }) {
           <input type="number" min="0.5" step="0.1" value=${ent.props.cycleDuration ?? 2} onInput=${e => updateProp('cycleDuration', Math.max(0.5, parseFloat(e.target.value) || 2))} />
         <//>
       `}
-
       ${(ent.subtype === 'lever' || ent.subtype === 'custom_lever') ? html`
         <div>
           <${PropRow} label="Position">
             <select value=${ent.props.position || 'middle'} onChange=${e => {
               const pos = e.target.value;
               updateProp('position', pos);
-              
               if (!ent.props.isCustom) {
                 // Update default visual tile preview
                 let tid = 'lever';
@@ -863,7 +810,6 @@ function EntityProperties({ ent }) {
               <option value="right">Right</option>
             </select>
           <//>
-
           ${ent.props.isCustom && html`
             <div style="background:var(--surface3); padding:8px; border-radius:4px; margin:8px 0; display:flex; flex-direction:column; gap:4px;">
               <div style="font-size:10px; color:var(--text-dim); text-transform:uppercase;">Custom Sprites</div>
@@ -872,7 +818,6 @@ function EntityProperties({ ent }) {
               <button class="small-btn" onClick=${() => { if(state.selectedTile) updateProp('tileIdRight', state.selectedTile.id); }}>Set Right Sprite</button>
             </div>
           `}
-
           <${PropRow} label="Target Flag">
             <input type="text" value=${ent.props.targetFlag || ''} onInput=${e => updateProp('targetFlag', e.target.value)} placeholder="e.g. secret_door_open" />
           <//>
@@ -917,7 +862,6 @@ function EntityProperties({ ent }) {
           </div>
         </div>
       ` : null}
-
       ${(ent.subtype === 'switch' || ent.subtype === 'custom_switch') ? html`
         <div>
           ${!ent.props.isCustom && html`
@@ -940,7 +884,6 @@ function EntityProperties({ ent }) {
             <select value=${ent.props.pressed ? 'pressed' : 'ready'} onChange=${e => {
               const isPressed = e.target.value === 'pressed';
               updateProp('pressed', isPressed);
-              
               if (!ent.props.isCustom) {
                 const color = ent.props.color || 'blue';
                 updateEnt({ tileId: ent.props.kenney16SpriteSet === 'switch'
@@ -956,7 +899,6 @@ function EntityProperties({ ent }) {
               <option value="pressed">Pressed</option>
             </select>
           <//>
-          
           ${ent.props.isCustom && html`
             <div style="background:var(--surface3); padding:8px; border-radius:4px; margin:8px 0; display:flex; flex-direction:column; gap:4px;">
               <div style="font-size:10px; color:var(--text-dim); text-transform:uppercase;">Custom Sprites</div>
@@ -980,7 +922,6 @@ function EntityProperties({ ent }) {
             html`<${LevelRotationProperties} ent=${ent} updateProp=${updateProp} />`}
         </div>
       ` : null}
-
       ${ent.subtype === 'moving_platform' && html`
         <div>
           <${PropRow} label="Speed">
@@ -1012,7 +953,6 @@ function EntityProperties({ ent }) {
           <//>
         </div>
       `}
-
       ${ent.subtype === 'pf_saw_oscillate' && html`
         <div>
           <${PropRow} label="Distance (Cells)">
@@ -1103,7 +1043,6 @@ function EntityProperties({ ent }) {
           <//>
         </div>
       `}
-
       ${(ent.subtype === 'pf_spike_head' || ent.subtype === 'pf_rock_head') && html`
         <div>
           <${PropRow} label="Direction">
@@ -1133,7 +1072,6 @@ function EntityProperties({ ent }) {
           ${respawnRows(2)}
         </div>
       `}
-
       ${ent.subtype === 'yellow_block_ladder' && html`
         <div>
           <${PropRow} label="Ladder Height (cells)">
@@ -1154,7 +1092,6 @@ function EntityProperties({ ent }) {
           <//>
         </div>
       `}
-
       ${ent.subtype === 'lava_fireball' && html`
         <div>
           <${PropRow} label="Jump Distance (cells)">
@@ -1169,7 +1106,6 @@ function EntityProperties({ ent }) {
           <//>
         </div>
       `}
-
       ${ent.subtype === 'pop_up_spikes' && html`
         <div>
           <${PropRow} label="Trigger Distance (cells)">
@@ -1203,7 +1139,6 @@ function EntityProperties({ ent }) {
           <//>
         </div>
       `}
-
       ${ent.type === 'enemy' && html`
         <div>
           <${PropRow} label="HP">
@@ -1343,17 +1278,14 @@ function EntityProperties({ ent }) {
           `}
         </div>
       `}
-
       <${PropRow} label="Score">
         <input type="number" min="0" value=${ent.props.score ?? 100} onInput=${e => updateProp('score', parseInt(e.target.value))} />
       <//>
-
       ${ent.type === 'npc' && html`
         <${PropRow} label="Dialogue">
           <textarea value=${ent.props.dialogue || ''} onInput=${e => updateProp('dialogue', e.target.value)} />
         <//>
       `}
-
       ${ent.type === 'npc' && ent.props.movement !== undefined && html`
         <${PropRow} label="Movement">
           <input type="checkbox" checked=${ent.props.movement === true} onChange=${e => updateProp('movement', e.target.checked)} />
@@ -1372,7 +1304,6 @@ function EntityProperties({ ent }) {
           <//>
         `}
       `}
-
       ${ent.type === 'goalpost' && html`
         <div>
           ${ent.subtype === 'stomper_door' && html`
@@ -1413,7 +1344,6 @@ function EntityProperties({ ent }) {
           `}
         </div>
       `}
-
       ${ent.type === 'logic' && html`
         <div>
           ${ent.subtype === 'enemy_spawner' && html`
@@ -1478,7 +1408,6 @@ function EntityProperties({ ent }) {
           `}
         </div>
       `}
-
       ${hasEntitySoundSlots(ent)
         ? html`
           ${entitySoundSlots(ent).map(slot => soundSelect(slot.key, slot.label))}
@@ -1488,7 +1417,6 @@ function EntityProperties({ ent }) {
           ${soundSelect('soundId', 'Sound')}
           ${soundHint}
         `}
-
       ${isSpriteBlock(ent) && tileThumbUrl(ent.tileId) && html`
         <div style="margin-top:8px;"><img src=${tileThumbUrl(ent.tileId)} alt="" style="width:32px;height:32px;image-rendering:pixelated;" /></div>
       `}
@@ -1496,7 +1424,6 @@ function EntityProperties({ ent }) {
         Sprite tile: ${ent.tileId || 'none'}
       </div>
       <button class="small-btn" style="margin-top:6px;width:100%;" onClick=${assignTile}>Assign Selected Tile</button>
-      
       ${(ent.type === 'npc' || ent.subtype === 'shopkeeper') && html`
         <button class="small-btn accent" style="margin-top:4px;width:100%;" onClick=${async () => {
           if (state.selectedTile) {
@@ -1506,15 +1433,12 @@ function EntityProperties({ ent }) {
           }
         }}>Set Custom Sprite</button>
       `}
-
       <!-- R29.2: Entity State Machine Editor -->
       <${EntityStateMachineEditor} ent=${ent} updateEnt=${updateEnt} updateProp=${updateProp} />
-
       <button class="small-btn danger" style="margin-top:8px;width:100%;" onClick=${deleteEnt}>\u2715 Delete Entity</button>
     </div>
   `;
 }
-
 function LevelRotationProperties({ ent, updateProp }) {
   return html`
     <div style="margin-top:8px; padding-top:8px; border-top:1px solid var(--border);">
@@ -1544,7 +1468,6 @@ function LevelRotationProperties({ ent, updateProp }) {
     </div>
   `;
 }
-
 /**
  * R29.2: Entity State Machine Editor
  * Provides a UI to define state-to-animation mappings for entities.
@@ -1554,7 +1477,6 @@ function LevelRotationProperties({ ent, updateProp }) {
 function EntityStateMachineEditor({ ent, updateEnt, updateProp }) {
   const [updateTrigger, setUpdateTrigger] = useState(0);
   const [animPrefix, setAnimPrefix] = useState('');
-
   useEffect(() => {
     // Auto-detect animation prefix from current tileId
     if (ent.tileId) {
@@ -1572,16 +1494,13 @@ function EntityStateMachineEditor({ ent, updateEnt, updateProp }) {
       setAnimPrefix(found);
     }
   }, [ent.tileId]);
-
   const DEFAULT_STATES = ['idle', 'walk', 'run', 'jump', 'fly', 'attack', 'death', 'hurt'];
-
   // Get current animation config for this prefix
   const getConfig = () => {
     const prefix = animPrefix || '';
     if (!prefix) return null;
     return state.entityAnimations[prefix] || null;
   };
-
   // Every edit builds a copy of this prefix's state map and writes it through
   // commit(), so undo, redo and autosave see it like any other editor change.
   // An empty map removes the prefix entirely.
@@ -1593,7 +1512,6 @@ function EntityStateMachineEditor({ ent, updateEnt, updateProp }) {
     events.emit('map-changed');
     setUpdateTrigger(t => t + 1);
   };
-
   // Add a state entry with the currently selected tile
   const addStateFrame = (stateName) => {
     if (!animPrefix || !state.selectedTile) return;
@@ -1601,7 +1519,6 @@ function EntityStateMachineEditor({ ent, updateEnt, updateProp }) {
     next[stateName] = [...(next[stateName] || []), state.selectedTile.id];
     writeStates(next);
   };
-
   // Remove a frame from a state
   const removeFrame = (stateName, idx) => {
     const next = copyStates();
@@ -1610,7 +1527,6 @@ function EntityStateMachineEditor({ ent, updateEnt, updateProp }) {
     if (next[stateName].length === 0) delete next[stateName];
     writeStates(next);
   };
-
   // Add a new custom state
   const addCustomState = async () => {
     if (!animPrefix) return;
@@ -1621,7 +1537,6 @@ function EntityStateMachineEditor({ ent, updateEnt, updateProp }) {
       writeStates(next);
     }
   };
-
   // Remove a state entirely
   const removeState = (stateName) => {
     if (!getConfig()) return;
@@ -1629,11 +1544,9 @@ function EntityStateMachineEditor({ ent, updateEnt, updateProp }) {
     delete next[stateName];
     writeStates(next);
   };
-
   const config = getConfig();
   const activeStates = config ? Object.keys(config) : [];
   const hasAnyConfig = Object.keys(state.entityAnimations).length > 0;
-
   return html`
     <div style="margin-top:12px; border-top:1px solid var(--border); padding-top:10px;">
       <div style="font-weight:600;font-size:11px;color:#aaa;text-transform:uppercase;letter-spacing:.5px;margin-bottom:8px;">
@@ -1642,7 +1555,6 @@ function EntityStateMachineEditor({ ent, updateEnt, updateProp }) {
       <p style="font-size:10px;color:var(--text-dim);margin-bottom:8px;line-height:1.4;">
         Map entity states (walk, idle, etc.) to tile animation frames. The prefix is auto-detected from the entity's sprite name.
       </p>
-
       <${PropRow} label="Anim Prefix">
         <input 
           type="text" 
@@ -1652,7 +1564,6 @@ function EntityStateMachineEditor({ ent, updateEnt, updateProp }) {
           style="font-size:11px; font-family:monospace;"
         />
       <//>
-
       ${animPrefix && html`
         <div style="max-height:200px; overflow-y:auto; margin-bottom:8px;">
           ${DEFAULT_STATES.filter(s => !activeStates.includes(s)).length > 0 && html`
@@ -1667,7 +1578,6 @@ function EntityStateMachineEditor({ ent, updateEnt, updateProp }) {
               `)}
             </div>
           `}
-
           ${activeStates.map(stateName => html`
             <div style="background:var(--surface3); padding:6px; border-radius:4px; margin-bottom:4px;">
               <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:4px;">
@@ -1691,18 +1601,15 @@ function EntityStateMachineEditor({ ent, updateEnt, updateProp }) {
             </div>
           `)}
         </div>
-
         <div style="display:flex; gap:4px;">
           <button class="small-btn" style="font-size:10px; flex:1;" onClick=${addCustomState}>+ Custom State</button>
         </div>
       `}
-
       ${hasAnyConfig && html`
         <div style="margin-top:8px; font-size:9px; color:var(--text-dim);">
           Registered prefixes: ${Object.keys(state.entityAnimations).join(', ')}
         </div>
       `}
-
       <div style="margin-top:12px; border-top:1px solid var(--border); padding-top:10px;">
         <div style="font-weight:600;font-size:11px;color:#aaa;text-transform:uppercase;letter-spacing:.5px;margin-bottom:8px;">
           R92: Custom Script
@@ -1718,7 +1625,6 @@ function EntityStateMachineEditor({ ent, updateEnt, updateProp }) {
     </div>
   `;
 }
-
 /**
  * R30.3/R36.5: Particle Emitter Properties Editor
  * Provides a dedicated property editor for particle emitter entities
@@ -1734,7 +1640,6 @@ function ParticleProperties({ ent }) {
     state.selectedObject = null;
     events.emit('selection-changed', null);
   };
-
   const PARTICLE_TYPES = ['fire', 'smoke', 'sparkle', 'custom'];
   const numProp = (label, key, min, max, step) => html`
     <${PropRow} label=${label}>
@@ -1743,11 +1648,9 @@ function ParticleProperties({ ent }) {
         style="width:80px;" />
     <//>
   `;
-
   return html`
     <div>
       <div style="font-weight:700;margin-bottom:8px;font-size:12px;">Particle Emitter</div>
-
       <${PropRow} label="Preset">
         <select value=${p.particleType || 'custom'} onChange=${e => {
           const type = e.target.value;
@@ -1763,19 +1666,16 @@ function ParticleProperties({ ent }) {
           ${PARTICLE_TYPES.map(t => html`<option value=${t}>${t.charAt(0).toUpperCase() + t.slice(1)}</option>`)}
         </select>
       <//>
-
       <div style="font-weight:600;font-size:10px;color:#aaa;text-transform:uppercase;margin:10px 0 6px;letter-spacing:.5px;">Emission</div>
       ${numProp('Rate (per sec)', 'emitRate', 1, 200, 5)}
       ${numProp('Max Particles', 'count', 5, 500, 5)}
       ${numProp('Lifetime (s)', 'lifetime', 0.1, 10, 0.1)}
-
       <div style="font-weight:600;font-size:10px;color:#aaa;text-transform:uppercase;margin:10px 0 6px;letter-spacing:.5px;">Velocity</div>
       ${numProp('Speed Min', 'speedMin', 0, 500, 5)}
       ${numProp('Speed Max', 'speedMax', 0, 500, 5)}
       ${numProp('Angle Min', 'angleMin', 0, 360, 5)}
       ${numProp('Angle Max', 'angleMax', 0, 360, 5)}
       ${numProp('Gravity', 'gravity', -500, 500, 10)}
-
       <div style="font-weight:600;font-size:10px;color:#aaa;text-transform:uppercase;margin:10px 0 6px;letter-spacing:.5px;">Appearance</div>
       ${numProp('Size Start', 'sizeStart', 0, 3, 0.05)}
       ${numProp('Size End', 'sizeEnd', 0, 3, 0.05)}
@@ -1793,7 +1693,6 @@ function ParticleProperties({ ent }) {
           <span style="font-size:9px;color:#888;font-family:monospace;">${p.colorEnd || '#ff0000'}</span>
         </div>
       <//>
-
       <div style="font-weight:600;font-size:10px;color:#aaa;text-transform:uppercase;margin:10px 0 6px;letter-spacing:.5px;">Tile Sprite (optional)</div>
       <div style="font-size:10px;color:var(--text-dim);margin-bottom:4px;">
         Sprite tile: ${ent.tileId || 'none (uses colored dots)'}
@@ -1801,29 +1700,23 @@ function ParticleProperties({ ent }) {
       <button class="small-btn" style="width:100%;margin-bottom:8px;" onClick=${() => {
         if (state.selectedTile) commit('ENTITY_UPDATE', { id: ent.id, changes: { tileId: state.selectedTile.id } });
       }}>Assign Selected Tile as Particle</button>
-
       <div style="font-size:10px; color:var(--text-dim); margin:8px 0; padding:6px; background:var(--surface3); border-radius:4px;">
         Particles are rendered at runtime by the exported game engine. They appear as a visual-only effect at the emitter's tile position.
       </div>
-
       <button class="small-btn danger" style="margin-top:8px;width:100%;" onClick=${deleteEnt}>Delete Emitter</button>
     </div>
   `;
 }
-
 function CollisionStampProperties() {
   const [shape, setShape] = useState(state.collisionStampShape || 'box');
-
   const updateShape = (s) => {
     state.collisionStampShape = s;
     setShape(s);
   };
-
   return html`
     <div>
       <div style="font-weight:700;margin-bottom:8px;font-size:12px;">Collision Painter</div>
       <p style="font-size:11px;color:#aaa;margin-bottom:12px;">Click tiles on the map to set their collision shape.</p>
-      
       <${PropRow} label="Stamp Shape">
         <select value=${shape} onChange=${e => updateShape(e.target.value)}>
           <option value="box">Box (Square)</option>
@@ -1839,33 +1732,26 @@ function CollisionStampProperties() {
           <option value="none">None (Sensor/Pass-through)</option>
         </select>
       <//>
-
       <div style="margin-top:16px; padding:8px; background:var(--surface3); border-radius:4px; font-size:11px; color:#aaa;">
         <strong>Note:</strong> Changes apply to all tiles of the same type globally.
       </div>
     </div>
   `;
 }
-
 function NarrativeProperties({ node }) {
   const [updateTrigger, setUpdateTrigger] = useState(0);
   const nodeType = node.type || 'dialogue';
-
   // Every node edit is one NARRATIVE_UPDATE command, so undo/redo and the
   // dirty flag see it. Text fields commit on change (blur or Enter), not per key.
   const patch = (changes) => {
     commit('NARRATIVE_UPDATE', { id: node.id, changes });
     setUpdateTrigger(t => t + 1);
   };
-
   const addBranch = () => patch({ branches: [...(node.branches || []), { label: '', targetId: '' }] });
-
   const setBranch = (idx, changes) => patch({
     branches: (node.branches || []).map((br, i) => (i === idx ? { ...br, ...changes } : br)),
   });
-
   const removeBranch = (idx) => patch({ branches: (node.branches || []).filter((_, i) => i !== idx) });
-
   const updateType = (newType) => {
     const changes = { type: newType };
     if (newType === 'logic' && !node.branches) {
@@ -1873,13 +1759,10 @@ function NarrativeProperties({ node }) {
     }
     patch(changes);
   };
-
   const varList = Object.keys(state.map.variables || {});
-
   return html`
     <div>
       <div style="font-weight:700;margin-bottom:8px;font-size:12px;">Logic / Narrative Node</div>
-      
       <${PropRow} label="Type">
         <select value=${nodeType} onChange=${e => updateType(e.target.value)}>
           <option value="dialogue">Dialogue (Text)</option>
@@ -1888,11 +1771,9 @@ function NarrativeProperties({ node }) {
           <option value="timer">Timer (Delay)</option>
         </select>
       <//>
-
       <${PropRow} label="Label">
         <input type="text" value=${node.label} onChange=${e => patch({ label: e.target.value })} />
       <//>
-
       ${nodeType === 'dialogue' && html`
         <div style="margin-top:8px;">
           <${PropRow} label="Text">
@@ -1903,7 +1784,6 @@ function NarrativeProperties({ node }) {
           </button>
         </div>
       `}
-
       ${nodeType === 'logic' && html`
         <div style="margin-top:8px;">
           <div style="font-size:11px; color:#aaa; margin-bottom:4px; text-transform:uppercase;">Condition</div>
@@ -1912,7 +1792,6 @@ function NarrativeProperties({ node }) {
             <option value="variable">Compare Variable</option>
             <option value="expression">Expression (Advanced)</option>
           </select>
-          
           ${node.logicMode === 'expression' ? html`
             <div style="margin-top:8px;">
               <div style="font-size:11px; color:#aaa; margin-bottom:4px; text-transform:uppercase;">JS Expression</div>
@@ -1951,7 +1830,6 @@ function NarrativeProperties({ node }) {
           `}
         </div>
       `}
-
       ${nodeType === 'action' && html`
         <div style="margin-top:8px;">
           <div style="font-size:11px; color:#aaa; margin-bottom:4px; text-transform:uppercase;">Flags</div>
@@ -1961,7 +1839,6 @@ function NarrativeProperties({ node }) {
           <${PropRow} label="Clear">
             <input type="text" value=${node.clearFlag || ''} onChange=${e => patch({ clearFlag: e.target.value })} />
           <//>
-          
           <div style="font-size:11px; color:#aaa; margin:10px 0 4px; text-transform:uppercase;">Math / Variables</div>
           <div style="display:flex; gap:4px;">
             <select style="flex:1" value=${node.mathVar} onChange=${e => patch({ mathVar: e.target.value })}>
@@ -1974,7 +1851,6 @@ function NarrativeProperties({ node }) {
             </select>
             <input type="text" style="width:60px;" value=${node.mathValue} placeholder="Val" onChange=${e => patch({ mathValue: e.target.value })} />
           </div>
-
           <div style="font-size:11px; color:#aaa; margin:10px 0 4px; text-transform:uppercase;">System Action</div>
           <select value=${node.actionType || 'none'} onChange=${e => patch({ actionType: e.target.value })}>
             <option value="none">None</option>
@@ -1988,13 +1864,11 @@ function NarrativeProperties({ node }) {
           `}
         </div>
       `}
-
       ${nodeType === 'timer' && html`
         <${PropRow} label="Delay (ms)">
           <input type="number" value=${node.delay || 1000} onChange=${e => patch({ delay: parseInt(e.target.value, 10) || 0 })} />
         <//>
       `}
-
       <div style="font-weight:600;font-size:11px;margin:12px 0 6px;color:#aaa;text-transform:uppercase;">Outputs / Branches</div>
       <div class="branch-list">
         ${(node.branches || []).map((br, i) => html`
@@ -2011,7 +1885,6 @@ function NarrativeProperties({ node }) {
         `)}
       </div>
       <button class="small-btn" style="margin-top:4px;" onClick=${addBranch}>+ Output</button>
-
       <div style="margin-top:12px; border-top:1px solid var(--border); padding-top:10px;">
         <div style="font-weight:600;font-size:11px;color:#aaa;text-transform:uppercase;letter-spacing:.5px;margin-bottom:8px;">
           R92: Custom Script
@@ -2024,7 +1897,6 @@ function NarrativeProperties({ node }) {
           style="height:50px; font-family:monospace; font-size:11px; width:100%; background:var(--surface3); border:1px solid var(--border); color:var(--text); border-radius:3px; padding:4px;"
         />
       </div>
-
       <button class="small-btn danger" style="margin-top:16px;width:100%;" onClick=${() => {
         commit('NARRATIVE_DELETE', node.id);
         events.emit('selection-changed', null);

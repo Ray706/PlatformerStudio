@@ -4,7 +4,7 @@
 
 This snapshot inventories every named top-level open or partial task in Tasks.md. It preserves overlapping historical IDs; completing a related task does not automatically close all of them. Counts include only top-level checklist entries, not nested acceptance bullets.
 
-Ledger (cycle 13, node tests/task-ledger.mjs): **379 done, 115 partial, 84 open**. The rows below cover the cycle 12 and 13 items; the full open and partial inventory is in docs/task-index.json.
+Ledger (cycle 13, node tests/task-ledger.mjs): **380 done, 115 partial, 83 open**. The rows below cover the cycle 12 and 13 items; the full open and partial inventory is in docs/task-index.json.
 
 Owner labels are responsibility roles, not assignments to specific people. Priority is inherited from the task heading; headings without a priority use Medium for triage. Pending implementation is not an external block. Real-device and executable-runtime evidence requires the corresponding environment; browser runs must follow the supplied project rules.
 

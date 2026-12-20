@@ -7,7 +7,6 @@ import { getTileDrawRect } from '../utils/tile-rendering.js';
 import { contentBadges } from './block-contents.js';
 import { trusted } from '../utils/doc-guard.js';
 import { debugLog } from '../utils/dev-flags.js';
-
 // R20.2: Offscreen Rendering Worker
 let renderWorker = null;
 let _canvasInitialized = null;
@@ -17,10 +16,8 @@ let _eventUnsubscribers = [];
 let _documentListenersAttached = false;
 let _panKeyHandler = null;
 let _clipboardKeyHandler = null;
-
 // Capture a gesture's history through the store; no bootstrap global required.
 const getPushHistory = () => () => commit('CANVAS_START', null, true);
-
 let canvas;
 let isDragging = false;
 let isPanning = false;
@@ -28,11 +25,9 @@ let longPressTimer = null;
 let lastMousePos = null;
 let selStart = null;
 let moveDrag = null;
-
 // Paste mode state (TASK-016)
 let _pasteMode = false;
 let _pasteGhostPos = null; // {tx, ty}
-
 // E1d: Detect transport mode for SharedBuffer
 // Detection order: (1) sab-sync, (2) sab-async, (3) postmessage
 function _detectTransportMode() {
@@ -43,7 +38,6 @@ function _detectTransportMode() {
     (typeof crossOriginIsolated === 'undefined' || crossOriginIsolated);
   const waitAvail = typeof Atomics.wait === 'function';
   const waitAsyncAvail = typeof Atomics.waitAsync === 'function';
-
   if (sabAvail && waitAvail && !waitAsyncAvail) {
     debugLog('[E1d] Transport mode: sab-sync');
     return 'sab-sync';
@@ -55,10 +49,8 @@ function _detectTransportMode() {
   debugLog('[E1d] Transport mode: postmessage');
   return 'postmessage';
 }
-
 // E1d: Shared lock buffer for SAB synchronization
 let _sabLockBuffer = null;
-
 export function initCanvasEditor() {
   canvas = /** @type {HTMLCanvasElement | null} */ (document.getElementById('main-canvas'));
   if (!canvas) return;
@@ -67,7 +59,6 @@ export function initCanvasEditor() {
   if (_canvasInitialized === canvas && renderWorker) return;
   if (renderWorker) shutdownCanvasEditor();
   _canvasInitialized = canvas;
-  
   // R20.2: Initialize Worker and transfer canvas control
   const offscreen = canvas.transferControlToOffscreen();
   const generation = ++_workerGeneration;
@@ -77,7 +68,6 @@ export function initCanvasEditor() {
     console.error('[Canvas Worker] Render worker failed; restarting.', error);
     restartRenderWorker();
   };
-
   // E1d: Detect transport mode and create SAB lock if needed
   _transportMode = _detectTransportMode();
   const initPayload = { canvas: offscreen, transportMode: _transportMode };
@@ -90,20 +80,16 @@ export function initCanvasEditor() {
     renderWorker.postMessage({ type: 'set-render-paused', payload: { paused: true } });
     _signalWorker();
   }
-
   resizeCanvas();
-
   canvas.addEventListener('mousedown', onMouseDown);
   canvas.addEventListener('mousemove', onMouseMove);
   canvas.addEventListener('mouseup', onMouseUp);
   canvas.addEventListener('mouseleave', () => { isDragging = false; isPanning = false; });
   window.addEventListener('mouseup', onMouseUp);
-  
   // Touch support (Task M3) - including two-finger pan
   let _pinchStartDist = null;
   let _pinchStartZoom = null;
   let _lastTouchPos = null;
-
   canvas.addEventListener('touchstart', (e) => {
     e.preventDefault();
     if (e.touches.length === 2) {
@@ -126,14 +112,12 @@ export function initCanvasEditor() {
     });
     onMouseDown(mouseEvent);
   }, { passive: false });
-
   canvas.addEventListener('touchmove', (e) => {
     e.preventDefault();
     if (e.touches.length === 2) {
       const t0 = e.touches[0], t1 = e.touches[1];
       const midX = (t0.clientX + t1.clientX) / 2;
       const midY = (t0.clientY + t1.clientY) / 2;
-
       // Pinch zoom
       if (_pinchStartDist && _pinchStartZoom) {
         const dist = Math.hypot(t1.clientX - t0.clientX, t1.clientY - t0.clientY);
@@ -145,7 +129,6 @@ export function initCanvasEditor() {
         state.panY = worldBefore.y - midY / state.zoom;
         clampPan();
       }
-
       // Two-finger pan
       if (_lastTouchPos) {
         const dx = (midX - _lastTouchPos.x) / state.zoom;
@@ -167,7 +150,6 @@ export function initCanvasEditor() {
     });
     onMouseMove(mouseEvent);
   }, { passive: false });
-
   canvas.addEventListener('touchend', (e) => {
     e.preventDefault();
     _pinchStartDist = null;
@@ -175,11 +157,9 @@ export function initCanvasEditor() {
     const mouseEvent = new MouseEvent('mouseup', {});
     onMouseUp(mouseEvent);
   }, { passive: false });
-
   canvas.addEventListener('wheel', onWheel, { passive: false });
   canvas.addEventListener('contextmenu', e => e.preventDefault());
   window.addEventListener('resize', resizeCanvas);
-
   // Synchronization listeners
   _eventUnsubscribers = [
     events.on('tile-cell-changed', queueTileCellChange),
@@ -212,12 +192,10 @@ export function initCanvasEditor() {
     syncConfigToWorker();
     if (canvas) canvas.style.cursor = tool === 'pan' ? 'grab' : (tool === 'move' ? 'move' : 'crosshair');
     }),
-
   // RE-02 / KI-018: Handle force full resync signal from project import
     events.on('force-full-resync', () => {
     forceFullResync();
     }),
-
   // PR29.5: diagnostics focus adapters center the viewport on an object (world pixels).
     events.on('canvas-center-on', ({ x, y }) => {
     if (!canvas) return;
@@ -226,7 +204,6 @@ export function initCanvasEditor() {
     events.emit('zoom-changed');
     })
   ];
-
   // Arrow key panning
   const PAN_STEP = 64;
   if (!_documentListenersAttached) {
@@ -236,7 +213,6 @@ export function initCanvasEditor() {
     const isPanTool = state.tool === 'pan';
     const shifted = e.shiftKey && !isPanTool;
     if (!isPanTool && !shifted) return;
-    
     const step = PAN_STEP / state.zoom;
     switch (e.key) {
       case 'ArrowLeft':  e.preventDefault(); state.panX = Math.max(0, state.panX - step); events.emit('zoom-changed'); break;
@@ -247,13 +223,11 @@ export function initCanvasEditor() {
     };
     document.addEventListener('keydown', _panKeyHandler);
   }
-
   // Initial syncs
   syncSpritesToWorker();
   syncStateToWorker();
   syncViewportToWorker();
   syncConfigToWorker();
-
   if (!_documentListenersAttached) {
     _clipboardKeyHandler = e => {
     if (['INPUT','TEXTAREA','SELECT'].includes(e.target.tagName)) return;
@@ -279,10 +253,8 @@ export function initCanvasEditor() {
     document.addEventListener('keydown', _clipboardKeyHandler);
   }
   _documentListenersAttached = true;
-
   render();
 }
-
 export function shutdownCanvasEditor() {
   _workerGeneration++;
   renderWorker?.terminate();
@@ -310,7 +282,6 @@ export function shutdownCanvasEditor() {
   _sabLockBuffer = null;
   moveDrag = null;
 }
-
 export function setCanvasEditorRenderingPaused(paused) {
   _renderingPaused = !!paused;
   if (!renderWorker) return;
@@ -320,7 +291,6 @@ export function setCanvasEditorRenderingPaused(paused) {
   });
   _signalWorker();
 }
-
 function restartRenderWorker() {
   const currentCanvas = _canvasInitialized;
   if (!currentCanvas || !document.body.contains(currentCanvas)) return;
@@ -331,7 +301,6 @@ function restartRenderWorker() {
   _canvasInitialized = null;
   initCanvasEditor();
 }
-
 function resizeCanvas() {
   if (!canvas || !renderWorker) return;
   const wrap = canvas.parentElement;
@@ -339,28 +308,23 @@ function resizeCanvas() {
   const h = wrap.clientHeight || 480;
   renderWorker.postMessage({ type: 'resize', payload: { width: w, height: h } });
 }
-
 // \u2500\u2500\u2500 Coordinate helpers \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500
-
 function getPos(e) {
   const rect = canvas.getBoundingClientRect();
   return { x: e.clientX - rect.left, y: e.clientY - rect.top };
 }
-
 function screenToWorld(sx, sy) {
   return {
     x: sx / state.zoom + state.panX,
     y: sy / state.zoom + state.panY,
   };
 }
-
 function worldToTile(wx, wy) {
   return {
     tx: Math.floor(wx / state.map.tileSize),
     ty: Math.floor(wy / state.map.tileSize),
   };
 }
-
 function getPlacementPosition(world, layer = getActiveLayer()) {
   const tileSize = state.map.tileSize;
   const mode = layer?.placementMode || 'grid';
@@ -368,7 +332,6 @@ function getPlacementPosition(world, layer = getActiveLayer()) {
   const freeX = mode === 'row' || mode === 'freeform';
   const freeY = mode === 'column' || mode === 'freeform';
   if (!freeX && !freeY) return snapped;
-
   // Coordinates remain in tile units throughout the editor/runtime. Round
   // only to keep serialized positions compact and deterministic.
   // Leave bounds validation to the caller so clicks outside the map cannot
@@ -378,12 +341,10 @@ function getPlacementPosition(world, layer = getActiveLayer()) {
     y: freeY ? Math.round((world.y / tileSize) * 1000) / 1000 : snapped.ty
   };
 }
-
 function isPlacementInBounds(position) {
   return position.x >= 0 && position.y >= 0 &&
     position.x < state.map.width && position.y < state.map.height;
 }
-
 function findEntityAtWorld(world, ignoreWater = false) {
   const tileSize = state.map.tileSize;
   const x = world.x / tileSize;
@@ -402,9 +363,7 @@ function findEntityAtWorld(world, ignoreWater = false) {
     })
     .find(ent => x >= ent.x && x < ent.x + 1 && y >= ent.y && y < ent.y + 1);
 }
-
 // \u2500\u2500\u2500 Mouse events \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500
-
 // Draw paints tiles on tile layers and places the palette's entity or decoration
 // on entity and decoration layers. The legacy 'entity' tool id behaves the same way.
 function isObjectDrawMode() {
@@ -413,12 +372,10 @@ function isObjectDrawMode() {
   const layer = getActiveLayer();
   return layer?.type === 'entity' || layer?.type === 'entities' || layer?.type === 'decoration';
 }
-
 function onMouseDown(e) {
   e.preventDefault();
   const pos = getPos(e);
   lastMousePos = pos;
-
   // Task R19.2: Mobile Long-Press Detection
   if (e.pointerType === 'touch' || e.type === 'touchstart' || (e instanceof MouseEvent && e.button === 0)) {
     clearTimeout(longPressTimer);
@@ -428,19 +385,16 @@ function onMouseDown(e) {
       onLongPress(tx, ty, pos);
     }, 600);
   }
-
   if (e.button === 1 || (e.button === 0 && e.altKey) || state.tool === 'pan') {
     isPanning = true;
     lastMousePos = pos; // ensure lastMousePos is set before returning
     canvas.style.cursor = 'grabbing';
     return;
   }
-
   isDragging = true;
   const world = screenToWorld(pos.x, pos.y);
   const { tx, ty } = worldToTile(world.x, world.y);
   const placement = getPlacementPosition(world);
-
   // R24.1: Unified Selection (Z-Sorting Hit Test)
   // When placing/selecting, check top-most visual entity first
   if (state.tool === 'move') {
@@ -471,13 +425,11 @@ function onMouseDown(e) {
     render();
     return;
   }
-
   const objectMode = isObjectDrawMode();
   if (objectMode || state.tool === 'select') {
     const def = state.selectedEntityDef;
     const placingFish = objectMode && (def?.subtype?.startsWith('fish_') || def?.defaultProps?.requiresWater);
     const existing = findEntityAtWorld(world, placingFish);
-    
     if (existing) {
       state.selectedObject = existing;
       events.emit('selection-changed', existing);
@@ -488,13 +440,11 @@ function onMouseDown(e) {
       }
     }
   }
-
   if (e.button === 2) {
     // Right-click erase in draw mode
     if (state.tool === 'draw') { eraseTile(tx, ty, world); render(); }
     return;
   }
-
   // TASK-016: paste mode intercepts click
   if (_pasteMode && state.clipboard) {
     getPushHistory()();
@@ -502,7 +452,6 @@ function onMouseDown(e) {
     _pasteMode = false; _pasteGhostPos = null;
     render(); return;
   }
-
   switch (state.tool) {
     case 'draw':
       if (objectMode) { placeEntity(placement.x ?? placement.tx, placement.y ?? placement.ty); render(); break; }
@@ -520,28 +469,23 @@ function onMouseDown(e) {
     case 'collision': collisionStamp(tx, ty); render(); break;
   }
 }
-
 function collisionStamp(tx, ty) {
   if (!inBounds(tx, ty)) return;
   const layer = getActiveLayer();
   if (!layer || layer.type !== 'tile') return;
   const tid = getTileAt(layer, tx, ty);
   if (!tid) return;
-
   // Use the shape currently selected in state.collisionStampShape (defaults to box)
   const shape = state.collisionStampShape || 'box';
   const currentFlags = state.tileFlags[tid] || {};
-  
   state.tileFlags[tid] = {
     ...currentFlags,
     shape,
     solid: shape !== 'none'
   };
-
   events.emit('tile-config-changed');
   events.emit('map-changed');
 }
-
 let _mouseRequest = null;
 function onMouseMove(e) {
   // R24.2: Event Bus Optimization (Throttled Input)
@@ -549,12 +493,10 @@ function onMouseMove(e) {
   _mouseRequest = requestAnimationFrame(() => {
     _mouseRequest = null;
     const pos = getPos(e);
-
     // Task R19.2: Cancel long press on move
     if (isDragging || isPanning || (lastMousePos && Math.abs(pos.x - lastMousePos.x) > 5)) {
       clearTimeout(longPressTimer);
     }
-
     if (isPanning && lastMousePos) {
       const dx = (pos.x - lastMousePos.x) / state.zoom;
       const dy = (pos.y - lastMousePos.y) / state.zoom;
@@ -565,14 +507,11 @@ function onMouseMove(e) {
       events.emit('zoom-changed');
       return;
     }
-
     const world = screenToWorld(pos.x, pos.y);
     const { tx, ty } = worldToTile(world.x, world.y);
-
     // Update status bar
     const coordEl = document.getElementById('status-coords');
     if (coordEl) coordEl.textContent = `x: ${tx}, y: ${ty}`;
-
     const layer = getActiveLayer();
     const tileEl = document.getElementById('status-tile');
     if (tileEl && layer && layer.type === 'tile') {
@@ -586,14 +525,11 @@ function onMouseMove(e) {
         tileEl.textContent = 'tile: none';
       }
     }
-
     if (_pasteMode) {
       _pasteGhostPos = { tx, ty };
       render(); return;
     }
-
     if (!isDragging) { render(); return; }
-
     switch (state.tool) {
       case 'draw':  if (!isObjectDrawMode()) { drawTile(tx, ty); render(); } break;
       case 'erase': eraseTile(tx, ty, world); render(); break;
@@ -608,7 +544,6 @@ function onMouseMove(e) {
     lastMousePos = pos;
   });
 }
-
 function onMouseUp(e) {
   clearTimeout(longPressTimer);
   if (moveDrag) {
@@ -635,7 +570,6 @@ function onMouseUp(e) {
   selStart = null;
   canvas.style.cursor = state.tool === 'pan' ? 'grab' : (state.tool === 'move' ? 'move' : 'crosshair');
 }
-
 function onWheel(e) {
   e.preventDefault();
   const pos = getPos(e);
@@ -648,7 +582,6 @@ function onWheel(e) {
   clampPan();
   events.emit('zoom-changed');
 }
-
 function clampPan() {
   const { width, height, tileSize } = state.map;
   const maxX = Math.max(0, width * tileSize - canvas.width / state.zoom);
@@ -656,34 +589,27 @@ function clampPan() {
   state.panX = Math.max(0, Math.min(state.panX, maxX));
   state.panY = Math.max(0, Math.min(state.panY, maxY));
 }
-
 // \u2500\u2500\u2500 Tools \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500
-
 function inBounds(tx, ty) {
   return tx >= 0 && ty >= 0 && tx < state.map.width && ty < state.map.height;
 }
-
 function getActiveLayer() {
   return state.map.layers[state.activeLayerIndex] || null;
 }
-
 function isEntityLayer(layer) {
   return layer?.type === 'entity' || layer?.type === 'entities';
 }
-
 function canEditLayer(layer) {
   if (!layer?.locked) return true;
   setStatus('Layer is locked. Unlock it to edit.');
   return false;
 }
-
 function getEntityLayer(entity) {
   return state.map.layers.find(layer => layer.id === entity?.layerId) ||
     state.map.layers.find(layer => entity?.type === 'decoration'
       ? layer.type === 'decoration'
       : isEntityLayer(layer));
 }
-
 function updateMovePosition(world) {
   if (!moveDrag) return;
   const { object, layer, startWorld, beforeX, beforeY } = moveDrag;
@@ -703,7 +629,6 @@ function updateMovePosition(world) {
     freeY ? Math.round(rawY * 1000) / 1000 : Math.round(rawY)
   ));
   if (object.x === x && object.y === y) return;
-
   trusted(() => {
     object.x = x;
     object.y = y;
@@ -711,7 +636,6 @@ function updateMovePosition(world) {
   moveDrag.moved = true;
   events.emit('map-changed', { tilesUnchanged: true });
 }
-
 function drawTile(tx, ty) {
   if (!inBounds(tx, ty) || !state.selectedTile) return;
   if (state.selectedTile.spriteId === 'default-overworld') {
@@ -721,12 +645,10 @@ function drawTile(tx, ty) {
   const layer = getActiveLayer();
   if (!layer || layer.type !== 'tile' || !canEditLayer(layer)) return;
   if (getTileAt(layer, tx, ty) === state.selectedTile.id) return;
-  
   commit('TILE_DRAW', { lIdx: state.activeLayerIndex, tx, ty, tileId: state.selectedTile.id });
   clearChunk(layer.id, tx, ty);
   events.emit('tile-placed', { tx, ty });
 }
-
 /**
  * R18.1: Blob Tiling (47-tile) Logic
  */
@@ -734,13 +656,11 @@ function drawTerrain(tx, ty) {
   if (!inBounds(tx, ty) || !state.selectedTerrainSet) return;
   const layer = getActiveLayer();
   if (!layer || layer.type !== 'tile' || !canEditLayer(layer)) return;
-
   const set = state.selectedTerrainSet;
   // Place the "seed" tile (doesn't matter which, bitmasking will fix it)
   // We use a specific marker tile or just pick one from the set.
   const defaultTileId = Object.values(set.tileMap)[0];
   setTileAt(layer, tx, ty, defaultTileId);
-  
   // Update the 3x3 region around the placement
   for (let dy = -1; dy <= 1; dy++) {
     for (let dx = -1; dx <= 1; dx++) {
@@ -749,29 +669,23 @@ function drawTerrain(tx, ty) {
   }
   events.emit('map-changed');
 }
-
 function updateTerrainTile(tx, ty, layer, set) {
   if (!inBounds(tx, ty)) return;
-  
   const currentTileId = getTileAt(layer, tx, ty);
   const setTileIds = new Set(Object.values(set.tileMap));
   if (!setTileIds.has(currentTileId)) return;
-
   // Calculate 8-neighbor bitmask
   // Standard Blob bitmask mapping:
   // N=1, E=4, S=16, W=64 (Cardinals)
   // NE=2, SE=8, SW=32, NW=128 (Corners)
-  
   const isMatch = (nx, ny) => {
     if (!inBounds(nx, ny)) return true; // Bounds count as matching terrain
     return setTileIds.has(getTileAt(layer, nx, ny));
   };
-
   const N = isMatch(tx, ty - 1);
   const S = isMatch(tx, ty + 1);
   const E = isMatch(tx + 1, ty);
   const W = isMatch(tx - 1, ty);
-  
   let mask = 0;
   if (isMatch(tx, ty - 1)) mask |= 1;
   if (isMatch(tx + 1, ty - 1) && isMatch(tx, ty - 1) && isMatch(tx + 1, ty)) mask |= 2;
@@ -781,18 +695,15 @@ function updateTerrainTile(tx, ty, layer, set) {
   if (isMatch(tx - 1, ty + 1) && isMatch(tx, ty + 1) && isMatch(tx - 1, ty)) mask |= 32;
   if (isMatch(tx - 1, ty)) mask |= 64;
   if (isMatch(tx - 1, ty - 1) && isMatch(tx, ty - 1) && isMatch(tx - 1, ty)) mask |= 128;
-
   // Map 256 possible masks to the 47 canonical tiles
   const mappedId = set.tileMap[mask] || set.tileMap[0] || currentTileId;
   setTileAt(layer, tx, ty, mappedId);
   clearChunk(layer.id, tx, ty);
 }
-
 function eraseTile(tx, ty, world = null) {
   if (!inBounds(tx, ty)) return;
   const layer = getActiveLayer();
   if (!layer || !canEditLayer(layer)) return;
-
   // Only delete what is on the currently selected layer
   if (isEntityLayer(layer) || layer.type === 'decoration') {
     const existing = world
@@ -811,14 +722,12 @@ function eraseTile(tx, ty, world = null) {
     }
     return;
   }
-
   if (layer.type === 'tile' && !layer.locked) {
     if (!getTileAt(layer, tx, ty)) return;
     commit('TILE_ERASE', { lIdx: state.activeLayerIndex, tx, ty });
     clearChunk(layer.id, tx, ty);
   }
 }
-
 function fillTool(tx, ty) {
   if (!inBounds(tx, ty) || !state.selectedTile) return;
   if (state.selectedTile.spriteId === 'default-overworld') {
@@ -830,21 +739,18 @@ function fillTool(tx, ty) {
   const targetId = getTileAt(layer, tx, ty);
   const newId = state.selectedTile.id;
   if (targetId === newId) return;
-  
   const stack = [[tx, ty]];
   const mapWidth = state.map.width;
   const mapHeight = state.map.height;
   const visited = new Uint8Array(mapWidth * mapHeight);
   const limit = mapWidth * mapHeight;
   let count = 0;
-
   while (stack.length > 0 && count < limit) {
     const [cx, cy] = stack.pop();
     if (cx < 0 || cy < 0 || cx >= mapWidth || cy >= mapHeight) continue;
     const k = cy * mapWidth + cx;
     if (visited[k]) continue;
     visited[k] = 1;
-    
     if (inBounds(cx, cy) && getTileAt(layer, cx, cy) === targetId) {
       setTileAt(layer, cx, cy, newId);
       clearChunk(layer.id, cx, cy);
@@ -854,7 +760,6 @@ function fillTool(tx, ty) {
   }
   events.emit('map-changed');
 }
-
 function eyedropTool(tx, ty) {
   if (!inBounds(tx, ty)) return;
   const layer = getActiveLayer();
@@ -871,7 +776,6 @@ function eyedropTool(tx, ty) {
     }
   }
 }
-
 function placeEntity(x, y) {
   if (!isPlacementInBounds({ x, y })) return;
   const tx = Math.floor(x);
@@ -906,7 +810,6 @@ function placeEntity(x, y) {
       return;
     }
   }
-
   const ent = {
     id: nextId(),
     type: def.type,
@@ -929,7 +832,6 @@ function placeEntity(x, y) {
   state.selectedObject = ent;
   events.emit('selection-changed', ent);
 }
-
 function placeNarrativeNode(x, y) {
   if (!isPlacementInBounds({ x, y })) return;
   const existing = state.map.narrativeNodes.find(n =>
@@ -953,7 +855,6 @@ function placeNarrativeNode(x, y) {
   state.selectedObject = node;
   events.emit('selection-changed', node);
 }
-
 function deleteSelected() {
   if (!state.selectedObject) return;
   const obj = state.selectedObject;
@@ -966,19 +867,15 @@ function deleteSelected() {
   state.selectedObject = null;
   events.emit('selection-changed', null);
 }
-
 // \u2500\u2500\u2500 Copy / Paste / Clear Selection (TASK-016) \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500
-
 function copySelection() {
   if (!state.map.selection) return;
   const { x1, y1, x2, y2 } = state.map.selection;
   const minX = Math.min(x1, x2), maxX = Math.max(x1, x2);
   const minY = Math.min(y1, y2), maxY = Math.max(y1, y2);
   const w = maxX - minX + 1, h = maxY - minY + 1;
-
   const layer = getActiveLayer();
   if (!layer || layer.type !== 'tile') return;
-
   const tiles = [];
   for (let dy = 0; dy < h; dy++) {
     for (let dx = 0; dx < w; dx++) {
@@ -989,7 +886,6 @@ function copySelection() {
   state.clipboard = { w, h, tiles };
   setStatus(`Copied ${w}\u00D7${h} region. Ctrl+V to paste.`);
 }
-
 function pasteClipboard(tx, ty) {
   if (!state.clipboard) return;
   const layer = getActiveLayer();
@@ -1004,7 +900,6 @@ function pasteClipboard(tx, ty) {
   }
   events.emit('map-changed');
 }
-
 function clearSelectionTiles() {
   if (!state.map.selection) return;
   const layer = getActiveLayer();
@@ -1023,17 +918,14 @@ function clearSelectionTiles() {
   }
   events.emit('map-changed');
 }
-
 function onLongPress(tx, ty, pos) {
   // R19.2: Trigger Tool Wheel on mobile long press
   events.emit('show-tool-wheel', { x: pos.x, y: pos.y });
   if (navigator.vibrate) navigator.vibrate(40);
 }
-
 // \u2500\u2500\u2500 Animated tile frame tracker (TASK-034) \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500
 const _animFrames = {}; // tileId -> current frame index
 let _lastAnimTick = 0;
-
 function tickAnimations() {
   const now = Date.now();
   for (const [tileId, frames] of Object.entries(state.tileAnimations || {})) {
@@ -1046,45 +938,36 @@ function tickAnimations() {
     }
   }
 }
-
 function resolveAnimatedTile(tileId) {
   const frames = state.tileAnimations?.[tileId];
   if (!frames || !frames.length) return tileId;
   const idx = _animFrames[tileId]?.frame || 0;
   return frames[idx] || tileId;
 }
-
 // \u2500\u2500\u2500 TASK-R4: Canvas Chunking \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500
 const CHUNK_SIZE = 16; // 16x16 tiles per chunk
 const _chunkCache = new Map(); // layerId_cx_cy -> canvas
-
 function getChunkKey(layerId, cx, cy) {
   return `${layerId}_${cx}_${cy}`;
 }
-
 function clearChunk(layerId, tx, ty) {
   const cx = Math.floor(tx / CHUNK_SIZE);
   const cy = Math.floor(ty / CHUNK_SIZE);
   _chunkCache.delete(getChunkKey(layerId, cx, cy));
 }
-
 export function invalidateAllChunks() {
   if (renderWorker) renderWorker.postMessage({ type: 'invalidate-chunks' });
 }
-
 function getOrRenderChunk(layer, cx, cy, tileSize) {
   const key = getChunkKey(layer.id, cx, cy);
   if (_chunkCache.has(key)) return _chunkCache.get(key);
-
   const chunkCanvas = document.createElement('canvas');
   chunkCanvas.width = CHUNK_SIZE * tileSize;
   chunkCanvas.height = CHUNK_SIZE * tileSize;
   const cctx = chunkCanvas.getContext('2d');
   cctx.imageSmoothingEnabled = false;
-
   const startX = cx * CHUNK_SIZE;
   const startY = cy * CHUNK_SIZE;
-
   let hasContent = false;
   for (let r = 0; r < CHUNK_SIZE; r++) {
     for (let c = 0; c < CHUNK_SIZE; c++) {
@@ -1102,16 +985,13 @@ function getOrRenderChunk(layer, cx, cy, tileSize) {
       }
     }
   }
-
   if (!hasContent) {
     _chunkCache.set(key, null);
     return null;
   }
-
   _chunkCache.set(key, chunkCanvas);
   return chunkCanvas;
 }
-
 function drawTileOnContext(targetCtx, tileId, px, py, size) {
   for (const sprite of state.sprites) {
     const tile = findTileById(sprite.tiles, tileId);
@@ -1136,21 +1016,17 @@ function drawTileOnContext(targetCtx, tileId, px, py, size) {
     }
   }
 }
-
 // \u2500\u2500\u2500 Worker Communication \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500
-
 export function render() {
   // Legacy alias for compatibility, most logic is now pushed via events
   syncStateToWorker();
 }
-
 async function syncSpritesToWorker() {
   if (!renderWorker) return;
   if (state.sprites.length === 0) {
     renderWorker.postMessage({ type: 'clear-sprites' });
     return;
   }
-
   // R: Build the complete set of ImageBitmaps BEFORE touching the worker so
   // the swap is atomic. This avoids clearing the worker's sprite map and
   // leaving it momentarily empty while bitmaps are created asynchronously,
@@ -1168,7 +1044,6 @@ async function syncSpritesToWorker() {
   if (entries.length === 0) return;
   renderWorker.postMessage({ type: 'update-sprites-batch', payload: entries });
 }
-
 // R45: Delta diffing - track last sent layer data to send only changes
 let _needsFullSync = true;
 let _needsMetadataSync = true;
@@ -1177,7 +1052,6 @@ let _lastMapStructureKey = null;
 const _lastLayerMetadata = new Map();
 const _pendingTileCellChanges = new Map();
 const _dirtyTileLayerIds = new Set();
-
 function queueTileCellChange({ layerId, tx, ty, tileId }) {
   const layer = state.map.layers.find(candidate => candidate.id === layerId);
   if (!layer) return;
@@ -1190,7 +1064,6 @@ function queueTileCellChange({ layerId, tx, ty, tileId }) {
     tx, ty, tileId, value, sabValue: tileId ? _getTileIndex(tileId) : 0
   });
 }
-
 /**
  * RE-02 / KI-018 / TD-020: Force a full resync of worker caches.
  * Clears delta tracking and synchronizes all state to the worker afresh.
@@ -1222,7 +1095,6 @@ export function forceFullResync() {
     syncSelectionToWorker();
   });
 }
-
 // E1: SharedArrayBuffer tile grid for zero-copy worker communication
 // Transport mode is now determined by _detectTransportMode() at init time.
 // Falls back to postMessage when SharedArrayBuffer is unavailable (no COOP/COEP headers).
@@ -1235,14 +1107,12 @@ let _sharedGrids = {}; // R82: layerId -> SharedArrayBuffer
 let _sharedGridInt32s = {}; // R82: layerId -> Int32Array view
 let _sharedWidth = 0;
 let _sharedHeight = 0;
-
 function _signalWorker() {
   if (!_sabLockBuffer || !_transportMode.startsWith('sab-')) return;
   const lock = new Int32Array(_sabLockBuffer);
   Atomics.store(lock, 0, Atomics.load(lock, 0) + 1);
   Atomics.notify(lock, 0);
 }
-
 /**
  * R31.1: Resolve a tile ID string to an integer index, or allocate a new one.
  */
@@ -1256,14 +1126,12 @@ function _getTileIndex(tileId) {
   }
   return idx;
 }
-
 /**
  * E1: Try to sync tile data via SharedArrayBuffer for ALL visible tile layers.
  * Returns true if SAB sync was used for at least one layer.
  */
 function _syncViaSharedArray() {
   if (!_transportMode.startsWith('sab-')) return false;
-
   const w = state.map.width;
   const h = state.map.height;
   if (_sharedWidth !== w || _sharedHeight !== h) {
@@ -1272,7 +1140,6 @@ function _syncViaSharedArray() {
     _sharedWidth = w;
     _sharedHeight = h;
   }
-
   let anySynced = false;
   for (const layer of state.map.layers) {
     if (!layer.visible || layer.type !== 'tile') continue;
@@ -1292,7 +1159,6 @@ function _syncViaSharedArray() {
           }
         });
       }
-
       const int32 = _sharedGridInt32s[layer.id];
       for (let index = 0; index < w * h; index++) {
         const rawId = layer.data instanceof Int32Array
@@ -1307,14 +1173,12 @@ function _syncViaSharedArray() {
       return false;
     }
   }
-
   if (anySynced) {
     renderWorker.postMessage({ type: 'shared-grid-updated', payload: { tileIdMap: Object.fromEntries(_tileIdMap) } });
     _signalWorker();
   }
   return anySynced;
 }
-
 // Strip non-clonable properties from a layer before sending to worker
 function _layerMetadata(layer) {
   return {
@@ -1333,12 +1197,10 @@ function _layerMetadata(layer) {
     sortOrder: layer.sortOrder
   };
 }
-
 function _sanitizeLayerForClone(layer) {
   if (!layer) return layer;
   return { ..._layerMetadata(layer), data: layer.data };
 }
-
 // Strip non-clonable properties from the entire map before sending to worker
 function _sanitizeMapForClone(mapData) {
   if (!mapData) return mapData;
@@ -1346,19 +1208,16 @@ function _sanitizeMapForClone(mapData) {
   safe.layers = (mapData.layers || []).map(l => _sanitizeLayerForClone(l));
   return safe;
 }
-
 function syncStateToWorker() {
   if (!renderWorker) return;
   syncConfigToWorker();
   syncContentBadgesToWorker();
-
   const layerIds = state.map.layers.map(layer => layer.id).join('|');
   const structureKey = String(state.map.id) + ':' + state.map.width + 'x' + state.map.height + ':' + layerIds;
   if (structureKey !== _lastMapStructureKey) {
     _lastMapStructureKey = structureKey;
     _needsFullSync = true;
   }
-
   if (_needsFullSync) {
     if (_transportMode.startsWith('sab-')) {
       _sharedGrids = {};
@@ -1393,7 +1252,6 @@ function syncStateToWorker() {
     syncSelectionToWorker();
     return;
   }
-
   let sentUpdate = false;
   if (_dirtyTileLayerIds.size) {
     if (_transportMode.startsWith('sab-')) _syncViaSharedArray();
@@ -1410,7 +1268,6 @@ function syncStateToWorker() {
     _dirtyTileLayerIds.clear();
     _pendingTileCellChanges.clear();
   }
-
   if (_pendingTileCellChanges.size) {
     const cells = [];
     for (const [layerId, changes] of _pendingTileCellChanges) {
@@ -1422,7 +1279,6 @@ function syncStateToWorker() {
       sentUpdate = true;
     }
   }
-
   if (_needsTileConfigSync) {
     renderWorker.postMessage({
       type: 'update-tile-config',
@@ -1435,7 +1291,6 @@ function syncStateToWorker() {
     _needsTileConfigSync = false;
     sentUpdate = true;
   }
-
   if (_needsMetadataSync) {
     renderWorker.postMessage({
       type: 'update-map-meta',
@@ -1458,11 +1313,9 @@ function syncStateToWorker() {
     _needsMetadataSync = false;
     sentUpdate = true;
   }
-
   if (sentUpdate) _signalWorker();
   syncSelectionToWorker();
 }
-
 function syncViewportToWorker() {
   if (!renderWorker) return;
   renderWorker.postMessage({
@@ -1475,10 +1328,8 @@ function syncViewportToWorker() {
   });
   _signalWorker();
 }
-
 let _lastSentConfig = '';
 let _lastSentBadges = '';
-
 // The Contents overlay's labels travel on their own message, so moving a block does not
 // invalidate the worker's cached chunks the way a config change does.
 function syncContentBadgesToWorker() {
@@ -1492,7 +1343,6 @@ function syncContentBadgesToWorker() {
   renderWorker.postMessage({ type: 'update-content-badges', payload: badges });
   _signalWorker();
 }
-
 function syncConfigToWorker() {
   if (!renderWorker) return;
   const payload = {
@@ -1507,10 +1357,8 @@ function syncConfigToWorker() {
   renderWorker.postMessage({ type: 'update-config', payload });
   _signalWorker();
 }
-
 let _lastSelectionState = null;
 let _lastClipboardState = null;
-
 function syncSelectionToWorker(force = false) {
   if (!renderWorker) return;
   let sent = false;
@@ -1531,7 +1379,6 @@ function syncSelectionToWorker(force = false) {
     _lastSelectionState = selectionState;
     sent = true;
   }
-
   const clipboardState = [state.clipboard, _pasteGhostPos?.tx, _pasteGhostPos?.ty];
   if (force || !_lastClipboardState || clipboardState.some((value, index) => value !== _lastClipboardState[index])) {
     renderWorker.postMessage({
@@ -1543,7 +1390,6 @@ function syncSelectionToWorker(force = false) {
   }
   if (sent) _signalWorker();
 }
-
 // NOTE: drawTileOnCanvas, drawEntityIcon, drawNarrativeNode, drawNarrativeConnections,
 // drawGrid, and drawCollisionOverlay have been removed (R41.1-R41.3).
 // All rendering is handled by the OffscreenCanvas Worker (rendering-worker.js).

@@ -45,7 +45,7 @@
 // Bump whenever bundled assets or the loader manifest changes. Existing
 // clients may otherwise keep an older utils/assets.js that predates the
 // Kenney 16x16 sprite sheets.
-const CACHE_NAME = 'platformer-studio-v230';
+const CACHE_NAME = 'platformer-studio-v236';
 const LOCAL_ASSETS = [
   './assets/fonts/SOURCES.md',
   './assets/fonts/SHA256SUMS',
@@ -110,6 +110,7 @@ const LOCAL_ASSETS = [
   './utils/font-import.js',
   './utils/narrative-style.js',
   './export/resource-lifecycle.js',
+  './export/spawner-seeds.js',
   './utils/director-runtime.js',
   './editor/scene-assets-panel.js',
   './editor/director-panel.js',
@@ -138,6 +139,10 @@ const LOCAL_ASSETS = [
   './assets/tiles/spritesheet-backgrounds-default.yaml',
   './assets/tiles/spritesheet-kenney-16x16.png',
   './assets/tiles/spritesheet-kenney-16x16.yaml',
+  './assets/tiles/spritesheet-1bit-16x16.png',
+  './assets/tiles/spritesheet-1bit-16x16.yaml',
+  './assets/tiles/spritesheet-1bit-8x8.png',
+  './assets/tiles/spritesheet-1bit-8x8.yaml',
   './assets/tiles/kenney-16x16-addendum-1.png',
   './assets/tiles/kenney-16x16-addendum-1.yaml',
   './assets/tiles/spritesheet-kenney-16x16-addendum-chain.png',

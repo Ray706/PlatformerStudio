@@ -30,6 +30,7 @@ pub struct Simulation {
     pub health: f64, pub max_health: f64, pub inventory: Value, pub flags: Value,
     pub star_time: f64, pub exited: bool, pub next_level: String,
     pub spring_timers: Vec<f64>,
+    spawner_accums: Vec<f64>, spawner_seq: u64,
     walk_speed: f64, jump_speed: f64, gravity: f64, max_fall_speed: f64, resistance: f64,
 }
 impl Simulation {
@@ -46,9 +47,10 @@ impl Simulation {
         let physics_scale = ts / number(physics.get("referenceTileSize"), 32.0).max(1.0);
         Self {
             x, y, vx: 0.0, vy: 0.0, w: ts*0.8, h: ts*0.9, grounded: false, facing_left: false,
-            collected: vec![false; entities.len()], spring_timers: vec![0.0; entities.len()], entities,
+            collected: vec![false; entities.len()], spring_timers: vec![0.0; entities.len()], entities: entities.clone(),
             checkpoint: None, spawn: [x,y], score: 0.0, coins: 0, lives: 3, health: 3.0, max_health: 3.0,
             inventory: json!({}), flags: json!({}), star_time: 0.0, exited: false, next_level: String::new(),
+            spawner_accums: vec![0.0; entities.len()], spawner_seq: 0,
             walk_speed: nz(physics.get("walkSpeed"),200.0)*physics_scale,
             jump_speed: nz(physics.get("jumpForce"),-420.0).abs()*physics_scale,
             gravity: nz(physics.get("gravity"),800.0)*nz(physics.get("gravityScale"),1.0)*physics_scale,
@@ -57,14 +59,25 @@ impl Simulation {
         }
     }
     pub fn trace(&self) -> Value {
+        let mut enemies=json!({});
+        let mut spawned=0u64;
+        for e in &self.entities {
+            if text(e.get("type"))!="enemy" || yes(e.pointer("/alive"))==false && e.get("alive").is_some() { continue; }
+            let id=text(e.get("id"));
+            let key=if id.starts_with("spawned_") { let k=format!("spawned#{}",spawned);spawned+=1;k } else {id.to_owned()};
+            enemies[&key]=json!({"x":number(e.get("x"),0.0),"direction":number(e.get("direction"),1.0)});
+        }
         json!({"x":self.x,"y":self.y,"vx":self.vx,"vy":self.vy,"grounded":self.grounded,
             "score":self.score,"coins":self.coins,"lives":self.lives,"health":self.health,
             "inventory":self.inventory,"flags":self.flags,"starTime":self.star_time,
             "collected":self.collected,"checkpoint":self.checkpoint.map(|i| text(self.entities[i].get("id"))),
-            "spawnX":self.spawn[0],"spawnY":self.spawn[1],"exit":self.exited,"level":self.next_level})
+            "spawnX":self.spawn[0],"spawnY":self.spawn[1],"exit":self.exited,"level":self.next_level,
+            "enemies":enemies})
     }
     pub fn step(&mut self, map: &Value, level: &Value, input: Input, dt: f64) {
         let ts = number(level.get("tileSize"),32.0).max(1.0);
+        self.spawners(dt,ts);
+        self.enemy_walkers(dt,ts,level);
         self.star_time = (self.star_time-dt).max(0.0);
         for t in &mut self.spring_timers { *t = (*t-dt).max(0.0); }
         if input.left { self.vx = -self.walk_speed; self.facing_left = true; }
@@ -84,6 +97,46 @@ impl Simulation {
         self.springs(ts);
         self.items(ts);
         self.goals(map,level,ts);
+    }
+    fn spawners(&mut self, dt:f64, ts:f64) {
+        for i in 0..self.entities.len() {
+            if text(self.entities[i].get("subtype"))!="enemy_spawner" { continue; }
+            if i>=self.spawner_accums.len() { self.spawner_accums.push(0.0); }
+            self.spawner_accums[i]+=dt;
+            let interval=number(self.entities[i].pointer("/props/interval"),5.0);
+            if interval<=0.0 || self.spawner_accums[i]<interval { continue; }
+            self.spawner_accums[i]=0.0;
+            let enemy_type=text(self.entities[i].pointer("/props/enemyType")).to_owned();
+            let max_spawn=number(self.entities[i].pointer("/props/maxSpawn"),5.0).max(0.0) as usize;
+            let live=self.entities.iter().filter(|e| text(e.get("type"))=="enemy" && text(e.get("subtype"))==enemy_type && yes(e.pointer("/alive"))).count();
+            if live>=max_spawn { continue; }
+            self.spawner_seq+=1;
+            let x=number(self.entities[i].get("x"),0.0)*ts;
+            let y=number(self.entities[i].get("y"),0.0)*ts;
+            let e=json!({"id":format!("spawned_{}",self.spawner_seq),"type":"enemy","subtype":enemy_type,
+                "x":x,"y":y,"w":ts,"h":ts,"vx":0.0,"vy":0.0,"alive":true,"direction":-1.0,
+                "props":{"speed":2,"pattern":"walk"}});
+            self.entities.push(e); self.collected.push(false); self.spring_timers.push(0.0);
+        }
+    }
+    fn enemy_walkers(&mut self, dt:f64, ts:f64, level:&Value) {
+        let scale=ts/32.0;
+        let width=number(level.get("width"),1.0)*ts;
+        for e in &mut self.entities {
+            if text(e.get("type"))!="enemy" || yes(e.pointer("/alive"))==false { continue; }
+            if text(e.get("subtype")).starts_with("spawned_") { continue; }
+            let spawned=text(e.get("id")).starts_with("spawned_");
+            if !spawned { continue; }
+            let direction=number(e.get("direction"),-1.0);
+            let speed=number(e.pointer("/props/speed"),2.0)*60.0*scale;
+            let mut x=number(e.get("x"),0.0)+direction*speed*dt;
+            let w=ts;
+            if x<0.0 { x=0.0; } else if x+w>width { x=(width-w).max(0.0); }
+            if (direction>0.0 && x+w>=width) || (direction<0.0 && x<=0.0) {
+                e["direction"]=json!(-direction);
+            }
+            e["x"]=json!(x);
+        }
     }
     fn rect(&self) -> [f64;4] { [self.x,self.y,self.w,self.h] }
     fn collision_flags(&self, map: &Value, level: &Value, x: i64, y: i64, ts: f64) -> Option<Value> {

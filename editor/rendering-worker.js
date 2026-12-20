@@ -21,7 +21,6 @@
  *  - tests/worker-smoke.mjs runs this file in a Node vm with stubbed canvas
  *    globals so the draw path is exercised without a browser.
  */
-
 let canvas, ctx;
 // Draw the editor-only logical-water SVG using its path data on OffscreenCanvas.
 let waterSvgPath = null;
@@ -87,7 +86,6 @@ let selectedTile = null;
 let selection = null;
 let clipboard = null;
 let pasteGhostPos = null;
-
 // E1: SharedBuffer abstraction — three transport modes
 // 'sab-sync': synchronous Atomics.wait (Chrome-optimized, requires COOP/COEP)
 // 'sab-async': Atomics.waitAsync (Safari 16.4+, requires COOP/COEP)
@@ -106,20 +104,17 @@ const SharedBuffer = {
   _sabGen: 0,
   _pmGrids: {},
   _pmTileIdMap: {},
-
   init(mode, lock) {
     this.mode = mode;
     this._sabLock = lock;
     this._sabGen = 0;
   },
-
   _indexTileIds(tileIdMap) {
     for (const [tid, idx] of Object.entries(tileIdMap)) {
       this._sabTileIdMap[idx] = tid;
       this._sabTileIdReverse[tid] = parseInt(idx);
     }
   },
-
   setLayerGrid(layerId, sab, width, height, tileIdMap) {
     if (this.mode.startsWith('sab-')) {
       this._sabGrids[layerId] = sab;
@@ -142,7 +137,6 @@ const SharedBuffer = {
       this._pmTileIdMap = tileIdMap || {};
     }
   },
-
   updateTileIdMap(tileIdMap) {
     if (this.mode.startsWith('sab-')) {
       this._indexTileIds(tileIdMap);
@@ -156,7 +150,6 @@ const SharedBuffer = {
       Object.assign(this._pmTileIdMap, tileIdMap);
     }
   },
-
   getTileId(layer, tx, ty) {
     if (!layer) return null;
     if (this.mode.startsWith('sab-')) {
@@ -184,7 +177,6 @@ const SharedBuffer = {
     }
     return layer.data[ty]?.[tx] || null;
   },
-
   setTileId(layer, tx, ty, id) {
     if (!layer || tx < 0 || ty < 0) return;
     const width = layer._sabWidth || layer._pmWidth || (map ? map.width : 0);
@@ -206,7 +198,6 @@ const SharedBuffer = {
       layer.data[ty][tx] = id || null;
     }
   },
-
   updateLayerData(layerId, data, width, height) {
     if (this.mode === 'postmessage' && map) {
       const layer = map.layers.find(l => l.id === layerId);
@@ -217,7 +208,6 @@ const SharedBuffer = {
       }
     }
   },
-
   waitForUpdate() {
     if (this.mode === 'sab-sync' && this._sabLock) {
       // Bound the synchronous wait so the worker can process metadata
@@ -239,7 +229,6 @@ const SharedBuffer = {
     return Promise.resolve();
   }
 };
-
 /**
  * R79: Resolve a tile ID string from a layer at given coordinates.
  * Handles Int32Array, string[][], and SAB-backed layer data.
@@ -247,7 +236,6 @@ const SharedBuffer = {
 function getTileId(layer, tx, ty) {
   return SharedBuffer.getTileId(layer, tx, ty);
 }
-
 const CHUNK_SIZE = 16;
 // 16x16 cells keep rebuilds small. Limit cached RGBA surfaces to 64 MiB;
 // empty chunks also count against the entry cap so scrolling cannot grow the
@@ -322,7 +310,6 @@ function cacheChunkPlan(key, plan) {
 let renderTaskPool = null;
 let renderTaskId = 0;
 let renderTaskGeneration = 0;
-
 /**
  * E18: A bounded pool for CPU-side chunk planning. The visible canvas and
  * ImageBitmaps stay in this worker; pool workers only enumerate tile draw
@@ -351,7 +338,6 @@ class RenderTaskPool {
       this.workers = [];
     }
   }
-
   request(payload) {
     if (!this.workers.length) return Promise.resolve(null);
     this._dropSuperseded();
@@ -363,7 +349,6 @@ class RenderTaskPool {
       this._pump();
     });
   }
-
   // Queued plans from an obsolete generation are rejected, never sent to a worker.
   _dropSuperseded() {
     if (!this.queue.some(task => task.generation !== renderTaskGeneration)) return;
@@ -374,7 +359,6 @@ class RenderTaskPool {
     }
     this.queue = live;
   }
-
   _pump() {
     this._dropSuperseded();
     while (this.queue.length && this.workers.length) {
@@ -394,7 +378,6 @@ class RenderTaskPool {
       worker.postMessage({ id: task.id, payload: task.payload });
     }
   }
-
   _resolve(result) {
     const task = this.pending.get(result.id);
     if (!task) return;
@@ -404,7 +387,6 @@ class RenderTaskPool {
     else task.resolve(result.cells || []);
     this._pump();
   }
-
   _rejectWorker(worker, error) {
     for (const [id, task] of this.pending) {
       if (task.worker === worker) {
@@ -414,7 +396,6 @@ class RenderTaskPool {
     }
     worker.__busy = false;
   }
-
   close() {
     const error = new Error('Render task pool closed.');
     for (const task of this.pending.values()) task.reject(error);
@@ -425,7 +406,6 @@ class RenderTaskPool {
     this.pending.clear();
   }
 }
-
 function ensureRenderTaskPool() {
   if (!renderTaskPool && map && map.width * map.height >= 40000) {
     renderTaskPool = new RenderTaskPool(2);
@@ -435,7 +415,6 @@ function ensureRenderTaskPool() {
     renderTaskPool = null;
   }
 }
-
 function scheduleChunkPlan(layer, cx, cy, tileSize) {
   if (!renderTaskPool || layer.type !== 'tile' || layer.scaleToGrid === false) return;
   const key = getChunkKey(layer.id, cx, cy);
@@ -463,7 +442,6 @@ function scheduleChunkPlan(layer, cx, cy, tileSize) {
     if (chunkPlanCache.get(key) === pendingPlan) chunkPlanCache.delete(key);
   });
 }
-
 // Message dispatcher. The main thread sends { type, payload } and each case is a
 // small, self-contained update. Message types, grouped by purpose:
 //   Setup:    init (hands over the OffscreenCanvas), resize, set-render-paused
@@ -475,7 +453,6 @@ function scheduleChunkPlan(layer, cx, cy, tileSize) {
 //   Shared:   update-shared-grid, shared-grid-updated, update-pm-grid
 self.onmessage = async (e) => {
   const { type, payload } = e.data;
-
   switch (type) {
     case 'init':
       canvas = payload.canvas;
@@ -491,7 +468,6 @@ self.onmessage = async (e) => {
       }
       startLoop();
       break;
-
     case 'set-render-paused':
       renderPaused = !!payload?.paused;
       if (!renderPaused) {
@@ -502,17 +478,14 @@ self.onmessage = async (e) => {
         render();
       }
       break;
-
     case 'resize':
       canvas.width = payload.width;
       canvas.height = payload.height;
       break;
-
     case 'update-viewport':
       Object.assign(viewport, payload);
       noteActivity(2);
       break;
-
     case 'update-sprites':
       // Payload is { id, bitmap, tiles, tileW, tileH }
       sprites.set(payload.id, payload);
@@ -526,7 +499,6 @@ self.onmessage = async (e) => {
       // R27: Ensure we trigger a render call after receiving new assets
       render();
       break;
-
     case 'update-sprites-batch':
       // Payload is an array of { id, bitmap, tiles, tileW, tileH }.
       // Replaces the whole sprite set in one atomic swap (no clear-then-empty
@@ -539,7 +511,6 @@ self.onmessage = async (e) => {
       invalidateAllChunks();
       render();
       break;
-
     case 'update-map':
       map = payload.map;
       layerContentBoundsCache.clear();
@@ -570,14 +541,12 @@ self.onmessage = async (e) => {
       _isStatic = !_hasAnimations && !_hasEntityAnimations && (!map?.entities || map.entities.length === 0);
       invalidateAllChunks();
       break;
-
     case 'update-selection':
       selectedObject = payload.selectedObject;
       selectedTile = payload.selectedTile;
       selection = payload.selection;
       noteActivity(1);
       break;
-
     case 'update-tile-config':
       tileFlags = payload.tileFlags || {};
       tileAnimations = payload.tileAnimations || {};
@@ -586,12 +555,10 @@ self.onmessage = async (e) => {
       invalidateAllChunks();
       noteActivity(2);
       break;
-
     case 'update-content-badges':
       contentBadges = payload || [];
       noteActivity(1);
       break;
-
     case 'update-config':
       Object.assign(config, payload);
       // Cached chunks contain already-scaled pixels, so a sampling change must
@@ -599,22 +566,18 @@ self.onmessage = async (e) => {
       invalidateAllChunks();
       noteActivity(1);
       break;
-    
     case 'update-clipboard':
       clipboard = payload.clipboard;
       pasteGhostPos = payload.pasteGhostPos;
       break;
-    
     case 'invalidate-chunks':
       invalidateAllChunks();
       break;
-
     case 'clear-sprites':
       sprites.clear();
       isolatedTileCache.clear();
       invalidateAllChunks();
       break;
-
     case 'update-layer-meta':
       if (map) {
         const layer = map.layers.find(candidate => candidate.id === payload.layerId);
@@ -625,7 +588,6 @@ self.onmessage = async (e) => {
         }
       }
       break;
-
     case 'update-layer':
       // R45.4: Handle incremental layer update
       if (map) {
@@ -660,7 +622,6 @@ self.onmessage = async (e) => {
         }
       }
       break;
-
     case 'update-tile-cells':
       if (map && Array.isArray(payload.cells)) {
         for (const cell of payload.cells) layerContentBoundsCache.delete(cell.layerId);
@@ -692,7 +653,6 @@ self.onmessage = async (e) => {
         if (touchedChunks.length) noteActivity(2);
       }
       break;
-
     // E1: Receive SharedArrayBuffer or postMessage grid from main thread
     case 'update-shared-grid':
       if (payload.sab && payload.layerId) {
@@ -701,14 +661,12 @@ self.onmessage = async (e) => {
         noteActivity(2);
       }
       break;
-
     case 'shared-grid-updated':
       if (payload.tileIdMap) {
         SharedBuffer.updateTileIdMap(payload.tileIdMap);
         noteActivity(1);
       }
       break;
-
     // E1a: postMessage path — receive delta grid data
     case 'update-pm-grid':
       if (payload.layerId && payload.data) {
@@ -717,7 +675,6 @@ self.onmessage = async (e) => {
         noteActivity(2);
       }
       break;
-
     case 'update-map-meta':
       // R45.4: Handle metadata update (dimensions, entities, etc.)
       if (map) {
@@ -728,7 +685,6 @@ self.onmessage = async (e) => {
         if (payload.entities !== undefined) map.entities = payload.entities;
         if (payload.narrativeNodes !== undefined) map.narrativeNodes = payload.narrativeNodes;
         rebuildEntityAnimationTileMeta();
-        
         // Update static state check if entities changed
         _isStatic = !_hasAnimations && !_hasEntityAnimations && (!map.entities || map.entities.length === 0);
         noteActivity(2);
@@ -736,13 +692,11 @@ self.onmessage = async (e) => {
       break;
   }
 };
-
 function invalidateAllChunks() {
   chunkCache.clear();
   chunkPlanCache.clear();
   renderTaskGeneration++;
 }
-
 // Context-loss recovery (black-canvas fix). When the browser drops the 2D
 // context (GPU reset, memory pressure, or another heavy canvas such as the
 // preview game), the canvas stops accepting draws. render() skips frames while
@@ -778,7 +732,6 @@ function onContextRestored() {
   if (ctx) configureSampling(ctx);
   if (!renderPaused) render();
 }
-
 // R50.1/R50.2: Selective chunk invalidation for a specific layer
 function invalidateLayerChunks(layerId) {
   for (const key of chunkCache.keys()) {
@@ -790,7 +743,6 @@ function invalidateLayerChunks(layerId) {
     if (key.startsWith(layerId + '_')) chunkPlanCache.delete(key);
   }
 }
-
 function invalidateTileChunks(cells) {
   for (const cell of cells) {
     const cx = Math.floor(cell.tx / CHUNK_SIZE);
@@ -807,17 +759,14 @@ function invalidateTileChunks(cells) {
     }
   }
 }
-
 // R50.1/R50.2: Selective chunk invalidation when a specific sprite updates
 function invalidateSpriteChunks(spriteId) {
   // For sprite-based invalidation, we'd need to track which tiles belong
   // to which chunks. For now, invalidate all (conservative but safe).
   invalidateAllChunks();
 }
-
 // R74: Track whether any animations exist to skip ticking when static
 let _hasAnimations = false;
-
 const _animFrames = {};
 function rebuildEntityAnimationTileMeta() {
   entityAnimationTileMeta.clear();
@@ -841,7 +790,6 @@ function rebuildEntityAnimationTileMeta() {
     return Array.isArray(frames) && frames.length > 1;
   });
 }
-
 function getKenney16PlayerColor(entity) {
   const subtype = /^player_kenney16_(blue|green|pink|yellow|beige)$/.exec(entity?.subtype || '');
   if (subtype) return subtype[1];
@@ -852,7 +800,6 @@ function getKenney16PlayerColor(entity) {
   const extra = /^(yellow|beige)-player-(?:idle|walk|jump|fall|climb|crouch|hurt|top)/.exec(tile);
   return main?.[1] || extra?.[1] || null;
 }
-
 function getKenneyPlayerIdlePreview(entity) {
   const color = getKenney16PlayerColor(entity);
   if (!color) return null;
@@ -864,7 +811,6 @@ function getKenneyPlayerIdlePreview(entity) {
     facing: entity.facing === -1 ? -1 : 1
   };
 }
-
 function resolveAnimatedEntityTile(entity) {
   const kenneyIdle = getKenneyPlayerIdlePreview(entity);
   if (kenneyIdle) return kenneyIdle.tileId;
@@ -881,13 +827,11 @@ function resolveAnimatedEntityTile(entity) {
   const frame = frames[Math.floor(Date.now() / 150) % frames.length];
   return (typeof frame === 'object' ? frame.id : frame) || entity.tileId || tileId;
 }
-
 function tickAnimations() {
   if (!_hasAnimations) return; // R74.1: Skip entirely when no animations
   const now = Date.now();
   for (const [tileId, frames] of Object.entries(tileAnimations)) {
     if (!frames || !frames.length) continue;
-    
     // R26.1: Improved multi-duration frame tick
     let totalDur = 0;
     const resolved = frames.map(f => {
@@ -895,7 +839,6 @@ function tickAnimations() {
       totalDur += d;
       return d;
     });
-
     const cyclePos = now % totalDur;
     let elapsed = 0;
     let frameIdx = 0;
@@ -906,12 +849,10 @@ function tickAnimations() {
         break;
       }
     }
-
     if (!_animFrames[tileId]) _animFrames[tileId] = { frame: 0 };
     _animFrames[tileId].frame = frameIdx;
   }
 }
-
 function resolveAnimatedTile(tileId) {
   if (/^(?:player-(?:blue|green|pink)-idle-[12]|(?:yellow|beige)-player-idle-right-[12])$/.test(tileId)) return tileId;
   const frames = tileAnimations[tileId];
@@ -920,13 +861,11 @@ function resolveAnimatedTile(tileId) {
   const frame = frames[idx];
   return (typeof frame === 'object' ? frame.id : frame) || tileId;
 }
-
 function getLayerContentBounds(layer) {
   const cached = layerContentBoundsCache.get(layer.id);
   if (cached?.data === layer.data && cached.width === map.width && cached.height === map.height) {
     return cached.bounds;
   }
-
   let minX = map.width, minY = map.height, maxX = -1, maxY = -1;
   for (let y = 0; y < map.height; y++) {
     for (let x = 0; x < map.width; x++) {
@@ -945,36 +884,28 @@ function getLayerContentBounds(layer) {
   });
   return bounds;
 }
-
 function getLayerTileCoordinate(value, tiled, dimension, patternStart = 0, patternSize = dimension) {
   if (!tiled) return value >= 0 && value < dimension ? value : -1;
   const size = Math.max(1, Number(patternSize) || dimension);
   return patternStart + (((value - patternStart) % size) + size) % size;
 }
-
 function getChunkKey(layerId, cx, cy) {
   return `${layerId}_${cx}_${cy}`;
 }
-
 function getOrRenderChunk(layer, cx, cy, tileSize) {
   // If scaling is disabled, sprites can bleed out of chunks, so we skip chunking.
   if (layer.scaleToGrid === false) return null;
-
   const key = getChunkKey(layer.id, cx, cy);
   if (chunkCache.has(key)) return chunkCache.get(key);
-
   const plan = chunkPlanCache.get(key);
   if (!plan || plan.pending) {
     scheduleChunkPlan(layer, cx, cy, tileSize);
   }
-
   const chunkCanvas = createCacheCanvas(CHUNK_SIZE * tileSize, CHUNK_SIZE * tileSize);
   const cctx = chunkCanvas.getContext('2d');
   cctx.imageSmoothingEnabled = false;
-
   const startX = cx * CHUNK_SIZE;
   const startY = cy * CHUNK_SIZE;
-
   let hasContent = false;
   if (plan && !plan.pending) {
     for (const cell of plan.cells) {
@@ -995,28 +926,22 @@ function getOrRenderChunk(layer, cx, cy, tileSize) {
       }
     }
   }
-
   if (!hasContent) {
     chunkCache.set(key, null);
     return null;
   }
-
   chunkCache.set(key, chunkCanvas);
   return chunkCanvas;
 }
-
 // R56.1/R56.2: Render a tiled layer chunk with modulo-wrapped source coordinates
 function renderTiledChunk(layer, srcCX, srcCY, mapWidth, mapHeight, tileSize) {
   // If scaling is disabled, sprites can bleed out of chunks, so we skip chunking.
   if (layer.scaleToGrid === false) return null;
-
   const chunkCanvas = createCacheCanvas(CHUNK_SIZE * tileSize, CHUNK_SIZE * tileSize);
   const cctx = chunkCanvas.getContext('2d');
   cctx.imageSmoothingEnabled = false;
-
   const startTX = srcCX * CHUNK_SIZE;
   const startTY = srcCY * CHUNK_SIZE;
-
   let hasContent = false;
   for (let r = 0; r < CHUNK_SIZE; r++) {
     for (let c = 0; c < CHUNK_SIZE; c++) {
@@ -1024,7 +949,6 @@ function renderTiledChunk(layer, srcCX, srcCY, mapWidth, mapHeight, tileSize) {
       const ty = startTY + r;
       const srcTX = ((tx % mapWidth) + mapWidth) % mapWidth;
       const srcTY = ((ty % mapHeight) + mapHeight) % mapHeight;
-
       let tid;
       if (SharedBuffer.mode.startsWith('sab-') && layer._sabInt32 && srcTY < SharedBuffer._sabHeight && srcTX < SharedBuffer._sabWidth) {
         const idx = layer._sabInt32[srcTY * layer._sabWidth + srcTX];
@@ -1040,7 +964,6 @@ function renderTiledChunk(layer, srcCX, srcCY, mapWidth, mapHeight, tileSize) {
   }
   return hasContent ? chunkCanvas : null;
 }
-
 // Segmented enemies (Blocker, Hill Poker, Red Hot Poker) show as one composite:
 // the head in the placed cell, and the body segments in the cells below it.
 const SEGMENTED_ENEMY_BODY_TILES = {
@@ -1062,7 +985,6 @@ function getEntityCompositionParts(ent) {
   }
   return null;
 }
-
 // Rocky Roads hazards draw at native size (tileSize / 16 per art pixel) and are placed the same
 // way the game places them (export/templates/rocky-roads-hazards.js.tpl).
 // Fireball spin in degrees, the angle of travel the runtime derives from each direction (rocky-roads-hazards.js.tpl).
@@ -1102,7 +1024,6 @@ function drawRockyRoadsHazard(targetCtx, tileId, subtype, px, py, tileSize, vert
   }
   return false;
 }
-
 // Rocky Roads lava block (RR45.1): the top row cuts the surface band from the animated frame, the rows below are the orange swatch.
 // Same cells as drawRockyRoadsLava in renderer.js.tpl, at tileSize px per cell.
 function findSpriteTileSource(tileId) {
@@ -1170,7 +1091,6 @@ function drawRockyRoadsLavaOnContext(targetCtx, ent, px, py, tileSize) {
   targetCtx.restore();
   return true;
 }
-
 // Sand, mud and ice block (Phase 43): the frame's top 3 x 3 cells at tileSize px per tile, as the runtime draws them.
 // Cell rules mirror pixelFrogSurfaceCells in export/templates/pixel-frog-surfaces.js.tpl.
 function drawPixelFrogSurfaceOnContext(targetCtx, ent, px, py, tileSize) {
@@ -1194,12 +1114,10 @@ function drawPixelFrogSurfaceOnContext(targetCtx, ent, px, py, tileSize) {
   }
   return false;
 }
-
 function drawTileOnContext(targetCtx, tileId, px, py, dw, dh, verticalAlign, pixelScale = 0) {
   if (!tileId) return false;
   const cellWidth = dw;
   const cellHeight = dh !== undefined ? dh : dw;
-
   for (const sprite of sprites.values()) {
     const tile = findTileById(sprite.tiles, tileId);
     if (tile && sprite.bitmap) {
@@ -1226,7 +1144,6 @@ function drawTileOnContext(targetCtx, tileId, px, py, dw, dh, verticalAlign, pix
           ? (swapsDimensions ? drawHeight : drawWidth) : cellWidth;
         const unrotatedHeight = fitsGridCell
           ? (swapsDimensions ? drawWidth : drawHeight) : cellHeight;
-
         targetCtx.save();
         configureSampling(targetCtx);
         if (rotation) {
@@ -1253,14 +1170,12 @@ function drawTileOnContext(targetCtx, tileId, px, py, dw, dh, verticalAlign, pix
   }
   return false;
 }
-
 function getEntityVerticalAlign(entity) {
   const alignment = entity.props?.verticalAlign;
   if (alignment === 'top' || alignment === 'center' || alignment === 'bottom') return alignment;
   const subtype = String(entity.subtype || '').toLowerCase();
   return /platform|block|crate|brick/.test(subtype) ? 'top' : 'bottom';
 }
-
 function getSpriteTile(tileId) {
   for (const sprite of sprites.values()) {
     const tile = findTileById(sprite.tiles, tileId);
@@ -1268,7 +1183,6 @@ function getSpriteTile(tileId) {
   }
   return null;
 }
-
 function findHorizontalBackgroundTile(layer) {
   if (layer.solid !== false && !/background/i.test(layer.name || '')) return null;
   for (let y = 0; y < map.height; y++) {
@@ -1279,12 +1193,10 @@ function findHorizontalBackgroundTile(layer) {
   }
   return null;
 }
-
 function getIsolatedTile(sprite, tile) {
   const key = `${sprite.id}:${tile.id}`;
   const cached = isolatedTileCache.get(key);
   if (cached) return cached;
-
   const gutter = 2;
   const isolated = createCacheCanvas(tile.sw + gutter * 2, tile.sh + gutter * 2);
   const ictx = isolated.getContext('2d');
@@ -1297,7 +1209,6 @@ function getIsolatedTile(sprite, tile) {
   isolatedTileCache.set(key, isolated);
   return isolated;
 }
-
 function configureSampling(targetCtx) {
   const filtered = config.rescaleMode === 'bicubic';
   targetCtx.imageSmoothingEnabled = filtered;
@@ -1305,7 +1216,6 @@ function configureSampling(targetCtx) {
     targetCtx.imageSmoothingQuality = 'high';
   }
 }
-
 function render() {
   if (renderPaused || contextLost || !canvas || !ctx || !map) return;
   try {
@@ -1317,29 +1227,22 @@ function render() {
     // A reset context reverts to smoothing on; pixel-art sampling is set every frame.
     configureSampling(ctx);
     tickAnimations();
-
   const { width, height, tileSize, bgColor, layers, entities, narrativeNodes } = map;
   const { panX, panY, zoom } = viewport;
-
   ctx.fillStyle = bgColor || '#000';
   ctx.fillRect(0, 0, canvas.width, canvas.height);
-
   ctx.save();
   ctx.scale(zoom, zoom);
   ctx.translate(-Math.floor(panX), -Math.floor(panY));
-
   const vW = canvas.width / zoom;
   const vH = canvas.height / zoom;
-
   for (const layer of layers) {
     if (!layer.visible || layer.type !== 'tile') continue;
     // Parallax is disabled in the editor for precise tile placement (R108)
     const sx = 1; 
     const sy = 1;
-
     ctx.save();
     ctx.translate(panX * (1 - sx), panY * (1 - sy));
-    
     const layerPanX = panX * sx;
     const layerPanY = panY * sy;
     const tilingX = !!(layer.infiniteTilingX || layer.infiniteTiling);
@@ -1348,18 +1251,15 @@ function render() {
     const contentBounds = isBackgroundLayer && (tilingX || tilingY)
       ? getLayerContentBounds(layer)
       : null;
-
     const startChunkX = Math.floor(layerPanX / (CHUNK_SIZE * tileSize));
     const endChunkX   = Math.floor((layerPanX + vW) / (CHUNK_SIZE * tileSize));
     const startChunkY = Math.floor(layerPanY / (CHUNK_SIZE * tileSize));
     const endChunkY   = Math.floor((layerPanY + vH) / (CHUNK_SIZE * tileSize));
-
     const startTileX = Math.floor(layerPanX / tileSize);
     const endTileX   = Math.floor((layerPanX + vW) / tileSize);
     const startTileY = Math.floor(layerPanY / tileSize);
     const endTileY   = Math.floor((layerPanY + vH) / tileSize);
     const horizontalBackgroundId = findHorizontalBackgroundTile(layer);
-
     if (horizontalBackgroundId) {
       const resolvedBackgroundId = resolveAnimatedTile(horizontalBackgroundId);
       const backgroundTile = getSpriteTile(resolvedBackgroundId);
@@ -1398,7 +1298,6 @@ function render() {
       const visEndCX   = Math.floor(endTileX / CHUNK_SIZE);
       const visStartCY = Math.floor(startTileY / CHUNK_SIZE);
       const visEndCY   = Math.floor(endTileY / CHUNK_SIZE);
-
       for (let cy = visStartCY; cy <= visEndCY; cy++) {
         for (let cx = visStartCX; cx <= visEndCX; cx++) {
           const srcCX = ((cx % totalChunksX) + totalChunksX) % totalChunksX;
@@ -1441,7 +1340,6 @@ function render() {
           const srcTY = getLayerTileCoordinate(ty, tilingY, height,
             contentBounds?.y || 0, contentBounds?.height || height);
           if (srcTX < 0 || srcTY < 0) continue;
-          
           let tid;
           if (SharedBuffer.mode.startsWith('sab-') && layer._sabInt32 && srcTY < SharedBuffer._sabHeight && srcTX < SharedBuffer._sabWidth) {
             const idx = layer._sabInt32[srcTY * layer._sabWidth + srcTX];
@@ -1449,7 +1347,6 @@ function render() {
           } else {
             tid = SharedBuffer.getTileId(layer, srcTX, srcTY);
           }
-          
           if (tid) {
             const resolvedId = resolveAnimatedTile(tid);
             if (layer.scaleToGrid === false) {
@@ -1469,7 +1366,6 @@ function render() {
     }
     ctx.restore();
   }
-
   // Entities & Masks rendering pass — respects layer order
   for (const layer of layers) {
     // Entities Pass
@@ -1503,7 +1399,6 @@ function render() {
         const px = ent.x * tileSize, py = ent.y * tileSize;
         const isSelected = selectedObject && selectedObject.id === ent.id;
         const entityVerticalAlign = getEntityVerticalAlign(ent);
-
         if (ent.type === 'particle') {
           const pColors = { fire: '#ff4400', smoke: '#888888', sparkle: '#ffff00', custom: '#00aaff' };
           const pColor = pColors[ent.subtype] || pColors.custom;
@@ -1526,9 +1421,7 @@ function render() {
           }
           continue;
         }
-
         if (ent.type === 'logic' && ent.subtype === 'water') continue;
-
         // RR65.7 / RR65.9: artRotation turns item, obstacle, goal and decoration art about its cell centre; hurt boxes never read it.
         const artTurn = ['item', 'obstacle', 'goalpost', 'decoration'].includes(ent.type) ? (Number(ent.artRotation) || 0) : 0;
         if (artTurn) {
@@ -1579,7 +1472,6 @@ function render() {
             tileDrawn = true;
           }
         }
-
         if ((ent.subtype === 'stomper_spikes' || ent.subtype?.startsWith('stomper_spikes_')) && ent.tileId) {
           const direction = ent.subtype.startsWith('stomper_spikes_')
             ? ent.subtype.slice('stomper_spikes_'.length)
@@ -1594,7 +1486,6 @@ function render() {
           ctx.restore();
           tileDrawn = true;
         }
-
         if ((ent.subtype === 'stomper_spike_block' || ent.subtype?.startsWith('stomper_spike_block_')) && ent.tileId) {
           drawTileOnContext(ctx, ent.tileId, px, py, tileSize, undefined, entityVerticalAlign);
           const direction = ent.subtype.startsWith('stomper_spike_block_')
@@ -1612,13 +1503,11 @@ function render() {
           ctx.restore();
           tileDrawn = true;
         }
-
         // Switch blocks: dashed outline always in editor (solid sprite only at runtime)
         if (!tileDrawn && ent.subtype && ent.subtype.startsWith('switch_block_')) {
           strokeSwitchOutline(ctx, ent.subtype, px, py, tileSize, true);
           tileDrawn = true;
         }
-
         const kenneyIdle = getKenneyPlayerIdlePreview(ent);
         if (!tileDrawn && kenneyIdle && ent.tileId) {
           // Flip the whole two-part player together, not just its lower sprite.
@@ -1631,7 +1520,6 @@ function render() {
           }
           ctx.restore();
         }
-
         if (!tileDrawn && ent.tileId && /^rr_spikes(_b)?(_(up|down|left|right))?$/.test(ent.subtype || '')) {
           // Same art and placement as the runtime spike branch (renderer.js.tpl): shared scale, turned about the cell centre.
           const dir = (/_(up|down|left|right)$/.exec(ent.subtype) || [])[1] || 'up';
@@ -1829,13 +1717,11 @@ function render() {
           );
         }
       }
-      
       // 1. Entities Pass
       for (const ent of sortedEntities) {
         const px = ent.x * tileSize, py = ent.y * tileSize;
         const isSelected = selectedObject && selectedObject.id === ent.id;
         const entityVerticalAlign = getEntityVerticalAlign(ent);
-
         if (ent.type === 'logic') {
           const isSwitchBlock = ent.subtype && SWITCH_OUTLINE_COLORS[ent.subtype];
           if (ent.subtype === 'water') {
@@ -1857,7 +1743,6 @@ function render() {
             const symbol = ent.subtype.includes('spawner') ? 'S' : (ent.subtype.includes('_h') ? 'H' : 'V');
             ctx.fillText(symbol, px + tileSize / 2, py + tileSize / 2 + 5);
           }
-          
           if (isSelected) {
             ctx.strokeStyle = '#fff';
             ctx.lineWidth = 2/zoom;
@@ -1865,23 +1750,19 @@ function render() {
           }
           continue;
         }
-        
         // Standard entity rendering is handled in the loop above this one in the actual file.
         // This specific block was duplicate/broken. Logic entities have been handled.
       }
-
       // 2. Narrative Pass
       for (const node of (narrativeNodes || [])) {
         const cx = node.x * tileSize + tileSize / 2;
         const cy = node.y * tileSize + tileSize / 2;
         const isSelected = selectedObject && selectedObject.id === node.id;
         const colors = { dialogue: '#ffaa00', logic: '#00aaff', action: '#ff4444', timer: '#44ff44' };
-        
         ctx.fillStyle = (colors[node.type] || '#ffaa00') + 'cc';
         ctx.beginPath();
         ctx.arc(cx, cy, tileSize / 4, 0, Math.PI * 2);
         ctx.fill();
-        
         if (isSelected) {
           ctx.strokeStyle = '#fff';
           ctx.lineWidth = 2 / zoom;
@@ -1890,7 +1771,6 @@ function render() {
       }
       continue;
     }
-
     // R30.1: Render mask layers with destination-in composite (lighting/fog effects)
     if (!layer.visible || layer.type !== 'mask') continue;
     ctx.save();
@@ -1917,8 +1797,6 @@ function render() {
     }
     ctx.restore();
   }
-
-
   // Overlays
   if (config.showGrid) {
     ctx.strokeStyle = 'rgba(0,0,0,0.1)';
@@ -1930,7 +1808,6 @@ function render() {
       ctx.beginPath(); ctx.moveTo(0, y*tileSize); ctx.lineTo(width*tileSize, y*tileSize); ctx.stroke();
     }
   }
-
   if (selection) {
     ctx.strokeStyle = '#00aaff';
     ctx.lineWidth = 2/zoom;
@@ -1941,7 +1818,6 @@ function render() {
       (Math.abs(selection.y2 - selection.y1) + 1) * tileSize
     );
   }
-
   // Contents overlay: what each block or crate releases when hit.
   if (config.showContents && contentBadges.length) {
     ctx.save();
@@ -1961,7 +1837,6 @@ function render() {
     }
     ctx.restore();
   }
-
   // R10.1: Collision Overlay rendering
   if (config.showCollision) {
     ctx.save();
@@ -1970,11 +1845,9 @@ function render() {
     const endTileX   = Math.floor((panX + vW) / tileSize);
     const startTileY = Math.floor(panY / tileSize);
     const endTileY   = Math.floor((panY + vH) / tileSize);
-
     for (let ty = startTileY; ty <= endTileY; ty++) {
       for (let tx = startTileX; tx <= endTileX; tx++) {
         if (tx < 0 || tx >= width || ty < 0 || ty >= height) continue;
-        
         // Collision is global per tile ID; find top tile ID at this coordinate
         let tid = null;
         for (let i = layers.length - 1; i >= 0; i--) {
@@ -1985,21 +1858,17 @@ function render() {
             if (tid) break;
           }
         }
-
         if (tid) {
           const flags = tileFlags[tid] || {};
           // Default to solid if not explicitly disabled and not climbable
           const isActuallySolid = (flags.solid !== false && !flags.climbable) || flags.shape;
-          
           if (isActuallySolid || flags.deadly || flags.passThrough || flags.climbable) {
             const px = tx * tileSize, py = ty * tileSize;
             const shape = flags.shape || 'box';
-            
             if (flags.deadly) ctx.fillStyle = '#ff3300';
             else if (flags.climbable) ctx.fillStyle = '#00aaff';
             else if (flags.passThrough) ctx.fillStyle = '#ffff00';
             else ctx.fillStyle = '#00ff44';
-            
             if (shape === 'box') {
               ctx.fillRect(px, py, tileSize, tileSize);
             } else if (shape === 'slope_up') {
@@ -2027,7 +1896,6 @@ function render() {
     }
     ctx.restore();
   }
-
   if (pasteGhostPos && clipboard) {
     ctx.globalAlpha = 0.5;
     const { tx, ty } = pasteGhostPos;
@@ -2036,7 +1904,6 @@ function render() {
     }
     ctx.globalAlpha = 1.0;
   }
-
     ctx.restore();
   } catch (err) {
     console.error('[Worker Render Error]:', err);
@@ -2044,13 +1911,11 @@ function render() {
     ctx.restore();
   }
 }
-
 // R74.3: Static scene detection for battery-saving RAF throttle
 let _isStatic = false;
 let _staticResumeTimer = null;
 const STATIC_FPS_INTERVAL = 1000 / 10; // 10fps for static scenes
 let _activityScore = 0;
-
 // E3: Use recent editor activity to keep the worker responsive after
 // viewport movement, selection changes, sprite swaps, and tile edits. The
 // score decays instead of relying on a single coarse inactivity timeout.
@@ -2065,12 +1930,10 @@ function noteActivity(weight = 1) {
       _activityScore < 0.1;
   }, 1200);
 }
-
 function startLoop() {
   const schedulePausedLoop = (loop) => {
     setTimeout(() => requestAnimationFrame(loop), 250);
   };
-
   // E1b/E1c: SAB sync paths — wait for main thread signal before rendering
   if (SharedBuffer.mode === 'sab-sync') {
     const syncLoop = () => {
@@ -2083,7 +1946,6 @@ function startLoop() {
     requestAnimationFrame(syncLoop);
     return;
   }
-
   if (SharedBuffer.mode === 'sab-async') {
     const asyncLoop = () => {
       if (renderPaused) return schedulePausedLoop(asyncLoop);
@@ -2096,7 +1958,6 @@ function startLoop() {
     requestAnimationFrame(asyncLoop);
     return;
   }
-
   // E1a: postMessage path — standard RAF loop
   let lastRenderTime = 0;
   const loop = (timestamp) => {

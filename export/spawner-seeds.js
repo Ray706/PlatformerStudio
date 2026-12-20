@@ -56,7 +56,9 @@ export function withEnemySpawnerSeeds(entities = [], entityAnimations = {}) {
   return entities.map(entity => {
     if (entity?.subtype !== 'enemy_spawner') return entity;
     // No enemyType means the engine spawns a subtype-less enemy with no tile, so no seed is written.
-    const seed = enemySpawnSeedTile(entity.props?.enemyType, entityAnimations || {});
-    return seed ? { ...entity, props: { ...(entity.props || {}), seedTileId: seed } } : entity;
+    const enemyType = entity.props?.enemyType;
+    const seed = enemySpawnSeedTile(enemyType, entityAnimations || {});
+    if (seed) return { ...entity, props: { ...(entity.props || {}), seedTileId: seed } };
+    return enemyType ? { ...entity, props: { ...(entity.props || {}), unresolvedEnemyType: enemyType } } : entity;
   });
 }
