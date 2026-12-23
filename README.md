@@ -1,11 +1,15 @@
 # PlatformerStudio
 
+![Editor screenshot](Uploads/IMG_1282.jpeg)
+
 PlatformerStudio is a browser-based platformer game creation and level editor by Raymond Curtis Dukes. It is a work in progress; the latest source represented here is the same as project code **v1669** from WebSim.
 
 - [Open PlatformerStudio](https://platformerstudio.on.websim.com)
 - [Support development on Patreon](https://www.patreon.com/cw/RaymondDukes)
 
 ## Create and edit games
+
+![Editor screenshot](Uploads/IMG_1283.jpeg)
 
 Use the editor to build platform game projects, organize levels and overworlds, and preview gameplay as you work. The toolset includes:
 
@@ -14,6 +18,8 @@ Use the editor to build platform game projects, organize levels and overworlds, 
 - Sound and music assignment with bundled audio assets
 - Project validation, undo/redo, and local recovery/autosave support
 - A game preview for testing projects in the browser
+  
+![Editor screenshot](Uploads/IMG_1284.jpeg)
 
 ## Export formats
 
@@ -26,6 +32,9 @@ The **Export Game** menu can create:
 - WebAssembly / Rust build packages
 
 Runtime feature support differs by export target. Review the generated `EXPORT_LIMITATIONS.md` report where provided, especially before relying on target-specific gameplay behavior.
+
+![Editor screenshot](Uploads/IMG_1288.jpeg)
+![Editor screenshot](Uploads/IMG_1289.jpeg)
 
 ## Run locally
 
